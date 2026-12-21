@@ -263,8 +263,9 @@ async function renderAudit(){
 
 /* routing */
 const views=['browse','models','model','builder','timeline','compare','contribute','queue','sources','hull','audit'];
-function route(){
-  const h=location.hash.slice(1)||'browse';
+function route(quiet){
+  const h=location.hash.slice(1)||window.CA_ROUTE||'browse';
+  if(window.parent!==window&&/^[mb]-./.test(h)&&h!==window.CA_ROUTE&&!quiet){location.assign(`${BASEPATH}/${h[0]}/?id=${encodeURIComponent(h.slice(2))}`);return}
   let v=h; if(h.startsWith('m-'))v='model'; else if(h.startsWith('b-'))v='builder'; else if(h.startsWith('h-'))v='hull'; else if(h==='photo-audit')v='audit'; else if(h==='builders')v='browse';
   if(!views.includes(v))v='browse';
   for(const x of views)$('#v-'+x).classList.toggle('hide',x!==v);
@@ -280,7 +281,7 @@ function route(){
   if(v==='sources')renderSources();
   if(v==='hull')renderHull(h.slice(2));
   if(v==='audit')renderAudit();
-  window.scrollTo(0,0);
+  if(!quiet)window.scrollTo(0,0);
 }
 
 /* shared filter helpers */
@@ -624,7 +625,7 @@ function normModel(doc,slug){const m={...doc,__doc:doc,slug};m.brand=refSlug(doc
 function normBrand(doc,slug){return {...doc,__doc:doc,slug,photos:(doc.photos||[]).filter(Boolean),sources:(doc.sources||[]).filter(Boolean)}}
 const OV={};
 function mergeOV(){for(const k in OV){const [kind,slug]=k.split(':'),doc=OV[k];if(kind==='model'){const m=normModel(doc,slug),i=BASE.findIndex(x=>x.slug===slug);if(i>=0)BASE[i]=m;else BASE.push(m)}else if(kind==='brand'){const b=normBrand(doc,slug),i=BRANDS.findIndex(x=>x.slug===slug);if(i>=0)BRANDS[i]={...BRANDS[i],...b};else BRANDS.push(b)}}BLUEP=null}
-window.CA={apply(kind,slug,doc){OV[kind+':'+slug]=doc;if(BASE.length){mergeOV();route()}},
+window.CA={apply(kind,slug,doc){OV[kind+':'+slug]=doc;if(BASE.length){mergeOV();route(true)}},
   settings(st){if(!st)return;const h=$('#v-browse .hero h1'),p=$('#v-browse .hero p');if(h&&st.hero_heading){h.textContent=st.hero_heading;h.setAttribute('data-tina-field',(window.__tinaField&&window.__tinaField(st,'hero_heading'))||'')}if(p&&st.hero_text){p.textContent=st.hero_text;p.setAttribute('data-tina-field',(window.__tinaField&&window.__tinaField(st,'hero_text'))||'')}},
   get models(){return BASE},get brands(){return BRANDS},pinfo,phHTML,credit,card:m=>card(m),fmt,years,watch:()=>watchPhotos()};
 if(window.CA_PENDING){for(const [k,s,d] of window.CA_PENDING)OV[k+':'+s]=d}

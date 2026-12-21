@@ -12,7 +12,8 @@ export function LegacyApp({ html, hash, settings }) {
     window.CA_DATA = `${BASE}/data.json`;
     window.CA_SETTINGS = settings;
     window.__tinaField = tinaField;
-    if (hash && !location.hash) history.replaceState(null, "", `${location.pathname}${location.search}#${hash}`);
+    // The start view goes in a global, not the address: the editor watches the preview address and drops its forms when it changes.
+    window.CA_ROUTE = hash || "";
     setReady(true);
   }, []);
   useEffect(() => {
