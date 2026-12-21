@@ -1,6 +1,7 @@
 import { tinaField } from "tinacms/dist/react";
 import { TinaMarkdown } from "tinacms/dist/rich-text";
 import { BASE, refSlug, imgSrc, FOCUS } from "../lib/base";
+import { autoAlt } from "../lib/alt";
 
 const tf = (o, f) => (o ? tinaField(o, f) || undefined : undefined);
 const TL = { cruising: "Cruising", "performance cruising": "Performance cruising", "classic cruising": "Classic cruising", racing: "Racing", beach: "Beach and day sailing", power: "Power", trimaran: "Trimaran", "voyaging canoe": "Voyaging canoe", historic: "Historic" };
@@ -34,7 +35,7 @@ function Card({ m }) {
   return (
     <article className="card">
       <a className="pic" href={modelHref(m)} tabIndex={-1} aria-hidden="true">
-        {p ? <Photo p={p} w={500} card /> : <span className="nophoto"><b>{m.name}</b><span>No photo yet</span></span>}
+        {p ? <Photo p={p} w={500} card alt={p.alt || autoAlt(m)} /> : <span className="nophoto"><b>{m.name}</b></span>}
       </a>
       <div className="body">
         <span className="type">{TL[m.type] || m.type}</span>
@@ -76,7 +77,7 @@ export function Blocks({ page, data }) {
                   </div>
                   {b.image && (
                     <figure style={{ margin: 0 }}>
-                      <img src={imgSrc(b.image, 1280)} alt="" style={{ width: "100%", borderRadius: 12 }} data-tina-field={tf(b, "image")} />
+                      <img src={imgSrc(b.image, 1280)} alt={b.heading || ""} style={{ width: "100%", borderRadius: 12 }} data-tina-field={tf(b, "image")} />
                       {b.image_credit && <figcaption className="cap">Photo: {b.image_credit}</figcaption>}
                     </figure>
                   )}
@@ -97,7 +98,7 @@ export function Blocks({ page, data }) {
                     {br.summary && <p className="bsum">{br.summary}</p>}
                     <div className="actions"><a className="btn ghost" href={`${BASE}/#b-${br.slug}`}>All {ms.length} models</a></div>
                   </div>
-                  <div className="art">{p ? <div className="phero"><Photo p={p} w={960} alt={br.name} card /></div> : <div className="phero"><span className="nophoto"><b>{br.name}</b><span>No photo yet</span></span></div>}</div>
+                  <div className="art">{p ? <div className="phero"><Photo p={p} w={960} alt={p.alt || `${br.name} catamaran`} card /></div> : <div className="phero"><span className="nophoto"><b>{br.name}</b></span></div>}</div>
                 </div>
               </div>
             );
@@ -119,7 +120,7 @@ export function Blocks({ page, data }) {
                 <div className="wrap">
                   {H}
                   {ps.length ? (
-                    <div className="gal">{ps.map((p, j) => <figure key={j}><Photo p={p} w={500} alt={m ? m.name : ""} /><Credit p={p} /></figure>)}</div>
+                    <div className="gal">{ps.map((p, j) => <figure key={j}><Photo p={p} w={500} alt={p.alt || (m ? autoAlt(m) : "")} /><Credit p={p} /></figure>)}</div>
                   ) : <p className="muted" data-tina-field={tf(b, "photos")}>Pick a model or add photos.</p>}
                 </div>
               </div>

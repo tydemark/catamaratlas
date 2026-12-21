@@ -1,6 +1,7 @@
 // Builds public/data.json, the file the browsing pages read, from the content folder.
 import fs from "node:fs";
 import path from "node:path";
+import { sitemapXml } from "../lib/seo.js";
 
 const root = process.cwd();
 const read = (dir) =>
@@ -38,5 +39,6 @@ const pages = pageDocs.map(([slug, p]) => ({ slug, title: p.title, in_menu: !!p.
 fs.mkdirSync(path.join(root, "public"), { recursive: true });
 fs.writeFileSync(path.join(root, "public/data.json"), JSON.stringify({ brands, models }));
 fs.writeFileSync(path.join(root, "lib/pages.json"), JSON.stringify(pages));
+fs.writeFileSync(path.join(root, "public/sitemap.xml"), sitemapXml());
 fs.writeFileSync(path.join(root, "public/pages-data.json"), JSON.stringify(Object.fromEntries(pageDocs)));
 console.log(`data.json: ${models.length} models, ${brands.length} brands; ${pages.length} pages`);

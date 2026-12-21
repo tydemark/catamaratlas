@@ -14,7 +14,7 @@ export default function BrandPage(props) {
   const q = useQueryId();
   const id = props.id ?? q;
   return (
-    <Chrome settings={props.settings} menuPages={props.menuPages} spa>
+    <Chrome settings={props.settings} menuPages={props.menuPages} seo={props.seo} spa>
       {id ? <Live id={id} /> : null}
       {id !== null && <LegacyApp html={props.html} settings={props.settings} hash={id ? `b-${id}` : "browse"} />}
     </Chrome>

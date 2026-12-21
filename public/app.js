@@ -105,7 +105,7 @@ function planSVG(m){
 function person(x){return `<g fill="var(--ink)"><circle cx="${x}" cy="${-1.62}" r=".13"/><path d="M${x-.18} -1.45 h.36 l-.05 .75 h-.26z M${x-.12} -.72 h.1 v.72 h-.1z M${x+.02} -.72 h.1 v.72 h-.1z"/></g>`}
 
 
-/* photos chosen by hand from Wikimedia Commons, stored in models.json */
+/* photos, stored with each model */
 const BASEPATH=window.CA_BASE||'';
 const tf=(o,f)=>{const t=window.__tinaField;if(!t||!o)return '';try{const v=t(o.__doc||o,f);return v?` data-tina-field="${esc(v)}"`:''}catch(e){return ''}};
 const WM=/^(https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/)(?:thumb\/)?([0-9a-f]\/[0-9a-f]{2}\/)([^/?#]+)(?:\/\d+px-[^/?#]+)?$/;
@@ -114,11 +114,14 @@ function srcOf(u){u=String(u||'');return /^\/(?!\/)/.test(u)&&BASEPATH&&!u.start
 function licUrl(l){l=String(l||'');const m=l.match(/CC BY(-SA)?[ -](\d\.\d)/i);if(m)return `https://creativecommons.org/licenses/${m[1]?'by-sa':'by'}/${m[2]}/`;if(/^cc0/i.test(l))return 'https://creativecommons.org/publicdomain/zero/1.0/';return ''}
 function pinfo(x){x=x||{};const u=srcOf(x.image),ow=x.width||0,commons=WM.test(u)||!!x.commons_file;
   return {raw:x,thumb:wmSize(u,960,ow),small:wmSize(u,500,ow),big:wmSize(u,1280,ow),page:x.source_url||u,artist:x.credit||'',lic:x.licence||'',licUrl:x.licence_url||licUrl(x.licence),title:x.commons_file||x.image||'',w:x.width,h:x.height,fit:x.fit||'auto',focus:x.focus||'center',commons}}
-function photosOf(m){return (m.photos||[]).filter(x=>x&&x.image).map(pinfo)}
+const KINDW={power:'power catamaran',trimaran:'trimaran','voyaging canoe':'voyaging canoe',beach:'beach catamaran',racing:'racing catamaran',historic:'historic catamaran'};
+const kindOf=t=>KINDW[t]||'sailing catamaran';
+function autoAlt(m){const by=m.builder_key||m.builder||'';const a=[`${m.name} ${kindOf(m.type)}${by&&by!==m.name?' by '+by:''}`];if(m.loa_m)a.push(`${+(+m.loa_m).toFixed(1)} m`);if(m.first_year)a.push(`launched ${m.first_year}`);return a.join(', ')}
+function photosOf(m){return (m.photos||[]).filter(x=>x&&x.image).map(x=>{const p=pinfo(x);p.alt=x.alt||autoAlt(m);return p})}
 async function commonsPhoto(m){return photosOf(m)[0]||null}
 const FOCUS={top:'50% 12%',center:'50% 50%',hull:'50% 72%',bottom:'50% 92%'};
-function phHTML(p,alt,big,on,later){const u=big?p.thumb:p.small,cov=p.fit==='fill'||(p.fit!=='whole'&&p.w&&p.h&&p.h/p.w>=1.05),at=later?'data-src':'src',pos=FOCUS[p.focus]||'';return `<span class="ph${cov?' cover':''}${on?' on':''}"${tf(p.raw,'image')}><img class="bg" ${at}="${esc(u)}" alt="" loading="lazy"><img class="fg" ${at}="${esc(u)}" alt="${esc(alt||'')}" loading="lazy"${pos&&cov?` style="object-position:${pos}"`:''}></span>`}
-function credit(p,w){const who=p.artist?esc(p.artist):'';const lic=p.lic?(p.licUrl?`<a href="${esc(p.licUrl)}" rel="noopener">${esc(p.lic)}</a>`:esc(p.lic)):'';const via=p.commons?`via <a href="${esc(p.page)}" rel="noopener">Wikimedia Commons</a>`:(p.page&&/^https?:/.test(p.page)&&p.page!==p.thumb?`<a href="${esc(p.page)}" rel="noopener">source</a>`:'');return `${w||'Photo'}: ${[who,lic,via].filter(Boolean).join(', ')||'credit not yet added'}`}
+function phHTML(p,alt,big,on,later){const u=big?p.thumb:p.small,cov=p.fit==='fill'||(p.fit!=='whole'&&p.w&&p.h&&p.h/p.w>=1.05),at=later?'data-src':'src',pos=FOCUS[p.focus]||'';return `<span class="ph${cov?' cover':''}${on?' on':''}"${tf(p.raw,'image')}><img class="bg" ${at}="${esc(u)}" alt="" loading="lazy"><img class="fg" ${at}="${esc(u)}" alt="${esc(p.alt||alt||'')}" loading="lazy"${pos&&cov?` style="object-position:${pos}"`:''}></span>`}
+function credit(p,w){const who=p.artist?esc(p.artist):'';const lic=p.lic?(p.licUrl?`<a href="${esc(p.licUrl)}" rel="noopener">${esc(p.lic)}</a>`:esc(p.lic)):'';const via=p.commons?`via <a href="${esc(p.page)}" rel="noopener">Wikimedia Commons</a>`:(p.page&&/^https?:/.test(p.page)&&p.page!==p.thumb?`<a href="${esc(p.page)}" rel="noopener">source</a>`:'');const parts=[who,lic,via].filter(Boolean);return parts.length?`${w||'Photo'}: ${parts.join(', ')}`:''}
 let rotT=null,rotN=0;
 function watchPhotos(){
   if(rotT||!window.matchMedia||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
@@ -281,8 +284,16 @@ function route(quiet){
   if(v==='sources')renderSources();
   if(v==='hull')renderHull(h.slice(2));
   if(v==='audit')renderAudit();
+  setTitle(v,h);
   if(!quiet)window.scrollTo(0,0);
 }
+const SITE_NAME=(document.title.split(' · ').pop()||'Catamaratlas').trim();
+const VIEW_T={models:'All models',timeline:'Timeline',compare:'Compare',contribute:'Contribute',queue:'Review queue',sources:'Sources and credits'};
+function setTitle(v,h){let t='Catamaran models by builder, with specs and history';const id=h.slice(2);
+  if(v==='model'){const m=bySlug(id);if(m)t=`${m.name} ${kindOf(m.type)}: specs and history`}
+  else if(v==='builder'){const b=BRANDS.find(x=>x.slug===id);if(b)t=`${b.name} catamarans`}
+  else if(VIEW_T[v])t=VIEW_T[v];
+  document.title=`${t} · ${SITE_NAME}`}
 
 /* shared filter helpers */
 const cabsOf=m=>{const s=String(m.cabins??'');if(/^none/i.test(s.trim()))return 0;const n=(s.match(/\d+/g)||[]).map(Number);return n.length?Math.max(...n):null};
@@ -346,14 +357,14 @@ function renderModel(slug){
   <p class="type" style="margin:14px 0 6px"${tf(m,'type')}>${esc(TL[m.type]||m.type)}</p><h1${tf(m,'name')}>${esc(m.name)}</h1>
   <p>${esc(years(m))}${m.designer?`. Designed by ${esc(m.designer)}`:''}.</p>
   <div class="actions"><button class="btn" type="button" data-cmp="${esc(m.slug)}" data-long="1" aria-pressed="${on}">${on?'Remove from compare':'Add to compare'}</button><a class="btn ghost" href="#contribute" data-edit="${esc(m.slug)}">Suggest an edit</a><a class="btn ghost" href="#contribute" data-photo="${esc(m.slug)}">Add a photo</a></div></div>
-  <div class="art" id="art">${m.photo?`<img src="${esc(m.photo.data)}" alt="${esc(m.photo.caption||m.name)}"><div class="cap">Photo: ${esc(m.photo.author)}, ${esc(m.photo.licence)}${m.photo.caption?'. '+esc(m.photo.caption):''}</div>`:photosOf(m).length?`<div class="phero">${phHTML(photosOf(m)[0],m.name,true)}</div><div class="cap">${credit(photosOf(m)[0])}. Not this boat? <a href="#contribute" data-photo="${esc(m.slug)}">Send a better photo</a></div>`:`${boatSVG(m,{w:640,h:340})}<div class="cap">Drawing generated from type and dimensions. No licensed photo yet.</div>`}</div>
+  <div class="art" id="art">${m.photo?`<img src="${esc(m.photo.data)}" alt="${esc(m.photo.caption||m.name)}">${m.photo.author||m.photo.caption?`<div class="cap">${[m.photo.author?'Photo: '+esc(m.photo.author):'',esc(m.photo.caption||'')].filter(Boolean).join('. ')}</div>`:''}`:photosOf(m).length?`<div class="phero">${phHTML(photosOf(m)[0],m.name,true)}</div>${credit(photosOf(m)[0])?`<div class="cap">${credit(photosOf(m)[0])}</div>`:''}`:`${boatSVG(m,{w:640,h:340})}`}</div>
   </div></div>
   <div class="wrap">
   <div class="big">${stat(m.loa_m?n2(m.loa_m)+' m':'','Length overall')}${stat(m.beam_m?n2(m.beam_m)+' m':'','Beam')}${stat(m.displacement_kg?nk(m.displacement_kg)+' kg':'','Displacement')}${stat(m.sail_area_m2?n1(m.sail_area_m2)+' m²':(isPower(m)?'Power':''),isPower(m)&&!m.sail_area_m2?'No sails':'Sail area')}</div>
   <div class="two">
   <div>
   <section><h2>History</h2><p${tf(m,'history')}>${esc(m.history||'No history written yet.')}</p>${src.history?`<p class="small muted">Source: <a href="${esc(src.history)}">${esc(host(src.history))}</a></p>`:''}</section>
-  ${photosOf(m).length>1?`<section class="mt"><h2>More photos</h2><div class="gal">${photosOf(m).slice(1).map(p=>`<figure${tf(p.raw,'image')}><a href="${esc(p.page)}" rel="noopener"><img src="${esc(p.small)}" alt="${esc(m.name)}" loading="lazy"></a><figcaption class="small muted">${credit(p)}</figcaption></figure>`).join('')}</div></section>`:''}
+  ${photosOf(m).length>1?`<section class="mt"><h2>More photos</h2><div class="gal">${photosOf(m).slice(1).map(p=>`<figure${tf(p.raw,'image')}><a href="${esc(p.page)}" rel="noopener"><img src="${esc(p.small)}" alt="${esc(p.alt||m.name)}" loading="lazy"></a>${credit(p)?`<figcaption class="small muted">${credit(p)}</figcaption>`:''}</figure>`).join('')}</div></section>`:''}
   ${m.notes?`<section class="mt"><h2>Where sources differ</h2><div class="note"${tf(m,'notes')}>${humanNote(m.notes)}</div></section>`:''}
   <section class="mt"${tf(m,'reviews')}><h2>Published reviews</h2>${(m.reviews||[]).length?m.reviews.map(r=>`<div class="rev"><div class="pub">${esc(r.publication)}${r.date?', '+esc(fmtDate(r.date)):''}</div><h3 style="margin:4px 0 6px"><a href="${esc(r.url)}" rel="noopener">${esc(r.title)}</a></h3><p style="margin:0">${esc(r.summary)}</p></div>`).join(''):'<p class="muted">No published reviews linked yet.</p>'}</section>
   ${reviewSection(m)}
@@ -388,7 +399,7 @@ function brandList(){
 function bmeta(b){return [b.country&&country(b.country),b.founded&&('since '+b.founded),b.status==='closed'?'no longer building':''].filter(Boolean)}
 function bcard(b){
   const ps=bphotos(b,b.ms).slice(0,6);
-  return `<article class="card bcard"><a class="pic${ps.length>1?' rot':''}" href="#b-${esc(b.slug)}" tabindex="-1" aria-hidden="true">${ps.length?ps.map((p,i)=>phHTML(p,'',false,i===0,i>1)).join(''):`<span class="nophoto"><b>${esc(b.name)}</b><span>No open-licence photo yet</span></span>`}</a>
+  return `<article class="card bcard"><a class="pic${ps.length>1?' rot':''}" href="#b-${esc(b.slug)}" tabindex="-1" aria-hidden="true">${ps.length?ps.map((p,i)=>phHTML(p,'',false,i===0,i>1)).join(''):`<span class="nophoto"><b>${esc(b.name)}</b></span>`}</a>
   <div class="body"><h3><a href="#b-${esc(b.slug)}">${esc(b.name)}</a></h3><span class="small muted">${esc(bmeta(b).join(', ')||'Builder details still being checked')}</span></div>
   <div class="foot"><span class="small muted">${b.ms.length} model${b.ms.length>1?'s':''}</span><a class="tog" href="#b-${esc(b.slug)}" style="text-decoration:none;color:inherit">View brand</a></div></article>`;
 }
@@ -424,8 +435,8 @@ function renderBrands(){
   watchPhotos();
 }
 function clearBrandFilters(){$('#bSort').value='az';for(const id of ['#bCountry','#bL0','#bL1'])$(id).value='';for(const id of ['#bPhoto','#bActive','#bNoPower'])$(id).checked=false;bsel='all';renderBrands()}
-function bphotos(b,ms){const seen=new Set();return (b.photos||[]).filter(x=>x&&x.image).map(pinfo).concat(ms.flatMap(m=>photosOf(m).slice(0,1))).filter(p=>!seen.has(p.thumb)&&seen.add(p.thumb))}
-function bhero(b,ms){const p=bphotos(b,ms)[0];if(!p)return `<div class="phero"><span class="nophoto"><b>${esc(b.name)}</b><span>No photo yet</span></span></div>`;return `<div class="phero">${phHTML(p,b.name,true,true)}</div><div class="cap">${credit(p)}</div>`}
+function bphotos(b,ms){const seen=new Set();return (b.photos||[]).filter(x=>x&&x.image).map(x=>{const p=pinfo(x);p.alt=x.alt||`${b.name} catamaran`;return p}).concat(ms.flatMap(m=>photosOf(m).slice(0,1))).filter(p=>!seen.has(p.thumb)&&seen.add(p.thumb))}
+function bhero(b,ms){const p=bphotos(b,ms)[0];if(!p)return `<div class="phero"><span class="nophoto"><b>${esc(b.name)}</b></span></div>`;return `<div class="phero">${phHTML(p,b.name,true,true)}</div>${credit(p)?`<div class="cap">${credit(p)}</div>`:''}`}
 function renderBuilder(s){
   const g=groups(),b=brandOf(s),el=$('#v-builder');
   if(!b||!g[s]){el.innerHTML=`<div class="band"><div class="wrap"><h1>Brand not found</h1><p><a href="#browse">All brands</a></p></div></div>`;return}
@@ -551,7 +562,7 @@ function renderQueue(){
     let body='';
     if(s.kind==='edit')body=`<div class="diff"><b>Field</b><b>Now</b><b>Proposed</b>${s.rows.map(r=>`<span>${FIELDS[r.field]}</span><span class="o">${esc(m?.[r.field]??'Empty')}</span><span>${esc(r.value)} <a class="small" href="${esc(r.source)}" rel="noopener">${esc(host(r.source))}</a></span>`).join('')}</div>`;
     if(s.kind==='new')body=`<div class="diff">${['name','builder','builder_country','designer','type','first_year','loa_m','beam_m'].filter(f=>s.model[f]).map(f=>`<span>${f==='name'?'Name':f==='type'?'Type':FIELDS[f]}</span><span></span><span>${esc(f==='type'?TL[s.model.type]:s.model[f])}</span>`).join('')}</div><p class="small">Source: <a href="${esc(s.model.sources.loa_m||s.src)}" rel="noopener">${esc(host(s.src))}</a></p>`;
-    if(s.kind==='photo')body=`<div class="prev"><img src="${esc(s.photo.data)}" alt="Submitted photo"></div><p class="small">Credit: ${esc(s.photo.author)}, ${esc(s.photo.licence)}. Own work confirmed by the uploader.</p>`;
+    if(s.kind==='photo')body=`<div class="prev"><img src="${esc(s.photo.data)}" alt="Submitted photo"></div>${s.photo.author?`<p class="small">Photographer: ${esc(s.photo.author)}</p>`:''}`;
     const title=s.kind==='new'?`New model: ${esc(s.model.name)}`:s.kind==='photo'?`Photo for ${esc(m?.name||s.slug)}`:`Edit to ${esc(m?.name||s.slug)}`;
     return `<div class="qitem"><div class="bar" style="margin:0"><h3>${title}</h3><span class="status ${s.status}">${labels[s.status]}</span></div>${body}${s.note?`<p class="small muted">Note: ${esc(s.note)}</p>`:''}${s.reason?`<p class="small">Reviewer: ${esc(s.reason)}</p>`:''}
     ${s.status==='pending'?`<div class="actions" style="margin:4px 0 0"><button class="btn" type="button" data-act="approved" data-id="${s.id}">Approve</button><button class="btn ghost" type="button" data-act="changes" data-id="${s.id}">Ask for changes</button><button class="btn ghost" type="button" data-act="declined" data-id="${s.id}">Decline</button></div>`:`<button class="tog" type="button" data-act="pending" data-id="${s.id}" style="justify-self:start">Move back to waiting</button>`}</div>`}).join(''):`<div class="empty">Nothing here. <a href="#contribute">Make a contribution</a> to see how review works.</div>`;
@@ -611,9 +622,9 @@ $('#pFile').addEventListener('change',e=>{
   img.onerror=()=>{$('#pErr').textContent='That file could not be read as a photo.'};img.src=URL.createObjectURL(f);
 });
 $('#formPhoto').addEventListener('submit',e=>{
-  e.preventDefault();const err=!photoData?'Choose a photo.':!$('#pAuthor').value.trim()?'Add the name to credit.':!$('#pOwn').checked?'Confirm the photo is your own work.':'';
+  e.preventDefault();const err=!photoData?'Choose a photo.':'';
   $('#pErr').textContent=err;if(err)return;
-  if(addSub({kind:'photo',slug:$('#pModel').value,photo:{data:photoData,author:$('#pAuthor').value.trim(),licence:$('#pLic').value,caption:$('#pCap').value.trim()}})){$('#formPhoto').reset();photoData=null;$('#pPrev').innerHTML='';flash('Sent for review')}
+  if(addSub({kind:'photo',slug:$('#pModel').value,photo:{data:photoData,author:$('#pAuthor').value.trim(),caption:$('#pCap').value.trim()}})){$('#formPhoto').reset();photoData=null;$('#pPrev').innerHTML='';flash('Sent for review')}
 });
 
 addEventListener('claude:export',e=>e.detail.setRows('#grid',filtered().map(m=>({Model:m.name,Type:TL[m.type]||m.type,Builder:m.builder||'',Country:m.builder_country||'',Designer:m.designer||'',Years:years(m),'Length (m)':m.loa_m??'','Beam (m)':m.beam_m??'',Page:location.href.split('#')[0]+'#m-'+m.slug}))));

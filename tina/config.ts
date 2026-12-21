@@ -19,9 +19,10 @@ const TYPES = [
 
 // One photo, used on models, brands and page galleries.
 const photoFields = [
-  { type: "image", name: "image", label: "Photo", description: "Upload a photo, or paste the web address of one you have permission to use." },
-  { type: "string", name: "credit", label: "Photographer or owner" },
-  { type: "string", name: "licence", label: "Licence or permission", description: "For example CC BY-SA 4.0, or Used with permission of the builder." },
+  { type: "image", name: "image", label: "Photo", description: "Upload a photo, or paste its web address." },
+  { type: "string", name: "credit", label: "Photographer or owner", description: "Optional. Shown under the photo when filled in." },
+  { type: "string", name: "alt", label: "Alt text", description: "Optional. Leave blank and the site writes one from the model's details, such as Lagoon 500 sailing catamaran by Lagoon, 15.5 m, launched 2006." },
+  { type: "string", name: "licence", label: "Licence", description: "Optional. Shown with the credit when filled in." },
   { type: "string", name: "licence_url", label: "Licence link" },
   { type: "string", name: "source_url", label: "Where the photo came from" },
   {
@@ -154,9 +155,9 @@ export default defineConfig({
           {
             type: "object", name: "layout", label: "Floorplan and layout",
             fields: [
-              { type: "image", name: "plan_image", label: "Floorplan image", description: "Only add a builder's drawing once you have their permission." },
+              { type: "image", name: "plan_image", label: "Floorplan image", },
               { type: "string", name: "plan_credit", label: "Floorplan credit" },
-              { type: "string", name: "plan_permission", label: "Permission note", ui: { component: "textarea" } },
+              { type: "string", name: "plan_permission", label: "Floorplan notes", ui: { component: "textarea" } },
               { type: "string", name: "layout_url", label: "Link to the official floorplan" },
               { type: "string", name: "layout_url_label", label: "Name of that page" },
               { type: "string", name: "cabins", label: "Cabins" },

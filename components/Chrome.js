@@ -41,13 +41,27 @@ function fontHref(s) {
 
 const NAV = [["browse", "Brands"], ["models", "All models"], ["timeline", "Timeline"], ["contribute", "Contribute"], ["queue", "Review queue"], ["sources", "Sources"]];
 
-export function Chrome({ settings, menuPages = [], spa, title, children }) {
+export function Chrome({ settings, menuPages = [], spa, title, seo, children }) {
   const s = settings || {};
+  const name = s.site_name || "Catamaratlas";
+  const t = (seo && seo.title) || title;
+  const full = t ? `${t} · ${name}` : name;
   const h = (r) => (spa ? `#${r}` : `${BASE}/#${r}`);
   return (
     <>
       <Head>
-        <title>{title ? `${title} · ${s.site_name || "Catamaratlas"}` : s.site_name || "Catamaratlas"}</title>
+        <title>{full}</title>
+        <meta name="description" content={(seo && seo.description) || "A guide to catamaran models by builder, with specs, layouts, history and reviews."} />
+        {seo && seo.canonical && <link rel="canonical" href={seo.canonical} />}
+        <meta property="og:site_name" content={name} />
+        <meta property="og:title" content={t || name} />
+        {seo && seo.description && <meta property="og:description" content={seo.description} />}
+        {seo && seo.canonical && <meta property="og:url" content={seo.canonical} />}
+        <meta property="og:type" content="website" />
+        {seo && seo.image && <meta property="og:image" content={seo.image} />}
+        {seo && seo.imageAlt && <meta property="og:image:alt" content={seo.imageAlt} />}
+        <meta name="twitter:card" content={seo && seo.image ? "summary_large_image" : "summary"} />
+        {seo && seo.jsonld && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(seo.jsonld).replace(/</g, "\\u003c") }} />}
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="stylesheet" href={fontHref(s)} />

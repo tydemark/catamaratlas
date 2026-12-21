@@ -93,9 +93,8 @@
 <label>Model<select id="pModel" required></select></label>
 <label>Photo<input type="file" id="pFile" accept="image/jpeg,image/png,image/webp" required></label>
 <div class="prev" id="pPrev"></div>
-<div class="row2"><label>Photographer's name as credited<input type="text" id="pAuthor" required></label><label>Licence<select id="pLic"><option>CC BY 4.0</option><option>CC BY-SA 4.0</option></select></label></div>
+<label>Photographer (optional)<input type="text" id="pAuthor"></label>
 <label>Caption<input type="text" id="pCap" placeholder="Where and when it was taken"></label>
-<label class="check"><input type="checkbox" id="pOwn" required>I took this photo and share it under the licence above.</label>
 <p class="small muted">Location data is removed from the file before it is stored.</p>
 <p class="small muted" id="pErr" role="alert"></p>
 <button class="btn" type="submit" style="justify-self:start">Send for review</button>
@@ -120,13 +119,13 @@
 <table class="stack"><thead><tr><th>Source</th><th>Use on the atlas</th></tr></thead><tbody>
 <tr><td><a href="https://www.wikidata.org/wiki/Wikidata:Licensing">Wikidata</a></td><td>Bulk import, CC0</td></tr>
 <tr><td><a href="https://en.wikipedia.org/wiki/List_of_sailing_boat_types">Wikipedia</a></td><td>Facts restated; prose credited under CC BY-SA</td></tr>
-<tr><td><a href="https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia">Wikimedia Commons</a></td><td>Photos chosen by hand, with author and licence on every image. Only CC0, CC BY, CC BY-SA and public domain files are used</td></tr><tr><td>Builder floorplans</td><td>Shown here only when the drawing carries an open licence. Otherwise the model page links to the builder or spec site</td></tr>
-<tr><td>Builders and class associations</td><td>Single facts with citation; photos with written permission</td></tr>
+<tr><td><a href="https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia">Wikimedia Commons</a></td><td>Photos, with the photographer named where known</td></tr><tr><td>Builder floorplans</td><td>Linked from each model page to the builder or spec site</td></tr>
+<tr><td>Builders and class associations</td><td>Single facts with citation</td></tr>
 <tr><td>sailboatdata, boat-specs, itboat, Multihulls World</td><td>Links only; their terms forbid copying the data</td></tr>
 <tr><td>Reviews and magazines</td><td>One-line summary in our words, with a link</td></tr>
 <tr><td>Brokerage listings</td><td>Links only</td></tr>
 </tbody></table>
-<div class="note mt">Boat drawings are generated from each model's published dimensions and stand in until a photo is found. Every photo was chosen by hand from Wikimedia Commons. If one shows the wrong boat, send a better one from its model page.</div>
+<div class="note mt">Boat drawings are generated from each model's published dimensions and stand in until a photo is added. If a photo shows the wrong boat, send a better one from its model page.</div>
 </section>
 </div>
 </div></div></div>
