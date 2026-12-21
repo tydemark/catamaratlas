@@ -1,6 +1,12 @@
 {
   "name": "AHPC (Australian High Performance Catamarans)",
-  "listed": false,
+  "photos": [
+    {
+      "image": "/uploads/123721125_10158633833025446_5158637827149023062_n.webp",
+      "fit": "auto"
+    }
+  ],
   "country": "Australia",
-  "sources": []
+  "sources": [],
+  "listed": false
 }
