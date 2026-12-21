@@ -13,7 +13,7 @@
       "body": {
         "type": "root",
         "children": [
-          { "type": "p", "children": [{ "type": "text", "text": "Every specification links to the page it came from. Photos carry the photographer's credit and licence, and floorplans link to each builder's own drawings." }] }
+          { "type": "p", "children": [{ "type": "text", "text": "Every specification links to the page it came from. Floorplans link to each builder's own drawings." }] }
         ]
       }
     },

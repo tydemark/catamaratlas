@@ -11,7 +11,8 @@ function Live({ id }) {
   return null;
 }
 export default function ModelPage(props) {
-  const id = useQueryId();
+  const q = useQueryId();
+  const id = props.id ?? q;
   return (
     <Chrome settings={props.settings} menuPages={props.menuPages} spa>
       {id ? <Live id={id} /> : null}

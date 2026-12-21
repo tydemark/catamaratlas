@@ -19,7 +19,8 @@ function PageView({ id, initial, data, settings, menuPages }) {
   );
 }
 export default function CustomPage(props) {
-  const id = useQueryId();
+  const q = useQueryId();
+  const id = props.id ?? q;
   const [pages, setPages] = useState(null);
   const [data, setData] = useState(null);
   useEffect(() => {

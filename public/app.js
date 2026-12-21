@@ -265,7 +265,7 @@ async function renderAudit(){
 const views=['browse','models','model','builder','timeline','compare','contribute','queue','sources','hull','audit'];
 function route(quiet){
   const h=location.hash.slice(1)||window.CA_ROUTE||'browse';
-  if(window.parent!==window&&/^[mb]-./.test(h)&&h!==window.CA_ROUTE&&!quiet){location.assign(`${BASEPATH}/${h[0]}/?id=${encodeURIComponent(h.slice(2))}`);return}
+  if(window.parent!==window&&/^[mb]-./.test(h)&&h!==window.CA_ROUTE&&!quiet){location.assign(`${BASEPATH}/${h[0]}/${encodeURIComponent(h.slice(2))}/`);return}
   let v=h; if(h.startsWith('m-'))v='model'; else if(h.startsWith('b-'))v='builder'; else if(h.startsWith('h-'))v='hull'; else if(h==='photo-audit')v='audit'; else if(h==='builders')v='browse';
   if(!views.includes(v))v='browse';
   for(const x of views)$('#v-'+x).classList.toggle('hide',x!==v);

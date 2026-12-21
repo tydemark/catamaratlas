@@ -131,7 +131,7 @@ export default defineConfig({
     collections: [
       {
         name: "model", label: "Models", path: "content/models", format: "json",
-        ui: { router: ({ document }) => `/m/?id=${document._sys.filename}` },
+        ui: { router: ({ document }) => `/m/${document._sys.filename}/` },
         fields: [
           { type: "string", name: "name", label: "Model name", isTitle: true, required: true },
           { type: "reference", name: "brand", label: "Brand", collections: ["brand"] },
@@ -188,7 +188,7 @@ export default defineConfig({
       },
       {
         name: "brand", label: "Brands", path: "content/brands", format: "json",
-        ui: { router: ({ document }) => `/b/?id=${document._sys.filename}` },
+        ui: { router: ({ document }) => `/b/${document._sys.filename}/` },
         fields: [
           { type: "string", name: "name", label: "Brand name", isTitle: true, required: true },
           photoList("photos", "Brand photos"),
@@ -206,7 +206,7 @@ export default defineConfig({
       },
       {
         name: "page", label: "Pages", path: "content/pages", format: "json",
-        ui: { router: ({ document }) => `/p/?id=${document._sys.filename}` },
+        ui: { router: ({ document }) => `/p/${document._sys.filename}/` },
         fields: [
           { type: "string", name: "title", label: "Page title", isTitle: true, required: true },
           { type: "boolean", name: "in_menu", label: "Show in the top menu" },
