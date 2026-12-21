@@ -1,0 +1,102 @@
+name: Build and publish Catamaratlas
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      TINA_PUBLIC_CLIENT_ID: ${{ secrets.TINA_PUBLIC_CLIENT_ID }}
+      TINA_TOKEN: ${{ secrets.TINA_TOKEN }}
+    outputs:
+      mode: ${{ steps.mode.outputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+
+      # Files uploaded through GitHub's web page arrive as upload-*.zip at the top level.
+      # Unpack them into place and commit the result.
+      - name: Unpack uploaded site files
+        run: |
+          shopt -s nullglob
+          zips=(upload-*.zip)
+          if [ ${#zips[@]} -gt 0 ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            for z in "${zips[@]}"; do
+              unzip -o -q "$z" -d .
+              git rm -q "$z"
+            done
+            if [ -f remove.txt ]; then
+              while IFS= read -r f; do
+                [ -n "$f" ] && git rm -r -q --ignore-unmatch -- "$f"
+              done < remove.txt
+              rm -f remove.txt
+            fi
+            git add -A
+            git commit -q -m "Unpack uploaded site files" || true
+            git push
+          fi
+
+      - name: Read publish mode
+        id: mode
+        run: echo "mode=$(tr -d '[:space:]' < PUBLISH_MODE 2>/dev/null || echo preview)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Build the editor
+        if: env.TINA_TOKEN != '' && steps.mode.outputs.mode == 'pages'
+        run: npm run build:editor
+
+      - name: Build the site
+        run: npm run build
+        env:
+          NEXT_PUBLIC_BASE_PATH: ${{ steps.mode.outputs.mode == 'pages' && '/catamaratlas' || '/catamaratlas/preview' }}
+
+      # Preview mode: copy the built site into preview/ on main, which the current
+      # branch-based Pages site serves at /catamaratlas/preview/.
+      - name: Save preview
+        if: steps.mode.outputs.mode != 'pages'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull -q --rebase || true
+          rm -rf preview
+          cp -r out preview
+          touch .nojekyll
+          git add -f preview .nojekyll
+          git commit -q -m "Update preview build" || true
+          git push
+
+      - name: Upload site
+        if: steps.mode.outputs.mode == 'pages'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.mode == 'pages'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
