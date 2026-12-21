@@ -65,6 +65,7 @@ select,input[type=text],input[type=url],input[type=number],textarea{padding:10px
 .mhead p{color:#d8ecef}
 .mhead .art{background:rgba(255,255,255,.06);border-radius:16px 16px 0 0;overflow:hidden}
 .mhead .art svg,.mhead .art img{width:100%;height:auto;display:block}
+.mhead .art .ph img{height:100%}
 .cap{font-size:13px;color:#a9d0d6;padding:8px 14px}
 .actions{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 28px}
 .btn{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:10px;padding:11px 16px;font-weight:600;font-size:15px;background:var(--acc);color:#fff;text-decoration:none;min-height:44px}
