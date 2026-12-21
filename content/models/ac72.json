@@ -1,17 +1,45 @@
 {
   "name": "AC72",
-  "builder": "Cookson Boats (ETNZ), Oracle Racing, Persico Marine (Luna Rossa), King Marine (Artemis)",
+  "brand": "content/brands/america-s-cup-teams.json",
+  "builder_key": "America's Cup teams",
   "type": "racing",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/AC72_New_Zealand_Aotearoa_San_Francisco_01.jpg/960px-AC72_New_Zealand_Aotearoa_San_Francisco_01.jpg",
+      "credit": "DutchTreat",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AC72_New_Zealand_Aotearoa_San_Francisco_01.jpg",
+      "fit": "whole",
+      "focus": "top",
+      "commons_file": "AC72 New Zealand Aotearoa San Francisco 01.jpg",
+      "width": 1466,
+      "height": 2030
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/AC_72_Team_Oracle_boats_photo_Don_Ramey_Logan.jpg/960px-AC_72_Team_Oracle_boats_photo_Don_Ramey_Logan.jpg",
+      "credit": "Don Ramey Logan",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AC_72_Team_Oracle_boats_photo_Don_Ramey_Logan.jpg",
+      "fit": "auto",
+      "focus": "center",
+      "commons_file": "AC 72 Team Oracle boats photo Don Ramey Logan.jpg",
+      "width": 4800,
+      "height": 3200
+    }
+  ],
+  "history": "The AC72 was a wing-sailed box-rule catamaran built for the 2013 America's Cup on San Francisco Bay, and the first Cup class to fly on hydrofoils. Emirates Team New Zealand won the Louis Vuitton Cup, but Oracle Team USA came back to win the Cup 9-8. The class had a costly record, including Oracle's 2012 capsize and the fatal Artemis Racing breakup in May 2013 that killed Andrew Simpson.",
+  "builder": "Cookson Boats (ETNZ), Oracle Racing, Persico Marine (Luna Rossa), King Marine (Artemis)",
   "first_year": 2012,
   "last_year": 2013,
   "hulls_built": "7",
   "loa_m": 26.2,
-  "beam_m": 14.0,
+  "beam_m": 14,
   "draft_m": 4.4,
-  "displacement_kg": 5900.0,
-  "sail_area_m2": 260.0,
-  "history": "The AC72 was a wing-sailed box-rule catamaran built for the 2013 America's Cup on San Francisco Bay, and the first Cup class to fly on hydrofoils. Emirates Team New Zealand won the Louis Vuitton Cup, but Oracle Team USA came back to win the Cup 9-8. The class had a costly record, including Oracle's 2012 capsize and the fatal Artemis Racing breakup in May 2013 that killed Andrew Simpson.",
-  "notes": "Box rule, so no single designer. Weight is hull weight. Sail area is the wing estimate; upwind with gennaker about 580 m². Crew 11. Mast height 40 m. Race speed record 47.57 knots (ETNZ, 24 Sep 2013).",
+  "displacement_kg": 5900,
+  "sail_area_m2": 260,
+  "reviews": [],
   "sources": [
     {
       "field": "builder",
@@ -54,34 +82,6 @@
       "url": "https://en.wikipedia.org/wiki/AC72"
     }
   ],
-  "reviews": [],
-  "builder_key": "America's Cup teams",
-  "brand": "content/brands/america-s-cup-teams.json",
-  "commons_category": "Category:AC72",
-  "photos": [
-    {
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/AC72_New_Zealand_Aotearoa_San_Francisco_01.jpg/960px-AC72_New_Zealand_Aotearoa_San_Francisco_01.jpg",
-      "commons_file": "AC72 New Zealand Aotearoa San Francisco 01.jpg",
-      "width": 1466,
-      "height": 2030,
-      "credit": "DutchTreat",
-      "licence": "CC BY-SA 3.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "source_url": "https://commons.wikimedia.org/wiki/File:AC72_New_Zealand_Aotearoa_San_Francisco_01.jpg",
-      "fit": "auto",
-      "focus": "hull"
-    },
-    {
-      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/AC_72_Team_Oracle_boats_photo_Don_Ramey_Logan.jpg/960px-AC_72_Team_Oracle_boats_photo_Don_Ramey_Logan.jpg",
-      "commons_file": "AC 72 Team Oracle boats photo Don Ramey Logan.jpg",
-      "width": 4800,
-      "height": 3200,
-      "credit": "Don Ramey Logan",
-      "licence": "CC BY-SA 3.0",
-      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "source_url": "https://commons.wikimedia.org/wiki/File:AC_72_Team_Oracle_boats_photo_Don_Ramey_Logan.jpg",
-      "fit": "auto",
-      "focus": "center"
-    }
-  ]
+  "notes": "Box rule, so no single designer. Weight is hull weight. Sail area is the wing estimate; upwind with gennaker about 580 m². Crew 11. Mast height 40 m. Race speed record 47.57 knots (ETNZ, 24 Sep 2013).",
+  "commons_category": "Category:AC72"
 }
