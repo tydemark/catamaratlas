@@ -82,10 +82,16 @@ export function Chrome({ settings, menuPages = [], spa, title, seo, children }) 
               <a key={p.slug} href={`${BASE}/p/?id=${encodeURIComponent(p.slug)}`}>{p.title}</a>
             ))}
           </nav>
+          <div className="sitesearch" role="search">
+            <input id="siteq" type="search" placeholder="Search brands and models" aria-label="Search brands and models" autoComplete="off"
+              role="combobox" aria-expanded="false" aria-controls="siteqList" aria-autocomplete="list" data-base={BASE} />
+            <ul id="siteqList" role="listbox" aria-label="Search results" hidden></ul>
+          </div>
           <a className="cmpbtn" href={h("compare")} id="cmpN">Compare (0)</a>
         </div>
       </header>
       {children}
+      <script src={`${BASE}/search.js`} defer />
       <footer>
         <div className="wrap" data-tina-field={tinaField(s, "footer") || undefined}>
           {s.footer} <a href={h("sources")}>Sources</a>

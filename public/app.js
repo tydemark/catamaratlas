@@ -455,63 +455,30 @@ function renderBuilder(s){
   ${/^https:\/\//.test(b.website||'')?`<div class="actions"><a class="btn ghost" href="${esc(b.website)}" rel="noopener">Official website</a></div>`:''}</div>
   <div class="art" id="bart"${tf(b,'photos')}>${bhero(b,list)}</div>
   </div></div>
-  <div class="band"><div class="wrap">${bTools(b,list)}<div class="bar"><h2 id="bmHead" style="margin:0"></h2><span id="bmCount" class="muted small"></span></div><p id="bmMiss" class="small muted"></p><div class="grid mt" id="bmGrid"></div>
+  <div class="band"><div class="wrap">${bTools(b,list)}<div class="grid" id="bmGrid"></div>
   ${(b.sources||[]).length?`<section class="mt"><h2>Sources for this brand</h2><ol class="srcs">${b.sources.map(u=>`<li><a href="${esc(u)}" rel="noopener">${esc(host(u))}</a></li>`).join('')}</ol></section>`:''}
   </div></div>`;
   renderBuilderList();
 
 }
 
-/* brand page: search, filter and sort its models */
+/* brand page: sort its models */
 let curB='';const BF={};
 const BMS=[['yearAsc','Oldest first'],['year','Newest first'],['len','Longest first'],['lenAsc','Shortest first'],['beam','Widest first'],['cab','Most cabins'],['name','Name, A to Z']];
-const BMH={yearAsc:'oldest first',year:'newest first',len:'longest first',lenAsc:'shortest first',beam:'widest first',cab:'most cabins first',name:'A to Z'};
-const bfOf=s=>BF[s]??={q:'',sail:true,power:true,types:new Set(),y0:'',y1:'',l0:'',l1:'',beam:'',cab:'',cur:false,sort:'yearAsc'};
-const bfActive=f=>!!(f.q||!f.sail||!f.power||f.types.size||f.y0||f.y1||f.l0||f.l1||f.beam||f.cab||f.cur);
-function steps(vals,step){if(!vals.length)return [];const a=Math.floor(Math.min(...vals)/step)*step,b=Math.ceil(Math.max(...vals)/step)*step,o=[];for(let x=a;x<=b;x+=step)o.push(x);return o}
+const bfOf=s=>BF[s]??={sort:'yearAsc'};
 function bTools(b,list){
-  if(list.length<4)return '';
-  const f=bfOf(b.slug), ys=list.map(m=>m.first_year).filter(Boolean), ls=list.map(m=>m.loa_m).filter(Boolean), bs=list.map(m=>m.beam_m).filter(Boolean), cs=list.map(cabN).filter(x=>x>0);
-  const pw=list.some(isPower), sl=list.some(m=>!isPower(m)), types=[...new Set(list.map(m=>m.type).filter(t=>t&&!(pw&&sl&&t==='power')))];
-  const lstep=ls.length&&Math.max(...ls)-Math.min(...ls)>14?2:1;
-  const yo=steps(ys,ys.length&&Math.max(...ys)-Math.min(...ys)>30?10:5).map(v=>Math.min(v,new Date().getFullYear())).filter((v,i,a)=>a.indexOf(v)===i), lo=steps(ls,lstep), bo=steps(bs,1).slice(1,-1), co=cs.length?[...Array(Math.max(...cs)).keys()].map(i=>i+1):[];
-  const sel_=(id,label,first,vals,cur,fmt)=>vals.length>1?`<label>${label}<select id="${id}">${opt('',first,cur)}${vals.map(v=>opt(v,fmt(v),cur)).join('')}</select></label>`:'';
-  const more=[sel_('bmY0','Built from','Any year',yo,f.y0,v=>v),sel_('bmY1','Built up to','Any year',yo,f.y1,v=>v),sel_('bmL0','Length from','Any length',lo,f.l0,v=>v+' m'),sel_('bmL1','Length up to','Any length',lo,f.l1,v=>v+' m'),sel_('bmBeam','Beam at least','Any beam',bo,f.beam,v=>v+' m'),sel_('bmCab','Cabins, at least','Any number',co.length>1?co:[],f.cab,v=>v),list.some(m=>m.last_year)?`<label class="check"><input type="checkbox" id="bmCur"${f.cur?' checked':''}>Hide models no longer built</label>`:''].join('');
-  return `<div class="mtools" role="search" aria-label="Find a ${esc(b.name)} model">
-  <div class="mtrow"><input id="bmq" type="text" placeholder="Search ${esc(b.name)} models" aria-label="Search ${esc(b.name)} models" autocomplete="off" value="${esc(f.q)}"><label class="small sortl">Sort <select id="bmSort">${BMS.map(([v,l])=>opt(v,l,f.sort)).join('')}</select></label></div>
-  ${pw&&sl||types.length>1?`<div class="mtrow">${pw&&sl?`<div class="chips" role="group" aria-label="Sail or power">${[['sail','Sail'],['power','Power']].map(([k,l])=>`<button type="button" class="chip" data-bp="${k}" aria-pressed="${f[k]}">${l}</button>`).join('')}</div>`:''}${types.length>1?`<div class="chips" role="group" aria-label="Type">${types.map(t=>`<button type="button" class="chip" data-bt="${esc(t)}" aria-pressed="${f.types.has(t)}">${esc(TL[t]||t)}</button>`).join('')}</div>`:''}</div>`:''}
-  ${more?`<details class="more"${f.y0||f.y1||f.l0||f.l1||f.beam||f.cab||f.cur?' open':''}><summary>Year, length, beam and cabins</summary><div class="mtgrid">${more}</div></details>`:''}
-  <div><button type="button" class="tog" id="bmReset"${bfActive(f)?'':' hidden'}>Clear filters</button></div></div>`;
+  const mixed=list.some(isPower)&&list.some(m=>!isPower(m));
+  if(list.length<3&&!mixed)return '';
+  const f=bfOf(b.slug);
+  return `<div class="bsort">${mixed?`<label class="check"><input type="checkbox" id="bmNoPower"${f.noPower?' checked':''}>Hide power cats</label>`:''}<label>Sort <select id="bmSort" aria-label="Sort ${esc(b.name)} models">${BMS.map(([v,l])=>opt(v,l,f.sort)).join('')}</select></label></div>`;
 }
 function renderBuilderList(){
   const s=curB, all=(groups()[s]||[]), grid=$('#bmGrid');if(!grid)return;
-  const f=bfOf(s), q=f.q.trim().toLowerCase(), n=k=>+f[k]||0;
-  let miss=0;
-  const list=sortModels(all.filter(m=>{
-    if(!f.sail&&!isPower(m))return false;if(!f.power&&isPower(m))return false;
-    if(f.types.size&&!f.types.has(m.type))return false;
-    if(q&&![m.name,m.designer,m.history,TL[m.type],m.cabins].join(' ').toLowerCase().includes(q))return false;
-    if(f.cur&&m.last_year)return false;
-    const need=[[f.y0||f.y1,m.first_year],[f.l0||f.l1,m.loa_m],[f.beam,m.beam_m],[f.cab,cabsOf(m)]];
-    if(need.some(([on,v])=>on&&(v==null||v===''))){miss++;return false}
-    if(n('y0')&&m.first_year<n('y0'))return false;if(n('y1')&&m.first_year>n('y1'))return false;
-    if(n('l0')&&m.loa_m<n('l0'))return false;if(n('l1')&&m.loa_m>n('l1'))return false;
-    if(n('beam')&&m.beam_m<n('beam'))return false;if(n('cab')&&cabsOf(m)<n('cab'))return false;
-    return true;
-  }),f.sort);
-  $('#bmHead').textContent=`${bfActive(f)?list.length+' of '+all.length:all.length} model${all.length>1?'s':''}, ${BMH[f.sort]||'oldest first'}`;
-  $('#bmCount').textContent='';
-  $('#bmMiss').textContent=miss?`${miss} more model${miss>1?'s have':' has'} no figure listed for this filter, so ${miss>1?'they are':'it is'} hidden.`:'';
-  grid.innerHTML=list.length?list.map(card).join(''):'<div class="empty">No models match these filters.</div>';
-  const r=$('#bmReset');if(r)r.hidden=!bfActive(f);
+  const f=bfOf(s), list=sortModels(all.filter(m=>!(f.noPower&&isPower(m))),f.sort);
+  grid.innerHTML=list.map(card).join('');
   watchPhotos();
 }
-const BMID={bmq:'q',bmSort:'sort',bmY0:'y0',bmY1:'y1',bmL0:'l0',bmL1:'l1',bmBeam:'beam',bmCab:'cab'};
-$('#v-builder').addEventListener('input',e=>{const f=bfOf(curB),k=BMID[e.target.id];if(k){f[k]=e.target.value;renderBuilderList()}else if(e.target.id==='bmCur'){f.cur=e.target.checked;renderBuilderList()}});
-$('#v-builder').addEventListener('click',e=>{const f=bfOf(curB);
-  const p=e.target.closest('[data-bp]');if(p){f[p.dataset.bp]=!f[p.dataset.bp];p.setAttribute('aria-pressed',f[p.dataset.bp]);renderBuilderList();return}
-  const t=e.target.closest('[data-bt]');if(t){f.types.has(t.dataset.bt)?f.types.delete(t.dataset.bt):f.types.add(t.dataset.bt);t.setAttribute('aria-pressed',f.types.has(t.dataset.bt));renderBuilderList();return}
-  if(e.target.closest('#bmReset')){const so=f.sort;delete BF[curB];bfOf(curB).sort=so;renderBuilder(curB)}});
+$('#v-builder').addEventListener('input',e=>{const f=bfOf(curB);if(e.target.id==='bmSort'){f.sort=e.target.value;renderBuilderList()}else if(e.target.id==='bmNoPower'){f.noPower=e.target.checked;renderBuilderList()}});
 
 /* timeline */
 function renderTimeline(){
