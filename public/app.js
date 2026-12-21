@@ -197,12 +197,19 @@ function familySection(m){
   <ol class="fam">${fam.map(x=>`<li${x.slug===m.slug?' aria-current="true"':''}><span class="fy">${x.first_year}</span>${x.slug===m.slug?`<b>${esc(x.name)}</b>`:`<a href="#m-${esc(x.slug)}">${esc(x.name)}</a>`}<span class="small muted">${n2(x.loa_m)} m${x.last_year&&x.last_year!==x.first_year?`, built until ${x.last_year}`:''}</span></li>`).join('')}</ol></section>`;
 }
 /* used boats: links to listing searches only */
+const LSPEC=[['Catamarans.com','catamarans.com'],['CatamaranSite','catamaransite.com'],['Multihull World','multihullworld.com']];
+const LREG=[['world','Worldwide',[['YachtWorld','yachtworld.com'],['Boats.com','boats.com'],['YachtBuyer','yachtbuyer.com']]],
+  ['na','North America',[['Boat Trader','boattrader.com']]],
+  ['eu','Europe',[['Rightboat','rightboat.com'],['TheYachtMarket','theyachtmarket.com'],['Apollo Duck','apolloduck.com'],['Boat24','boat24.com'],['Yachtall','yachtall.com']]],
+  ['au','Australasia',[['Trade Me','trademe.co.nz'],['Boatsales','boatsales.com.au']]]];
+let lsM=null;
+function lsQ(m){const nm=m.name.toLowerCase().includes(m.builder_key.split(' ')[0].toLowerCase())?m.name:`${m.builder_key} ${m.name}`;return `"${nm}"`}
+function lsLink(q,l){return `<a class="btn ghost" href="https://www.google.com/search?q=${encodeURIComponent(q+' site:'+l[1])}" rel="noopener" target="_blank">${l[0]}</a>`}
+function lsRegion(m,r){const q=lsQ(m),g=LREG.find(x=>x[0]===r)||LREG[0];return (r==='world'||!LREG.some(x=>x[0]===r)?`<a class="btn ghost" href="https://www.google.com/search?q=${encodeURIComponent(q+' catamaran for sale')}" rel="noopener" target="_blank">All listings</a>`:'')+g[2].map(l=>lsLink(q,l)).join('')}
 function listingSection(m){
   if(m.type==='historic'||/one-off|teams/i.test(m.builder_key))return '';
-  const nm=m.name.toLowerCase().includes(m.builder_key.split(' ')[0].toLowerCase())?m.name:`${m.builder_key} ${m.name}`;
-  const q=`"${nm}"`, g=x=>'https://www.google.com/search?q='+encodeURIComponent(x);
-  const L=[['All listings',g(q+' catamaran for sale')],['YachtWorld',g(q+' site:yachtworld.com')],['Boats.com',g(q+' site:boats.com')],['Trade Me (NZ)',g(q+' site:trademe.co.nz')],['Boatsales (AU)',g(q+' site:boatsales.com.au')]];
-  return `<section class="mt"><h2>Used boats for sale</h2><p class="small muted">Searches open on the listing sites. Prices and condition are as each seller states them.</p><p class="lnk">${L.map(l=>`<a class="btn ghost" href="${l[1]}" rel="noopener" target="_blank">${l[0]}</a>`).join('')}</p></section>`;
+  lsM=m;const q=lsQ(m), r=store.get('catRegion','world');
+  return `<section class="mt used"><div class="usedhead"><h2>Used boats for sale</h2><label class="pill">Region <select id="usedReg" aria-label="Listing sites by region">${LREG.map(x=>opt(x[0],x[1],r)).join('')}</select></label></div><p class="lnk">${LSPEC.map(l=>lsLink(q,l)).join('')}</p><p class="lnk" id="usedLinks">${lsRegion(m,r)}</p></section>`;
 }
 /* owner register and owner reviews, kept on this device until shared storage is chosen */
 const OWN='ca.own1.',REVK='ca.rev1.';
@@ -478,6 +485,7 @@ function renderBuilderList(){
   grid.innerHTML=list.map(card).join('');
   watchPhotos();
 }
+$('#v-model').addEventListener('input',e=>{if(e.target.id==='usedReg'&&lsM){store.set('catRegion',e.target.value);$('#usedLinks').innerHTML=lsRegion(lsM,e.target.value)}});
 $('#v-builder').addEventListener('input',e=>{const f=bfOf(curB);if(e.target.id==='bmSort'){f.sort=e.target.value;renderBuilderList()}else if(e.target.id==='bmNoPower'){f.noPower=e.target.checked;renderBuilderList()}});
 
 /* timeline */
