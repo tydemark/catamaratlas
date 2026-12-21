@@ -2,6 +2,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { sitemapXml } from "../lib/seo.js";
+import { imageSize } from "./image-size.mjs";
 
 const root = process.cwd();
 const read = (dir) =>
@@ -14,7 +15,15 @@ const refSlug = (v) => (!v ? "" : String(v).replace(/^.*\//, "").replace(/\.json
 const listToDict = (a) =>
   Array.isArray(a) ? Object.fromEntries(a.filter((x) => x && x.field && x.url).map((x) => [x.field, x.url])) : a || {};
 
-const brands = read("content/brands").map(([slug, b]) => ({ ...b, slug, photos: b.photos || [], sources: b.sources || [] }));
+// Photos uploaded through the editor have no saved size; read it from the file so Automatic fit can judge the shape.
+const sized = (photos) =>
+  (photos || []).map((p) => {
+    if (!p || !p.image || (p.width && p.height) || !/^\/(?!\/)/.test(p.image)) return p;
+    const s = imageSize(path.join(root, "public", decodeURIComponent(p.image)));
+    return s && s.width && s.height ? { ...p, width: s.width, height: s.height } : p;
+  });
+
+const brands = read("content/brands").map(([slug, b]) => ({ ...b, slug, photos: sized(b.photos), sources: b.sources || [] }));
 const byBrand = Object.fromEntries(brands.map((b) => [b.slug, b]));
 const models = read("content/models").map(([slug, m]) => {
   const out = { ...m, slug };
@@ -22,7 +31,7 @@ const models = read("content/models").map(([slug, m]) => {
   out.builder_key = m.builder_key || byBrand[out.brand]?.name || m.builder || "";
   out.sources = listToDict(m.sources);
   out.reviews = m.reviews || [];
-  out.photos = m.photos || [];
+  out.photos = sized(m.photos);
   if (m.layout) out.layout = { ...m.layout, sources: listToDict(m.layout.sources), versions: m.layout.versions || [] };
   for (const k of ["builder", "builder_country", "designer", "first_year", "last_year", "hulls_built", "loa_m", "beam_m", "draft_m", "displacement_kg", "sail_area_m2", "cabins", "notes"])
     if (!(k in out)) out[k] = null;

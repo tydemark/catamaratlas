@@ -120,12 +120,16 @@ function autoAlt(m){const by=m.builder_key||m.builder||'';const a=[`${m.name} ${
 function photosOf(m){return (m.photos||[]).filter(x=>x&&x.image).map(x=>{const p=pinfo(x);p.alt=x.alt||autoAlt(m);return p})}
 async function commonsPhoto(m){return photosOf(m)[0]||null}
 const FOCUS={top:'50% 12%',center:'50% 50%',hull:'50% 72%',bottom:'50% 92%'};
-function phHTML(p,alt,big,on,later){const u=big?p.thumb:p.small,cov=p.fit==='fill'||(p.fit!=='whole'&&p.w&&p.h&&p.h/p.w>=1.05),at=later?'data-src':'src',pos=FOCUS[p.focus]||'';return `<span class="ph${cov?' cover':''}${on?' on':''}"${tf(p.raw,'image')}><img class="bg" ${at}="${esc(u)}" alt="" loading="lazy"><img class="fg" ${at}="${esc(u)}" alt="${esc(p.alt||alt||'')}" loading="lazy"${pos&&cov?` style="object-position:${pos}"`:''}></span>`}
+/* Fit: 'whole' shows all of the photo, 'fill' crops to the frame, 'auto' crops only when the photo's shape is close to the frame's. */
+const nearShape=(r,box)=>r/box>0.75&&r/box<1.35;
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+window.CAfit=function(img){const s=img.parentElement;if(!s||s.dataset.fit!=='auto')return;const w=img.naturalWidth,h=img.naturalHeight,bw=s.clientWidth,bh=s.clientHeight;if(!w||!h||!bw||!bh)return;const c=nearShape(w/h,bw/bh);s.classList.toggle('cover',c);img.style.objectPosition=c?(FOCUS[s.dataset.focus]||''):''};
+function phHTML(p,alt,big,on,later,cap){const u=big?p.thumb:p.small,box=big?4/3:0.8,fit=['whole','fill'].includes(p.fit)?p.fit:'auto',cov=fit==='fill'||(fit==='auto'&&p.w&&p.h&&nearShape(p.w/p.h,box)),at=later?'data-src':'src',pos=FOCUS[p.focus]||'';return `<span class="ph${cov?' cover':''}${on?' on':''}" data-fit="${fit}" data-focus="${esc(p.focus||'center')}"${cap!=null?` data-cap="${esc(cap)}"`:''}${tf(p.raw,'image')}><img class="bg" ${at}="${esc(u)}" alt="" loading="lazy"><img class="fg" ${at}="${esc(u)}" alt="${esc(p.alt||alt||'')}" loading="lazy"${fit==='auto'?' onload="CAfit(this)"':''}${pos&&cov?` style="object-position:${pos}"`:''}></span>`}
 function credit(p,w){const who=p.artist?esc(p.artist):'';const lic=p.lic?(p.licUrl?`<a href="${esc(p.licUrl)}" rel="noopener">${esc(p.lic)}</a>`:esc(p.lic)):'';const via=p.commons?`via <a href="${esc(p.page)}" rel="noopener">Wikimedia Commons</a>`:(p.page&&/^https?:/.test(p.page)&&p.page!==p.thumb?`<a href="${esc(p.page)}" rel="noopener">source</a>`:'');const parts=[who,lic,via].filter(Boolean);return parts.length?`${w||'Photo'}: ${parts.join(', ')}`:''}
 let rotT=null,rotN=0;
 function watchPhotos(){
   if(rotT||!window.matchMedia||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  rotT=setInterval(()=>{rotN++;$$('.rot').forEach((r,k)=>{if((k+rotN)%2)return;const b=r.getBoundingClientRect();if(b.bottom<0||b.top>innerHeight)return;const a=[...r.querySelectorAll('.ph')];if(a.length<2)return;const i=Math.max(0,a.findIndex(x=>x.classList.contains('on')));a[i].classList.remove('on');a[(i+1)%a.length].classList.add('on');for(const im of a[(i+2)%a.length].querySelectorAll('img[data-src]')){im.src=im.dataset.src;im.removeAttribute('data-src')}})},3200);
+  rotT=setInterval(()=>{rotN++;$$('.rot').forEach((r,k)=>{if((k+rotN)%2)return;const b=r.getBoundingClientRect();if(b.bottom<0||b.top>innerHeight)return;const a=[...r.querySelectorAll('.ph')];if(a.length<2)return;const i=Math.max(0,a.findIndex(x=>x.classList.contains('on')));a[i].classList.remove('on');const nx=a[(i+1)%a.length];nx.classList.add('on');const cp=r.nextElementSibling;if(cp&&cp.hasAttribute('data-live')){const t=nx.dataset.cap||'';cp.innerHTML=t;cp.hidden=!t}for(const im of a[(i+2)%a.length].querySelectorAll('img[data-src]')){im.src=im.dataset.src;im.removeAttribute('data-src')}})},3200);
 }
 
 /* schematic layout from published facts */
@@ -398,7 +402,7 @@ function brandList(){
 }
 function bmeta(b){return [b.country&&country(b.country),b.founded&&('since '+b.founded),b.status==='closed'?'no longer building':''].filter(Boolean)}
 function bcard(b){
-  const ps=bphotos(b,b.ms).slice(0,6);
+  const ps=shuffle(bphotos(b,b.ms)).slice(0,6);
   return `<article class="card bcard"><a class="pic${ps.length>1?' rot':''}" href="#b-${esc(b.slug)}" tabindex="-1" aria-hidden="true">${ps.length?ps.map((p,i)=>phHTML(p,'',false,i===0,i>1)).join(''):`<span class="nophoto"><b>${esc(b.name)}</b></span>`}</a>
   <div class="body"><h3><a href="#b-${esc(b.slug)}">${esc(b.name)}</a></h3><span class="small muted">${esc(bmeta(b).join(', ')||'Builder details still being checked')}</span></div>
   <div class="foot"><span class="small muted">${b.ms.length} model${b.ms.length>1?'s':''}</span><a class="tog" href="#b-${esc(b.slug)}" style="text-decoration:none;color:inherit">View brand</a></div></article>`;
@@ -436,7 +440,7 @@ function renderBrands(){
 }
 function clearBrandFilters(){$('#bSort').value='az';for(const id of ['#bCountry','#bL0','#bL1'])$(id).value='';for(const id of ['#bPhoto','#bActive','#bNoPower'])$(id).checked=false;bsel='all';renderBrands()}
 function bphotos(b,ms){const seen=new Set();return (b.photos||[]).filter(x=>x&&x.image).map(x=>{const p=pinfo(x);p.alt=x.alt||`${b.name} catamaran`;return p}).concat(ms.flatMap(m=>photosOf(m).slice(0,1))).filter(p=>!seen.has(p.thumb)&&seen.add(p.thumb))}
-function bhero(b,ms){const p=bphotos(b,ms)[0];if(!p)return `<div class="phero"><span class="nophoto"><b>${esc(b.name)}</b></span></div>`;return `<div class="phero">${phHTML(p,b.name,true,true)}</div>${credit(p)?`<div class="cap">${credit(p)}</div>`:''}`}
+function bhero(b,ms){const ps=shuffle(bphotos(b,ms)).slice(0,8);if(!ps.length)return `<div class="phero"><span class="nophoto"><b>${esc(b.name)}</b></span></div>`;const c0=credit(ps[0]);return `<div class="phero${ps.length>1?' rot':''}">${ps.map((p,i)=>phHTML(p,b.name,true,i===0,i>1,credit(p))).join('')}</div><div class="cap" data-live${c0?'':' hidden'}>${c0}</div>`}
 function renderBuilder(s){
   const g=groups(),b=brandOf(s),el=$('#v-builder');
   if(!b||!g[s]){el.innerHTML=`<div class="band"><div class="wrap"><h1>Brand not found</h1><p><a href="#browse">All brands</a></p></div></div>`;return}

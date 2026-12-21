@@ -26,11 +26,11 @@ const photoFields = [
   { type: "string", name: "licence_url", label: "Licence link" },
   { type: "string", name: "source_url", label: "Where the photo came from" },
   {
-    type: "string", name: "fit", label: "Fit in cards",
+    type: "string", name: "fit", label: "Fit", description: "Applies everywhere the photo appears: cards, model pages and brand pages.",
     options: [
-      { value: "auto", label: "Automatic" },
+      { value: "auto", label: "Automatic (crops only when the shapes are close)" },
       { value: "whole", label: "Show the whole photo" },
-      { value: "fill", label: "Fill the card (crops the edges)" },
+      { value: "fill", label: "Fill the frame (crops the edges)" },
     ],
   },
   {

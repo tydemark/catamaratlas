@@ -18,15 +18,25 @@ function Credit({ p }) {
   if (!parts.length) return null;
   return <figcaption className="small muted">Photo: {parts.reduce((a, b, i) => (i ? [...a, ", ", b] : [b]), [])}</figcaption>;
 }
-function Photo({ p, w = 960, alt = "", card }) {
+// Fit: "whole" shows all of the photo, "fill" crops to the frame, "auto" crops only when the photo's shape is close to the frame's.
+const nearShape = (r, box) => r / box > 0.75 && r / box < 1.35;
+function autoFit(e) {
+  const img = e.currentTarget, s = img.parentElement;
+  if (!s || s.dataset.fit !== "auto" || !img.naturalWidth || !s.clientWidth || !s.clientHeight) return;
+  const c = nearShape(img.naturalWidth / img.naturalHeight, s.clientWidth / s.clientHeight);
+  s.classList.toggle("cover", c);
+  img.style.objectPosition = c ? FOCUS[s.dataset.focus] || "" : "";
+}
+function Photo({ p, w = 960, alt = "", card, box = 0.8 }) {
   if (!p || !p.image) return null;
   const src = imgSrc(p.image, w, p.width);
   if (!card) return <img src={src} alt={alt} loading="lazy" data-tina-field={tf(p, "image")} />;
-  const cover = p.fit === "fill" || (p.fit !== "whole" && p.width && p.height && p.height / p.width >= 1.05);
+  const fit = p.fit === "whole" || p.fit === "fill" ? p.fit : "auto";
+  const cover = fit === "fill" || (fit === "auto" && p.width && p.height && nearShape(p.width / p.height, box));
   return (
-    <span className={`ph on${cover ? " cover" : ""}`} data-tina-field={tf(p, "image")}>
+    <span className={`ph on${cover ? " cover" : ""}`} data-fit={fit} data-focus={p.focus || "center"} data-tina-field={tf(p, "image")}>
       <img className="bg" src={src} alt="" loading="lazy" />
-      <img className="fg" src={src} alt={alt} loading="lazy" style={cover && FOCUS[p.focus] ? { objectPosition: FOCUS[p.focus] } : undefined} />
+      <img className="fg" src={src} alt={alt} loading="lazy" onLoad={fit === "auto" ? autoFit : undefined} style={cover && FOCUS[p.focus] ? { objectPosition: FOCUS[p.focus] } : undefined} />
     </span>
   );
 }
@@ -98,7 +108,7 @@ export function Blocks({ page, data }) {
                     {br.summary && <p className="bsum">{br.summary}</p>}
                     <div className="actions"><a className="btn ghost" href={`${BASE}/#b-${br.slug}`}>All {ms.length} models</a></div>
                   </div>
-                  <div className="art">{p ? <div className="phero"><Photo p={p} w={960} alt={p.alt || `${br.name} catamaran`} card /></div> : <div className="phero"><span className="nophoto"><b>{br.name}</b></span></div>}</div>
+                  <div className="art">{p ? <div className="phero"><Photo p={p} w={960} alt={p.alt || `${br.name} catamaran`} card box={4 / 3} /></div> : <div className="phero"><span className="nophoto"><b>{br.name}</b></span></div>}</div>
                 </div>
               </div>
             );

@@ -164,3 +164,4 @@ footer a{color:#fff}
 .mtrow .sortl select{width:auto}
 .more summary{cursor:pointer;font-weight:600;font-size:15px;min-height:36px;display:flex;align-items:center}
 .more .mtgrid{margin-top:12px}
+.cap[hidden]{display:none}
