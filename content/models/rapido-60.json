@@ -1,0 +1,44 @@
+{
+  "name": "Rapido 60",
+  "builder": "Rapido Trimarans",
+  "builder_country": "Vietnam",
+  "designer": "Morrelli & Melvin",
+  "type": "trimaran",
+  "loa_m": 18.1,
+  "beam_m": 11.7,
+  "displacement_kg": 10000.0,
+  "sail_area_m2": 196.0,
+  "history": "The Rapido 60 was the yard's first big ocean cruiser and established the brand's high-speed, low-weight carbon trimaran formula. It weighs about 10 tonnes on an 18 m hull with a beam close to 12 m.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/rapido-trimarans/rapido-60-ocean-cruiser"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/rapido-trimarans/rapido-60-ocean-cruiser"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/rapido-trimarans/rapido-60-ocean-cruiser"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/rapido-trimarans/rapido-60-ocean-cruiser"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/rapido-trimarans/rapido-60-ocean-cruiser"
+    }
+  ],
+  "notes": "Sail area is mainsail 125 m2 plus jib 71 m2. The builder's site now lists a Rapido 63 and R63 Explorer as well.",
+  "reviews": [],
+  "layout": {
+    "versions": [],
+    "sources": [],
+    "layout_url": "https://www.catamaransite.com/brand/rapido-60/",
+    "layout_url_label": "CatamaranSite Rapido 60 page"
+  },
+  "brand": "content/brands/rapido.json",
+  "builder_key": "Rapido"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Punch 1300 DC",
+  "builder": "Multicap Caraïbes",
+  "builder_country": "France",
+  "designer": "Mortain and Mavrikios",
+  "type": "cruising",
+  "loa_m": 13.0,
+  "beam_m": 6.4,
+  "displacement_kg": 6000.0,
+  "sail_area_m2": 86.0,
+  "history": "The 1300 was a mid-sized Punch built in Martinique in wood and epoxy. At about six tonnes it was notably light for a 13 m cruising catamaran.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/multicap-caraibes/punch-1300-dc"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/multicap-caraibes/punch-1300-dc"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/multicap-caraibes/punch-1300-dc"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/multicap-caraibes/punch-1300-dc"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/multicap-caraibes/punch-1300-dc"
+    }
+  ],
+  "notes": "Sail area is mainsail 53 m2 plus genoa 33 m2.",
+  "reviews": [],
+  "brand": "content/brands/punch.json",
+  "builder_key": "Punch"
+}

@@ -1,0 +1,97 @@
+{
+  "name": "Balance 580",
+  "builder": "Balance Catamarans",
+  "builder_country": "South Africa",
+  "designer": "Phillip Berman and Du Toit Yacht Design",
+  "type": "performance cruising",
+  "loa_m": 17.78,
+  "beam_m": 8.6,
+  "draft_m": 1.65,
+  "displacement_kg": 16670.88,
+  "sail_area_m2": 209.5,
+  "cabins": "3-5",
+  "history": "The 580 is the largest Balance, previewed in late 2025 as a fast bluewater cruiser that an owner can still sail without crew. It keeps the dual-position VersaHelm and pairs it with an island galley that opens to the cockpit.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://cruisingworld.com/?p=61499"
+    },
+    {
+      "field": "designer",
+      "url": "https://cruisingworld.com/?p=61499"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://cruisingworld.com/?p=61499"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://cruisingworld.com/?p=61499"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://cruisingworld.com/?p=61499"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://cruisingworld.com/?p=61499"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://cruisingworld.com/?p=61499"
+    },
+    {
+      "field": "cabins",
+      "url": "https://cruisingworld.com/?p=61499"
+    },
+    {
+      "field": "history",
+      "url": "https://cruisingworld.com/?p=61499"
+    }
+  ],
+  "notes": "Draft boards up; 3.35 m boards down. Displacement is cruise-ready, converted from 36,753 lb (Cruising World prints 16,668 kg). Sail area with 100% foretriangle; Multihulls World gives about 220 m2 (main 141 plus jib 79).",
+  "reviews": [],
+  "layout": {
+    "cabins": "3-5",
+    "heads": "3",
+    "berths": "6",
+    "galley": "up",
+    "helm": "dual-position VersaHelm",
+    "versions": [
+      "3-cabin owner",
+      "4-cabin crewed",
+      "5-cabin crewed"
+    ],
+    "layout_url": "https://yachtway.com/brands/balance-yachts-for-sale/580/",
+    "layout_url_label": "YachtWay Balance 580 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://cruisingworld.com/?p=61499"
+      },
+      {
+        "field": "galley",
+        "url": "https://cruisingworld.com/?p=61499"
+      },
+      {
+        "field": "helm",
+        "url": "https://cruisingworld.com/?p=61499"
+      },
+      {
+        "field": "versions",
+        "url": "https://cruisingworld.com/?p=61499"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtway.com/brands/balance-yachts-for-sale/580/"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/brands/balance-yachts-for-sale/580/"
+      }
+    ],
+    "notes": "Island galley in the saloon opening to the cockpit; saloon table converts to a queen berth."
+  },
+  "brand": "content/brands/balance.json",
+  "builder_key": "Balance"
+}

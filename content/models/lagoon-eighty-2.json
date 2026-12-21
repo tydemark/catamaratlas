@@ -1,0 +1,115 @@
+{
+  "name": "Lagoon Eighty 2",
+  "builder": "Lagoon",
+  "builder_country": "France",
+  "designer": "VPLP Design (naval architecture); Patrick Le Quément (exterior); Nauta Design (interior)",
+  "type": "cruising",
+  "first_year": 2025,
+  "loa_m": 23.91,
+  "beam_m": 11.0,
+  "draft_m": 1.9,
+  "displacement_kg": 65000.0,
+  "sail_area_m2": 337.0,
+  "cabins": "4 or 5",
+  "history": "Lagoon revealed the Eighty 2 at the 2025 Cannes boat show as the largest sailing model in its range. It shares its 23.91 m hull length and 11 m beam with the Eighty 3 motor yacht. A flybridge of more than 50 m2 carries twin helms and solar panels, and owners choose a galley up or down.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.catamarans-lagoon.com/boats/eighty-2"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.catamarans-lagoon.com/boats/eighty-2"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.catamarans-lagoon.com/boats/eighty-2"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.catamarans-lagoon.com/boats/eighty-2"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.catamarans-lagoon.com/boats/eighty-2"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.catamarans-lagoon.com/boats/eighty-2"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.catamarans-lagoon.com/boats/eighty-2"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.catamarans-lagoon.com/boats/eighty-2"
+    },
+    {
+      "field": "history",
+      "url": "https://www.catamarans-lagoon.com/boats/eighty-2"
+    }
+  ],
+  "notes": "first_year is the public reveal at Cannes 2025 as stated by Lagoon. loa_m is hull length; Lagoon gives 24.97 m overall with all options. Displacement is light displacement (EEC). Sail area is upwind.",
+  "reviews": [],
+  "layout": {
+    "cabins": "4 or 5",
+    "berths": "8 to 16",
+    "helm": "twin flybridge helms",
+    "versions": [
+      "4 cabins, galley down",
+      "5 cabins, galley down",
+      "5 cabins, galley up"
+    ],
+    "layout_url": "https://www.catamarans-lagoon.com/boats/eighty-2",
+    "layout_url_label": "Lagoon's Eighty 2 page (Versions)",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.catamarans-lagoon.com/boats/eighty-2"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.catamarans-lagoon.com/boats/eighty-2"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.catamarans-lagoon.com/boats/eighty-2"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.catamarans-lagoon.com/boats/eighty-2"
+      }
+    ],
+    "notes": "Galley offered up or down, so the field is left null."
+  },
+  "builder_key": "Lagoon",
+  "brand": "content/brands/lagoon.json",
+  "commons_category": "Category:Lagoon Eighty 2",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Bordeaux_-_33100_-_2026.07.04_-_Lagoon_Eighty_2_%C2%A9_Anthony_Levrot.jpg/960px-Bordeaux_-_33100_-_2026.07.04_-_Lagoon_Eighty_2_%C2%A9_Anthony_Levrot.jpg",
+      "commons_file": "Bordeaux - 33100 - 2026.07.04 - Lagoon Eighty 2 © Anthony Levrot.jpg",
+      "width": 6000,
+      "height": 4000,
+      "credit": "Anthony Levrot",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bordeaux_-_33100_-_2026.07.04_-_Lagoon_Eighty_2_©_Anthony_Levrot.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Bordeaux_-_33100_-_2026.07.04_-_Lagoon_Eighty_2_%26_Lagoon_Sixty_5_%C2%A9_Anthony_Levrot.jpg/960px-Bordeaux_-_33100_-_2026.07.04_-_Lagoon_Eighty_2_%26_Lagoon_Sixty_5_%C2%A9_Anthony_Levrot.jpg",
+      "commons_file": "Bordeaux - 33100 - 2026.07.04 - Lagoon Eighty 2 & Lagoon Sixty 5 © Anthony Levrot.jpg",
+      "width": 6000,
+      "height": 4000,
+      "credit": "Anthony Levrot",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bordeaux_-_33100_-_2026.07.04_-_Lagoon_Eighty_2_&_Lagoon_Sixty_5_©_Anthony_Levrot.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

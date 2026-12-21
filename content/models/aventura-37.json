@@ -1,0 +1,32 @@
+{
+  "name": "Aventura 37",
+  "builder": "Aventura Catamarans",
+  "builder_country": "Tunisia",
+  "type": "cruising",
+  "loa_m": 10.9,
+  "beam_m": 5.94,
+  "cabins": "3-4",
+  "history": "The 37 is Aventura's best-selling sailing catamaran and the base for its 37 Explorer power version. It runs on twin 20 hp engines and is offered with three or four cabins.",
+  "sources": [
+    {
+      "field": "loa_m",
+      "url": "https://aventura-yachts.com/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/aventura-37"
+    },
+    {
+      "field": "cabins",
+      "url": "https://aventura-yachts.com/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/aventura-37-explorer-is-slow-life-cruising-finally-going-to-catch-on"
+    }
+  ],
+  "notes": "Multihulls World lists displacement as 79,000 kg, an obvious error, so it is left blank.",
+  "reviews": [],
+  "brand": "content/brands/aventura.json",
+  "builder_key": "Aventura"
+}

@@ -1,0 +1,93 @@
+{
+  "name": "Leopard 43",
+  "builder": "Robertson and Caine",
+  "builder_country": "South Africa",
+  "designer": "Simonis Voogd Design",
+  "type": "cruising",
+  "first_year": 2004,
+  "last_year": 2007,
+  "hulls_built": "74",
+  "loa_m": 12.95,
+  "beam_m": 6.93,
+  "draft_m": 1.3,
+  "displacement_kg": 8630.0,
+  "sail_area_m2": 115.01,
+  "history": "The Leopard 43 was built from 2004 to 2007, with 74 hulls completed. Most went to the charter trade as the Moorings 4300, and only 13 were finished in the owner's layout. A revised Leopard 43-2 followed in the builder's catalogue.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://sailboatdata.com/sailboat/leopard-43-moorings-4300/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailboatdata.com/builder/robertson-caine/"
+    },
+    {
+      "field": "designer",
+      "url": "https://sailboatdata.com/sailboat/leopard-43-moorings-4300/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/sailboat/leopard-43-moorings-4300/"
+    },
+    {
+      "field": "last_year",
+      "url": "https://sailboatdata.com/sailboat/leopard-43-moorings-4300/"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://sailboatdata.com/sailboat/leopard-43-moorings-4300/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatdata.com/sailboat/leopard-43-moorings-4300/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailboatdata.com/sailboat/leopard-43-moorings-4300/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailboatdata.com/sailboat/leopard-43-moorings-4300/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailboatdata.com/sailboat/leopard-43-moorings-4300/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailboatdata.com/sailboat/leopard-43-moorings-4300/"
+    },
+    {
+      "field": "history",
+      "url": "https://sailboatdata.com/sailboat/leopard-43-moorings-4300/"
+    }
+  ],
+  "notes": "Sail area is main plus 120% genoa. The Leopard 43-2 (Moorings 4300-2) appears as a separate entry on the sailboatdata.com builder listing.",
+  "reviews": [],
+  "builder_key": "Leopard",
+  "layout": {
+    "cabins": "4",
+    "heads": "4",
+    "berths": "6 to 10",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.theglobesailor.com/leopard-43-specifications-sm1425.html"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.theglobesailor.com/leopard-43-specifications-sm1425.html"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.theglobesailor.com/leopard-43-specifications-sm1425.html"
+      }
+    ],
+    "layout_url": "https://www.theglobesailor.com/leopard-43-specifications-sm1425.html",
+    "layout_url_label": "GlobeSailor Leopard 43 page",
+    "layout_note": "Charter specification page"
+  },
+  "brand": "content/brands/leopard.json"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "EndeavourCat 30",
+  "builder": "Endeavour Catamaran",
+  "builder_country": "United States",
+  "designer": "Endeavour and Cortland Steck",
+  "type": "cruising",
+  "first_year": 1992,
+  "loa_m": 9.14,
+  "beam_m": 4.42,
+  "draft_m": 0.86,
+  "displacement_kg": 3175.0,
+  "history": "Endeavour Catamaran Corporation introduced the EndeavourCat 30 in 1992 as a compact cruising catamaran. It grew out of earlier designs such as the Intercat 1500, and production was limited.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://goodoldboat.com/saildata/boat/endeavourcat-30/"
+    },
+    {
+      "field": "designer",
+      "url": "https://goodoldboat.com/saildata/boat/endeavourcat-30/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://goodoldboat.com/saildata/boat/endeavourcat-30/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://goodoldboat.com/saildata/boat/endeavourcat-30/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://goodoldboat.com/saildata/boat/endeavourcat-30/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://goodoldboat.com/saildata/boat/endeavourcat-30/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://goodoldboat.com/saildata/boat/endeavourcat-30/"
+    }
+  ],
+  "reviews": [],
+  "brand": "content/brands/endeavour-catamaran.json",
+  "builder_key": "Endeavour Catamaran"
+}

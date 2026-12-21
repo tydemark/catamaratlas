@@ -1,0 +1,87 @@
+{
+  "name": "Hikianalia",
+  "builder": "Salthouse Boatbuilders",
+  "builder_country": "New Zealand",
+  "type": "voyaging canoe",
+  "first_year": 2012,
+  "loa_m": 21.95,
+  "beam_m": 7.01,
+  "history": "Hikianalia is the Polynesian Voyaging Society's sister canoe to Hōkūleʻa, built by Salthouse Boatbuilders in Auckland and put into sea trials in September 2012. It sailed from Aotearoa to Tahiti in October 2012 and partnered Hōkūleʻa on the Worldwide Voyage. It now sails Hawaiʻi and Polynesia as a platform for science and sustainable technology.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://hokulea.com/voyaging-canoes/"
+    },
+    {
+      "field": "builder",
+      "url": "https://hokulea.com/voyaging-canoes/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://hokulea.com/voyaging-canoes/"
+    },
+    {
+      "field": "type",
+      "url": "https://hokulea.com/voyaging-canoes/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://hokulea.com/voyaging-canoes/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://hokulea.com/voyaging-canoes/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://hokulea.com/voyaging-canoes/"
+    },
+    {
+      "field": "history",
+      "url": "https://hokulea.com/voyaging-canoes/"
+    }
+  ],
+  "notes": "Converted from 72 ft length and 23 ft beam.",
+  "reviews": [],
+  "builder_key": "Salthouse Boatbuilders",
+  "brand": "content/brands/salthouse-boatbuilders.json",
+  "commons_category": "Category:Hikianalia (ship, 2012)",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Hikianalia_in_Auckland_PA03.jpg/960px-Hikianalia_in_Auckland_PA03.jpg",
+      "commons_file": "Hikianalia in Auckland PA03.jpg",
+      "width": 4284,
+      "height": 5712,
+      "credit": "Paora",
+      "licence": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hikianalia_in_Auckland_PA03.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Hikianalia_in_Auckland_PA01.jpg/960px-Hikianalia_in_Auckland_PA01.jpg",
+      "commons_file": "Hikianalia in Auckland PA01.jpg",
+      "width": 5712,
+      "height": 4284,
+      "credit": "Paora",
+      "licence": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hikianalia_in_Auckland_PA01.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Hokulea_and_Hikianalia_at_Avatiu.jpg/960px-Hokulea_and_Hikianalia_at_Avatiu.jpg",
+      "commons_file": "Hokulea and Hikianalia at Avatiu.jpg",
+      "width": 4032,
+      "height": 3024,
+      "credit": "Nurg",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hokulea_and_Hikianalia_at_Avatiu.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

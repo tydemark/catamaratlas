@@ -1,0 +1,102 @@
+{
+  "name": "Leopard 40 Powercat",
+  "builder": "Robertson and Caine",
+  "builder_country": "South Africa",
+  "designer": "Simonis Voogd (Alex Simonis) with Robertson and Caine design team",
+  "type": "power",
+  "first_year": 2023,
+  "loa_m": 12.19,
+  "beam_m": 6.6,
+  "draft_m": 1.09,
+  "displacement_kg": 13829.12,
+  "cabins": "3",
+  "history": "The 40 PC is the fourth generation of Robertson and Caine power catamarans and was drawn from a clean sheet with Simonis Voogd. It made its world debut at the 2023 Miami International Boat Show and was built for both private owners and The Moorings charter fleet. Yanmar diesels of 250, 350 or 370 hp are offered.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.cruisingworld.com/sailboats/boat-review-leopard-40-power-cat/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.cruisingworld.com/sailboats/boat-review-leopard-40-power-cat/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.cruisingworld.com/sailboats/boat-review-leopard-40-power-cat/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.cruisingworld.com/sailboats/boat-review-leopard-40-power-cat/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.cruisingworld.com/sailboats/boat-review-leopard-40-power-cat/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.cruisingworld.com/sailboats/boat-review-leopard-40-power-cat/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.cruisingworld.com/sailboats/boat-review-leopard-40-power-cat/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.cruisingworld.com/sailboats/boat-review-leopard-40-power-cat/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.cruisingworld.com/sailboats/boat-review-leopard-40-power-cat/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.cruisingworld.com/sailboats/boat-review-leopard-40-power-cat/"
+    }
+  ],
+  "notes": "Cabins: owner's stateroom to starboard and two guest staterooms to port, as described by Cruising World. Displacement 30,488 lb converted; condition not stated. Distinct from the sailing Leopard 40 already in the atlas.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Boat Review: Leopard 40 Power Cat",
+      "date": "2023-10-23",
+      "url": "https://www.cruisingworld.com/sailboats/boat-review-leopard-40-power-cat/",
+      "summary": "Mark Pillsbury tests the boat on twin 370 hp Yanmars and covers its debut, layout and place in The Moorings fleet."
+    }
+  ],
+  "builder_key": "Leopard",
+  "layout": {
+    "cabins": "3",
+    "berths": "Island beds in all three cabins",
+    "galley": "up",
+    "helm": "interior helm station; flybridge",
+    "versions": [
+      "3 cabins with owner's suite"
+    ],
+    "layout_url": "https://www.leopardcatamarans.com/catamarans/leopard-40-powercat",
+    "layout_url_label": "Leopard's Leopard 40 Powercat page, General Layout",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.leopardcatamarans.com/catamarans/leopard-40-powercat"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.leopardcatamarans.com/catamarans/leopard-40-powercat"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.leopardcatamarans.com/catamarans/leopard-40-powercat"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.leopardcatamarans.com/catamarans/leopard-40-powercat"
+      },
+      {
+        "field": "layout_url",
+        "url": "https://www.leopardcatamarans.com/catamarans/leopard-40-powercat"
+      }
+    ],
+    "notes": "L-shaped galley with full-size fridge on the single-level main deck. Gallery captions name owner and guest heads but no count. General Layout images are labelled Profile, Cabins, Salon and Flybridge."
+  },
+  "brand": "content/brands/leopard.json"
+}

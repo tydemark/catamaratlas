@@ -1,0 +1,73 @@
+{
+  "name": "Hobie Miracle 20",
+  "builder": "Hobie Cat",
+  "builder_country": "United States",
+  "designer": "Jack Groeneveld with the Hobie Cat design office",
+  "type": "beach",
+  "first_year": 1991,
+  "last_year": 2007,
+  "loa_m": 5.97,
+  "beam_m": 2.6,
+  "displacement_kg": 191.0,
+  "sail_area_m2": 23.22,
+  "cabins": "none",
+  "history": "Jack Groeneveld designed the Miracle 20, also known as the Hobie 20, in 1991 as a two-person sport catamaran with double trapezes. It uses fibreglass and foam sandwich construction. The class records the last boat as built in June 2007.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.boat-specs.com/sailing/sailboats/hobie-cat/hobie-cat-miracle-20"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.boat-specs.com/sailing/sailboats/hobie-cat/hobie-cat-miracle-20"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boat-specs.com/sailing/sailboats/hobie-cat/hobie-cat-miracle-20"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boat-specs.com/sailing/sailboats/hobie-cat/hobie-cat-miracle-20"
+    },
+    {
+      "field": "type",
+      "url": "https://www.boat-specs.com/sailing/sailboats/hobie-cat/hobie-cat-miracle-20"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boat-specs.com/sailing/sailboats/hobie-cat/hobie-cat-miracle-20"
+    },
+    {
+      "field": "last_year",
+      "url": "https://www.boat-specs.com/sailing/sailboats/hobie-cat/hobie-cat-miracle-20"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/hobie-cat/hobie-cat-miracle-20"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/hobie-cat/hobie-cat-miracle-20"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boat-specs.com/sailing/sailboats/hobie-cat/hobie-cat-miracle-20"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boat-specs.com/sailing/sailboats/hobie-cat/hobie-cat-miracle-20"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boat-specs.com/sailing/sailboats/hobie-cat/hobie-cat-miracle-20"
+    },
+    {
+      "field": "history",
+      "url": "https://hobieclass.com/hobie-classes/hobie-miracle-20"
+    }
+  ],
+  "notes": "Length is hull length (boat-specs 5.97 m; Hobie class site 19 ft 6 in, 5.94 m). Weight is boat-specs light displacement (class site: 420 lb, 190 kg). Sail area is upwind (main 18.11 m2 plus jib 5.11 m2); downwind 39.11 m2.",
+  "reviews": [],
+  "builder_key": "Hobie Cat",
+  "brand": "content/brands/hobie-cat.json"
+}

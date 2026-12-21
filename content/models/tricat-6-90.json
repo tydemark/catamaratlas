@@ -1,0 +1,78 @@
+{
+  "name": "Tricat 6.90",
+  "builder": "Tricat",
+  "builder_country": "France",
+  "designer": "Jack Michal",
+  "type": "trimaran",
+  "loa_m": 7.12,
+  "beam_m": 4.6,
+  "draft_m": 0.3,
+  "displacement_kg": 720.0,
+  "sail_area_m2": 28.7,
+  "history": "The 6.90 is Tricat's entry model for young families, sold in standard, family and Premium versions with a Sport option. YACHT's test found it light, fast and roomier than expected for its price, with some compromises in headroom and finish.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.bateaux.com/article/43219/tricat-des-trimarans-de-croisiere-malins-fabriques-en-bretagne"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.bateaux.com/article/43219/tricat-des-trimarans-de-croisiere-malins-fabriques-en-bretagne"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.yacht.de/en/yachts/catamarans/tricat-6-90-small-light-fast-a-marvellous-combination-in-the-yacht-test/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yacht.de/en/yachts/catamarans/tricat-6-90-small-light-fast-a-marvellous-combination-in-the-yacht-test/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yacht.de/en/yachts/catamarans/tricat-6-90-small-light-fast-a-marvellous-combination-in-the-yacht-test/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.yacht.de/en/yachts/catamarans/tricat-6-90-small-light-fast-a-marvellous-combination-in-the-yacht-test/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.yacht.de/en/yachts/catamarans/tricat-6-90-small-light-fast-a-marvellous-combination-in-the-yacht-test/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.yacht.de/en/yachts/catamarans/tricat-6-90-small-light-fast-a-marvellous-combination-in-the-yacht-test/"
+    }
+  ],
+  "notes": "Hull length 6.90 m; folded beam 2.45 m. Draft 0.30 m boards up, 1.20 m boards down. Sail area is mainsail 19.0 m2 plus genoa 9.7 m2.",
+  "reviews": [
+    {
+      "publication": "YACHT",
+      "title": "Tricat 6.90: small, light, fast, a marvellous combination in the YACHT test",
+      "date": "2024-07-23",
+      "url": "https://www.yacht.de/en/yachts/catamarans/tricat-6-90-small-light-fast-a-marvellous-combination-in-the-yacht-test/",
+      "summary": "Rates the 6.90 as a quick, trailerable small trimaran with surprisingly usable space for the money."
+    }
+  ],
+  "layout": {
+    "berths": "Up to 4 (two plus two)",
+    "versions": [
+      "Standard",
+      "Family",
+      "Premium",
+      "Sport option"
+    ],
+    "sources": [
+      {
+        "field": "berths",
+        "url": "https://www.yacht.de/en/yachts/catamarans/tricat-6-90-small-light-fast-a-marvellous-combination-in-the-yacht-test/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.bateaux.com/article/43219/tricat-des-trimarans-de-croisiere-malins-fabriques-en-bretagne"
+      }
+    ]
+  },
+  "brand": "content/brands/tricat.json",
+  "builder_key": "Tricat"
+}

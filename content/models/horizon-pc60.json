@@ -1,0 +1,110 @@
+{
+  "name": "Horizon PC60",
+  "builder": "Horizon Yachts (Horizon Power Catamarans)",
+  "builder_country": "Taiwan",
+  "type": "power",
+  "first_year": 2011,
+  "hulls_built": "20 by July 2020",
+  "loa_m": 18.77,
+  "beam_m": 7.47,
+  "draft_m": 1.45,
+  "displacement_kg": 40089.85,
+  "cabins": "3",
+  "history": "The PC60 launched the Horizon Power Catamarans line in 2011, from a concept developed by The Powercat Company, founded in Fort Lauderdale in 2009 by Stuart Hegerstrom and Richard Ford. Built by Horizon Yachts in Kaohsiung, it reached its 20th hull in 2020, that one for owners on their third Horizon powercat. Twin 705 hp Cummins QSM11 diesels are typical.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/review/motor/horizon-pc60-outstanding-space-and-comfort"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/review/motor/horizon-pc60-outstanding-space-and-comfort"
+    },
+    {
+      "field": "first_year",
+      "url": "https://powerandmotoryacht.com/boats/tested-horizon-pc74/"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://www.horizonyacht.com/news/yard-news/another-horizon-pc60-launches"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://powerandmotoryacht.com/boats/horizon-pc60-boat-review/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://powerandmotoryacht.com/boats/horizon-pc60-boat-review/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://powerandmotoryacht.com/boats/horizon-pc60-boat-review/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://powerandmotoryacht.com/boats/horizon-pc60-boat-review/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.horizonyacht.com/news/yard-news/another-horizon-pc60-launches"
+    },
+    {
+      "field": "history",
+      "url": "https://powerandmotoryacht.com/boats/tested-horizon-pc74/"
+    }
+  ],
+  "notes": "Dimensions from P&MY's 2022 test of a current boat (LOA 61 ft 7 in, displacement 88,383 lb, condition not stated); early hulls may differ. hulls_built from Horizon's July 2020 launch news (20th hull).",
+  "reviews": [
+    {
+      "publication": "Power & Motoryacht",
+      "title": "New Boat: Horizon PC60",
+      "date": "2022-01-28",
+      "url": "https://powerandmotoryacht.com/boats/horizon-pc60-boat-review/",
+      "summary": "Kevin Koenig follows owners planning extended cruising on a QSM11-powered PC60 seen at the 2021 Fort Lauderdale show."
+    },
+    {
+      "publication": "Multihulls World",
+      "title": "Horizon PC60: Outstanding space and comfort",
+      "date": "2022-05-24",
+      "url": "https://www.multihulls-world.com/review/motor/horizon-pc60-outstanding-space-and-comfort",
+      "summary": "Tests the boat off Fort Lauderdale in a 3 to 5 ft swell and positions it against monohull yachts of similar size."
+    }
+  ],
+  "builder_key": "Horizon Power Cats",
+  "layout": {
+    "cabins": "4: master en suite, VIP en suite, 2 twin cabins sharing a bathroom",
+    "heads": "4 guest heads plus a day head",
+    "berths": "2 doubles, 4 singles",
+    "helm": "flybridge",
+    "versions": [
+      "Open flybridge (standard)",
+      "Enclosed flybridge (option)"
+    ],
+    "layout_url": "https://www.yachtbuyer.com/en/horizon/new/pc60",
+    "layout_url_label": "YachtBuyer deck plans (Mk2)",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yachtbuyer.com/en/horizon/new/pc60"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.yachtbuyer.com/en/horizon/new/pc60"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.yachtbuyer.com/en/horizon/new/pc60"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.yachtbuyer.com/en/horizon/new/pc60"
+      },
+      {
+        "field": "layout_url",
+        "url": "https://www.yachtbuyer.com/en/horizon/new/pc60"
+      }
+    ],
+    "notes": "Figures are for the Mk2 (2018 to 2022). Galley position not stated on the page read. YachtBuyer also lists a Mk3 (2022 to 2025)."
+  },
+  "brand": "content/brands/horizon-power-cats.json"
+}

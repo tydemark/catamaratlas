@@ -1,0 +1,52 @@
+{
+  "name": "Atlantic 48",
+  "designer": "Chris White",
+  "type": "performance cruising",
+  "loa_m": 14.81,
+  "beam_m": 8.0,
+  "draft_m": 0.97,
+  "displacement_kg": 9752.24,
+  "sail_area_m2": 118.92,
+  "history": "The Atlantic 48 was drawn as a smaller, more affordable version of the Atlantic 55, keeping its powerful rig and central cockpit. It is offered as a custom build with twin 40 hp Yanmar saildrives in separate aft engine rooms.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.chriswhitedesigns.com/a48"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.chriswhitedesigns.com/a48"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.chriswhitedesigns.com/a48"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.chriswhitedesigns.com/a48"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.chriswhitedesigns.com/a48"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.chriswhitedesigns.com/a48"
+    },
+    {
+      "field": "history",
+      "url": "https://www.chriswhitedesigns.com/a48"
+    }
+  ],
+  "notes": "Converted from 48 ft 7 in, 26 ft 3 in, 3 ft 2 in (board up; 7 ft 8 in board down), 21,500 lb. Sail area is main 800 sq ft plus jib 480 sq ft; light genoa 800 sq ft extra.",
+  "reviews": [],
+  "layout": {
+    "versions": [],
+    "sources": [],
+    "layout_url": "https://chriswhitedesigns.com/a48",
+    "layout_url_label": "Chris White Designs Atlantic 48 page",
+    "layout_note": "Designer page; layout drawing image"
+  },
+  "brand": "content/brands/atlantic-catamarans.json",
+  "builder_key": "Atlantic Catamarans"
+}

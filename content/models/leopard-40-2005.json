@@ -1,0 +1,83 @@
+{
+  "name": "Leopard 40 (2005)",
+  "builder": "Robertson and Caine",
+  "builder_country": "South Africa",
+  "designer": "Morrelli and Melvin",
+  "type": "cruising",
+  "first_year": 2005,
+  "last_year": 2009,
+  "loa_m": 11.97,
+  "beam_m": 6.13,
+  "draft_m": 1.18,
+  "displacement_kg": 7630.0,
+  "sail_area_m2": 96.0,
+  "history": "The first Leopard 40 was a Morrelli and Melvin design that Robertson and Caine built from 2005 to 2009. Charter fleets ran it as the Moorings 4000. It is a separate design from the later Leopard 40 of 2015 to 2020, which reused the name.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://sailboatdata.com/sailboat/leopard-40-2005-2009/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.cruisingworld.com/sailboats/leopard-46-leap-leisure/"
+    },
+    {
+      "field": "designer",
+      "url": "https://sailboatdata.com/sailboat/leopard-40-2005-2009/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/sailboat/leopard-40-2005-2009/"
+    },
+    {
+      "field": "last_year",
+      "url": "https://sailboatdata.com/sailboat/leopard-40-2005-2009/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatdata.com/sailboat/leopard-40-2005-2009/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailboatdata.com/sailboat/leopard-40-2005-2009/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailboatdata.com/sailboat/leopard-40-2005-2009/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailboatdata.com/sailboat/leopard-40-2005-2009/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailboatdata.com/sailboat/leopard-40-2005-2009/"
+    },
+    {
+      "field": "history",
+      "url": "https://sailboatdata.com/sailboat/leopard-40-2005-2009/"
+    }
+  ],
+  "notes": "Name disambiguated from the existing atlas entry 'Leopard 40' (2014/2015 to 2021 design). Figures are sailboatdata.com metric values; sail area is as reported there. Original engines twin 19 hp Volvo diesels.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3 to 4",
+    "heads": "2 to 4",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.catamaransite.com/brand/leopard-40/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.catamaransite.com/brand/leopard-40/"
+      }
+    ],
+    "layout_url": "https://www.catamaransite.com/brand/leopard-40/",
+    "layout_url_label": "CatamaranSite Leopard 40 page",
+    "layout_note": "Page covers both the 2004 to 2009 boat and the 2014 Leopard 40; some drawings may be of the later boat"
+  },
+  "builder_key": "Leopard",
+  "brand": "content/brands/leopard.json"
+}

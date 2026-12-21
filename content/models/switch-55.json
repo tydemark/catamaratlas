@@ -1,0 +1,49 @@
+{
+  "name": "Switch 55",
+  "builder": "Sud Composites",
+  "builder_country": "France",
+  "designer": "VPLP (van Peteghem & Lauriot-Prévost)",
+  "type": "cruising",
+  "loa_m": 16.7,
+  "beam_m": 8.3,
+  "displacement_kg": 10000.0,
+  "sail_area_m2": 146.0,
+  "history": "The 55 was a stretched successor to the Switch 51 with a reworked platform and new moulds, keeping the 51's underwater lines except for longer, more flared aft sections. It was aimed at owners planning bigger voyages than the 51 served.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/sud-composites/switch-55"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/sud-composites/switch-55"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/sud-composites/switch-55"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/sud-composites/switch-55"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/sud-composites/switch-55"
+    },
+    {
+      "field": "history",
+      "url": "https://multihulls-world.com/review/catamaran/switch-55-a-haute-couture-catamaran"
+    }
+  ],
+  "notes": "Sail area is mainsail 88 m2 plus genoa 58 m2 (jib 28 m2, gennaker 90 m2). The 10,000 kg displacement on the spec page looks light against the 51's 14 t and may be a light-ship figure. Berths for 12. Listings show a 2006 hull.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Switch 55, a haute couture catamaran",
+      "url": "https://multihulls-world.com/review/catamaran/switch-55-a-haute-couture-catamaran",
+      "summary": "Boat test arguing the 55 is a new boat rather than an enlarged 51."
+    }
+  ],
+  "brand": "content/brands/switch-catamarans.json",
+  "builder_key": "Switch Catamarans"
+}

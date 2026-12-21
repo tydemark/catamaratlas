@@ -1,0 +1,96 @@
+{
+  "name": "Aquila 50 Yacht",
+  "builder": "Aquila Boats",
+  "designer": "Aquila",
+  "type": "power",
+  "loa_m": 15.9,
+  "beam_m": 7.76,
+  "draft_m": 1.26,
+  "cabins": "3 or 4",
+  "history": "The 50 Yacht replaced the retired Aquila 48 and slots between the 44 and 54 in the flybridge range, styled with high freeboard and a larger flybridge. Standard power is twin Volvo Penta D6 diesels, with a VPLP-designed foil system offered as an option. It was a World Yachts Trophies 2025 finalist for best catamaran interior.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.yachtbuyer.com/en/aquila/new/50-yacht"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.yachtbuyer.com/en/aquila/new/50-yacht"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yachtbuyer.com/en/aquila/new/50-yacht"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yachtbuyer.com/en/aquila/new/50-yacht"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.yachtbuyer.com/en/aquila/new/50-yacht"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yachtingmagazine.com/yachts/aquila-50-power-catamaran-reviewed/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtingmagazine.com/yachts/aquila-50-power-catamaran-reviewed/"
+    }
+  ],
+  "notes": "YachtBuyer gives LOA 15.9 m; Yachting gives 52 ft 6 in (16.00 m) and beam 25 ft 6 in (7.77 m). YachtBuyer metric figures used; draft at full load. Displacement not listed. Yachting tested on twin 480 hp D6s, top speed 21 knots.",
+  "reviews": [
+    {
+      "publication": "Yachting",
+      "title": "Aquila 50 Power Catamaran Reviewed",
+      "date": "2025-03-28",
+      "url": "https://www.yachtingmagazine.com/yachts/aquila-50-power-catamaran-reviewed/",
+      "summary": "Sam White finds a roomy, quiet, well-handling cat suited to both owner-operators and charter fleets."
+    }
+  ],
+  "layout": {
+    "cabins": "3 standard (master plus 2 en suite VIPs); 4-cabin charter option; optional forepeak captain's cabin",
+    "heads": "3 guest heads, all cabins en suite",
+    "berths": "1 king, 2 doubles",
+    "galley": "up",
+    "helm": "flybridge, optional lower helm",
+    "versions": [
+      "Owner's: 3 cabins",
+      "Charter: 4 cabins",
+      "Option: over/under berths in place of laundry",
+      "Option: owner's office in master"
+    ],
+    "layout_url": "https://www.yachtbuyer.com/en/aquila/new/50-yacht",
+    "layout_url_label": "YachtBuyer Aquila 50 Yacht page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yachtingmagazine.com/yachts/aquila-50-power-catamaran-reviewed/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.yachtbuyer.com/en/aquila/new/50-yacht"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.yachtbuyer.com/en/aquila/new/50-yacht"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.yachtingmagazine.com/yachts/aquila-50-power-catamaran-reviewed/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.yachtingmagazine.com/yachts/aquila-50-power-catamaran-reviewed/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.yachtingmagazine.com/yachts/aquila-50-power-catamaran-reviewed/"
+      }
+    ],
+    "notes": "L-shaped galley to port in the saloon. YachtBuyer shows deck plans but their content was not readable.",
+    "layout_note": "Deck plans for each deck"
+  },
+  "builder_key": "Aquila",
+  "brand": "content/brands/aquila.json"
+}

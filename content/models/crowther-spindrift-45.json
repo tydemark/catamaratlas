@@ -1,0 +1,52 @@
+{
+  "name": "Crowther Spindrift 45",
+  "builder": "Various builders, from Lock Crowther plans",
+  "builder_country": "Australia",
+  "designer": "Lock Crowther",
+  "type": "performance cruising",
+  "first_year": 1972,
+  "loa_m": 13.72,
+  "beam_m": 7.01,
+  "draft_m": 0.63,
+  "displacement_kg": 5216.31,
+  "sail_area_m2": 120.77,
+  "history": "The Spindrift 45 was the largest of Crowther's Spindrift cruising catamarans, a cutter-rigged design with boards and a light composite build. Like most of his designs it was built from plans by individual builders rather than on a production line.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://murrayyachtsales.com/designs-by-lock-crowther/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.listingsport.com/nb/sailboats/crowther/spindrift-45"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.listingsport.com/nb/sailboats/crowther/spindrift-45"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.listingsport.com/nb/sailboats/crowther/spindrift-45"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.listingsport.com/nb/sailboats/crowther/spindrift-45"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.listingsport.com/nb/sailboats/crowther/spindrift-45"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.listingsport.com/nb/sailboats/crowther/spindrift-45"
+    },
+    {
+      "field": "history",
+      "url": "https://www.listingsport.com/nb/sailboats/crowther/spindrift-45"
+    }
+  ],
+  "notes": "Draft is minimum (boards up). Displacement 11,500 lb and sail area 1,300 sq ft converted. Murray Yacht Sales confirms it is a catamaran from 1972.",
+  "reviews": [],
+  "brand": "content/brands/crowther-design.json",
+  "builder_key": "Crowther Design"
+}

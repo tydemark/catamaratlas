@@ -1,0 +1,42 @@
+{
+  "name": "Heavenly Twins 36",
+  "builder": "Heavenly Cruising Yachts Ltd",
+  "builder_country": "United Kingdom",
+  "designer": "Pat Patterson",
+  "type": "classic cruising",
+  "loa_m": 11.0,
+  "beam_m": 5.8,
+  "displacement_kg": 3750.0,
+  "sail_area_m2": 43.0,
+  "history": "The Heavenly Twins 36 is a larger sister to the Heavenly Twins 26 and 27, drawn by Pat Patterson. It is an 11 m British cruising catamaran.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/technical-specifications/heavently-cruising-yachts-ltd/heavenly-twins-36"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/heavently-cruising-yachts-ltd/heavenly-twins-36"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/heavently-cruising-yachts-ltd/heavenly-twins-36"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/heavently-cruising-yachts-ltd/heavenly-twins-36"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/heavently-cruising-yachts-ltd/heavenly-twins-36"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/heavently-cruising-yachts-ltd/heavenly-twins-36"
+    }
+  ],
+  "notes": "Sail area is main 23 m2 plus genoa 20 m2; spinnaker 79 m2 extra.",
+  "reviews": [],
+  "brand": "content/brands/heavenly-cruising-yachts-ltd.json",
+  "builder_key": "Heavenly Cruising Yachts Ltd"
+}

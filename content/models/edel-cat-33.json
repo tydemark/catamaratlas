@@ -1,0 +1,57 @@
+{
+  "name": "Edel Cat 33",
+  "builder": "Edel",
+  "builder_country": "France",
+  "designer": "Sylvestre Langevin and Maurice Edel",
+  "type": "cruising",
+  "first_year": 1985,
+  "last_year": 1989,
+  "hulls_built": "about 60",
+  "loa_m": 10.3,
+  "beam_m": 6.03,
+  "draft_m": 0.8,
+  "displacement_kg": 3266.0,
+  "history": "The Edel Cat 33 was built in France from 1985 to 1989, with about 60 of the original version made. A lighter version followed later. It was designed by Sylvestre Langevin with Maurice Edel.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://goodoldboat.com/saildata/boat/edel-cat-33/"
+    },
+    {
+      "field": "designer",
+      "url": "https://goodoldboat.com/saildata/boat/edel-cat-33/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://goodoldboat.com/saildata/boat/edel-cat-33/"
+    },
+    {
+      "field": "last_year",
+      "url": "https://goodoldboat.com/saildata/boat/edel-cat-33/"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://goodoldboat.com/saildata/boat/edel-cat-33/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://goodoldboat.com/saildata/boat/edel-cat-33/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://goodoldboat.com/saildata/boat/edel-cat-33/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://goodoldboat.com/saildata/boat/edel-cat-33/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://goodoldboat.com/saildata/boat/edel-cat-33/"
+    }
+  ],
+  "notes": "LOA 33.79 ft, beam 19.78 ft, draft 2.62 ft as listed. A later Light version has a 0.78 m draft.",
+  "reviews": [],
+  "brand": "content/brands/edel.json",
+  "builder_key": "Edel"
+}

@@ -1,0 +1,106 @@
+{
+  "name": "Catalac 10M",
+  "builder": "Catalac Cruising Catamarans Ltd",
+  "builder_country": "United Kingdom",
+  "designer": "Tom Lack",
+  "type": "classic cruising",
+  "first_year": 1984,
+  "last_year": 1989,
+  "hulls_built": "45",
+  "loa_m": 10.26,
+  "beam_m": 4.65,
+  "draft_m": 0.84,
+  "displacement_kg": 4989.52,
+  "sail_area_m2": 57.23,
+  "cabins": "2 doubles forward, 1 single aft",
+  "history": "Introduced in 1984 to mark the firm's silver anniversary in boatbuilding, the 10M was the fourth Catalac and was sold in the Americas as the Catalac 34. It has twin Yanmar saildrives, hydraulic steering and a galley down in the starboard hull. Forty-five were built.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.catamaransite.com/brand/catalac-10m/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.catamaransite.com/brand/catalac-10m/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.catamaransite.com/brand/catalac-10m/"
+    },
+    {
+      "field": "last_year",
+      "url": "https://www.catamaransite.com/brand/catalac-10m/"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.catamaransite.com/brand/catalac-10m/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.catamaransite.com/brand/catalac-10m/"
+    }
+  ],
+  "notes": "Wikipedia says Catalac closed in 1986; catamaransite gives 1984-1989 (hull 35 launched 1988), so last_year is uncertain. Sail area is main 283 + genoa 333 sq ft. Displacement is dry. LWL 27 ft.",
+  "reviews": [],
+  "layout": {
+    "cabins": "2 double cabins forward (one per hull), 1 single aft starboard",
+    "heads": "1, aft port hull (some have a second head in place of the aft cabin)",
+    "galley": "down",
+    "helm": "wheel in sheltered aft cockpit",
+    "versions": [
+      "Standard: 3 cabins, 1 head",
+      "Two-head: aft cabin replaced by second head"
+    ],
+    "layout_url": "https://www.catamaransite.com/brand/catalac-10m/",
+    "layout_url_label": "Catamaransite Catalac 10M layouts",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.catamaransite.com/brand/catalac-10m/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.catamaransite.com/brand/catalac-10m/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.catamaransite.com/brand/catalac-10m/"
+      },
+      {
+        "field": "helm",
+        "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+      }
+    ],
+    "notes": "Factory built some semi-custom interiors; two plans were produced."
+  },
+  "builder_key": "Catalac",
+  "brand": "content/brands/catalac.json"
+}

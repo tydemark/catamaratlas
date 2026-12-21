@@ -1,0 +1,60 @@
+{
+  "name": "Wharram Tiki 30",
+  "builder": "James Wharram Designs",
+  "builder_country": "United Kingdom",
+  "designer": "James Wharram Designs",
+  "type": "classic cruising",
+  "loa_m": 9.15,
+  "beam_m": 5.0,
+  "draft_m": 0.65,
+  "displacement_kg": 1000.0,
+  "sail_area_m2": 35.8,
+  "history": "The Tiki 30 is a low-budget plywood, glass and epoxy stitch-and-glue ocean cruiser for home builders. It is the largest Wharram self-build design that can still be towed behind a car.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.wharram.com/catalog/study-plans/coastal-trek-designs/tiki30"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.wharram.com/catalog/study-plans/coastal-trek-designs/tiki30"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.wharram.com/catalog/study-plans/coastal-trek-designs/tiki30"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.wharram.com/catalog/study-plans/coastal-trek-designs/tiki30"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.wharram.com/catalog/study-plans/coastal-trek-designs/tiki30"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.wharram.com/catalog/study-plans/coastal-trek-designs/tiki30"
+    }
+  ],
+  "notes": "Displacement figure is the boat's stated weight. Draft includes the LAR keel.",
+  "reviews": [],
+  "layout": {
+    "berths": "6 (two doubles in the hulls)",
+    "versions": [
+      "open cockpit",
+      "optional deckpod"
+    ],
+    "sources": [
+      {
+        "field": "berths",
+        "url": "https://www.wharram.com/catalog/study-plans/coastal-trek-designs/tiki30"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.wharram.com/catalog/study-plans/coastal-trek-designs/tiki30"
+      }
+    ]
+  },
+  "brand": "content/brands/wharram.json",
+  "builder_key": "Wharram"
+}

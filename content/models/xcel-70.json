@@ -1,0 +1,61 @@
+{
+  "name": "Xcel 70",
+  "builder": "Riviera (Xcel Yachts)",
+  "builder_country": "United Arab Emirates",
+  "type": "power",
+  "first_year": 2025,
+  "loa_m": 23.5,
+  "beam_m": 8.9,
+  "draft_m": 1.6,
+  "displacement_kg": 70000.0,
+  "cabins": "4 to 6",
+  "history": "The Xcel 70 launched the Xcel Yachts brand, with a maiden voyage planned for January 2025. It pairs classic hull lines with long overhangs and an 80 m2 flybridge, with diesel or diesel-electric hybrid power.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://oceanmagazine.com.au/xcel-cat"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/riviera/xcel-70"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/riviera/xcel-70"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/xcel-70-italian-design-built-in-the-united-arab-emirates"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/riviera/xcel-70"
+    },
+    {
+      "field": "cabins",
+      "url": "https://oceanmagazine.com.au/xcel-cat"
+    }
+  ],
+  "notes": "Despite the name, LOA is 23.5 m (77 ft 1 in). Designer described only as Italian. Cabins: four en-suite guest cabins as standard, or five or six with two crew quarters.",
+  "reviews": [],
+  "layout": {
+    "cabins": "4 to 6 plus crew",
+    "versions": [
+      "4 guest cabins",
+      "5 or 6 cabins with 2 crew quarters"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://oceanmagazine.com.au/xcel-cat"
+      },
+      {
+        "field": "versions",
+        "url": "https://oceanmagazine.com.au/xcel-cat"
+      }
+    ],
+    "notes": "80 m2 flybridge."
+  },
+  "brand": "content/brands/riviera.json",
+  "builder_key": "Riviera"
+}

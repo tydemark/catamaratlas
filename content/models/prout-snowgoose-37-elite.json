@@ -1,0 +1,86 @@
+{
+  "name": "Prout Snowgoose 37 Elite",
+  "builder": "G. Prout & Sons",
+  "builder_country": "United Kingdom",
+  "designer": "Prout (in-house)",
+  "type": "classic cruising",
+  "first_year": 1986,
+  "last_year": 2002,
+  "loa_m": 11.3,
+  "beam_m": 4.95,
+  "cabins": "3 doubles (Family version)",
+  "history": "The Elite replaced the original Snowgoose 37 in 1986 with a redesigned hull, about a foot more beam, a slightly taller mast and a little more weight. It kept the aft-set mast, bulkhead steering and galley-down layout of the earlier boat and stayed in production until Prout closed in 2002. Together the two versions make the Snowgoose the most widely travelled Prout.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/G._Prout_%26_Sons"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/G._Prout_%26_Sons"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/G._Prout_%26_Sons"
+    },
+    {
+      "field": "last_year",
+      "url": "https://katamarans.com/product-tag/prout"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.katamarans.com/prout-snowgoose-37/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.katamarans.com/prout-snowgoose-37/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.katamarans.com/prout-snowgoose-37/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.catamaransite.com/brand/prout/"
+    }
+  ],
+  "notes": "May overlap the existing 'Prout Snowgoose 37' record, which mentions the Elite in its history; keep as a separate variant or merge. Katamarans.com gives the Elite beam as 4.95 m but labels it 18 ft (4.95 m is about 16.2 ft). Catamaransite: beam about 1 ft wider, draft 2 in deeper, mast 5 in taller and slightly heavier than the standard 37.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3 doubles: owner's queen forward in the nacelle, two aft doubles (Family); Open Plan replaces the forward cabin with a settee that converts to a berth",
+    "heads": "1, forward",
+    "galley": "down",
+    "helm": "bulkhead",
+    "versions": [
+      "Family: forward cabin separated by bulkhead, 2 aft doubles",
+      "Open Plan: horseshoe settee runs forward, converts to a berth"
+    ],
+    "layout_url": "https://www.catamaransite.com/brand/prout-37-snowgoose/",
+    "layout_url_label": "Catamaransite Snowgoose 37 layouts",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.katamarans.com/prout-snowgoose-37/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.katamarans.com/prout-snowgoose-37/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.katamarans.com/prout-snowgoose-37/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.katamarans.com/prout-snowgoose-37/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.catamaransite.com/brand/prout-37-snowgoose/"
+      }
+    ],
+    "notes": "Layout described for the Snowgoose 37 family; the plans on catamaransite are for the 37 and apply broadly to the Elite."
+  },
+  "builder_key": "Prout",
+  "brand": "content/brands/prout.json"
+}

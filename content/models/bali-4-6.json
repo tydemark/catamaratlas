@@ -1,0 +1,86 @@
+{
+  "name": "Bali 4.6",
+  "builder": "Bali Catamarans",
+  "builder_country": "France",
+  "designer": "Xavier Fay",
+  "type": "cruising",
+  "first_year": 2020,
+  "loa_m": 14.28,
+  "beam_m": 7.66,
+  "draft_m": 1.22,
+  "displacement_kg": 13600.0,
+  "sail_area_m2": 121.0,
+  "cabins": "3",
+  "history": "The 4.6 replaced the Bali 4.5, the brand's first model from 2014. It keeps Bali's signature open-plan layout, where the saloon and aft cockpit merge into one space, and has a rigid foredeck in place of a trampoline.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://itboat.com/models/10380-bali-4-6"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://itboat.com/models/10380-bali-4-6"
+    },
+    {
+      "field": "designer",
+      "url": "https://multihulls-world.com/technical-specifications/bali-catamarans/bali-46"
+    },
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/models/10380-bali-4-6"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://itboat.com/models/10380-bali-4-6"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://itboat.com/models/10380-bali-4-6"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://itboat.com/models/10380-bali-4-6"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://multihulls-world.com/technical-specifications/bali-catamarans/bali-46"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://multihulls-world.com/technical-specifications/bali-catamarans/bali-46"
+    },
+    {
+      "field": "cabins",
+      "url": "https://itboat.com/models/10380-bali-4-6"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/review/catamaran/bali-46-the-new-successor"
+    }
+  ],
+  "notes": "cabins is itboat's guest-cabin count (Multihulls World lists '6/8', undefined). Multihulls World gives beam 7.60 m against itboat's 7.66 m. sail_area_m2 is main 77 + jib 44 per Multihulls World. itboat gives 19.8 t full-load displacement. Catana Group ownership was not stated on the pages read.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Bali 4.6: The new successor",
+      "date": "2021-01-26",
+      "url": "https://www.multihulls-world.com/review/catamaran/bali-46-the-new-successor",
+      "summary": "A test off Canet-en-Roussillon presenting the 4.6 as the evolved replacement for the 4.5, with its open-plan living space and solid foredeck (full verdict behind a paywall)."
+    }
+  ],
+  "builder_key": "Bali",
+  "layout": {
+    "cabins": "3 to 5",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://catamaranguru.com/bali-4-6-catamaran/"
+      }
+    ],
+    "notes": "Dealer model page with cabin deck, nacelle and flybridge floor plan tabs; the 5-cabin version has four bathrooms.",
+    "layout_url": "https://catamaranguru.com/bali-4-6-catamaran/",
+    "layout_url_label": "Bali 4.6 floor plans on CatamaranGuru (dealer)"
+  },
+  "brand": "content/brands/bali.json"
+}

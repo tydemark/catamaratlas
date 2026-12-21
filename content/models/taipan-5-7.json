@@ -1,0 +1,42 @@
+{
+  "name": "Taipan 5.7",
+  "builder": "AHPC (Australian High Performance Catamarans)",
+  "builder_country": "Australia",
+  "type": "beach",
+  "last_year": 2004,
+  "loa_m": 5.7,
+  "beam_m": 2.5,
+  "displacement_kg": 135.0,
+  "sail_area_m2": 23.3,
+  "history": "The Taipan 5.7 was a two-person sister to the 4.9 with canted hulls and a heavier wing mast. AHPC stopped building it in 2004.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Taipan_4.9"
+    },
+    {
+      "field": "last_year",
+      "url": "https://en.wikipedia.org/wiki/Taipan_4.9"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Taipan_4.9"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Taipan_4.9"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Taipan_4.9"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Taipan_4.9"
+    }
+  ],
+  "notes": "Sail area excludes the 23 m2 spinnaker.",
+  "reviews": [],
+  "brand": "content/brands/ahpc-australian-high-performance-catamarans.json",
+  "builder_key": "AHPC (Australian High Performance Catamarans)"
+}

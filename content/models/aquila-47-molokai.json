@@ -1,0 +1,82 @@
+{
+  "name": "Aquila 47 Molokai",
+  "builder": "Aquila Boats",
+  "designer": "Peart Yacht Design (Chris Peart)",
+  "type": "power",
+  "loa_m": 15.06,
+  "beam_m": 4.44,
+  "draft_m": 1.11,
+  "cabins": "1",
+  "history": "The 47 Molokai is the flagship of Aquila's Offshore range, an outboard-powered fishing catamaran that followed the smaller 28 Molokai into sport fishing. It runs on twin 600 hp Mercury V12 Verados or quad 400 hp outboards, and the quad setup returned 47 knots in Yachting's test. Fishing kit includes pressurised livewells fed by a sea chest and a carbon fibre hardtop built to carry outriggers.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.yachtbuyer.com/en/aquila/new/47-molokai"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.yachtingmagazine.com/yachts/aquila-47-molokai-reviewed/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yachtbuyer.com/en/aquila/new/47-molokai"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yachtbuyer.com/en/aquila/new/47-molokai"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.yachtbuyer.com/en/aquila/new/47-molokai"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yachtbuyer.com/en/aquila/new/47-molokai"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtingmagazine.com/yachts/aquila-47-molokai-reviewed/"
+    }
+  ],
+  "notes": "Dimensions are YachtBuyer's metric figures (draft at full load). Dry weight 10,300 kg (YachtBuyer); displacement not listed. Yachting calls the beam 'nearly 15 feet'. One cabin with queen berth plus an enclosed head with shower.",
+  "reviews": [
+    {
+      "publication": "Yachting",
+      "title": "Aquila 47 Molokai Reviewed",
+      "date": "2024-08-09",
+      "url": "https://www.yachtingmagazine.com/yachts/aquila-47-molokai-reviewed/",
+      "summary": "Chris Caswell rates it a well-built sport-fishing cat that also suits family cruising and weekends aboard."
+    }
+  ],
+  "layout": {
+    "cabins": "1 (queen island berth)",
+    "heads": "1 enclosed head with shower",
+    "berths": "1 double",
+    "helm": "centre console under hardtop",
+    "versions": [],
+    "layout_url": "https://www.yachtbuyer.com/en-gb/aquila/new/47-molokai",
+    "layout_url_label": "YachtBuyer Aquila 47 Molokai page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yachtbuyer.com/en/aquila/new/47-molokai"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.yachtingmagazine.com/yachts/aquila-47-molokai-reviewed/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.yachtbuyer.com/en/aquila/new/47-molokai"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.yachtingmagazine.com/yachts/aquila-47-molokai-reviewed/"
+      }
+    ],
+    "notes": "YachtBuyer shows deck plans but their content was not readable.",
+    "layout_note": "Deck plans for each deck"
+  },
+  "builder_key": "Aquila",
+  "brand": "content/brands/aquila.json"
+}

@@ -1,0 +1,45 @@
+{
+  "name": "HopYacht 30 PC",
+  "builder": "HopYacht",
+  "builder_country": "South Africa",
+  "type": "power",
+  "loa_m": 9.35,
+  "beam_m": 3.44,
+  "draft_m": 0.8,
+  "displacement_kg": 3000.0,
+  "history": "The 30 PC is the sail-free version of the HopYacht 30, keeping the same hulls and the twin 6 kW electric motors. It carries two 14.4 kWh battery packs with room for a third.",
+  "sources": [
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hopyacht-30-pc-a-version-without-sails-but-still-electric"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hopyacht-30-pc-a-version-without-sails-but-still-electric"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hopyacht-30-pc-a-version-without-sails-but-still-electric"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hopyacht-30-pc-a-version-without-sails-but-still-electric"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hopyacht-30-pc-a-version-without-sails-but-still-electric"
+    }
+  ],
+  "notes": "Displacement is approximate (about 3 t).",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "HopYacht 30 PC: A version without sails, but still electric",
+      "date": "2024-03-08",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hopyacht-30-pc-a-version-without-sails-but-still-electric",
+      "summary": "Emmanuel van Deth introduces the motor-only HopYacht as a quiet electric launch built on the sailing version's hulls."
+    }
+  ],
+  "brand": "content/brands/hopyacht.json",
+  "builder_key": "HopYacht"
+}

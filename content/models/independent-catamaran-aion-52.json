@@ -1,0 +1,28 @@
+{
+  "name": "Independent Catamaran Aion 52",
+  "builder": "Independent Catamaran",
+  "builder_country": "Czech Republic",
+  "designer": "Lorenzo Guadagnucci (design), Emilio D'Onofrio (hydrodynamics)",
+  "type": "performance cruising",
+  "sail_area_m2": 122.0,
+  "cabins": "3 or 4",
+  "history": "The Aion 52 opens the yard's move from racing cats into performance cruising, aimed at owners who sail without professional crew. Announced in 2026 with 56 and 60 ft sisters, it comes with twin 15 kW electric motors as standard and a base price of 1.9 million euros.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.yacht.de/en/yachts/catamarans/new-aion-catamaran-series-performance-for-long-journeys-and-coastal-sailing/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.yacht.de/en/yachts/catamarans/new-aion-catamaran-series-performance-for-long-journeys-and-coastal-sailing/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yacht.de/en/yachts/catamarans/new-aion-catamaran-series-performance-for-long-journeys-and-coastal-sailing/"
+    }
+  ],
+  "notes": "Announced 2026, not confirmed built. YACHT gives only approximate figures: LOA about 16 m and displacement about 10.5 t, so those are left null. Sail area is mainsail up to 77 m2 plus jib 45 m2. Three or four cabins in the Mediterranean version.",
+  "reviews": [],
+  "brand": "content/brands/independent-catamaran.json",
+  "builder_key": "Independent Catamaran"
+}

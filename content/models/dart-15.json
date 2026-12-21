@@ -1,0 +1,42 @@
+{
+  "name": "Dart 15",
+  "builder": "Panthercraft and Windsport",
+  "builder_country": "United Kingdom",
+  "designer": "Rodney March",
+  "type": "beach",
+  "first_year": 1979,
+  "loa_m": 4.54,
+  "beam_m": 2.13,
+  "sail_area_m2": 12.3,
+  "history": "Rodney March, designer of the Tornado, drew the Dart 15 in 1979, and Panthercraft of Penryn first built it. After a spell as the Sprint 15, built in South Africa from 2005, it took back the Dart 15 name in 2023 and is now made in the UK for Windsport.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://dart15.co.uk/the-dart-15.php"
+    },
+    {
+      "field": "designer",
+      "url": "https://dart15.co.uk/the-dart-15.php"
+    },
+    {
+      "field": "first_year",
+      "url": "https://dart15.co.uk/the-dart-15.php"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://dart15.co.uk/the-dart-15.php"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://dart15.co.uk/the-dart-15.php"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://dart15.co.uk/the-dart-15.php"
+    }
+  ],
+  "notes": "Sail area is main 10.19 m2 plus jib 2.10 m2. Hulls weigh 33 kg each.",
+  "reviews": [],
+  "brand": "content/brands/panthercraft-and-windsport.json",
+  "builder_key": "Panthercraft and Windsport"
+}

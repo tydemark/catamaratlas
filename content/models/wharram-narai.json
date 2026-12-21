@@ -1,0 +1,50 @@
+{
+  "name": "Wharram Narai",
+  "builder": "Home built from plans",
+  "builder_country": "United Kingdom",
+  "designer": "James Wharram",
+  "type": "classic cruising",
+  "loa_m": 12.19,
+  "beam_m": 5.64,
+  "draft_m": 0.69,
+  "sail_area_m2": 55.74,
+  "history": "The 40 ft Narai is a direct descendant of Rongo, the catamaran James Wharram sailed across the North Atlantic in 1959. Builders have rigged it as a junk, Polynesian sprit, Bermudan ketch or cutter and gaff schooner, and it is now also offered with the Wharram Wingsail. The Mk II adds an extended centre cabin for more accommodation.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.wharram.com/?p=956"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/James_Wharram"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.wharram.com/?p=956"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.wharram.com/?p=956"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.wharram.com/?p=956"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.wharram.com/?p=956"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.wharram.com/?p=956"
+    },
+    {
+      "field": "history",
+      "url": "https://www.wharram.com/?p=956"
+    }
+  ],
+  "notes": "Wharram lists weight as 3 tons with 3 tons load capacity without stating the ton, so displacement is left null. LWL 32 ft. Build time 2,000 to 2,500 hours. Design year not stated.",
+  "reviews": [],
+  "builder_key": "Wharram",
+  "brand": "content/brands/wharram.json"
+}

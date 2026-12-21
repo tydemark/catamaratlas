@@ -1,0 +1,49 @@
+{
+  "name": "HammerCat 35",
+  "builder": "Hammer Yachts",
+  "builder_country": "South Africa",
+  "designer": "Schionning / Hammer Yachts",
+  "type": "power",
+  "loa_m": 10.4,
+  "beam_m": 3.7,
+  "displacement_kg": 4000.0,
+  "history": "The HammerCat 35 was the first Hammer Yachts model, presented at the Miami Boat Show as a seaworthy fishing and day boat. Twin 350 hp Suzuki outboards are standard, with up to 850 hp available.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.hammeryachts.com/HammerCat-35"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.hammeryachts.com/HammerCat-35"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.hammeryachts.com/HammerCat-35"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.hammeryachts.com/HammerCat-35"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/review/motor/hammercat-35-a-very-seaworthy-boat"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/review/motor/hammercat-30-not-just-for-fishing"
+    }
+  ],
+  "notes": "Weight of 4,000 kg includes engines, half tanks, gear and crew, so it is a loaded figure. Multihulls World gives beam as 3.60 m.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "HammerCat 35: A very seaworthy boat!",
+      "date": "2020-07-23",
+      "url": "https://www.multihulls-world.com/review/motor/hammercat-35-a-very-seaworthy-boat",
+      "summary": "The review calls the first HammerCat an adventurer's boat that is very good on the open sea."
+    }
+  ],
+  "brand": "content/brands/hammer-yachts.json",
+  "builder_key": "Hammer Yachts"
+}

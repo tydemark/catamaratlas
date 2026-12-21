@@ -1,0 +1,75 @@
+{
+  "name": "Privilège 495",
+  "builder": "Privilège Marine",
+  "builder_country": "France",
+  "designer": "Marc Lombard",
+  "type": "cruising",
+  "first_year": 2005,
+  "loa_m": 14.95,
+  "beam_m": 7.33,
+  "draft_m": 1.35,
+  "displacement_kg": 11298.99,
+  "sail_area_m2": 132.39,
+  "cabins": "3 or 4",
+  "history": "The Privilège 495 is a Marc Lombard design from the French luxury catamaran builder, aimed at family cruising and high-end charter. It has fixed keels and offers three layouts, including a three-cabin version with a centreline island bed forward.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://itboat.com/models/2131-495"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.boatsonline.com.au/boat-research/privilege/495/2013/467"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://itboat.com/models/2131-495"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boatsonline.com.au/boat-research/privilege/495/2013/467"
+    },
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/models/2131-495"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://itboat.com/models/2131-495"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://itboat.com/models/2131-495"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://itboat.com/models/2131-495"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boatsonline.com.au/boat-research/privilege/495/2013/467"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boatsonline.com.au/boat-research/privilege/495/2013/467"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boatsonline.com.au/boat-research/privilege/495/2013/467"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boatsonline.com.au/boat-research/privilege/495/2013/467"
+    }
+  ],
+  "notes": "itboat lists production 2005 to 2008, but boatsonline.com.au shows a 2013 model year, so last_year is left null. boatsonline gives LOA 15.06 m and beam 24 ft 5 in. Displacement 24,910 lb is described as light by boatsonline; itboat gives 11.3 t at half load. Sail area is main 860 sq ft plus genoa 565 sq ft, converted.",
+  "reviews": [],
+  "builder_key": "Privilège",
+  "layout": {
+    "versions": [],
+    "sources": [],
+    "layout_url": "https://www.catamaransite.com/brand/privilege-495/",
+    "layout_url_label": "CatamaranSite Privilege 495 page"
+  },
+  "brand": "content/brands/privilege.json"
+}

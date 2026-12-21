@@ -1,0 +1,65 @@
+{
+  "name": "Privilège 435",
+  "builder": "Alliaura Marine (Privilège)",
+  "builder_country": "France",
+  "designer": "Marc Lombard, interior by Archétype Studio",
+  "type": "cruising",
+  "first_year": 1999,
+  "last_year": 2004,
+  "loa_m": 13.13,
+  "beam_m": 7.07,
+  "draft_m": 1.35,
+  "displacement_kg": 8300.0,
+  "sail_area_m2": 111.0,
+  "history": "The 435 was one of the Alliaura Marine era Privilège models, a 43 ft Lombard design offered in an Easy Cruise version among others. It remains a common choice on the brokerage market for couples wanting a solid offshore cruiser.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/review/catamaran/privilege-435"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatlab.com/data_sheet/5898/0"
+    },
+    {
+      "field": "last_year",
+      "url": "https://sailboatlab.com/data_sheet/5898/0"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://multihulls-world.com/technical-specifications/alliaura-marine/privilege-435"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://multihulls-world.com/technical-specifications/alliaura-marine/privilege-435"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailboatlab.com/data_sheet/5898/0"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://multihulls-world.com/technical-specifications/alliaura-marine/privilege-435"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://multihulls-world.com/technical-specifications/alliaura-marine/privilege-435"
+    }
+  ],
+  "notes": "Sail area is mainsail 64 m2 plus genoa 47 m2. Multihulls World lists '8' under cabins, which is likely berths.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3 to 4",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.catamaransite.com/brand/privilege-435/"
+      }
+    ],
+    "layout_url": "https://www.catamaransite.com/brand/privilege-435/",
+    "layout_url_label": "CatamaranSite Privilege 435 page"
+  },
+  "brand": "content/brands/privilege.json",
+  "builder_key": "Privilège"
+}

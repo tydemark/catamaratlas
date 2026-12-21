@@ -1,0 +1,85 @@
+{
+  "name": "Windelo 54",
+  "builder": "Windelo",
+  "builder_country": "France",
+  "designer": "Christophe Barreau and Frédéric Neuman",
+  "type": "performance cruising",
+  "loa_m": 16.24,
+  "beam_m": 7.98,
+  "draft_m": 1.05,
+  "displacement_kg": 12800.0,
+  "sail_area_m2": 199.0,
+  "cabins": "up to 4",
+  "history": "The 54 refined the Windelo concept with an indoor dual-wheel forward helm that a sliding door can close off. Cruising World's judges gave it a Special Recognition Award for innovation in 2025.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.cruisingworld.com/sailboats/windelo-54-boat-review/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.windelo-catamaran.com/en/windelo-54/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.windelo-catamaran.com/en/windelo-54/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.windelo-catamaran.com/en/windelo-54/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.windelo-catamaran.com/en/windelo-54/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.windelo-catamaran.com/en/windelo-54/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.windelo-catamaran.com/en/windelo-54/"
+    }
+  ],
+  "notes": "Draft 1.05 m boards up, 2.35 m down. Displacement is builder's base weight. Sail area is upwind.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "A Greener Machine: Windelo 54 Boat Review",
+      "date": "2025-04-23",
+      "url": "https://www.cruisingworld.com/sailboats/windelo-54-boat-review/",
+      "summary": "Mark Pillsbury finds an innovative eco cruiser unlike anything the judges had seen, earning a special award for innovation."
+    }
+  ],
+  "layout": {
+    "cabins": "3 to 4 plus skipper",
+    "galley": "up",
+    "helm": "dual-wheel forward cockpit inside the saloon",
+    "versions": [
+      "54 Adventure",
+      "54 Yachting",
+      "55 Sport"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.cruisingworld.com/sailboats/windelo-54-boat-review/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.cruisingworld.com/sailboats/windelo-54-boat-review/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.cruisingworld.com/sailboats/windelo-54-boat-review/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.windelo-catamaran.com/en/windelo-54/"
+      }
+    ],
+    "notes": "Tested boat had owner's hull to port and two guest cabins to starboard; options for four guest cabins or a forepeak skipper berth. U-shaped galley to starboard."
+  },
+  "brand": "content/brands/windelo.json",
+  "builder_key": "Windelo"
+}

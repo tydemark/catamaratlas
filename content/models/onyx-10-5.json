@@ -1,0 +1,61 @@
+{
+  "name": "Onyx 10.5",
+  "builder": "Onyx Marine",
+  "builder_country": "South Africa",
+  "type": "cruising",
+  "first_year": 2026,
+  "loa_m": 10.49,
+  "beam_m": 6.95,
+  "draft_m": 0.95,
+  "displacement_kg": 5500.0,
+  "sail_area_m2": 87.0,
+  "cabins": "2 doubles",
+  "history": "The Onyx 10.5 is the first model from a new Cape Town area yard, with launch planned for early 2026. It fills a gap for cruising catamarans under 35 ft, using mini keels, a single 42 hp engine driving two propellers hydraulically, and two hull cabins that open onto the transoms.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://boatingsouthafrica.co.za/2026/01/21/new-boutique-yard-onyx-marine/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/onyx-105-finally-a-catamaran-under-35-feet"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/onyx-105-finally-a-catamaran-under-35-feet"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/onyx-105-finally-a-catamaran-under-35-feet"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/onyx-105-finally-a-catamaran-under-35-feet"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/onyx-105-finally-a-catamaran-under-35-feet"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/onyx-105-finally-a-catamaran-under-35-feet"
+    }
+  ],
+  "notes": "first_year is the planned launch (Q1 2026). Sail area is approximate per the source. Price quoted at EUR 361,740 ex tax.",
+  "reviews": [],
+  "layout": {
+    "cabins": "2",
+    "versions": [
+      "owner's style, 2 double cabins"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.multihulls-world.com/news-catamaran-trimaran/onyx-105-finally-a-catamaran-under-35-feet"
+      }
+    ],
+    "notes": "Two double cabins in the hulls opening onto the sugarscoops."
+  },
+  "brand": "content/brands/onyx-marine.json",
+  "builder_key": "Onyx Marine"
+}

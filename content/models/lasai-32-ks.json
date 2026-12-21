@@ -1,0 +1,60 @@
+{
+  "name": "Lasai 32 KS",
+  "builder": "Lasai",
+  "builder_country": "Spain",
+  "designer": "Gonzalo Redondo",
+  "type": "power",
+  "loa_m": 9.65,
+  "beam_m": 2.99,
+  "displacement_kg": 2700.0,
+  "history": "The 32 KS premiered at boot Dusseldorf in early 2026 as Lasai's first overnight cruiser, a narrow catamaran driven by twin 50 kW pods and a 126 kWh battery. It cruises at 10 knots for about 80 nautical miles and carries solar panels on the roof.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/lasai-32ks-80-mile-range-at-10-knots"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/lasai-32ks-80-mile-range-at-10-knots"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/lasai-32ks-80-mile-range-at-10-knots"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/lasai-32ks-80-mile-range-at-10-knots"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/lasai-32ks-80-mile-range-at-10-knots"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/lasai-32ks-80-mile-range-at-10-knots"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.nauticexpo.com/prod/lasai/product-200878-621276.html"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/lasai-32ks-80-mile-range-at-10-knots"
+    }
+  ],
+  "notes": "Displacement is the light weight without hard-top. Hull length 8.99 m. Up to 12 people on board.",
+  "reviews": [],
+  "layout": {
+    "heads": "1",
+    "versions": [],
+    "sources": [
+      {
+        "field": "heads",
+        "url": "https://www.multihulls-world.com/news-catamaran-trimaran/lasai-32ks-80-mile-range-at-10-knots"
+      }
+    ],
+    "notes": "Cabin with an enclosed head and shower."
+  },
+  "brand": "content/brands/lasai.json",
+  "builder_key": "Lasai"
+}

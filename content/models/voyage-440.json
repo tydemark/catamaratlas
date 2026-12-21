@@ -1,0 +1,73 @@
+{
+  "name": "Voyage 440",
+  "builder": "Voyage Yachts",
+  "builder_country": "South Africa",
+  "designer": "Alexander Simonis",
+  "type": "cruising",
+  "loa_m": 13.3,
+  "beam_m": 7.65,
+  "displacement_kg": 9200.0,
+  "sail_area_m2": 105.0,
+  "history": "The Voyage 440 is an Alexander Simonis design from Voyage Yachts of South Africa. It sleeps eight, runs on twin 27 hp diesels and carries 640 litres of water and 400 litres of fuel.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/technical-specifications/voyage-yachts/voyage-440"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/technical-specifications/voyage-yachts/voyage-440"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/voyage-yachts/voyage-440"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/voyage-yachts/voyage-440"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/voyage-yachts/voyage-440"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/voyage-yachts/voyage-440"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/voyage-yachts/voyage-440"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/technical-specifications/voyage-yachts/voyage-440"
+    }
+  ],
+  "notes": "Designer given on the page as 'A Simonis'. Sail area is mainsail 60 m2 plus genoa 45 m2. Engines listed as 2 x 27 cv. Draft and years not found.",
+  "reviews": [],
+  "layout": {
+    "cabins": "4",
+    "heads": "4",
+    "berths": "6 to 8",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.theglobesailor.com/voyage-440-specifications-sm1590.html"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.theglobesailor.com/voyage-440-specifications-sm1590.html"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.theglobesailor.com/voyage-440-specifications-sm1590.html"
+      }
+    ],
+    "layout_url": "https://www.theglobesailor.com/voyage-440-specifications-sm1590.html",
+    "layout_url_label": "GlobeSailor Voyage 440 page",
+    "layout_note": "Charter specification page"
+  },
+  "builder_key": "Voyage Yachts",
+  "brand": "content/brands/voyage-yachts.json"
+}

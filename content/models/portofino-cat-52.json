@@ -1,0 +1,63 @@
+{
+  "name": "Portofino Cat 52",
+  "builder": "Portofino Marine Services",
+  "builder_country": "United Arab Emirates",
+  "type": "cruising",
+  "first_year": 2025,
+  "loa_m": 16.9,
+  "beam_m": 8.6,
+  "draft_m": 0.7,
+  "displacement_kg": 19000.0,
+  "sail_area_m2": 162.0,
+  "cabins": "4",
+  "history": "The Cat 52 is an aluminium expedition cruising catamaran with an ocean (CE A) rating and twin 80 hp Yanmar diesels. It sits between the Cat 47 and the Villa flagship in the range.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/models/17763-portofino-marine-services-cat-52"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://itboat.com/models/17763-portofino-marine-services-cat-52"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://itboat.com/models/17763-portofino-marine-services-cat-52"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://itboat.com/models/17763-portofino-marine-services-cat-52"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://itboat.com/models/17763-portofino-marine-services-cat-52"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://itboat.com/models/17763-portofino-marine-services-cat-52"
+    },
+    {
+      "field": "cabins",
+      "url": "https://itboat.com/models/17763-portofino-marine-services-cat-52"
+    }
+  ],
+  "notes": "Sail area is mainsail 107 m2 plus jib 55 m2. Displacement is dry.",
+  "reviews": [],
+  "layout": {
+    "cabins": "4",
+    "heads": "3",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://itboat.com/models/17763-portofino-marine-services-cat-52"
+      },
+      {
+        "field": "heads",
+        "url": "https://itboat.com/models/17763-portofino-marine-services-cat-52"
+      }
+    ]
+  },
+  "brand": "content/brands/portofino-marine-services.json",
+  "builder_key": "Portofino Marine Services"
+}

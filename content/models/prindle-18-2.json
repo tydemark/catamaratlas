@@ -1,0 +1,42 @@
+{
+  "name": "Prindle 18-2",
+  "builder": "Prindle",
+  "builder_country": "United States",
+  "type": "beach",
+  "first_year": 1983,
+  "loa_m": 5.49,
+  "beam_m": 2.59,
+  "displacement_kg": 170.0,
+  "sail_area_m2": 21.6,
+  "history": "The 18-2 replaced the Prindle 18 in 1983, with straight hulls and centreboards in place of the earlier asymmetric shape. Production continued under Performance Catamarans after the line was sold around 1988.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Prindle_18-2"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Prindle_18-2"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Prindle_18-2"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Prindle_18-2"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Prindle_18-2"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Prindle_18-2"
+    }
+  ],
+  "reviews": [],
+  "brand": "content/brands/prindle.json",
+  "builder_key": "Prindle",
+  "commons_category": "Category:Prindle 18-2"
+}

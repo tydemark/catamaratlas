@@ -1,0 +1,72 @@
+{
+  "name": "Wave 50",
+  "builder": "Wave Catamarans",
+  "builder_country": "Poland",
+  "type": "cruising",
+  "first_year": 2021,
+  "loa_m": 14.95,
+  "beam_m": 8.34,
+  "draft_m": 1.4,
+  "sail_area_m2": 139.0,
+  "cabins": "3 to 4",
+  "history": "The Wave 50 debuted at the 2021 Cannes Yachting Festival as a cruiser suited to both owners and charter, with more than 160 m2 of living space. It has a forward cockpit off the saloon, a sun deck lounge and a large stern bathing platform.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://old.itboat.com/models/14115-wave-catamarans-50"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://old.itboat.com/models/14115-wave-catamarans-50"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://old.itboat.com/models/14115-wave-catamarans-50"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://old.itboat.com/models/14115-wave-catamarans-50"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://old.itboat.com/models/14115-wave-catamarans-50"
+    },
+    {
+      "field": "cabins",
+      "url": "https://pdf.nauticexpo.com/pdf/tubajfor-sp-z-oo/wave-50-catalog/53965-128264.html"
+    }
+  ],
+  "notes": "Sail area is mainsail 70 m2 plus genoa 69 m2. itBoat specs list 3 cabins while the builder catalogue describes four en suite guest cabins.",
+  "reviews": [],
+  "layout": {
+    "cabins": "4",
+    "heads": "4",
+    "berths": "8",
+    "galley": "up",
+    "versions": [],
+    "layout_url": "https://www.filovent.com/uk/catamaran/wave-50/132791.html",
+    "layout_url_label": "Filovent Wave 50 charter listing",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://pdf.nauticexpo.com/pdf/tubajfor-sp-z-oo/wave-50-catalog/53965-128264.html"
+      },
+      {
+        "field": "heads",
+        "url": "https://pdf.nauticexpo.com/pdf/tubajfor-sp-z-oo/wave-50-catalog/53965-128264.html"
+      },
+      {
+        "field": "galley",
+        "url": "https://pdf.nauticexpo.com/pdf/tubajfor-sp-z-oo/wave-50-catalog/53965-128264.html"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.filovent.com/uk/catamaran/wave-50/132791.html"
+      }
+    ],
+    "notes": "Four guest cabins including a larger master, each en suite; galley in the main deck saloon.",
+    "layout_note": "Single charter yacht listing (2021 boat) with its layout plan; 1 more crew cabin"
+  },
+  "brand": "content/brands/wave-catamarans.json",
+  "builder_key": "Wave Catamarans"
+}

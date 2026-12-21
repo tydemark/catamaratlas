@@ -1,0 +1,62 @@
+{
+  "name": "Broadblue 425",
+  "builder": "Broadblue Catamarans",
+  "builder_country": "United Kingdom",
+  "type": "cruising",
+  "first_year": 2023,
+  "loa_m": 12.8,
+  "beam_m": 6.9,
+  "draft_m": 1.1,
+  "displacement_kg": 8500.0,
+  "cabins": "3",
+  "history": "The 425 was announced in 2023 as Broadblue's new flagship, part of a push to expand the brand beyond its smaller cruisers. It comes with twin electric drives as standard and diesels as an option.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://www.yacht.de/en/catamarans-or-trimarans/broadblue-425-traditional-catamaran-brand-to-be-expanded/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yacht.de/en/catamarans-or-trimarans/broadblue-425-traditional-catamaran-brand-to-be-expanded/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yacht.de/en/catamarans-or-trimarans/broadblue-425-traditional-catamaran-brand-to-be-expanded/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.yacht.de/en/catamarans-or-trimarans/broadblue-425-traditional-catamaran-brand-to-be-expanded/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.yacht.de/en/catamarans-or-trimarans/broadblue-425-traditional-catamaran-brand-to-be-expanded/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yacht.de/en/catamarans-or-trimarans/broadblue-425-traditional-catamaran-brand-to-be-expanded/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yacht.de/en/catamarans-or-trimarans/broadblue-425-traditional-catamaran-brand-to-be-expanded/"
+    }
+  ],
+  "notes": "first_year is the year of the Yacht.de launch article (20 April 2023). Length is hull length; displacement is the stated weight of 8.5 t. Yacht.de gives only a downwind sail area of 89.5 m2, so upwind sail area is left null.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3",
+    "heads": "2",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yacht.de/en/catamarans-or-trimarans/broadblue-425-traditional-catamaran-brand-to-be-expanded/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.yacht.de/en/catamarans-or-trimarans/broadblue-425-traditional-catamaran-brand-to-be-expanded/"
+      }
+    ]
+  },
+  "brand": "content/brands/broadblue.json",
+  "builder_key": "Broadblue"
+}

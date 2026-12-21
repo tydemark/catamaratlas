@@ -1,0 +1,68 @@
+{
+  "name": "Wharram Tiki 38",
+  "builder": "Home and professional builders from James Wharram Designs plans",
+  "builder_country": "United Kingdom",
+  "designer": "James Wharram Designs",
+  "type": "voyaging canoe",
+  "loa_m": 11.6,
+  "beam_m": 6.2,
+  "draft_m": 0.75,
+  "displacement_kg": 3000.0,
+  "sail_area_m2": 53.2,
+  "cabins": "4",
+  "history": "The Tiki 38 is a plan-built design from James Wharram's studio, drawn on the Polynesian double-canoe principles behind all Wharram boats and using the studio's later construction methods. A deckpod between the hulls gives shelter and an off-watch bunk, with two double and two single cabins in the hulls and a large open deck forward. Its boomless Wharram soft wingsail rig makes gybing gentle, and a French magazine test of the boat Kaimiloa in 2001 found it quick for its light weight.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.wharram.com/shop/building-plans/tiki-designs/tiki38"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.wharram.com/shop/building-plans/tiki-designs/tiki38"
+    },
+    {
+      "field": "designer",
+      "url": "https://goodoldboat.com/saildata/boat/tiki-38/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.wharram.com/shop/building-plans/tiki-designs/tiki38"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.wharram.com/shop/building-plans/tiki-designs/tiki38"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.wharram.com/shop/building-plans/tiki-designs/tiki38"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.wharram.com/shop/building-plans/tiki-designs/tiki38"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.wharram.com/shop/building-plans/tiki-designs/tiki38"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.wharram.com/shop/building-plans/tiki-designs/tiki38"
+    },
+    {
+      "field": "history",
+      "url": "https://www.wharram.com/news/2001/tiki38-tested/"
+    }
+  ],
+  "notes": "Displacement is Wharram's stated empty weight; loading capacity is a further 2,000 kg. Good Old Boat lists 6,800 lb. Draft includes the LAR keels. Cabins are two double and two single.",
+  "reviews": [
+    {
+      "publication": "James Wharram Designs (reporting a Multicoques/Multihulls World test)",
+      "title": "Tiki 38 Tested",
+      "date": "2001-02-09",
+      "url": "https://www.wharram.com/news/2001/tiki38-tested/",
+      "summary": "Relays a magazine test of the new Tiki 38 Kaimiloa, which topped 8 knots close reaching in 15 knots of wind and was judged unlike other 38-foot cats in weight, sail area and liveability."
+    }
+  ],
+  "builder_key": "Wharram",
+  "brand": "content/brands/wharram.json"
+}

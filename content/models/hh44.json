@@ -1,0 +1,118 @@
+{
+  "name": "HH44",
+  "builder": "HH Catamarans",
+  "builder_country": "China",
+  "designer": "James Hakes (HH in-house)",
+  "type": "performance cruising",
+  "loa_m": 15.15,
+  "beam_m": 7.15,
+  "draft_m": 3.0,
+  "displacement_kg": 9390.0,
+  "cabins": "3",
+  "history": "The HH44 is the smallest HH catamaran and the first designed in-house rather than by Morrelli & Melvin. It was billed as the first production catamaran with parallel hybrid propulsion, and over 30 were sold off the plans. It comes as the OC with mini keels or the SC with C-shaped carbon daggerboards, and the SC won a judges' special recognition in Cruising World's 2024 Boat of the Year.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/hh44-review-taking-fast-multihull-cruising-to-another-level"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/hh44-review-taking-fast-multihull-cruising-to-another-level"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/hh44-review-taking-fast-multihull-cruising-to-another-level"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/hh44-review-taking-fast-multihull-cruising-to-another-level"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/hh44-review-taking-fast-multihull-cruising-to-another-level"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/hh44-review-taking-fast-multihull-cruising-to-another-level"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/hh44-review-taking-fast-multihull-cruising-to-another-level"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/hh44-review-taking-fast-multihull-cruising-to-another-level"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/hh44-review-taking-fast-multihull-cruising-to-another-level"
+    },
+    {
+      "field": "history",
+      "url": "https://www.cruisingworld.com/sailboats/review-hh-catamarans-hh44/"
+    }
+  ],
+  "notes": "Draft is boards down (1.10 m boards up). Cruising World credits Morrelli & Melvin with structural engineering; Yachting World names James Hakes as lead designer. Built in Xiamen, China, with a Cebu, Philippines facility planned.",
+  "reviews": [
+    {
+      "publication": "Yachting World",
+      "title": "HH44 review: taking fast multihull cruising to another level",
+      "date": "2024-02-22",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/hh44-review-taking-fast-multihull-cruising-to-another-level",
+      "summary": "Toby Hodges calls it quite brilliant for long passages, with price and crowded helms as the main drawbacks."
+    },
+    {
+      "publication": "Cruising World",
+      "title": "Sailboat Review: HH Catamarans HH44",
+      "date": "2024-06-26",
+      "url": "https://www.cruisingworld.com/sailboats/review-hh-catamarans-hh44/",
+      "summary": "Herb McCormick finds the SC version fast and sophisticated, with the hybrid system still to prove itself."
+    }
+  ],
+  "builder_key": "HH",
+  "layout": {
+    "cabins": "3 (master in port hull, forward and aft guest cabins to starboard)",
+    "heads": "Master ensuite plus guest bath(s) in starboard hull",
+    "berths": "Saloon tables convert to passage berths",
+    "galley": "up",
+    "helm": "dual swing helms aft",
+    "versions": [
+      "HH44-SC with EcoDrive hybrid",
+      "Diesel shaft-drive option"
+    ],
+    "layout_url": "https://www.hhcatamarans.com/hh44",
+    "layout_url_label": "HH Catamarans' HH44 page (general arrangement)",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.hhcatamarans.com/hh44"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.hhcatamarans.com/hh44"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.hhcatamarans.com/hh44"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.hhcatamarans.com/hh44"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.hhcatamarans.com/hh44"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.hhcatamarans.com/hh44"
+      },
+      {
+        "field": "layout_url",
+        "url": "https://www.hhcatamarans.com/hh44"
+      }
+    ],
+    "notes": "Electric galley in the saloon. Guest head count not stated clearly."
+  },
+  "brand": "content/brands/hh.json"
+}

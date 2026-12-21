@@ -1,0 +1,85 @@
+{
+  "name": "ITA 14.99",
+  "builder": "ITA Catamarans",
+  "builder_country": "Italy",
+  "designer": "Yacht Design Collective (François Perus)",
+  "type": "performance cruising",
+  "first_year": 2018,
+  "loa_m": 14.99,
+  "beam_m": 7.8,
+  "displacement_kg": 10500.0,
+  "sail_area_m2": 140.0,
+  "cabins": "3",
+  "history": "The 14.99 was the yard's first model, revealed in 2018 with Oceanvolt electric motors, daggerboards and recyclable OneSails. Its twin helms sit on the aft coamings, which keeps weight low and leaves the cockpit free for living.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.yachtingworld.com/yachts-and-gear/best-bluewater-multihulls-ita-14-99-135767"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.giornaledellavela.com/exhibitors/itacatamarans/?lang=en"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/ita-catamarans/ita-1499"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/ita-catamarans/ita-1499"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/ita-catamarans/ita-1499"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/ita-catamarans/ita-1499"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.multihulls-world.com/technical-specifications/ita-catamarans/ita-1499"
+    }
+  ],
+  "notes": "Displacement is light displacement. Sail area is mainsail 91 m2 plus jib 49 m2 (genoa 53 m2 optional). Multihulls World credits the design to Perus Scolari Hertwig JDC, the earlier name of the team now trading as Yacht Design Collective.",
+  "reviews": [
+    {
+      "publication": "Yachting World",
+      "title": "Best bluewater multihulls: ITA 14.99",
+      "date": "2021-12-13",
+      "url": "https://www.yachtingworld.com/yachts-and-gear/best-bluewater-multihulls-ita-14-99-135767",
+      "summary": "Toby Hodges rates it a sharp, light Italian cat that pairs performance-cruiser pace with bluewater build quality."
+    }
+  ],
+  "layout": {
+    "cabins": "3",
+    "galley": "up",
+    "helm": "Twin helms on the aft coamings",
+    "versions": [
+      "Owner (3 cabins)",
+      "Electric drive",
+      "Diesel drive"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.multihulls-world.com/technical-specifications/ita-catamarans/ita-1499"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.boatnews.com/story/27573/ita-catamarans-a-newcomer-to-the-multihulls"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.yachtingworld.com/yachts-and-gear/best-bluewater-multihulls-ita-14-99-135767"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.giornaledellavela.com/exhibitors/itacatamarans/?lang=en"
+      }
+    ],
+    "notes": "Owner's hull to starboard; the guest hull can take a desk in place of a cabin. Several galley layouts are offered in the nacelle under the deckhouse."
+  },
+  "brand": "content/brands/ita.json",
+  "builder_key": "ITA"
+}

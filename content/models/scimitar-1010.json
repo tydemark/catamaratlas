@@ -1,0 +1,81 @@
+{
+  "name": "Scimitar 1010",
+  "builder": "Scimitar Power Catamarans",
+  "builder_country": "Australia",
+  "designer": "Peter Brady (original concept by Bryan Bradford and Greg Byth)",
+  "type": "power",
+  "first_year": 1997,
+  "hulls_built": "65 in original production (1997 to 2012); hulls 66 to 68 under construction at the 2022 relaunch",
+  "loa_m": 11.0,
+  "beam_m": 5.0,
+  "draft_m": 1.0,
+  "cabins": "4 (Sedan listing)",
+  "history": "Two Queensland boaters, Bryan Bradford and Greg Byth, conceived the 1010 and catamaran designer Peter Brady turned it into a production boat that won Australian Boat of the Year in its launch year. The relaunched brand now offers it as the original Flybridge and as a new low-profile Sedan aimed at Moreton Bay cruising.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.sail-world.com/news/248851/Scimitar-brand-poised-for-renaissance"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.sail-world.com/news/248851/Scimitar-brand-poised-for-renaissance"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://powerboatmagazine.co.nz/cutting-edge-cats/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boatsonline.com.au/boat-research/scimitar/1010-sedan/2024/77850"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boatsonline.com.au/boat-research/scimitar/1010-sedan/2024/77850"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boatsonline.com.au/boat-research/scimitar/1010-sedan/2024/77850"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boatsonline.com.au/boat-research/scimitar/1010-sedan/2024/77850"
+    },
+    {
+      "field": "history",
+      "url": "https://www.sail-world.com/news/248851/Scimitar-brand-poised-for-renaissance"
+    }
+  ],
+  "notes": "Name refers to the 10.10 m hull length; LOA 11.0 m per the builder site and the Boatsonline 1010 Sedan listing. Beam, draft and cabins are from the 2024 Sedan listing (twin Yanmar shaft drive, 6 berths). Offered as Flybridge and Sedan.",
+  "reviews": [],
+  "layout": {
+    "cabins": "4 (2 double, 2 single) in the Sedan",
+    "berths": "6",
+    "galley": "up",
+    "helm": "forward in the saloon (Sedan); flybridge on the Flybridge version",
+    "versions": [
+      "Flybridge",
+      "Sedan"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boatsonline.com.au/boat-research/scimitar/1010-sedan/2024/77850"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boatsonline.com.au/boat-research/scimitar/1010-sedan/2024/77850"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.boatsonline.com.au/boat-research/scimitar/1010-sedan/2024/77850"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.sail-world.com/news/248851/Scimitar-brand-poised-for-renaissance"
+      }
+    ],
+    "notes": "Sedan has a single-level main deck with the galley aft opening to the cockpit."
+  },
+  "brand": "content/brands/scimitar-boats.json",
+  "builder_key": "Scimitar Boats"
+}

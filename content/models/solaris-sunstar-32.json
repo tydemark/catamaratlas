@@ -1,0 +1,47 @@
+{
+  "name": "Solaris Sunstar 32",
+  "builder": "Solaris Catamarans Ltd",
+  "builder_country": "United Kingdom",
+  "designer": "Erik Lerouge (base design)",
+  "type": "classic cruising",
+  "loa_m": 9.7,
+  "beam_m": 5.26,
+  "draft_m": 0.91,
+  "displacement_kg": 3750.0,
+  "cabins": "3",
+  "history": "The Sunstar 32 was a smaller Solaris cruising catamaran based on an Erik Lerouge design. Some were built with the unstayed Aerorig, and they sleep five in three cabins.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.catamaransite.com/brand/solaris/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.catamaransite.com/brand/solaris/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://lancashire.boatshed.com/solaris_sunstar_32-boat-312451.html"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://lancashire.boatshed.com/solaris_sunstar_32-boat-312451.html"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://lancashire.boatshed.com/solaris_sunstar_32-boat-312451.html"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://lancashire.boatshed.com/solaris_sunstar_32-boat-312451.html"
+    },
+    {
+      "field": "cabins",
+      "url": "https://lancashire.boatshed.com/solaris_sunstar_32-boat-312451.html"
+    }
+  ],
+  "notes": "Figures from a 1996 Aerorig boat.",
+  "reviews": [],
+  "brand": "content/brands/solaris-catamarans-ltd.json",
+  "builder_key": "Solaris Catamarans Ltd"
+}

@@ -1,0 +1,94 @@
+{
+  "name": "Dazcat 1195",
+  "builder": "Multimarine Manufacturing Ltd (Dazcat), Cornwall",
+  "builder_country": "United Kingdom",
+  "designer": "Darren Newton",
+  "type": "performance cruising",
+  "loa_m": 11.99,
+  "beam_m": 6.5,
+  "draft_m": 0.81,
+  "displacement_kg": 5499.81,
+  "sail_area_m2": 81.94,
+  "cabins": "2 plus single berth",
+  "history": "Newton drew the 1195 to keep weight out of the bows and stern to cut pitching, and set the twin helms closer to the centreline than on many performance cats. One example was adapted at Millbrook for a wheelchair-using owner.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://sailmagazine.com/multihulls/the-light-air-performance-of-the-dazcat-1195/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailmagazine.com/multihulls/the-light-air-performance-of-the-dazcat-1195/"
+    },
+    {
+      "field": "designer",
+      "url": "https://sailmagazine.com/multihulls/the-light-air-performance-of-the-dazcat-1195/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailmagazine.com/multihulls/the-light-air-performance-of-the-dazcat-1195/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailmagazine.com/multihulls/the-light-air-performance-of-the-dazcat-1195/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailmagazine.com/multihulls/the-light-air-performance-of-the-dazcat-1195/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailmagazine.com/multihulls/the-light-air-performance-of-the-dazcat-1195/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailmagazine.com/multihulls/the-light-air-performance-of-the-dazcat-1195/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://sailmagazine.com/multihulls/the-light-air-performance-of-the-dazcat-1195/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtingworld.com/features/millbrook-home-of-the-british-multihull-70653"
+    }
+  ],
+  "notes": "Converted from 39 ft 4 in, 21 ft 4 in, 2 ft 8 in (boards up; 6 ft 7 in down), 12,125 lb and 882 sq ft. Launch year not stated.",
+  "reviews": [
+    {
+      "publication": "SAIL",
+      "title": "The Light-air Performance of the Dazcat 1195",
+      "date": "2015-09-15",
+      "url": "https://sailmagazine.com/multihulls/the-light-air-performance-of-the-dazcat-1195/",
+      "summary": "Adam Cort sails it in light air on Buzzards Bay and comes away calling it a great sailing boat that tested his monohull loyalty."
+    }
+  ],
+  "layout": {
+    "cabins": "2 double cabins aft plus a narrow single berth forward to starboard",
+    "heads": "1",
+    "galley": "down",
+    "helm": "twin helms set inboard",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://sailmagazine.com/multihulls/the-light-air-performance-of-the-dazcat-1195/"
+      },
+      {
+        "field": "heads",
+        "url": "https://sailmagazine.com/multihulls/the-light-air-performance-of-the-dazcat-1195/"
+      },
+      {
+        "field": "galley",
+        "url": "https://sailmagazine.com/multihulls/the-light-air-performance-of-the-dazcat-1195/"
+      },
+      {
+        "field": "helm",
+        "url": "https://sailmagazine.com/multihulls/the-light-air-performance-of-the-dazcat-1195/"
+      }
+    ],
+    "notes": "Galley in the starboard hull, head to port."
+  },
+  "brand": "content/brands/dazcat.json",
+  "builder_key": "Dazcat"
+}

@@ -1,0 +1,76 @@
+{
+  "name": "GC32",
+  "builder": "Premier Composite Technologies",
+  "builder_country": "United Arab Emirates",
+  "designer": "Dr. Martin Fischer",
+  "type": "racing",
+  "first_year": 2013,
+  "loa_m": 12.0,
+  "beam_m": 6.0,
+  "draft_m": 2.1,
+  "displacement_kg": 950.0,
+  "sail_area_m2": 83.5,
+  "history": "Conceived by Laurent Lenne and designed by Martin Fischer, the GC32 was first built in 2013 with foils meant only to lighten the boat. A Mk2 package in spring 2014, inspired by the AC72s, let it fly fully in as little as 8 knots of wind. It anchored the GC32 Racing Tour from 2014 and replaced the Extreme 40 in the Extreme Sailing Series in 2016.",
+  "notes": "Built in Dubai. Hull length is 10 m (32 ft, hence the name); 12 m is overall. Weight: Wikipedia gives 950 kg hull weight, Yachting World 850 kg displacement. Draft 2.1 m upwind, 1.6 m downwind. Sail area is main plus jib; gennaker 90 m². Wikipedia says the class ended after the 2018 Extreme Sailing Series season, which refers to that series only.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/GC32"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/GC32"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/GC32"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/GC32"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yachtingworld.com/yachts-and-gear/gc32-61800"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/GC32"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/GC32"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/GC32"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/GC32"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/GC32"
+    }
+  ],
+  "reviews": [
+    {
+      "publication": "Yachting World",
+      "title": "GC32: A profile of the cat that learned to fly at 30 knots",
+      "date": "2015-08-25",
+      "url": "https://www.yachtingworld.com/yachts-and-gear/gc32-61800",
+      "summary": "Matthew Sheahan profiles the one-design that gained foils after launch and describes the sensation of sailing it in full flight."
+    },
+    {
+      "publication": "Sail-World",
+      "title": "Foiling in just 8 knots- the new Mk2 GC32",
+      "date": "2014-05-14",
+      "url": "https://www.sail-world.com/Europe/Foiling-in-just-8-knots:-the-new-Mk2-GC32/122136",
+      "summary": "Reports sea trials showing the Mk2's J-foils and T-rudders lifting the boat clear of the water in light air, upwind and down."
+    }
+  ],
+  "builder_key": "Premier Composite Technologies",
+  "brand": "content/brands/premier-composite-technologies.json",
+  "commons_category": "Category:GC32"
+}

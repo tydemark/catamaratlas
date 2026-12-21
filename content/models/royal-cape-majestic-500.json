@@ -1,0 +1,59 @@
+{
+  "name": "Royal Cape Majestic 500",
+  "builder": "Royal Cape Catamarans",
+  "builder_country": "South Africa",
+  "designer": "Fortabat Yacht Design",
+  "type": "cruising",
+  "loa_m": 15.0,
+  "beam_m": 8.75,
+  "displacement_kg": 16000.0,
+  "sail_area_m2": 130.0,
+  "cabins": "4 to 6",
+  "history": "The Majestic 500 is one of the yard's best-known models, valued in charter for its large interior volume. It was offered with four, five or six double cabins.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/royal-cape-catamarans/royal-cape-majestic-500"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/royal-cape-catamarans/royal-cape-majestic-500"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/royal-cape-catamarans/royal-cape-majestic-500"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/royal-cape-catamarans/royal-cape-majestic-500"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/royal-cape-catamarans/royal-cape-majestic-500"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.multihulls-world.com/technical-specifications/royal-cape-catamarans/royal-cape-majestic-500"
+    }
+  ],
+  "notes": "Sail area is mainsail 70 m2 plus genoa 60 m2. The source lists 4, 5 or 6 doubles under berths.",
+  "reviews": [],
+  "layout": {
+    "cabins": "4 to 6",
+    "versions": [
+      "4 doubles",
+      "5 doubles",
+      "6 doubles"
+    ],
+    "layout_url": "https://www.catamaransite.com/brand/royal-cape-500-majestic/",
+    "layout_url_label": "CatamaranSite Royal Cape 500 Majestic page",
+    "sources": [
+      {
+        "field": "versions",
+        "url": "https://www.multihulls-world.com/technical-specifications/royal-cape-catamarans/royal-cape-majestic-500"
+      }
+    ]
+  },
+  "brand": "content/brands/royal-cape.json",
+  "builder_key": "Royal Cape"
+}

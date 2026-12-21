@@ -1,0 +1,32 @@
+{
+  "name": "McConaghy MC60",
+  "builder": "McConaghy",
+  "builder_country": "Australia",
+  "designer": "Ker Yacht Design",
+  "type": "performance cruising",
+  "loa_m": 18.3,
+  "beam_m": 8.58,
+  "history": "The MC60 is an 18.3 m performance cruising catamaran designed by Ker Yacht Design and built by McConaghy. Its styling sets it apart from other boats in its size class.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/review/catamaran/mcconaghy-mc60-a-one-of-a-kind-catamaran"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/mcconaghy-boats/mc60"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/mcconaghy-boats/mc60"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/mcconaghy-boats/mc60"
+    }
+  ],
+  "notes": "A related MC2 60 and an MC62 version are also listed by Multihulls World.",
+  "reviews": [],
+  "brand": "content/brands/mcconaghy.json",
+  "builder_key": "McConaghy"
+}

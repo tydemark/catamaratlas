@@ -1,0 +1,49 @@
+{
+  "name": "Leen 51",
+  "builder": "Leen Trimarans",
+  "builder_country": "France",
+  "designer": "Bernard Nivelt and Pierre Frutschi",
+  "type": "trimaran",
+  "loa_m": 15.54,
+  "beam_m": 8.76,
+  "displacement_kg": 20000.0,
+  "history": "The Leen 51 is the newest and smallest model in the current range, a hybrid with 450 to 600 hp of Volvo Penta diesel and two 20 kW electric motors. Its builder quotes about 2 litres of fuel per mile at 10 knots across flybridge, main and lower decks.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://neel-trimarans.com/range/leen-51"
+    },
+    {
+      "field": "builder",
+      "url": "https://neel-trimarans.com/range/leen-51"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/leen-56-hull-1-splashed-at-la-rochelle"
+    },
+    {
+      "field": "designer",
+      "url": "https://neel-trimarans.com/range/leen-51"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://neel-trimarans.com/range/leen-51"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://neel-trimarans.com/range/leen-51"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://neel-trimarans.com/range/leen-51"
+    },
+    {
+      "field": "history",
+      "url": "https://neel-trimarans.com/range/leen-51"
+    }
+  ],
+  "notes": "Converted from 51 ft and 28.74 ft. Displacement is the unloaded figure.",
+  "reviews": [],
+  "brand": "content/brands/leen.json",
+  "builder_key": "Leen"
+}

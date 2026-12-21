@@ -1,0 +1,47 @@
+{
+  "name": "Island Spirit 37",
+  "builder": "Fortuna Catamarans",
+  "builder_country": "South Africa",
+  "designer": "Phil Southwell",
+  "type": "cruising",
+  "first_year": 1998,
+  "loa_m": 11.18,
+  "beam_m": 6.83,
+  "draft_m": 1.25,
+  "displacement_kg": 6900.0,
+  "history": "The Island Spirit 37 was the first Island Spirit catamaran, launched by Fortuna in Cape Town in 1998 to a Phil Southwell design. A good share of the production crossed the Atlantic for owners in the United States.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.catamaransite.com/brand/fortuna/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.catamaransite.com/brand/fortuna-36-island-spirit/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.catamaransite.com/brand/fortuna-36-island-spirit/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.catamaransite.com/brand/fortuna-36-island-spirit/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.catamaransite.com/brand/fortuna-36-island-spirit/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.catamaransite.com/brand/fortuna-36-island-spirit/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.catamaransite.com/brand/fortuna-36-island-spirit/"
+    }
+  ],
+  "notes": "Also listed as the Fortuna 36 Island Spirit.",
+  "reviews": [],
+  "brand": "content/brands/fortuna-catamarans.json",
+  "builder_key": "Fortuna Catamarans"
+}

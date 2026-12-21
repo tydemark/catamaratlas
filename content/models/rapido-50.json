@@ -1,0 +1,81 @@
+{
+  "name": "Rapido 50",
+  "builder": "Rapido Trimarans",
+  "builder_country": "Vietnam",
+  "designer": "Morrelli & Melvin",
+  "type": "trimaran",
+  "first_year": 2021,
+  "loa_m": 15.24,
+  "beam_m": 10.38,
+  "draft_m": 0.67,
+  "displacement_kg": 8200.0,
+  "cabins": "2",
+  "history": "The first Rapido 50 launched in Spain in July 2021 as a fast, roomy carbon cruising trimaran. It has a forward master cabin, an aft double with its own head and a saloon with a long galley and navigation station.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.boatingnz.co.nz/boat-reviews/rapido-50-trimaran"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boatingnz.co.nz/boat-reviews/rapido-50-trimaran"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boatingnz.co.nz/boat-reviews/rapido-50-trimaran"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boatingnz.co.nz/boat-reviews/rapido-50-trimaran"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boatingnz.co.nz/boat-reviews/rapido-50-trimaran"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boatingnz.co.nz/boat-reviews/rapido-50-trimaran"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boatingnz.co.nz/boat-reviews/rapido-50-trimaran"
+    }
+  ],
+  "notes": "Draft is likely boards up. Boating NZ gives sail area as '95' with no unit, so it is left null. Cabin count inferred from the interior description.",
+  "reviews": [
+    {
+      "publication": "Boating New Zealand",
+      "title": "Rapido 50 Trimaran",
+      "date": "2021-10-12",
+      "url": "https://www.boatingnz.co.nz/boat-reviews/rapido-50-trimaran",
+      "summary": "Rates it 4.5 out of 5 as a fast, safe carbon cruising trimaran with generous living space for its size."
+    }
+  ],
+  "layout": {
+    "cabins": "2",
+    "galley": "up",
+    "helm": "raised helm station with all sail controls led to it",
+    "versions": [
+      "forward cabin with double or two singles"
+    ],
+    "layout_url": "https://rapidotrimarans.com/rapido-50",
+    "layout_url_label": "Rapido 50 page with interior arrangement on rapidotrimarans.com",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boatingnz.co.nz/boat-reviews/rapido-50-trimaran"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.boatingnz.co.nz/boat-reviews/rapido-50-trimaran"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boatingnz.co.nz/boat-reviews/rapido-50-trimaran"
+      }
+    ],
+    "notes": "Longitudinal galley in the saloon opposite an L-shaped settee; aft cabin has its own head."
+  },
+  "brand": "content/brands/rapido.json",
+  "builder_key": "Rapido"
+}

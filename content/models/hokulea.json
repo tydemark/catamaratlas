@@ -1,0 +1,68 @@
+{
+  "name": "Hōkūleʻa",
+  "builder": "Polynesian Voyaging Society",
+  "builder_country": "United States (Hawaii)",
+  "type": "voyaging canoe",
+  "first_year": 1975,
+  "last_year": 1975,
+  "hulls_built": "1",
+  "loa_m": 19.0,
+  "beam_m": 5.33,
+  "draft_m": 0.76,
+  "displacement_kg": 12246.99,
+  "sail_area_m2": 50.17,
+  "history": "The Polynesian Voyaging Society launched this replica double-hulled voyaging canoe on 8 March 1975. In 1976 she sailed from Maui to Tahiti in about five weeks with Micronesian navigator Mau Piailug finding the way without instruments, reviving traditional wayfinding. Between 2014 and 2017 she and sister canoe Hikianalia completed the Mālama Honua voyage, covering 47,000 nautical miles and 85 ports in 26 countries.",
+  "notes": "Wikipedia infobox and body text disagree: LOA 62 ft 4 in vs 61 ft 5 in, beam 17.5 ft vs 15 ft 6 in. Infobox figures used. Displacement is laden (16,000 lb empty plus 11,000 lb stores). Sail area is the body-text figure. Crew 12 to 16. Wikipedia names no designer.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Hōkūleʻa"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Hōkūleʻa"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Hōkūleʻa"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Hōkūleʻa"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Hōkūleʻa"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Hōkūleʻa"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Hōkūleʻa"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Hōkūleʻa"
+    }
+  ],
+  "reviews": [],
+  "builder_key": "Polynesian Voyaging Society",
+  "brand": "content/brands/polynesian-voyaging-society.json",
+  "commons_category": "Category:Hokulea",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Canoe_hokulea_under_sail_profile.jpg",
+      "commons_file": "Canoe hokulea under sail profile.jpg",
+      "width": 328,
+      "height": 222,
+      "credit": "Mms7 at English Wikipedia",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Canoe_hokulea_under_sail_profile.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

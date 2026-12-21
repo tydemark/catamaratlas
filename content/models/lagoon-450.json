@@ -1,0 +1,132 @@
+{
+  "name": "Lagoon 450",
+  "builder": "Lagoon Catamaran",
+  "builder_country": "France",
+  "designer": "Van Peteghem/Lauriot-Prevost (VPLP); exterior Patrick le Quément, interior Nauta Design",
+  "type": "cruising",
+  "first_year": 2014,
+  "last_year": 2021,
+  "hulls_built": "more than 850",
+  "loa_m": 13.97,
+  "beam_m": 7.87,
+  "draft_m": 1.32,
+  "displacement_kg": 15000.0,
+  "sail_area_m2": 130.0,
+  "cabins": "3-4",
+  "history": "The 450 took over from the Lagoon 440 and was offered in flybridge (450 F) and lower-helm SporTop (450 S) versions for both private owners and charter companies. The F ended in 2019 and the S in 2021, by which time more than 850 had been built, and the Lagoon 46 replaced it. In 2021 Lagoon acknowledged a risk of cracking in the forward bulkheads and offered owners free inspections.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_450"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_450"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_450"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_450"
+    },
+    {
+      "field": "last_year",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_450"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_450"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_450"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_450"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_450"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_450"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_450"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_450"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_450"
+    }
+  ],
+  "notes": "Wikipedia gives 2014 as first built but also says Lagoon began building it in 2015; an earlier Lagoon 450 is commonly dated to around 2010, so first_year needs checking against a builder source. last_year is the 450 S end date (450 F ended 2019). Displacement is the infobox figure; the 450 F section gives 15,100 kg. sail_area_m2 is the upwind total.",
+  "reviews": [
+    {
+      "publication": "SAIL",
+      "title": "Boat Review: Lagoon 450S",
+      "date": "2017-11-06",
+      "url": "https://sailmagazine.com/boats/boat-review-lagoon-450s/",
+      "summary": "Zuzana Prochazka likes the SporTop version's owner-friendly layout and easy handling under power, but notes the short swim platforms make boarding from a side-tie awkward."
+    },
+    {
+      "publication": "Multihulls World",
+      "title": "Lagoon 450: A concept's maturity",
+      "date": "2016-12-16",
+      "url": "https://www.multihulls-world.com/review/catamaran/lagoon-450-a-concept-s-maturity",
+      "summary": "Presents the 450 as a refinement of the comfortable, easy-going character of the Lagoon 400 and the raised-helm idea of the 440 (full verdict behind a paywall)."
+    }
+  ],
+  "builder_key": "Lagoon",
+  "layout": {
+    "cabins": "3 to 4",
+    "heads": "3 to 4",
+    "berths": "6 to 12",
+    "helm": "single helm wheel",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-450-s"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-450-s"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-450-s"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-450-s"
+      }
+    ],
+    "notes": "Page covers the Lagoon 450 S (sport top); the flybridge 450 F has its own Boat-Specs page with layouts.",
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-450-s",
+    "layout_url_label": "Boat-Specs Lagoon 450 S page"
+  },
+  "brand": "content/brands/lagoon.json",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Transport_routier_de_catamarans_(1).JPG/960px-Transport_routier_de_catamarans_(1).JPG",
+      "commons_file": "Transport routier de catamarans (1).JPG",
+      "width": 7360,
+      "height": 4912,
+      "credit": "Jean-Pierre Bazard",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Transport_routier_de_catamarans_(1).JPG",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

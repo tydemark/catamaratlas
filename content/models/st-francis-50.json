@@ -1,0 +1,109 @@
+{
+  "name": "St Francis 50",
+  "builder": "St Francis Marine",
+  "builder_country": "South Africa",
+  "designer": "Angelo Lavranos",
+  "type": "cruising",
+  "loa_m": 15.24,
+  "beam_m": 8.0,
+  "draft_m": 1.27,
+  "displacement_kg": 14741.75,
+  "sail_area_m2": 102.19,
+  "cabins": "4",
+  "history": "Duncan Lethbridge's St Francis Marine began building catamarans in 1989, and its early 43-footer helped open up Caribbean catamaran chartering. The Lavranos-designed St Francis 50 won Best Cruising Catamaran in Cruising World's 2006 Boat of the Year. A lighter, stiffer MK II using resin infusion, Corecell foam and carbon reinforcement followed in 2016, still built at about four boats a year.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.cruisingworld.com/st-francis-50/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.cruisingworld.com/st-francis-50/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.cruisingworld.com/?p=45301"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.cruisingworld.com/?p=45301"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.cruisingworld.com/?p=45301"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.cruisingworld.com/?p=45301"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.cruisingworld.com/?p=45301"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.cruisingworld.com/?p=45301"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.cruisingworld.com/?p=45301"
+    },
+    {
+      "field": "history",
+      "url": "https://www.cruisingworld.com/st-francis-50/"
+    }
+  ],
+  "notes": "Specs are the original 2006 boat (Cruising World converted from feet and pounds). Multihulls World lists 12,500 kg and a main of 88 m2 plus genoa of 56 m2. First-year not stated on pages opened.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "St. Francis 50",
+      "date": "2006-08-30",
+      "url": "https://www.cruisingworld.com/?p=45301",
+      "summary": "Nim Marsh's Boat of the Year sail hit 12.2 knots and found the boat plain but well built, set up for easy, low-maintenance cruising."
+    },
+    {
+      "publication": "Cruising World",
+      "title": "St. Francis 50",
+      "date": "2017-06-01",
+      "url": "https://www.cruisingworld.com/st-francis-50/",
+      "summary": "Herb McCormick tests the lighter MK II, calls it a joy to sail and capable of a circumnavigation, with speed close to wind speed up to about 10 knots."
+    }
+  ],
+  "builder_key": "St Francis Marine",
+  "layout": {
+    "cabins": "4 hull berths/cabins",
+    "heads": "4",
+    "berths": "Athwartships guest berth forward to port; aft cabins over the engines",
+    "galley": "up",
+    "helm": "raised starboard bulkhead helm under a hard dodger",
+    "versions": [],
+    "layout_url": "https://www.catamaransite.com/brand/st-francis-50/",
+    "layout_url_label": "CatamaranSite St Francis 50 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.katamarans.com/st-francis-50/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.katamarans.com/st-francis-50/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.katamarans.com/st-francis-50/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.katamarans.com/st-francis-50/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.catamaransite.com/brand/st-francis-50/"
+      }
+    ],
+    "notes": "U-shaped galley to port in the saloon, nav station to port, dining table and wraparound sofa to starboard. Head count not stated beyond 'larger than average'. No floorplan drawing on the page.",
+    "layout_note": "Charter version adds a crew cabin forward"
+  },
+  "brand": "content/brands/st-francis-marine.json"
+}

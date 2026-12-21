@@ -1,0 +1,63 @@
+{
+  "name": "Manta 42 MK II",
+  "builder": "Manta Catamarans (Manta Enterprises)",
+  "builder_country": "United States",
+  "type": "cruising",
+  "first_year": 2002,
+  "loa_m": 12.75,
+  "beam_m": 6.4,
+  "draft_m": 1.12,
+  "displacement_kg": 6100.0,
+  "cabins": "2-3",
+  "history": "The Manta line began with the Manta 38, designed in 1993 and built from 1996 in St. Petersburg, Florida, before the moulds were stretched to 40 and then 42 feet. The MK II arrived with hull number 82 in 2002, when the company moved to Sarasota, and hull 100 was close to launch by late 2008. Owners favour it as an American-built liveaboard with stub keels and a private owner's hull.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://sailingmagazine.net/article-permalink-483.html"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailingmagazine.net/article-permalink-483.html"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailingmagazine.net/article-permalink-483.html"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://multihulls-world.com/technical-specifications/manta-42-mk-ii"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://multihulls-world.com/technical-specifications/manta-42-mk-ii"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailingmagazine.net/article-permalink-483.html"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://multihulls-world.com/technical-specifications/manta-42-mk-ii"
+    },
+    {
+      "field": "cabins",
+      "url": "https://sailingmagazine.net/article-permalink-483.html"
+    },
+    {
+      "field": "history",
+      "url": "https://sailingmagazine.net/article-permalink-483.html"
+    }
+  ],
+  "notes": "first_year is the MK II introduction; the 42-foot hull predates it. Draft 3 ft 8 in converted. Starboard forward cabin can be a third cabin or an office. Designer not named on pages opened (Cruising World's Manta 40 review credits 'Manta Enterprises').",
+  "reviews": [
+    {
+      "publication": "Sailing Magazine",
+      "title": "Manta 42 MK II",
+      "date": "2008-11-10",
+      "url": "https://sailingmagazine.net/article-permalink-483.html",
+      "summary": "John Kretschmer sails hull 98 on the Manatee River and recommends the boat as a well-built, user-friendly American cat for cruising and living aboard."
+    }
+  ],
+  "builder_key": "Manta Catamarans",
+  "brand": "content/brands/manta-catamarans.json"
+}

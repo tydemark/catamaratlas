@@ -1,0 +1,47 @@
+{
+  "name": "Flying Phantom Essentiel",
+  "builder": "Phantom International",
+  "builder_country": "France",
+  "designer": "Gonzalo Redondo and Martin Fischer",
+  "type": "beach",
+  "first_year": 2017,
+  "loa_m": 5.5,
+  "beam_m": 2.55,
+  "displacement_kg": 170.0,
+  "sail_area_m2": 21.9,
+  "history": "The Essentiel is an 18 foot foiling catamaran from Phantom International of Dinard, meant to be easier to sail than the Flying Phantom Elite. It went out of production when the company stopped trading in 2017.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Flying_Phantom_Essentiel"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Flying_Phantom_Essentiel"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Flying_Phantom_Essentiel"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Flying_Phantom_Essentiel"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Flying_Phantom_Essentiel"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Flying_Phantom_Essentiel"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Flying_Phantom_Essentiel"
+    }
+  ],
+  "notes": "The infobox gives 2015 but the text says first built 2017.",
+  "reviews": [],
+  "brand": "content/brands/phantom-international.json",
+  "builder_key": "Phantom International"
+}

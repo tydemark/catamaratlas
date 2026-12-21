@@ -1,0 +1,59 @@
+{
+  "name": "Leen 72",
+  "builder": "Leen Trimarans",
+  "builder_country": "France",
+  "designer": "Bernard Nivelt and Pierre Frutschi",
+  "type": "trimaran",
+  "loa_m": 21.8,
+  "beam_m": 8.85,
+  "draft_m": 1.2,
+  "displacement_kg": 28000.0,
+  "cabins": "4 to 6",
+  "history": "The Leen 72 was announced alongside the 56 in January 2020 as the flagship of the new power trimaran line. It uses the same diesel-plus-electric-pod layout with 5,000 litres of fuel for ocean range.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/leen-trimarans-a-new-brand-of-power-trimaran"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/leen-trimarans-a-new-brand-of-power-trimaran"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/leen-56-hull-1-splashed-at-la-rochelle"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/leen-trimarans-a-new-brand-of-power-trimaran"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/leen-trimarans-a-new-brand-of-power-trimaran"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/leen-trimarans-a-new-brand-of-power-trimaran"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/leen-trimarans-a-new-brand-of-power-trimaran"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/leen-trimarans-a-new-brand-of-power-trimaran"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/leen-trimarans-a-new-brand-of-power-trimaran"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/leen-trimarans-a-new-brand-of-power-trimaran"
+    }
+  ],
+  "notes": "Light displacement. Figures are from the 2020 announcement; no launch date was found. Multihulls World's directory mislabels it a power catamaran.",
+  "reviews": [],
+  "brand": "content/brands/leen.json",
+  "builder_key": "Leen"
+}

@@ -1,0 +1,47 @@
+{
+  "name": "Xquisite 40 PowerCat",
+  "builder": "Xquisite Yachts",
+  "builder_country": "South Africa",
+  "type": "power",
+  "first_year": 2025,
+  "loa_m": 12.28,
+  "beam_m": 4.85,
+  "draft_m": 0.9,
+  "displacement_kg": 9000.0,
+  "cabins": "1",
+  "history": "The 40 PowerCat is Xquisite's first power catamaran, listed in production from 2025. It is a 12.3 m boat with a single guest cabin for two.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/sixty-solar-sail-new-from-xquisite"
+    },
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/models/17944-xquisite-yachts-40-powercat"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://itboat.com/models/17944-xquisite-yachts-40-powercat"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://itboat.com/models/17944-xquisite-yachts-40-powercat"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://itboat.com/models/17944-xquisite-yachts-40-powercat"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://itboat.com/models/17944-xquisite-yachts-40-powercat"
+    },
+    {
+      "field": "cabins",
+      "url": "https://itboat.com/models/17944-xquisite-yachts-40-powercat"
+    }
+  ],
+  "notes": "Displacement is the listed 9 t dry displacement.",
+  "reviews": [],
+  "brand": "content/brands/xquisite-yachts.json",
+  "builder_key": "Xquisite Yachts"
+}

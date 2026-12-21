@@ -1,0 +1,15 @@
+{
+  "name": "World Cat",
+  "listed": true,
+  "full_name": "World Cat",
+  "found": true,
+  "country": "United States",
+  "status": "active",
+  "website": "https://worldcat.com/",
+  "summary": "World Cat builds outboard-powered fishing and family power catamarans from 23 to 40 feet in Tarboro and Greenville, North Carolina. The range covers center console, dual console and sun deck models, topped by the 400 series.",
+  "makes": "outboard power catamarans",
+  "sources": [
+    "https://worldcat.com/",
+    "https://www.sail-world.com/news/280994/World-Cat-debuts-new-400DC-X-Island"
+  ]
+}

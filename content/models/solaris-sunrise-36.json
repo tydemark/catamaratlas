@@ -1,0 +1,67 @@
+{
+  "name": "Solaris Sunrise 36",
+  "builder": "Solaris Catamarans Ltd",
+  "builder_country": "United Kingdom",
+  "designer": "Malcolm Taylor",
+  "type": "classic cruising",
+  "first_year": 1988,
+  "last_year": 2000,
+  "loa_m": 10.97,
+  "beam_m": 4.83,
+  "draft_m": 0.76,
+  "displacement_kg": 5080.23,
+  "history": "Designed by Malcolm Taylor and built by Solaris in the south of England, the Sunrise 36 is a sturdy, conservative cruiser. Its narrow beam lets it pass through the French canals, yet it is capable of long ocean passages. It was built from 1988 to 2000.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.catamaransite.com/brand/solaris-36-sunrise/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.catamaransite.com/brand/solaris-36-sunrise/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.catamaransite.com/brand/solaris-36-sunrise/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.catamaransite.com/brand/solaris-36-sunrise/"
+    },
+    {
+      "field": "last_year",
+      "url": "https://www.catamaransite.com/brand/solaris-36-sunrise/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.catamaransite.com/brand/solaris-36-sunrise/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.catamaransite.com/brand/solaris-36-sunrise/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.catamaransite.com/brand/solaris-36-sunrise/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.catamaransite.com/brand/solaris-36-sunrise/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.catamaransite.com/brand/solaris-36-sunrise/"
+    }
+  ],
+  "notes": "Catamaransite gives draft as 2 ft 6 in but 0.6 m; 2 ft 6 in converted. LWL 35 ft. A Sunrise Sport variant exists. Interior facts must be read from the two plans on the catamaransite page.",
+  "reviews": [],
+  "layout": {
+    "versions": [],
+    "layout_url": "https://www.catamaransite.com/brand/solaris-36-sunrise/",
+    "layout_url_label": "Catamaransite Solaris 36 Sunrise layouts",
+    "sources": [],
+    "notes": "Two layout drawings shown; no text description of cabins or heads."
+  },
+  "builder_key": "Solaris Catamarans Ltd",
+  "brand": "content/brands/solaris-catamarans-ltd.json"
+}

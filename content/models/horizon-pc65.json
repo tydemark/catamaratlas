@@ -1,0 +1,71 @@
+{
+  "name": "Horizon PC65",
+  "builder": "Horizon Yachts (Horizon Power Catamarans)",
+  "builder_country": "Taiwan",
+  "designer": "Angelo Lavranos with Horizon's in-house team",
+  "type": "power",
+  "loa_m": 19.85,
+  "beam_m": 7.47,
+  "draft_m": 1.54,
+  "displacement_kg": 50500.0,
+  "cabins": "4 guest (on-deck master plus 3 below) plus 1 crew",
+  "history": "The PC65 sits between the PC60 and PC74 and borrows features from the larger boat, including a full-beam master suite on the main deck. It comes as a skylounge or open-bridge model with twin 850 hp CAT C12.9 diesels.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://horizonyacht.com/models/pc/pc65"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://horizonyacht.com/models/pc/pc65"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://horizonyacht.com/models/pc/pc65"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://horizonyacht.com/models/pc/pc65"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://horizonyacht.com/models/pc/pc65"
+    },
+    {
+      "field": "cabins",
+      "url": "https://horizonyacht.com/models/pc/pc65"
+    },
+    {
+      "field": "history",
+      "url": "https://horizonyacht.com/models/pc/pc65"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/review/motor/horizon-pc60-outstanding-space-and-comfort"
+    }
+  ],
+  "notes": "The builder's spec line reads '3 guest + 1 crew' while its description counts four guest staterooms including the on-deck master.",
+  "reviews": [],
+  "layout": {
+    "cabins": "4 guest plus crew",
+    "versions": [
+      "Skylounge",
+      "Open Bridge"
+    ],
+    "layout_url": "https://horizonyacht.com/models/pc/pc65",
+    "layout_url_label": "Horizon PC65 deck plans (builder site)",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://horizonyacht.com/models/pc/pc65"
+      },
+      {
+        "field": "versions",
+        "url": "https://horizonyacht.com/models/pc/pc65"
+      }
+    ],
+    "notes": "Full-beam master on the main deck."
+  },
+  "brand": "content/brands/horizon-power-cats.json",
+  "builder_key": "Horizon Power Cats"
+}

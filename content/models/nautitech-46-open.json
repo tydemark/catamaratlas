@@ -1,0 +1,101 @@
+{
+  "name": "Nautitech 46 Open",
+  "builder": "Nautitech Catamarans (Bavaria group)",
+  "builder_country": "France",
+  "designer": "Marc Lombard (interior Stefano Roséo)",
+  "type": "cruising",
+  "first_year": 2016,
+  "last_year": 2022,
+  "loa_m": 13.79,
+  "beam_m": 7.54,
+  "draft_m": 1.45,
+  "displacement_kg": 10800.0,
+  "sail_area_m2": 112.0,
+  "cabins": "3-4",
+  "history": "The 46 Open followed the smaller Open 40 and extended Nautitech's idea of a cockpit and saloon that flow into one living space. The boats are built on France's Atlantic coast, with joinery and fittings supplied by parent company Bavaria in Germany. It was built from 2016 to 2022.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://uk.boats.com/reviews/nautitech-open-46-review/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://uk.boats.com/reviews/nautitech-open-46-review/"
+    },
+    {
+      "field": "designer",
+      "url": "https://itboat.com/en/models/7256-46-open"
+    },
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/en/models/7256-46-open"
+    },
+    {
+      "field": "last_year",
+      "url": "https://itboat.com/en/models/7256-46-open"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://multihulls-world.com/technical-specifications/nautitech-catamarans/nautitech-46-open"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://multihulls-world.com/technical-specifications/nautitech-catamarans/nautitech-46-open"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://itboat.com/en/models/7256-46-open"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://multihulls-world.com/technical-specifications/nautitech-catamarans/nautitech-46-open"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://uk.boats.com/reviews/nautitech-open-46-review/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://uk.boats.com/reviews/nautitech-open-46-review/"
+    },
+    {
+      "field": "history",
+      "url": "https://uk.boats.com/reviews/nautitech-open-46-review/"
+    }
+  ],
+  "notes": "sail_area_m2 is main 74 + self-tacking jib 38 (sum of figures on the page). boats.com gives LOA 13.71 m against Multihulls World's 13.79 m. displacement_kg is light.",
+  "reviews": [
+    {
+      "publication": "boats.com (UK)",
+      "title": "Nautitech Open 46 review",
+      "date": "2016-11-22",
+      "url": "https://uk.boats.com/reviews/nautitech-open-46-review/",
+      "summary": "Rupert Holmes rates it a spacious, adaptable cat built around outdoor living and best suited to warm-water cruising."
+    }
+  ],
+  "builder_key": "Nautitech",
+  "layout": {
+    "cabins": "3 to 4",
+    "heads": "3",
+    "berths": "6",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://yachtway.com/models/nautitech-46-open/"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtway.com/models/nautitech-46-open/"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/models/nautitech-46-open/"
+      }
+    ],
+    "notes": "Model page shows 3-cabin and 4-cabin layouts; head and berth figures are for the 3-cabin version.",
+    "layout_url": "https://yachtway.com/models/nautitech-46-open/",
+    "layout_url_label": "YachtWay Nautitech 46 Open model page"
+  },
+  "brand": "content/brands/nautitech.json"
+}

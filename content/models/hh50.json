@@ -1,0 +1,119 @@
+{
+  "name": "HH50",
+  "builder": "HH Catamarans (Hudson Yacht & Marine)",
+  "builder_country": "Taiwan",
+  "designer": "Morrelli & Melvin",
+  "type": "performance cruising",
+  "first_year": 2020,
+  "loa_m": 15.77,
+  "beam_m": 7.44,
+  "draft_m": 1.52,
+  "displacement_kg": 11805.2,
+  "sail_area_m2": 109.9,
+  "cabins": "3",
+  "history": "HH Catamarans had the 50 drawn by Morrelli & Melvin as a fast, luxurious offshore cruiser and builds it at a factory in Xiamen, China. With a daggerboard down it draws over 3 m, and reviewers note it rides smoothly at speed, though it sits at the expensive end of the market.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.sailmagazine.com/boats/boat-review-hh50"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.sailmagazine.com/boats/boat-review-hh50"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.sailmagazine.com/boats/boat-review-hh50"
+    },
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/models/13172-hh-catamarans-50"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.sailmagazine.com/boats/boat-review-hh50"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.sailmagazine.com/boats/boat-review-hh50"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.sailmagazine.com/boats/boat-review-hh50"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.sailmagazine.com/boats/boat-review-hh50"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.sailmagazine.com/boats/boat-review-hh50"
+    },
+    {
+      "field": "cabins",
+      "url": "https://itboat.com/models/13172-hh-catamarans-50"
+    },
+    {
+      "field": "history",
+      "url": "https://www.sailmagazine.com/boats/boat-review-hh50"
+    }
+  ],
+  "notes": "Not European-built. Sources disagree on country: SAIL's spec box says Taiwan but its text says the factory is in Xiamen, China; itboat says China. SAIL spells the designer 'Morelli & Melvin'. Converted from SAIL: LOA 51 ft 9 in, beam 24 ft 5 in, draft 5 ft board up (10 ft 6 in = 3.20 m board down), light displacement 26,026 lb, sail area 1,183 sq ft (100% foretriangle). first_year 2020 is itboat's production start; SAIL's review is dated January 2021.",
+  "reviews": [
+    {
+      "publication": "SAIL",
+      "title": "Boat Review: HH50",
+      "date": "2021-01-04",
+      "url": "https://www.sailmagazine.com/boats/boat-review-hh50",
+      "summary": "Tom Dove finds the HH50 fast, solidly built and luxurious, smooth-riding and fit for offshore work, but costly."
+    }
+  ],
+  "builder_key": "HH",
+  "layout": {
+    "cabins": "3 (owner's hull to port, 2 guest cabins to starboard); 4-cabin option",
+    "heads": "3 (owner's ensuite, twin heads in starboard hull)",
+    "berths": "Queen aft in owner's hull, 3/4 berth forward starboard, queen aft starboard",
+    "galley": "up",
+    "helm": "twin aft helms (SC) or single helm station (OC); inside forward helm option on SC",
+    "versions": [
+      "HH50-OC (Ocean Cruising, E-glass, mini-keels)",
+      "HH50-SC (Sports Cruising, carbon)",
+      "Owner's: 3 cabins",
+      "4-cabin option"
+    ],
+    "layout_url": "https://www.hhcatamarans.com/hh50",
+    "layout_url_label": "HH Catamarans' HH50 page (general arrangement)",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boatingnz.co.nz/?p=117545"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boatingnz.co.nz/?p=117545"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boatingnz.co.nz/?p=117545"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.boatingnz.co.nz/?p=117545"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.hhcatamarans.com/hh50"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.hhcatamarans.com/hh50"
+      },
+      {
+        "field": "layout_url",
+        "url": "https://www.hhcatamarans.com/hh50"
+      }
+    ],
+    "notes": "U-shaped galley in the saloon aft to starboard, nav station forward to port (Boating NZ, June 2023). Plan seen as the HH50GA image on the builder page."
+  },
+  "brand": "content/brands/hh.json"
+}

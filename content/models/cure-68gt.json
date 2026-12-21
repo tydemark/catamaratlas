@@ -1,0 +1,41 @@
+{
+  "name": "Cure 68GT",
+  "builder": "Cure Marine (McConaghy Group)",
+  "builder_country": "Australia",
+  "designer": "Bury Design",
+  "type": "performance cruising",
+  "loa_m": 21.63,
+  "beam_m": 9.18,
+  "displacement_kg": 20000.0,
+  "history": "The flagship 68 was unveiled alongside the 48 at the 2025 Annapolis show as a full-carbon bluewater cat. It is planned around long-range, off-grid cruising, with large battery banks, integrated solar and generous tankage.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://curemarine.com.au/"
+    },
+    {
+      "field": "designer",
+      "url": "https://curemarine.com.au/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://curemarine.com.au/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://curemarine.com.au/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/fiche-technique/cure-marine/cure-68"
+    },
+    {
+      "field": "history",
+      "url": "https://www.sailsmagazine.com.au/cure-new-models/"
+    }
+  ],
+  "notes": "Designer given for the range as a whole on the builder site. Displacement from Multihulls World, not labelled light or loaded.",
+  "reviews": [],
+  "brand": "content/brands/cure.json",
+  "builder_key": "Cure"
+}

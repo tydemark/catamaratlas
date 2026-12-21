@@ -1,0 +1,98 @@
+{
+  "name": "Prout 45",
+  "builder": "G. Prout & Sons",
+  "builder_country": "United Kingdom",
+  "type": "classic cruising",
+  "first_year": 1995,
+  "loa_m": 13.72,
+  "beam_m": 6.35,
+  "draft_m": 1.04,
+  "displacement_kg": 9750.0,
+  "sail_area_m2": 78.4,
+  "cabins": "3 to 4 (by version)",
+  "history": "The Prout 45 arrived in the mid-1990s as the yard's large cruiser after the Quasar 50, with a raised helm to starboard and the galley down in the starboard hull. It came in several interior versions, and in 1998 an upgraded interior by Ken Freivokh turned it into the Prout 46. A later 45S with a different coachroof and mast position was built in China.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.katamarans.com/prout-45/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.katamarans.com/prout-45/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/G._Prout_%26_Sons"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.katamarans.com/prout-45/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.katamarans.com/prout-45/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.katamarans.com/prout-45/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.katamarans.com/prout-45/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.katamarans.com/prout-45/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.katamarans.com/prout-45/"
+    },
+    {
+      "field": "history",
+      "url": "https://katamarans.com/product-tag/prout"
+    }
+  ],
+  "notes": "Katamarans.com lists LOA as '3.72m / 45 ft' (metric is a typo); 45 ft converted. LWL 12.8 m. Sail area is mainsail 23.5 m2 plus genoa 54.90 m2; staysail 10.68 m2 and spinnaker 158 m2 extra. Prout 46 (1998) not given its own record for lack of specs.",
+  "reviews": [],
+  "layout": {
+    "cabins": "Stateroom, Open Plan (three doubles), Family or Four Cabin (two forward of the saloon, two athwartships aft)",
+    "heads": "Owner's version: master head with separate shower (total not stated)",
+    "galley": "down",
+    "helm": "raised helm to starboard",
+    "versions": [
+      "Stateroom",
+      "Open Plan: 3 doubles",
+      "Family",
+      "Four Cabin"
+    ],
+    "layout_url": "https://www.catamaransite.com/brand/prout-45/",
+    "layout_url_label": "CatamaranSite Prout 45 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.katamarans.com/prout-45/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.katamarans.com/prout-45/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.katamarans.com/prout-45/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.katamarans.com/prout-45/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.katamarans.com/prout-45/"
+      }
+    ],
+    "notes": "No public floorplan drawing found.",
+    "layout_note": "Offered in four layouts"
+  },
+  "builder_key": "Prout",
+  "brand": "content/brands/prout.json"
+}

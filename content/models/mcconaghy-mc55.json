@@ -1,0 +1,47 @@
+{
+  "name": "McConaghy MC55",
+  "builder": "McConaghy",
+  "builder_country": "Australia",
+  "designer": "Ker Yacht Design",
+  "type": "performance cruising",
+  "loa_m": 15.87,
+  "beam_m": 8.24,
+  "draft_m": 1.35,
+  "sail_area_m2": 150.0,
+  "cabins": "3 to 4",
+  "history": "The MC55 is a Ker-designed performance cruising catamaran from McConaghy, presented in late 2023. It comes in three or four cabin layouts.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/review/catamaran/mcconaghy-mc60-a-one-of-a-kind-catamaran"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/mcconaghy-boats/mc55"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/mcconaghy-boats/mc55"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/mcconaghy-boats/mc55"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/mc55-a-modern-design-that-leaves-no-one-indifferent"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/mc55-a-modern-design-that-leaves-no-one-indifferent"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/mc55-a-modern-design-that-leaves-no-one-indifferent"
+    }
+  ],
+  "notes": "Draft 1.35 m with boards up and 3.75 m with boards down. McConaghy was founded in Australia in 1967.",
+  "reviews": [],
+  "brand": "content/brands/mcconaghy.json",
+  "builder_key": "McConaghy"
+}

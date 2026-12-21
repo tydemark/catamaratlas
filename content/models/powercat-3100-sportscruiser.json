@@ -1,0 +1,37 @@
+{
+  "name": "PowerCat 3100 Sportscruiser",
+  "builder": "Powercat Marine",
+  "builder_country": "Australia",
+  "type": "power",
+  "loa_m": 9.4,
+  "beam_m": 2.82,
+  "draft_m": 0.51,
+  "displacement_kg": 2700.0,
+  "history": "The 3100 Sportscruiser is a fibreglass PowerCat built for reef cruising, fishing and island trips, with a forward double berth and a small galley. Examples date from around 2010.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.tradeaboat.com.au/news-reviews/9737-power-cat-2400-sports-review"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://yachthub.com/list/ed.html?de=344013"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://yachthub.com/list/ed.html?de=344013"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://yachthub.com/list/ed.html?de=344013"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://yachthub.com/list/ed.html?de=344013"
+    }
+  ],
+  "notes": "Figures from a 2010 boat listing.",
+  "reviews": [],
+  "brand": "content/brands/powercat-marine.json",
+  "builder_key": "Powercat Marine"
+}

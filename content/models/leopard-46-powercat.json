@@ -1,0 +1,92 @@
+{
+  "name": "Leopard 46 Powercat",
+  "builder": "Robertson and Caine",
+  "builder_country": "South Africa",
+  "type": "power",
+  "first_year": 2022,
+  "loa_m": 14.45,
+  "beam_m": 7.34,
+  "draft_m": 0.94,
+  "displacement_kg": 16757.97,
+  "cabins": "3-4",
+  "history": "The Leopard 46 Powercat sold 50 boats before its public debut. Twin Yanmar diesels of 250, 320 or 370 hp are offered, and the test boat reached 21 knots with a 17 knot cruise. Three and four stateroom layouts serve private owners and charter fleets.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://itboat.com/models/13250-46-powercat"
+    },
+    {
+      "field": "builder",
+      "url": "https://powerandmotoryacht.com/boats/leopard-46-powercat-boat-review/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/models/13250-46-powercat"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://powerandmotoryacht.com/boats/leopard-46-powercat-boat-review/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://powerandmotoryacht.com/boats/leopard-46-powercat-boat-review/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://powerandmotoryacht.com/boats/leopard-46-powercat-boat-review/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://powerandmotoryacht.com/boats/leopard-46-powercat-boat-review/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://powerandmotoryacht.com/boats/leopard-46-powercat-boat-review/"
+    },
+    {
+      "field": "history",
+      "url": "https://powerandmotoryacht.com/boats/leopard-46-powercat-boat-review/"
+    }
+  ],
+  "notes": "Converted from Power and Motoryacht: LOA 47 ft 5 in, beam 24 ft 1 in, draft 3 ft 1 in, displacement 36,945 lb (load state not given). itboat.com gives LOA 14.13 m, draft 0.94 m and 17 t at half load. Designer not confirmed on a page read; Power and Motoryacht quotes Alex Simonis without crediting the design. Builder named Robertson and Caine on the review; itboat lists the brand Leopard.",
+  "reviews": [
+    {
+      "publication": "Power and Motoryacht",
+      "title": "Leopard 46 Powercat Boat Review",
+      "date": "2022-05-18",
+      "url": "https://powerandmotoryacht.com/boats/leopard-46-powercat-boat-review/",
+      "summary": "Kevin Koenig finds a fuel-efficient, stable cruiser with a big saloon and roomy master, suited to long-range trips and crowds."
+    }
+  ],
+  "builder_key": "Leopard",
+  "layout": {
+    "cabins": "3 or 4",
+    "heads": "One en suite head per cabin",
+    "versions": [
+      "3 cabins with owner's suite (walk-in closet, desk, double vanity)",
+      "4 cabins"
+    ],
+    "layout_url": "https://www.leopardcatamarans.com/catamarans/leopard-46-powercat",
+    "layout_url_label": "Leopard's Leopard 46 Powercat page, General Layout",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.leopardcatamarans.com/catamarans/leopard-46-powercat"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.leopardcatamarans.com/catamarans/leopard-46-powercat"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.leopardcatamarans.com/catamarans/leopard-46-powercat"
+      },
+      {
+        "field": "layout_url",
+        "url": "https://www.leopardcatamarans.com/catamarans/leopard-46-powercat"
+      }
+    ],
+    "notes": "A galley serving area sits at the aft end of the saloon. General Layout images are labelled Profile, Cabins (two views), Salon and Flybridge."
+  },
+  "brand": "content/brands/leopard.json"
+}

@@ -1,0 +1,75 @@
+{
+  "name": "Moon 60",
+  "builder": "Moon Yacht",
+  "builder_country": "Poland",
+  "type": "cruising",
+  "first_year": 2021,
+  "loa_m": 18.32,
+  "beam_m": 9.64,
+  "draft_m": 1.7,
+  "displacement_kg": 25000.0,
+  "sail_area_m2": 170.0,
+  "cabins": "6 guest cabins",
+  "history": "The Moon 60 was the Gdańsk yard's first model, a 60-foot sailing catamaran in production from 2021. It shares its hull dimensions with the later Moon 60 Power.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://itboat.com/models/12141-moon-yacht-60"
+    },
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/models/12141-moon-yacht-60"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://itboat.com/models/12141-moon-yacht-60"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://itboat.com/models/12141-moon-yacht-60"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://itboat.com/models/12141-moon-yacht-60"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://itboat.com/models/12141-moon-yacht-60"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://itboat.com/models/12141-moon-yacht-60"
+    },
+    {
+      "field": "cabins",
+      "url": "https://itboat.com/models/12141-moon-yacht-60"
+    }
+  ],
+  "notes": "Displacement is half-load. Sail area is mainsail 106 m2 plus genoa 64 m2. Designer not stated on pages opened.",
+  "reviews": [],
+  "layout": {
+    "cabins": "6 guest cabins",
+    "heads": "6 guest heads",
+    "berths": "8 plus 3 crew",
+    "versions": [],
+    "layout_url": "https://yachtway.com/models/moon-yacht-moon-sail-60/",
+    "layout_url_label": "YachtWay Moon Sail 60 model page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://itboat.com/models/12141-moon-yacht-60"
+      },
+      {
+        "field": "heads",
+        "url": "https://itboat.com/models/12141-moon-yacht-60"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/models/moon-yacht-moon-sail-60/"
+      }
+    ],
+    "notes": "Model page shows the 4-cabin layout."
+  },
+  "brand": "content/brands/moon-yachts.json",
+  "builder_key": "Moon Yachts"
+}

@@ -1,0 +1,96 @@
+{
+  "name": "Excess 12",
+  "builder": "Excess Catamarans (Groupe Beneteau)",
+  "builder_country": "France",
+  "designer": "VPLP Design",
+  "type": "cruising",
+  "first_year": 2019,
+  "loa_m": 11.74,
+  "beam_m": 6.73,
+  "draft_m": 1.35,
+  "displacement_kg": 10300.0,
+  "sail_area_m2": 82.0,
+  "cabins": "3-4",
+  "history": "Groupe Beneteau, which also owns Lagoon, created Excess as a sportier multihull line, and the Excess 12 was the first of its models to reach the United States. VPLP based it on the Lagoon 40 but reshaped the hulls for more volume, and its twin helms give a clear view forward. It is built in Bordeaux.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.boat-specs.com/sailing/sailboats/excess-catamarans/excess-12"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailmagazine.com/boats/boat-review-excess-12/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boat-specs.com/sailing/sailboats/excess-catamarans/excess-12"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boat-specs.com/sailing/sailboats/excess-catamarans/excess-12"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/excess-catamarans/excess-12"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/excess-catamarans/excess-12"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/excess-catamarans/excess-12"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boat-specs.com/sailing/sailboats/excess-catamarans/excess-12"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boat-specs.com/sailing/sailboats/excess-catamarans/excess-12"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boat-specs.com/sailing/sailboats/excess-catamarans/excess-12"
+    },
+    {
+      "field": "history",
+      "url": "https://sailmagazine.com/boats/boat-review-excess-12/"
+    }
+  ],
+  "notes": "displacement_kg is light (MLC). sail_area_m2 is main 50 + jib 32 (standard rig; SAIL lists a larger Pulse option).",
+  "reviews": [
+    {
+      "publication": "SAIL",
+      "title": "Boat Review: Excess 12",
+      "date": "2019-12-06",
+      "url": "https://sailmagazine.com/boats/boat-review-excess-12/",
+      "summary": "Zuzana Prochazka is impressed by how far it moves on from the Lagoon 40 it is based on, especially the clear forward view from its twin helms."
+    }
+  ],
+  "builder_key": "Excess",
+  "layout": {
+    "cabins": "3",
+    "heads": "2",
+    "berths": "6",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://yachtway.com/models/excess-12/"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtway.com/models/excess-12/"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/models/excess-12/"
+      }
+    ],
+    "notes": "Model page shows the 3-cabin version layout.",
+    "layout_url": "https://yachtway.com/models/excess-12/",
+    "layout_url_label": "YachtWay Excess 12 model page"
+  },
+  "brand": "content/brands/excess.json"
+}

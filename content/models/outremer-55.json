@@ -1,0 +1,113 @@
+{
+  "name": "Outremer 55",
+  "builder": "Outremer Yachting",
+  "builder_country": "France",
+  "designer": "VPLP",
+  "type": "performance cruising",
+  "first_year": 2021,
+  "last_year": 2025,
+  "loa_m": 16.69,
+  "beam_m": 8.28,
+  "draft_m": 1.3,
+  "displacement_kg": 13500.0,
+  "sail_area_m2": 172.0,
+  "cabins": "3 or 4",
+  "history": "The Outremer 55 was unveiled at the Düsseldorf Boat Show in January 2020 to fill the gap between the Outremer 51 and the 5X. Its VPLP hull and layout drew on feedback from around 310 Outremer owners, with a saloon that opens fully to the cockpit, a swinging helm pedestal and a solar array sized to make the boat electrically self-sufficient.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.yachtingworld.com/news/outremer-55-first-look-efficient-catamaran-128078"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.yachtingworld.com/news/outremer-55-first-look-efficient-catamaran-128078"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://itboat.com/models/12360-55"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.yachtingworld.com/news/outremer-55-first-look-efficient-catamaran-128078"
+    },
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/models/12360-55"
+    },
+    {
+      "field": "last_year",
+      "url": "https://itboat.com/models/12360-55"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yachtingworld.com/news/outremer-55-first-look-efficient-catamaran-128078"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yachtingworld.com/news/outremer-55-first-look-efficient-catamaran-128078"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://itboat.com/models/12360-55"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.yachtingworld.com/news/outremer-55-first-look-efficient-catamaran-128078"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://itboat.com/models/12360-55"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yachtingworld.com/news/outremer-55-first-look-efficient-catamaran-128078"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtingworld.com/news/outremer-55-first-look-efficient-catamaran-128078"
+    }
+  ],
+  "notes": "itboat lists production 2021 to 2025 and the model as discontinued. Draft 1.3 m is itboat's figure and likely boards up; a boards-down figure was not found. Displacement is light (Yachting World); itboat gives 19 t at full load. Sail area is main 104 m² plus genoa 68 m² (itboat); self-tacking jib is 48 m².",
+  "reviews": [
+    {
+      "publication": "Yachting World",
+      "title": "Outremer 55 first look: efficient catamaran",
+      "date": "2020-10-14",
+      "url": "https://www.yachtingworld.com/news/outremer-55-first-look-efficient-catamaran-128078",
+      "summary": "Previews the 55 as a VPLP-designed bluewater cat shaped by owner feedback, built to sail in light airs rather than motor."
+    }
+  ],
+  "builder_key": "Outremer",
+  "layout": {
+    "cabins": "3 or 4 doubles",
+    "heads": "2",
+    "berths": "6",
+    "helm": "swinging helm pedestal (wheel); tillers optional",
+    "versions": [
+      "3 cabins",
+      "4 cabins"
+    ],
+    "layout_url": "https://yachtway.com/models/outremer-55/",
+    "layout_url_label": "YachtWay Outremer 55 model page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yachtingworld.com/news/outremer-55-first-look-efficient-catamaran-128078"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.yachtingworld.com/news/outremer-55-first-look-efficient-catamaran-128078"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtway.com/models/outremer-55/"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/models/outremer-55/"
+      }
+    ],
+    "notes": "No page showing the 55's plan was found: Outremer's own 55 page has no plans and the Yachting World first look has none."
+  },
+  "brand": "content/brands/outremer.json"
+}

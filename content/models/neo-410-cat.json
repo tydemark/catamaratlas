@@ -1,0 +1,66 @@
+{
+  "name": "Neo 410 Cat",
+  "builder": "Neo Yachts & Composites",
+  "builder_country": "Italy",
+  "type": "performance cruising",
+  "first_year": 2023,
+  "loa_m": 12.48,
+  "beam_m": 7.65,
+  "draft_m": 2.7,
+  "sail_area_m2": 105.0,
+  "cabins": "2",
+  "history": "The Neo 410 Cat is the smaller of the yard's two carbon catamarans, a 41-foot owner-sailed boat with two cabins and two heads. It shares the 560's focus on light carbon construction and deep boards.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://itboat.com/models/15428-410"
+    },
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/models/15428-410"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://itboat.com/models/15428-410"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://itboat.com/models/15428-410"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://itboat.com/models/15428-410"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://itboat.com/models/15428-410"
+    },
+    {
+      "field": "cabins",
+      "url": "https://itboat.com/models/15428-410"
+    },
+    {
+      "field": "history",
+      "url": "https://www.neoyachts.com"
+    }
+  ],
+  "notes": "Figures from itboat only. Sail area is mainsail 72 m2 plus jib 33 m2; Code 0 90 m2. Draft 2.7 m is presumably boards down. itboat lists production from 2023, before the 560's 2024 premiere, so the year is uncertain.",
+  "reviews": [],
+  "layout": {
+    "cabins": "2",
+    "heads": "2",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://itboat.com/models/15428-410"
+      },
+      {
+        "field": "heads",
+        "url": "https://itboat.com/models/15428-410"
+      }
+    ]
+  },
+  "brand": "content/brands/neo-yachts-and-composites.json",
+  "builder_key": "Neo Yachts and Composites"
+}

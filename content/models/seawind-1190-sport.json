@@ -1,0 +1,92 @@
+{
+  "name": "Seawind 1190 Sport",
+  "builder": "Seawind Catamarans",
+  "builder_country": "Vietnam",
+  "type": "performance cruising",
+  "first_year": 2016,
+  "loa_m": 11.9,
+  "beam_m": 6.5,
+  "displacement_kg": 6000.0,
+  "sail_area_m2": 83.0,
+  "cabins": "3",
+  "history": "Seawind showed the 1190 Sport at the US Sailboat Show in 2016 as a lighter, sportier sister to the long-running 1160, built at Corsair Marine's yard in Vietnam. It saved about 1,300 lb over its sibling and won the judges' special recognition award. The plan keeps the galley down in the starboard hull and steers from twin wheels at the cockpit sides.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1190"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.cruisingworld.com/seawind-1190/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.cruisingworld.com/seawind-1190/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1190"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1190"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1190"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1190"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1190"
+    }
+  ],
+  "notes": "First year inferred from Cruising World (June 2017) saying it debuted at the US Sailboat Show the previous autumn. Sail area is mainsail 59 m2 plus jib 24 m2; genoa option 56 m2.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Seawind 1190",
+      "date": "2017-06-26",
+      "url": "https://www.cruisingworld.com/seawind-1190/",
+      "summary": "Mark Pillsbury reports the Boat of the Year judges' praise for a lighter, quicker take on the 1160 formula."
+    }
+  ],
+  "layout": {
+    "cabins": "Cabins fore and aft; owner's cabin forward to port with athwartships berth",
+    "heads": "1 aft, second in starboard hull optional",
+    "berths": "6 to 8",
+    "galley": "down",
+    "helm": "twin wheels at cockpit sides",
+    "versions": [],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/seawind-catamarans/seawind-1190-sport",
+    "layout_url_label": "Boat-Specs Seawind 1190 Sport page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.cruisingworld.com/seawind-1190/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.cruisingworld.com/seawind-1190/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.cruisingworld.com/seawind-1190/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.cruisingworld.com/seawind-1190/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/seawind-catamarans/seawind-1190-sport"
+      }
+    ],
+    "notes": "Galley in the starboard hull."
+  },
+  "builder_key": "Seawind",
+  "brand": "content/brands/seawind.json"
+}

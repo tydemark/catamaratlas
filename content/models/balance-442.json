@@ -1,0 +1,87 @@
+{
+  "name": "Balance 442",
+  "builder": "Balance Catamarans",
+  "builder_country": "South Africa",
+  "designer": "Philip Berman and Anton du Toit",
+  "type": "performance cruising",
+  "loa_m": 13.5,
+  "beam_m": 7.6,
+  "draft_m": 1.14,
+  "displacement_kg": 11800.0,
+  "sail_area_m2": 111.95,
+  "cabins": "3-4",
+  "history": "The 442 brings the Balance formula of daggerboards, a raised VersaHelm and an open saloon down to 44 ft for couples cruising on their own. Large sliding doors join the galley, saloon and cockpit into one living space.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.cruisingworld.com/sailboats/balance-442-performance-catamaran-review/"
+    },
+    {
+      "field": "designer",
+      "url": "https://multihulls-world.com/technical-specifications/balance-catamarans/balance-442"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://multihulls-world.com/technical-specifications/balance-catamarans/balance-442"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://multihulls-world.com/technical-specifications/balance-catamarans/balance-442"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.cruisingworld.com/sailboats/balance-442-performance-catamaran-review/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://multihulls-world.com/technical-specifications/balance-catamarans/balance-442"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.cruisingworld.com/sailboats/balance-442-performance-catamaran-review/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.cruisingworld.com/sailboats/balance-442-performance-catamaran-review/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.cruisingworld.com/sailboats/balance-442-performance-catamaran-review/"
+    }
+  ],
+  "notes": "Draft is boards up (3 ft 9 in); 2.16 m (7 ft 1 in) boards down. Sail area converted from 1,205 sq ft.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Sailboat Review: Performance Catamaran Balance 442",
+      "date": "2023-04-25",
+      "url": "https://www.cruisingworld.com/sailboats/balance-442-performance-catamaran-review/",
+      "summary": "Herb McCormick sums the 442 up as a boat that delivers both comfort at anchor and real performance under way."
+    }
+  ],
+  "layout": {
+    "cabins": "3-4",
+    "helm": "VersaHelm, convertible cockpit-level or raised starboard helm",
+    "versions": [
+      "3 cabins",
+      "4 cabins"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.cruisingworld.com/sailboats/balance-442-performance-catamaran-review/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.cruisingworld.com/sailboats/balance-442-performance-catamaran-review/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.cruisingworld.com/sailboats/balance-442-performance-catamaran-review/"
+      }
+    ],
+    "notes": "Galley opens to saloon and cockpit through large sliding doors."
+  },
+  "brand": "content/brands/balance.json",
+  "builder_key": "Balance"
+}

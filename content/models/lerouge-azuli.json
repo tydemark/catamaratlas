@@ -1,0 +1,50 @@
+{
+  "name": "Lerouge Azuli",
+  "builder": "Soubise Yachts",
+  "builder_country": "France",
+  "designer": "Erik Lerouge",
+  "type": "performance cruising",
+  "first_year": 1985,
+  "loa_m": 11.4,
+  "beam_m": 6.4,
+  "displacement_kg": 3000.0,
+  "history": "Azuli was drawn by Erik Lerouge and built by the Soubise yard from 1985, a light, fast cruiser with slender hulls. Multihulls World calls it an iconic catamaran, and Lerouge's later Vik 113 was conceived as its successor.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://multihulls-world.com/technical-specifications/soubise-yachts/azuli"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/search-all/Azuli"
+    },
+    {
+      "field": "designer",
+      "url": "https://multihulls-world.com/technical-specifications/soubise-yachts/azuli"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/vik-113-simple-and-fast-cruising"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://multihulls-world.com/technical-specifications/soubise-yachts/azuli"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://multihulls-world.com/technical-specifications/soubise-yachts/azuli"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://multihulls-world.com/technical-specifications/soubise-yachts/azuli"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/search-all/Azuli"
+    }
+  ],
+  "notes": "Mainsail 89 m2; no total sail area listed. Builder country not confirmed on a page opened.",
+  "reviews": [],
+  "brand": "content/brands/erik-lerouge.json",
+  "builder_key": "Erik Lerouge"
+}

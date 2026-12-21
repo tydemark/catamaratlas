@@ -1,0 +1,92 @@
+{
+  "builder": "Fountaine Pajot",
+  "builder_country": "France",
+  "type": "cruising",
+  "reviews": [],
+  "name": "Fountaine Pajot Saba 50",
+  "first_year": 2015,
+  "loa_m": 14.98,
+  "beam_m": 7.99,
+  "draft_m": 1.25,
+  "displacement_kg": 15700.0,
+  "sail_area_m2": 141.0,
+  "cabins": "4-6",
+  "history": "The Saba 50 was Fountaine Pajot's 15 m cruising catamaran of the mid-2010s, built in owner and charter layouts. Its saloon kitchen and helm station link to both the cockpit and a lounge deck, and the Quintet charter version gives every cabin its own bathroom.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/builder/fountaine-pajot/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/saba-50/20167-83055.html"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/saba-50/20167-83055.html"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/saba-50/20167-83055.html"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/saba-50/20167-83055.html"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/saba-50/20167-83055.html"
+    },
+    {
+      "field": "cabins",
+      "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/saba-50/20167-83055.html"
+    },
+    {
+      "field": "history",
+      "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/saba-50/20167-83055.html"
+    }
+  ],
+  "notes": "Sail area is 83.5 m2 main plus 57.5 m2 genoa from the builder brochure. Brochure displacement is 15.7 t, not labelled light. Engines 2 x 55 hp. Designer left blank: the brochure's only credit (Conception: H. de Fontainieu) may refer to the brochure itself. First year is sailboatdata's first-built year. Brochure conflicts on the Quintet (five doubles plus skipper cabin in text, six doubles on the back cover).",
+  "layout": {
+    "cabins": "4 in Maestro; 6 in Quintet including a skipper cabin",
+    "heads": "Maestro: 3 guest bathrooms plus owner's bathroom and separate WC; Quintet: one per cabin",
+    "berths": "8 to 12",
+    "galley": "up",
+    "helm": "helm station linked to cockpit and lounge deck",
+    "versions": [
+      "Maestro: owner's suite plus 3 guest cabins (one VIP)",
+      "Quintet: 5 double cabins plus skipper cabin, all en suite"
+    ],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/saba-50",
+    "layout_url_label": "Boat-Specs Fountaine Pajot Saba 50 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/saba-50/20167-83055.html"
+      },
+      {
+        "field": "heads",
+        "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/saba-50/20167-83055.html"
+      },
+      {
+        "field": "galley",
+        "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/saba-50/20167-83055.html"
+      },
+      {
+        "field": "helm",
+        "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/saba-50/20167-83055.html"
+      },
+      {
+        "field": "versions",
+        "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/saba-50/20167-83055.html"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/saba-50"
+      }
+    ],
+    "notes": "Kitchen is in the saloon. Brochure text only, no plan confirmed."
+  },
+  "builder_key": "Fountaine Pajot",
+  "brand": "content/brands/fountaine-pajot.json"
+}

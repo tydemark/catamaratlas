@@ -1,0 +1,117 @@
+{
+  "name": "Leopard 39",
+  "builder": "Robertson and Caine",
+  "builder_country": "South Africa",
+  "designer": "Morrelli and Melvin",
+  "type": "cruising",
+  "first_year": 2010,
+  "last_year": 2015,
+  "hulls_built": "126",
+  "loa_m": 11.43,
+  "beam_m": 6.04,
+  "draft_m": 1.04,
+  "displacement_kg": 9100.0,
+  "sail_area_m2": 92.0,
+  "cabins": "3-4",
+  "history": "The Leopard 39 replaced the Leopard 38 and was built from the same hull moulds, with a full hardtop over the cockpit and a raised helm station added. Leopard announced it in 2010 and built 126 hulls through 2015. It won the Cruising Multihull category in Sail's Best Boats awards for 2010.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.samboat.com/model/leopard-39"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.cruisingworld.com/sailboats/leopard-46-leap-leisure/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.catamaransite.com/reference/leopard-39-information/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.catamaransite.com/reference/leopard-39-information/"
+    },
+    {
+      "field": "last_year",
+      "url": "https://www.catamaransite.com/reference/leopard-39-information/"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://www.catamaransite.com/reference/leopard-39-information/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.samboat.com/model/leopard-39"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.samboat.com/model/leopard-39"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.samboat.com/model/leopard-39"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.samboat.com/model/leopard-39"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.samboat.com/model/leopard-39"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.samboat.com/model/leopard-39"
+    },
+    {
+      "field": "history",
+      "url": "https://www.catamaransite.com/reference/leopard-39-information/"
+    }
+  ],
+  "notes": "Dimensions are SamBoat's metric figures; displacement is its listed weight of 9.10 tonnes. Builder country taken from Cruising World's description of Robertson and Caine as a South African yard. Standard engines were twin 21 hp Yanmar diesels with 29 hp optional. Catamaransite notes balsa-cored hulls, so core condition matters on ex-charter boats.",
+  "reviews": [
+    {
+      "publication": "Catamaransite",
+      "title": "Leopard 39 Review and Common Problems",
+      "url": "https://www.catamaransite.com/reference/leopard-39-information/",
+      "summary": "A used-boat guide that credits the raised, hardtop-covered helm and roomy owner's hull while flagging small heads, hobby-horsing in head seas and balsa core risk."
+    }
+  ],
+  "layout": {
+    "cabins": "3 or 4 double cabins",
+    "heads": "3 or 4",
+    "berths": "Up to 8",
+    "helm": "raised helm under hardtop",
+    "versions": [
+      "Owner's: 3 cabins, whole starboard hull for the owner",
+      "Charter: 4 cabins, 4 heads"
+    ],
+    "layout_url": "https://www.theglobesailor.com/leopard-39-specifications-sm2603.html",
+    "layout_url_label": "Leopard 39 specs and layout on The Globe Sailor",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.samboat.com/model/leopard-39"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.samboat.com/model/leopard-39"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.samboat.com/model/leopard-39"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.catamaransite.com/reference/leopard-39-information/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.catamaransite.com/reference/leopard-39-information/"
+      }
+    ],
+    "notes": "Saloon and galley headroom is 6 ft 5 in (1.96 m). No page opened showed the floorplan drawing."
+  },
+  "builder_key": "Leopard",
+  "brand": "content/brands/leopard.json"
+}

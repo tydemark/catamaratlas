@@ -1,0 +1,107 @@
+{
+  "name": "Bali 4.0",
+  "builder": "Bali Catamarans (Catana Group)",
+  "builder_country": "France",
+  "designer": "Xavier Faÿ",
+  "type": "cruising",
+  "loa_m": 11.93,
+  "beam_m": 6.72,
+  "draft_m": 1.12,
+  "displacement_kg": 8600.0,
+  "sail_area_m2": 83.0,
+  "cabins": "3-4",
+  "history": "The Bali 4.0 brought the brand's signature lifting aft door, which turns the cockpit and saloon into one space, down to a 40-foot platform. In place of a trampoline it carries a solid, cushioned foredeck with a forward cockpit, a choice that adds weight but frees the bow of a crossbeam. Owner layouts give the whole port hull to one suite, while charter versions take four cabins.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.boats.com/reviews/bali-4-0-goes-inside-out"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boats.com/reviews/bali-4-0-goes-inside-out"
+    },
+    {
+      "field": "designer",
+      "url": "https://multihulls-world.com/technical-specifications/bali-catamarans/bali-40"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://multihulls-world.com/technical-specifications/bali-catamarans/bali-40"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://multihulls-world.com/technical-specifications/bali-catamarans/bali-40"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boats.com/reviews/bali-4-0-goes-inside-out"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://multihulls-world.com/technical-specifications/bali-catamarans/bali-40"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://multihulls-world.com/technical-specifications/bali-catamarans/bali-40"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boats.com/reviews/bali-4-0-goes-inside-out"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boats.com/reviews/bali-4-0-goes-inside-out"
+    }
+  ],
+  "notes": "sail_area_m2 is mainsail 50 m2 plus jib 33 m2 as listed by Multihulls World; boats.com gives 1,140 sq ft (105.91 m2), likely a larger sail plan. boats.com gives LOA 40 ft 0 in (12.19 m) against Multihulls World's 11.93 m. Draft 3 ft 8 in converted. Multihulls World lists 5 cabins, probably counting the charter layout. first_year left null: YACHT (Feb 2015) said series production was scheduled for summer 2015, but no confirmed launch date was found.",
+  "reviews": [
+    {
+      "publication": "Sail",
+      "title": "Boat Review: Bali 4.0",
+      "date": "2016-10-20",
+      "url": "https://sailmagazine.com/boats/boat-review-bali-4-0/",
+      "summary": "Tom Dove expected a party platform and found a boat that tacks easily and moves well, calling it a capable coastal cruiser as well as a social one."
+    },
+    {
+      "publication": "boats.com",
+      "title": "Bali 4.0 Goes Inside Out",
+      "date": "2016-12-21",
+      "url": "https://www.boats.com/reviews/bali-4-0-goes-inside-out",
+      "summary": "Zuzana Prochazka walks through the convertible cockpit door, solid foredeck and forward lounge that set the 4.0 apart from conventional cruising cats."
+    }
+  ],
+  "builder_key": "Bali",
+  "layout": {
+    "cabins": "4",
+    "berths": "8 to 10",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.theglobesailor.com/bali-4-0-specifications-sm3577.html"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.theglobesailor.com/bali-4-0-specifications-sm3577.html"
+      }
+    ],
+    "layout_url": "https://www.theglobesailor.com/bali-4-0-specifications-sm3577.html",
+    "layout_url_label": "GlobeSailor Bali 4.0 page",
+    "layout_note": "Charter specification page"
+  },
+  "brand": "content/brands/bali.json",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/M%C3%A1jus_1._Stra%C3%9Fe_Parkplatz,_Bali_4.0_Boote,_2021_Sz%C3%A1nt%C3%B3d.jpg/960px-M%C3%A1jus_1._Stra%C3%9Fe_Parkplatz,_Bali_4.0_Boote,_2021_Sz%C3%A1nt%C3%B3d.jpg",
+      "commons_file": "Május 1. Straße Parkplatz, Bali 4.0 Boote, 2021 Szántód.jpg",
+      "width": 2272,
+      "height": 1704,
+      "credit": "Globetrotter19",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Május_1._Straße_Parkplatz,_Bali_4.0_Boote,_2021_Szántód.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

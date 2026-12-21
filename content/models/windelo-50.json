@@ -1,0 +1,97 @@
+{
+  "name": "Windelo 50",
+  "builder": "Windelo",
+  "builder_country": "France",
+  "designer": "Christophe Barreau and Frédéric Neuman",
+  "type": "performance cruising",
+  "first_year": 2019,
+  "loa_m": 15.24,
+  "beam_m": 7.95,
+  "draft_m": 1.03,
+  "displacement_kg": 11200.0,
+  "sail_area_m2": 184.0,
+  "cabins": "up to 4",
+  "history": "Hull 1 of the Windelo 50 left the Canet-en-Roussillon factory in autumn 2019, introducing the brand's forward cockpit at the mast foot and basalt composite build. An updated Yachting version followed in 2024, with a 51 Sport above it.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.cruisingworld.com/sailboats/preview-windelo-50-yachting/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.cruisingworld.com/sailboats/preview-windelo-50-yachting/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.windelo-catamaran.com/en/windelo-50/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.windelo-catamaran.com/en/windelo-50/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.windelo-catamaran.com/en/windelo-50/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.windelo-catamaran.com/en/windelo-50/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.windelo-catamaran.com/en/windelo-50/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.windelo-catamaran.com/en/windelo-50/"
+    }
+  ],
+  "notes": "Draft 1.03 m boards up, 2.32 m boards down. Displacement is the builder's base weight. Sail area is the builder's upwind figure (listed separately: mainsail 92 m2, foresail 43 m2).",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Sailboat Preview: Windelo 50 Yachting",
+      "date": "2024-06-25",
+      "url": "https://www.cruisingworld.com/sailboats/preview-windelo-50-yachting/",
+      "summary": "A preview of the updated Yachting version and its enclosable forward cockpit."
+    }
+  ],
+  "layout": {
+    "cabins": "up to 4 plus skipper",
+    "heads": "2",
+    "berths": "8",
+    "helm": "forward cockpit at the mast foot, can be enclosed",
+    "versions": [
+      "Adventure",
+      "Yachting",
+      "51 Sport"
+    ],
+    "layout_url": "https://yachtway.com/models/windelo-50/",
+    "layout_url_label": "YachtWay Windelo 50 model page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.windelo-catamaran.com/en/windelo-50/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.cruisingworld.com/sailboats/preview-windelo-50-yachting/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.windelo-catamaran.com/en/windelo-50/"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtway.com/models/windelo-50/"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/models/windelo-50/"
+      }
+    ],
+    "notes": "Model page shows the L-shaped galley, 4-cabin layout."
+  },
+  "brand": "content/brands/windelo.json",
+  "builder_key": "Windelo"
+}

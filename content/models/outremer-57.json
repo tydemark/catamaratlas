@@ -1,0 +1,86 @@
+{
+  "name": "Outremer 57",
+  "builder": "Outremer Yachting",
+  "designer": "VPLP",
+  "type": "performance cruising",
+  "first_year": 2026,
+  "loa_m": 17.38,
+  "beam_m": 8.35,
+  "draft_m": 1.36,
+  "displacement_kg": 14300.0,
+  "sail_area_m2": 152.0,
+  "cabins": "3-4",
+  "history": "The Outremer 57 is a VPLP design with styling input from Patrick Le Quément and interiors by Franck Darnet Design. It steers from a single cockpit-level helm with a double seat so two people can helm together. Outremer scheduled the concept for the Cannes Boat Show in September 2026, the first launch for December 2026 and the official unveiling at La Grande-Motte in April 2027.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://catamaran-outremer.com/en/catamarans/outremer-57/"
+    },
+    {
+      "field": "designer",
+      "url": "https://catamaran-outremer.com/en/catamarans/outremer-57/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://catamaran-outremer.com/en/catamarans/outremer-57/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://catamaran-outremer.com/en/catamarans/outremer-57/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://catamaran-outremer.com/en/catamarans/outremer-57/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://catamaran-outremer.com/en/catamarans/outremer-57/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://catamaran-outremer.com/en/catamarans/outremer-57/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://catamaran-outremer.com/en/catamarans/outremer-57/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://catamaran-outremer.com/en/catamarans/outremer-57/"
+    },
+    {
+      "field": "history",
+      "url": "https://catamaran-outremer.com/en/catamarans/outremer-57/"
+    }
+  ],
+  "notes": "Length 17.38 m as listed by Outremer (not labelled LOA). Draft 1.36 m boards up, 2.30 m boards down. Displacement given as 14.3 / 19.7 t; the lower figure is recorded as light. Upwind sail area 152 m2 (mainsail 105 m2 plus Solent jib 47 m2). first_year is the planned launch of hull one in December 2026, from Outremer's page; treat as provisional. Builder country not stated on the page.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3 or 4",
+    "helm": "single cockpit-level helm with double seat",
+    "versions": [
+      "3 cabins",
+      "4 cabins",
+      "Forward port MY Free Space with six configurations"
+    ],
+    "layout_url": "https://catamaran-outremer.com/en/catamarans/outremer-57/",
+    "layout_url_label": "Outremer's Outremer 57 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://catamaran-outremer.com/en/catamarans/outremer-57/"
+      },
+      {
+        "field": "helm",
+        "url": "https://catamaran-outremer.com/en/catamarans/outremer-57/"
+      },
+      {
+        "field": "versions",
+        "url": "https://catamaran-outremer.com/en/catamarans/outremer-57/"
+      }
+    ],
+    "notes": "Plans shown as deck plan, saloon/cockpit view, 3 cabins and 4 cabins. The page mentions a central galley island without saying whether it is in the saloon or a hull."
+  },
+  "builder_key": "Outremer",
+  "brand": "content/brands/outremer.json"
+}

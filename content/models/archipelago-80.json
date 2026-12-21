@@ -1,0 +1,44 @@
+{
+  "name": "Archipelago 80",
+  "builder": "Archipelago Yachts",
+  "builder_country": "United Kingdom",
+  "type": "power",
+  "loa_m": 24.0,
+  "history": "The A80 is the flagship explorer catamaran, unveiled in 2024 with a roof that doubles as a helideck and diesel-electric propulsion as standard. It is said to need only about a metre of water.",
+  "sources": [
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/archipelago-80-a-new-flagship-yacht-dedicated-to-exploration"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/archipelago-80-a-new-flagship-yacht-dedicated-to-exploration"
+    }
+  ],
+  "notes": "Spec sheet gives length 79 ft (24 m) and beam as 26 ft (11 m), which do not agree, so beam is left blank. Engines 2 x 1,300 hp MAN plus 2 x 250 kW electric.",
+  "reviews": [],
+  "layout": {
+    "cabins": "4",
+    "heads": "5",
+    "berths": "8",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://yachtway.com/brands/archipelago-yachts-for-sale/a-80/"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtway.com/brands/archipelago-yachts-for-sale/a-80/"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/brands/archipelago-yachts-for-sale/a-80/"
+      }
+    ],
+    "layout_url": "https://yachtway.com/brands/archipelago-yachts-for-sale/a-80/",
+    "layout_url_label": "YachtWay Archipelago A-80 page"
+  },
+  "brand": "content/brands/archipelago-yachts.json",
+  "builder_key": "Archipelago Yachts"
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Broadblue Rapier 400",
+  "builder": "Broadblue Catamarans",
+  "builder_country": "United Kingdom",
+  "type": "performance cruising",
+  "first_year": 2013,
+  "loa_m": 11.99,
+  "beam_m": 6.7,
+  "draft_m": 1.1,
+  "displacement_kg": 5000.0,
+  "sail_area_m2": 86.0,
+  "cabins": "2",
+  "history": "The Rapier 400 brought the Rapier approach to a 40 ft owner's cruiser with two cabins and two heads. At about five tonnes it is light for its length.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/models/15402-rapier-400"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/broadblue-catamarans/broablue-rapier-400"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/broadblue-catamarans/broablue-rapier-400"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://itboat.com/models/15402-rapier-400"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/broadblue-catamarans/broablue-rapier-400"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/broadblue-catamarans/broablue-rapier-400"
+    },
+    {
+      "field": "cabins",
+      "url": "https://itboat.com/models/15402-rapier-400"
+    }
+  ],
+  "notes": "Sail area is mainsail 58 m2 plus jib 28 m2. Displacement is dry.",
+  "reviews": [],
+  "layout": {
+    "cabins": "2",
+    "heads": "2",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://itboat.com/models/15402-rapier-400"
+      },
+      {
+        "field": "heads",
+        "url": "https://itboat.com/models/15402-rapier-400"
+      }
+    ]
+  },
+  "brand": "content/brands/rapier.json",
+  "builder_key": "Rapier"
+}

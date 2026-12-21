@@ -1,0 +1,97 @@
+{
+  "name": "Fountaine Pajot MY44",
+  "builder": "Fountaine Pajot",
+  "builder_country": "France",
+  "designer": "Andrieu Yacht Design and Andreani Design (Daniel Andrieu, Pierangelo Andreani)",
+  "type": "power",
+  "first_year": 2017,
+  "loa_m": 13.4,
+  "beam_m": 6.61,
+  "draft_m": 1.3,
+  "displacement_kg": 22500.0,
+  "cabins": "4",
+  "history": "Fountaine Pajot, in the power catamaran business since 1998, launched the MY44 for 2017 with styling by Italian architect Pierangelo Andreani and naval architecture by Daniel Andrieu. Volvo Penta IPS pod drives make it easy to handle, and a sheltered aft cockpit and large saloon define the layout. Testers singled out how liveable it is, with three- or four-cabin plans and an optional fifth berth forward.",
+  "notes": "Three- or four-cabin layouts, up to five with the nacelle locker converted; cabins records the common maximum. Engines twin Volvo Penta IPS400 300 hp on the Boating NZ test boat; IPS500/IPS600 per Yachting.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.boatingnz.co.nz/boat-reviews/fountaine-pajot-my44"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boatingnz.co.nz/boat-reviews/fountaine-pajot-my44"
+    },
+    {
+      "field": "designer",
+      "url": "https://yachtingmagazine.com/fountain-pajot-my44-reviewed"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boatingnz.co.nz/boat-reviews/fountaine-pajot-my44"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boatingnz.co.nz/boat-reviews/fountaine-pajot-my44"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boatingnz.co.nz/boat-reviews/fountaine-pajot-my44"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boatingnz.co.nz/boat-reviews/fountaine-pajot-my44"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boatingnz.co.nz/boat-reviews/fountaine-pajot-my44"
+    },
+    {
+      "field": "cabins",
+      "url": "https://yachtingmagazine.com/fountain-pajot-my44-reviewed"
+    },
+    {
+      "field": "history",
+      "url": "https://yachtingmagazine.com/fountain-pajot-my44-reviewed"
+    }
+  ],
+  "reviews": [
+    {
+      "publication": "Boating New Zealand",
+      "title": "Fountaine Pajot MY44",
+      "date": "2017-09-18",
+      "url": "https://www.boatingnz.co.nz/boat-reviews/fountaine-pajot-my44",
+      "summary": "John Eichelsheim rates it four stars, praising its liveability, IPS handling and sheltered aft cockpit."
+    },
+    {
+      "publication": "Yachting",
+      "title": "Fountain Pajot MY44 Reviewed",
+      "date": "2018-12-11",
+      "url": "https://yachtingmagazine.com/fountain-pajot-my44-reviewed",
+      "summary": "Tom Serio finds the family-friendly layout, good speed and twin-hull stability a strong draw for adventurous owners."
+    }
+  ],
+  "builder_key": "Fountaine Pajot",
+  "layout": {
+    "cabins": "3",
+    "heads": "3",
+    "versions": [],
+    "layout_url": "https://yachtway.com/models/fountaine-pajot-my-44/",
+    "layout_url_label": "YachtWay Fountaine Pajot MY 44 model page",
+    "sources": [
+      {
+        "field": "notes",
+        "url": "https://www.yachtbuyer.com/en-gb/news/fountaine-pajot-launches-new-model-and-renames-existing-models"
+      },
+      {
+        "field": "cabins",
+        "url": "https://yachtway.com/models/fountaine-pajot-my-44/"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtway.com/models/fountaine-pajot-my-44/"
+      }
+    ],
+    "notes": "Renamed MY6 in February 2021, when the MY4.S was announced. Layout not found in this round."
+  },
+  "brand": "content/brands/fountaine-pajot.json"
+}

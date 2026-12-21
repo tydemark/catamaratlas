@@ -1,0 +1,93 @@
+{
+  "name": "World Cat 320 DC",
+  "builder": "World Cat",
+  "builder_country": "United States",
+  "type": "power",
+  "first_year": 2016,
+  "loa_m": 9.8,
+  "beam_m": 3.2,
+  "draft_m": 0.41,
+  "displacement_kg": 5261.67,
+  "cabins": "1 (sleeps 2)",
+  "history": "World Cat built its first boat in Greenville, North Carolina, in 1998, tracing its roots to Glacier Bay boats from the Pacific Northwest, and later moved production to Tarboro. The 320 DC, introduced in 2016, is the dual-console version of the hull already used for the 320 Express Cabin and 320 Center Console. It runs on twin outboards up to 600 hp in total.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.saltwatersportsman.com/?p=48348"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://worldcat.com/about-us/history/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://worldcat.com/about-us/history/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.saltwatersportsman.com/?p=48348"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.saltwatersportsman.com/?p=48348"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.saltwatersportsman.com/?p=48348"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.saltwatersportsman.com/?p=48348"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.tradeaboat.com.au/news-reviews/7950-review-world-cat-320-dc-power-catamaran"
+    },
+    {
+      "field": "history",
+      "url": "https://worldcat.com/about-us/history/"
+    }
+  ],
+  "notes": "Length 32 ft 2 in (SWS) matches TradeABoat's 9.8 m. Weight 11,600 lb (SWS) matches TradeABoat's 5,262 kg dry. TradeABoat's draft of '41m' is evidently 0.41 m, matching SWS's 16 in. Cabin: overnight capacity of two (TradeABoat).",
+  "reviews": [
+    {
+      "publication": "Salt Water Sportsman",
+      "title": "Boat Review: World Cat 320DC",
+      "date": "2016-04-05",
+      "url": "https://www.saltwatersportsman.com/?p=48348",
+      "summary": "Dave Lear describes the dual-console layout with an enclosed head and convertible berths on twin Yamaha F300s."
+    },
+    {
+      "publication": "TradeABoat",
+      "title": "Review: World Cat 320 DC Power Catamaran",
+      "url": "https://www.tradeaboat.com.au/news-reviews/7950-review-world-cat-320-dc-power-catamaran",
+      "summary": "Reviews the Australian import on twin Yamaha 300s after its on-water debut at the Sydney Boat Show."
+    }
+  ],
+  "builder_key": "World Cat",
+  "layout": {
+    "cabins": "Console cabin; sleeps 2",
+    "heads": "1 enclosed head",
+    "berths": "Convertible berths for 2",
+    "helm": "dual console",
+    "versions": [],
+    "layout_url": "https://yachtway.com/models/world-cat-320-dc/",
+    "layout_url_label": "YachtWay World Cat 320 DC model page",
+    "sources": [
+      {
+        "field": "heads",
+        "url": "https://www.saltwatersportsman.com/?p=48348"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.tradeaboat.com.au/news-reviews/7950-review-world-cat-320-dc-power-catamaran"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.saltwatersportsman.com/?p=48348"
+      }
+    ],
+    "notes": "From the existing record's sources. No layout drawing page opened this round."
+  },
+  "brand": "content/brands/world-cat.json"
+}

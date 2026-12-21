@@ -1,0 +1,60 @@
+{
+  "name": "Prout Quest 31",
+  "builder": "G. Prout & Sons",
+  "builder_country": "United Kingdom",
+  "designer": "Prout (in-house)",
+  "type": "classic cruising",
+  "first_year": 1978,
+  "loa_m": 9.45,
+  "beam_m": 4.34,
+  "draft_m": 0.79,
+  "displacement_kg": 3175.15,
+  "sail_area_m2": 41.16,
+  "history": "The Quest 31 was a compact Prout cruiser that the Prout brothers reportedly rated their best catamaran, though it was known to slam when sailing upwind. It is a fibreglass masthead sloop on twin keels with a single 15 hp diesel. It was later developed into the heavier Quest 33CS.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/G._Prout_%26_Sons"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/G._Prout_%26_Sons"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.listingsport.com/fr/sailboats/prout/quest-31"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/G._Prout_%26_Sons"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.listingsport.com/fr/sailboats/prout/quest-31"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.listingsport.com/fr/sailboats/prout/quest-31"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.listingsport.com/fr/sailboats/prout/quest-31"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.listingsport.com/fr/sailboats/prout/quest-31"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.listingsport.com/fr/sailboats/prout/quest-31"
+    },
+    {
+      "field": "history",
+      "url": "https://katamarans.com/product-tag/prout"
+    }
+  ],
+  "notes": "Launch year conflicts: Wikipedia 1978, katamarans.com 1976, listingsport 1970 (listingsport looks unreliable on dates). LWL 28.5 ft. Draft 2.58 ft is the maximum; listingsport text also gives up to 2.89 ft loaded. Specs are listingsport only, so treat as provisional.",
+  "reviews": [],
+  "builder_key": "Prout",
+  "brand": "content/brands/prout.json"
+}

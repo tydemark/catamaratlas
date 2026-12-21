@@ -1,0 +1,43 @@
+{
+  "name": "Max Cruise Marine 55SC",
+  "builder": "Max Cruise Marine",
+  "builder_country": "Vietnam",
+  "designer": "Terry Dewhurst",
+  "type": "performance cruising",
+  "loa_m": 16.8,
+  "beam_m": 8.5,
+  "draft_m": 1.4,
+  "displacement_kg": 12000.0,
+  "sail_area_m2": 146.32,
+  "history": "The 55SC is the flagship of the range, built by composite infusion with a customisable interior. One example crossed the Pacific without refuelling, using its hybrid propulsion.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.katamarans.com/max-cruise-marine-catamarans/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/max-55sc-performance-and-hybrid-propulsion"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/max-55sc-performance-and-hybrid-propulsion"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/max-55sc-performance-and-hybrid-propulsion"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/max-55sc-performance-and-hybrid-propulsion"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/max-55sc-performance-and-hybrid-propulsion"
+    }
+  ],
+  "notes": "Draft is with skeg keels; daggerboards optional. Sail area is mainsail 96.53 m2 plus genoa 49.79 m2.",
+  "reviews": [],
+  "brand": "content/brands/max-cruise-marine.json",
+  "builder_key": "Max Cruise Marine"
+}

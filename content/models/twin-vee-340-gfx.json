@@ -1,0 +1,37 @@
+{
+  "name": "Twin Vee 340 GFX",
+  "builder": "Twin Vee",
+  "builder_country": "United States",
+  "type": "power",
+  "first_year": 2021,
+  "loa_m": 10.52,
+  "beam_m": 3.45,
+  "draft_m": 0.51,
+  "history": "The 340 GFX is a centre-console power catamaran from Twin Vee PowerCats in Florida, listed in production from 2021. It is a fibreglass fishing boat built for twin outboards and rated CE category B.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://itboat.com/models/14067-twin-vee-powercats-340-center-console-gfx"
+    },
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/models/14067-twin-vee-powercats-340-center-console-gfx"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://itboat.com/models/14067-twin-vee-powercats-340-center-console-gfx"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://itboat.com/models/14067-twin-vee-powercats-340-center-console-gfx"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://itboat.com/models/14067-twin-vee-powercats-340-center-console-gfx"
+    }
+  ],
+  "notes": "Listed as the 340 Center Console GFX; a later GFX2 version is also sold.",
+  "reviews": [],
+  "brand": "content/brands/twin-vee.json",
+  "builder_key": "Twin Vee"
+}

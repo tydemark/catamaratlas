@@ -1,0 +1,107 @@
+{
+  "name": "Prout 38",
+  "builder": "G. Prout & Sons",
+  "builder_country": "United Kingdom",
+  "designer": "Prout (in-house)",
+  "type": "classic cruising",
+  "first_year": 1998,
+  "last_year": 2002,
+  "loa_m": 11.58,
+  "beam_m": 5.31,
+  "draft_m": 0.99,
+  "displacement_kg": 6499.98,
+  "sail_area_m2": 65.71,
+  "cabins": "3 doubles",
+  "history": "Launched in 1998, the Prout 38 refreshed the range with an aft-stepped mast, a sunken galley and an interior for three couples. It was built until Prout's closure in 2002, after which Broadblue took over the moulds, built later versions and developed the Broadblue 385. Bob Perry judged it a well-designed boat for introducing a family to multihull cruising.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/G._Prout_%26_Sons"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/G._Prout_%26_Sons"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.catamaransite.com/brand/prout-38/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/G._Prout_%26_Sons"
+    },
+    {
+      "field": "last_year",
+      "url": "https://katamarans.com/product-tag/prout"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boats.com/reviews/perry-design-review-prout-38"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boats.com/reviews/perry-design-review-prout-38"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boats.com/reviews/perry-design-review-prout-38"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boats.com/reviews/perry-design-review-prout-38"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boats.com/reviews/perry-design-review-prout-38"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boats.com/reviews/perry-design-review-prout-38"
+    },
+    {
+      "field": "history",
+      "url": "https://www.catamaransite.com/brand/prout-38/"
+    }
+  ],
+  "notes": "Beam 17 ft 5 in (Perry); catamaransite gives 17.5 ft / 5.25 m. Displacement is dry/light (14,330 lb); Perry gives 20,170 lb maximum loaded. Draft 3 ft 3 in light. Sail area 707.32 sq ft. LWL 34 ft 6 in. Not the same boat as the South African Prout 38 Manta (separate record). A boat described as a Prout 38 could be either; build year and country tell them apart.",
+  "reviews": [
+    {
+      "publication": "boats.com (Perry Design Review)",
+      "title": "Perry Design Review: Prout 38",
+      "date": "2000-08-25",
+      "url": "https://www.boats.com/reviews/perry-design-review-prout-38",
+      "summary": "Bob Perry finds the 38 a well-proportioned family cruiser with a sunken galley and a three-couple layout."
+    },
+    {
+      "publication": "Multihulls World",
+      "title": "Prout 38, the new British wave",
+      "url": "https://www.multihulls-world.com/review/catamaran/prout-38-the-new-british-wave",
+      "summary": "A test from issue 44 (Feb/Mar 1999) presenting the 38 as an easy-handling update of the Prout range with a panoramic coachroof."
+    }
+  ],
+  "layout": {
+    "cabins": "3 doubles (three couples)",
+    "heads": "1, port hull",
+    "galley": "down",
+    "versions": [],
+    "layout_url": "https://www.catamaransite.com/brand/prout-38/",
+    "layout_url_label": "Catamaransite Prout 38 layouts",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boats.com/reviews/perry-design-review-prout-38"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boats.com/reviews/perry-design-review-prout-38"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.boats.com/reviews/perry-design-review-prout-38"
+      }
+    ],
+    "notes": "Galley sunk into the starboard hull; cool box in the forward stateroom."
+  },
+  "builder_key": "Prout",
+  "brand": "content/brands/prout.json"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "VisionF 101",
+  "builder": "VisionF Yachts",
+  "builder_country": "Turkey",
+  "type": "power",
+  "first_year": 2025,
+  "loa_m": 30.7,
+  "history": "Launched in November 2025, the 101 is the yard's aluminium flagship, built to RINA commercial class standards with four Volvo Penta IPS 1350 drives. It has an owner's suite, en suite guest staterooms and crew quarters for five.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://www.yachtsandyachting.com/news/291663/VISIONF-Yachts-launches-307m-aluminium-catamaran"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yachtsandyachting.com/news/291663/VISIONF-Yachts-launches-307m-aluminium-catamaran"
+    }
+  ],
+  "notes": "Guest cabin count unclear on the launch article (three or four guest cabins plus owner suite).",
+  "reviews": [],
+  "layout": {
+    "cabins": "5",
+    "heads": "6",
+    "berths": "3 doubles and 3 singles",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yachtbuyer.com/en-us/visionf/new/visionf-101-superline"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.yachtbuyer.com/en-us/visionf/new/visionf-101-superline"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.yachtbuyer.com/en-us/visionf/new/visionf-101-superline"
+      }
+    ],
+    "layout_url": "https://www.yachtbuyer.com/en-us/visionf/new/visionf-101-superline",
+    "layout_url_label": "YachtBuyer VisionF 101 page",
+    "layout_note": "Deck plans for each deck; 1 more crew cabin"
+  },
+  "brand": "content/brands/visionf-yachts.json",
+  "builder_key": "VisionF Yachts"
+}

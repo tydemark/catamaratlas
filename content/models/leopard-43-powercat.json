@@ -1,0 +1,113 @@
+{
+  "name": "Leopard 43 Powercat",
+  "builder": "Leopard Catamarans",
+  "builder_country": "South Africa",
+  "designer": "Simonis Voogd",
+  "type": "power",
+  "first_year": 2016,
+  "loa_m": 13.0,
+  "beam_m": 6.73,
+  "draft_m": 0.94,
+  "displacement_kg": 11781.61,
+  "cabins": "3 or 4",
+  "history": "The 43 PC followed the 39 as Leopard's second flybridge powercat, sold to owners and to The Moorings as the 433 PC. It moved the engines forward under the aft berths and added a flybridge galley module.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.boats.com/reviews/leopard-43-pcmoorings-433-power-catamaran-review/"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.boats.com/reviews/leopard-43-pcmoorings-433-power-catamaran-review/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boats.com/reviews/leopard-43-pcmoorings-433-power-catamaran-review/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boats.com/reviews/leopard-43-pcmoorings-433-power-catamaran-review/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boats.com/reviews/leopard-43-pcmoorings-433-power-catamaran-review/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boats.com/reviews/leopard-43-pcmoorings-433-power-catamaran-review/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boats.com/reviews/leopard-43-pcmoorings-433-power-catamaran-review/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boats.com/reviews/leopard-43-pcmoorings-433-power-catamaran-review/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boats.com/reviews/leopard-43-pcmoorings-433-power-catamaran-review/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boats.com/reviews/leopard-43-pcmoorings-433-power-catamaran-review/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boats.com/reviews/leopard-43-pcmoorings-433-power-catamaran-review/"
+    }
+  ],
+  "notes": "Converted from 42 ft 8 in, 22 ft 1 in, 3 ft 1 in, 25,974 lb. First year from the 2016 owner's boat tested by boats.com.",
+  "reviews": [
+    {
+      "publication": "boats.com",
+      "title": "Leopard 43 pc/Moorings 433 Power Catamaran Review",
+      "date": "2017-01-16",
+      "url": "https://www.boats.com/reviews/leopard-43-pcmoorings-433-power-catamaran-review/",
+      "summary": "Zuzana Prochazka finds it easy to handle and stable at anchor, with only small complaints about deck gear."
+    }
+  ],
+  "layout": {
+    "cabins": "3 or 4",
+    "heads": "2 to 4",
+    "berths": "Owner's version gives the whole starboard hull to the master stateroom",
+    "galley": "up",
+    "helm": "flybridge to starboard",
+    "versions": [
+      "3-cabin owner",
+      "Moorings 433 charter",
+      "4-cabin"
+    ],
+    "layout_url": "https://yachtway.com/models/leopard-catamarans-43-powercat/",
+    "layout_url_label": "YachtWay Leopard 43 Powercat model page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boats.com/reviews/leopard-43-pcmoorings-433-power-catamaran-review/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boats.com/reviews/leopard-43-pcmoorings-433-power-catamaran-review/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boats.com/reviews/leopard-43-pcmoorings-433-power-catamaran-review/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.boats.com/reviews/leopard-43-pcmoorings-433-power-catamaran-review/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boats.com/reviews/leopard-43-pcmoorings-433-power-catamaran-review/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.boats.com/reviews/leopard-43-pcmoorings-433-power-catamaran-review/"
+      }
+    ],
+    "notes": "L-shaped galley in the forward starboard corner of the saloon."
+  },
+  "brand": "content/brands/leopard.json",
+  "builder_key": "Leopard"
+}

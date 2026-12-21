@@ -1,0 +1,88 @@
+{
+  "name": "Hobie 17",
+  "builder": "Hobie Cat",
+  "builder_country": "United States",
+  "designer": "John Wake",
+  "type": "beach",
+  "first_year": 1985,
+  "loa_m": 5.18,
+  "beam_m": 2.41,
+  "draft_m": 0.46,
+  "displacement_kg": 142.88,
+  "sail_area_m2": 15.61,
+  "cabins": "none",
+  "history": "John Wake drew the Hobie 17 as a singlehanded racer, and Hobie Cat put it into production in 1985. It sold well from launch, fleets formed across North America, Europe and Australia, and it gained international class status in 1990. The base boat is cat rigged, while the Sport version adds a jib.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/Hobie_17"
+    },
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Hobie_17"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Hobie_17"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Hobie_17"
+    },
+    {
+      "field": "type",
+      "url": "https://en.wikipedia.org/wiki/Hobie_17"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Hobie_17"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Hobie_17"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Hobie_17"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Hobie_17"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Hobie_17"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Hobie_17"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Hobie_17"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Hobie_17"
+    }
+  ],
+  "notes": "Draft is with centreboard down. Weight is the original design weight of 315 lb; later hulls were thickened to 330 to 350 lb. Sail area is the mainsail alone (cat rig). Wikipedia says the boat was built until 2004 to 2005, so last_year is left null.",
+  "reviews": [],
+  "builder_key": "Hobie Cat",
+  "brand": "content/brands/hobie-cat.json",
+  "commons_category": "Category:Hobie 17",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Hobie_17_catamaran_sailboat_Myrtle's_Folly_2657.jpg/960px-Hobie_17_catamaran_sailboat_Myrtle's_Folly_2657.jpg",
+      "commons_file": "Hobie 17 catamaran sailboat Myrtle's Folly 2657.jpg",
+      "width": 1333,
+      "height": 1769,
+      "credit": "Ahunt",
+      "licence": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hobie_17_catamaran_sailboat_Myrtle's_Folly_2657.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Edel Cat 35",
+  "builder": "Edel Catamarans",
+  "builder_country": "France",
+  "designer": "Maurice Edel",
+  "type": "cruising",
+  "hulls_built": "more than 100",
+  "loa_m": 10.6,
+  "beam_m": 6.04,
+  "displacement_kg": 5800.0,
+  "history": "Maurice Edel's Cat 35 was one of the most widely built French cruising catamarans of its time, with more than a hundred produced. It served both charter fleets and private owners, which keeps used examples easy to find. Multihulls World tested it in 1999 and called it a sure thing on the used market.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/review/catamaran/edel-cat-35-a-sure-thing"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://multihulls-world.com/technical-specifications/edel-catamarans/edel-cat-35"
+    },
+    {
+      "field": "designer",
+      "url": "https://multihulls-world.com/technical-specifications/edel-catamarans/edel-cat-35"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://www.multihulls-world.com/review/catamaran/edel-cat-35-a-sure-thing"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://multihulls-world.com/technical-specifications/edel-catamarans/edel-cat-35"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://multihulls-world.com/technical-specifications/edel-catamarans/edel-cat-35"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://multihulls-world.com/technical-specifications/edel-catamarans/edel-cat-35"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/review/catamaran/edel-cat-35-a-sure-thing"
+    }
+  ],
+  "notes": "Also sold as the Edel 35 and Adventure 10M. Good Old Boat gives 1985 to 1995 and over 130 built, but its data page has clear errors (198 lb displacement), so years are left null.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Edel Cat 35: A sure thing",
+      "date": "2021-04-15",
+      "url": "https://www.multihulls-world.com/review/catamaran/edel-cat-35-a-sure-thing",
+      "summary": "A used-boat test (first printed in 1999) recommending the Edel Cat 35 as a proven charter and private cruiser that is easy to find secondhand."
+    }
+  ],
+  "builder_key": "Edel",
+  "brand": "content/brands/edel.json"
+}

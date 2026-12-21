@@ -1,0 +1,16 @@
+{
+  "name": "Knysna",
+  "listed": true,
+  "full_name": "Knysna Yacht Company",
+  "found": true,
+  "country": "South Africa",
+  "status": "active",
+  "website": "https://www.knysnayachtco.com/",
+  "summary": "Knysna Yacht Company is a boutique builder of bluewater sailing catamarans in Knysna on South Africa's Garden Route. It builds a small number of owner-specified boats a year, with the 550 now leading the range.",
+  "makes": "bluewater sailing catamarans",
+  "sources": [
+    "https://www.knysnayachtco.com/",
+    "https://sailboatdata.com/builder/knysna-yacht-company/",
+    "https://www.cruisingworld.com/?p=62298"
+  ]
+}

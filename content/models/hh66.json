@@ -1,0 +1,95 @@
+{
+  "name": "HH66",
+  "builder": "HH Catamarans",
+  "builder_country": "China",
+  "designer": "Morrelli & Melvin (Gino Morrelli)",
+  "type": "performance cruising",
+  "first_year": 2016,
+  "loa_m": 20.09,
+  "beam_m": 8.69,
+  "draft_m": 3.99,
+  "displacement_kg": 16664.98,
+  "cabins": "3 or 4",
+  "history": "The HH66 launched HH Catamarans, the brand founded by New Zealander Paul Hakes and manufacturer Hudson Wang, with hull one R-Six starting sea trials in Xiamen, China, in April 2016. It is a carbon luxury cruiser from Gino Morrelli's drawing board, priced near US$4 million and usually run with professional crew.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.boats.com/reviews/hh66-catamaran-review"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.boats.com/reviews/hh66-catamaran-review"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boats.com/reviews/hh66-catamaran-review"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.cruisingworld.com/hh-catamarans-launches-first-boat/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.cruisingworld.com/hh-catamarans-launches-first-boat/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boats.com/reviews/hh66-catamaran-review"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boats.com/reviews/hh66-catamaran-review"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boats.com/reviews/hh66-catamaran-review"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boats.com/reviews/hh66-catamaran-review"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boats.com/reviews/hh66-catamaran-review"
+    },
+    {
+      "field": "history",
+      "url": "https://www.cruisingworld.com/hh-catamarans-launches-first-boat/"
+    }
+  ],
+  "notes": "Converted from boats.com imperial figures: LOA 65 ft 11 in, beam 28 ft 6 in, draft 13 ft 1 in boards down (5 ft boards up), displacement 36,740 lb.",
+  "reviews": [
+    {
+      "publication": "boats.com",
+      "title": "HH66 Catamaran Review",
+      "url": "https://www.boats.com/reviews/hh66-catamaran-review",
+      "summary": "Zuzana Prochazka praises the finish and push-button systems but sees it as a demanding boat best sailed with professional crew."
+    }
+  ],
+  "builder_key": "HH",
+  "layout": {
+    "helm": "twin aft helms (SC) or forward helm in saloon (SCF)",
+    "versions": [
+      "HH66-SC (aft helms)",
+      "HH66-SCF (forward helm, forward cockpit)"
+    ],
+    "layout_url": "https://www.hhcatamarans.com/hh66",
+    "layout_url_label": "HH Catamarans' HH66 page (general arrangements)",
+    "sources": [
+      {
+        "field": "helm",
+        "url": "https://www.hhcatamarans.com/hh66"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.hhcatamarans.com/hh66"
+      },
+      {
+        "field": "layout_url",
+        "url": "https://www.hhcatamarans.com/hh66"
+      }
+    ],
+    "notes": "Cabin and head counts not stated in page text; two GA drawings shown on the page."
+  },
+  "brand": "content/brands/hh.json"
+}

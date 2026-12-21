@@ -1,0 +1,94 @@
+{
+  "name": "Dragonfly 28",
+  "builder": "Quorning Boats",
+  "builder_country": "Denmark",
+  "designer": "Jens Quorning and Olsen Design",
+  "type": "trimaran",
+  "first_year": 2008,
+  "loa_m": 9.05,
+  "beam_m": 6.5,
+  "draft_m": 0.4,
+  "displacement_kg": 2100.0,
+  "sail_area_m2": 55.5,
+  "cabins": "2",
+  "history": "The Dragonfly 28 replaced the long-running Dragonfly 800 Swing Wing, of which about 300 were built, and was presented in January 2009. Its floats fold in to an overall width of 2.54 m.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.boat-specs.com/sailing/sailboats/quorning-boats/dragonfly-28-touring"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boat-specs.com/sailing/sailboats/quorning-boats/dragonfly-28-touring"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boat-specs.com/sailing/sailboats/quorning-boats/dragonfly-28-touring"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boat-specs.com/sailing/sailboats/quorning-boats/dragonfly-28-touring"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/quorning-boats/dragonfly-28-touring"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/quorning-boats/dragonfly-28-touring"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/quorning-boats/dragonfly-28-touring"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boat-specs.com/sailing/sailboats/quorning-boats/dragonfly-28-touring"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boat-specs.com/sailing/sailboats/quorning-boats/dragonfly-28-touring"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boat-specs.com/sailing/sailboats/quorning-boats/dragonfly-28-touring"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Dragonfly_Trimarans"
+    }
+  ],
+  "notes": "Figures for the Touring version. boat-specs gives first year 2008; Wikipedia says presented January 2009. LOA 9.05 m, hull length 8.75 m. Draft 0.40 m appendages up, 1.70 m down. Displacement light. Sail area is mainsail plus jib.",
+  "reviews": [],
+  "layout": {
+    "cabins": "2",
+    "heads": "1",
+    "berths": "6",
+    "helm": "single tiller",
+    "versions": [
+      "Touring"
+    ],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/quorning-boats/dragonfly-28-touring",
+    "layout_url_label": "Boat-Specs Dragonfly 28 Touring page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boat-specs.com/sailing/sailboats/quorning-boats/dragonfly-28-touring"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boat-specs.com/sailing/sailboats/quorning-boats/dragonfly-28-touring"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/quorning-boats/dragonfly-28-touring"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boat-specs.com/sailing/sailboats/quorning-boats/dragonfly-28-touring"
+      }
+    ]
+  },
+  "brand": "content/brands/dragonfly.json",
+  "builder_key": "Dragonfly"
+}

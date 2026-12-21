@@ -1,0 +1,37 @@
+{
+  "name": "Stealth X 43",
+  "builder": "Asia Catamarans",
+  "builder_country": "Thailand",
+  "designer": "Alan Carwardine",
+  "type": "performance cruising",
+  "loa_m": 13.1,
+  "beam_m": 6.4,
+  "draft_m": 0.82,
+  "history": "The X Series 43 is a cruising-oriented Stealth by Alan Carwardine that has also done well in regattas. The second hull was completed in 2023.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.boatingnz.co.nz/?p=160946"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boatingnz.co.nz/?p=160946"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boatingnz.co.nz/?p=160946"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boatingnz.co.nz/?p=160946"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boatingnz.co.nz/?p=160946"
+    }
+  ],
+  "notes": "Figures from the 2023 hull's sale listing; draft likely boards up. Listing gives 6 berths.",
+  "reviews": [],
+  "brand": "content/brands/asia-catamarans.json",
+  "builder_key": "Asia Catamarans"
+}

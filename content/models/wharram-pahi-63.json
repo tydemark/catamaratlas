@@ -1,0 +1,65 @@
+{
+  "name": "Wharram Pahi 63",
+  "builder": "Home built from plans",
+  "builder_country": "United Kingdom",
+  "designer": "James Wharram and Hanneke Boon",
+  "type": "cruising",
+  "first_year": 1986,
+  "hulls_built": "about 11 sailing examples documented",
+  "loa_m": 19.2,
+  "beam_m": 8.53,
+  "draft_m": 1.52,
+  "sail_area_m2": 130.06,
+  "cabins": "private hull cabins; layout for 8 to 10 people",
+  "history": "The Pahi 63 is the largest Wharram design, a Polynesian-style double canoe for expedition and group cruising. The flagship Spirit of Gaia was built between 1987 and 1992, and Wharram's team sailed her into the Pacific and around the world from 1994 to 1998 to study Indo-Pacific canoe craft. Boats are built in plywood, epoxy and glass, with an estimated 4,000 hours of work.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://goodoldboat.com/saildata/boat/wharram-pahi-63/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/James_Wharram"
+    },
+    {
+      "field": "designer",
+      "url": "https://goodoldboat.com/saildata/boat/wharram-pahi-63/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://goodoldboat.com/saildata/boat/wharram-pahi-63/"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://goodoldboat.com/saildata/boat/wharram-pahi-63/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.wharram.com/?p=916"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.wharram.com/?p=916"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.wharram.com/?p=916"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.wharram.com/?p=916"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.wharram.com/?p=916"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/James_Wharram"
+    }
+  ],
+  "notes": "Draft is 3 to 5 ft; the maximum is given. Wharram lists weight as 8 tons with 4.5 tons load capacity without stating the ton, so displacement is left null. Sail area is for the Wharram Wingsail schooner rig. Good Old Boat dates the design to 1986 with first launch in 1992.",
+  "reviews": [],
+  "builder_key": "Wharram",
+  "brand": "content/brands/wharram.json"
+}

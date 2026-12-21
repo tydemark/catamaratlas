@@ -1,0 +1,22 @@
+{
+  "name": "PowerCat 3000 Sports",
+  "builder": "Powercat Marine",
+  "builder_country": "Australia",
+  "type": "power",
+  "loa_m": 9.4,
+  "history": "The PowerCat 3000 is a 9.4 m sports cruiser catamaran that won the 2006 AMIF Fishing Boat of the Year award in the non-trailerable class. It has a single cabin with a double berth and runs twin outboards.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.tradeaboat.com.au/news-reviews/9737-power-cat-2400-sports-review"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boatsonline.com.au/boats-for-sale/used/power-boats/powercat-3000-sports-targa/328979"
+    }
+  ],
+  "notes": "Seen as the 3000 Sports Targa and 3000 Sports Cat. Award noted in the tradeaboat 2400 review.",
+  "reviews": [],
+  "brand": "content/brands/powercat-marine.json",
+  "builder_key": "Powercat Marine"
+}

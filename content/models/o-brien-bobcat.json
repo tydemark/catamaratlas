@@ -1,0 +1,73 @@
+{
+  "name": "O'Brien Bobcat",
+  "builder": "Tom Lack",
+  "builder_country": "United Kingdom",
+  "designer": "Bill O'Brien",
+  "type": "classic cruising",
+  "first_year": 1965,
+  "hulls_built": "more than 200",
+  "loa_m": 8.08,
+  "beam_m": 4.27,
+  "draft_m": 0.63,
+  "displacement_kg": 2034.0,
+  "cabins": "6 berths",
+  "history": "Launched in 1965, Bill O'Brien's Bobcat was one of the first production cruising catamarans on the market and sold more than 200 boats. It was built by Tom Lack in GRP-sheathed marine ply, experience that led him to create the Catalac range. Heavy for its size at about two tonnes, it carries loads well and suits a motor-sailing style.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.yachtingmonthly.com/uncategorized/bobcat-10063"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.yachtsnet.co.uk/archives/catalac-8m/catalac-8m.htm"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.yachtingmonthly.com/uncategorized/bobcat-10063"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.yachtingmonthly.com/uncategorized/bobcat-10063"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://www.yachtingmonthly.com/uncategorized/bobcat-10063"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yachtingmonthly.com/uncategorized/bobcat-10063"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yachtingmonthly.com/uncategorized/bobcat-10063"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.yachtingmonthly.com/uncategorized/bobcat-10063"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.yachtingmonthly.com/uncategorized/bobcat-10063"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yachtingmonthly.com/uncategorized/bobcat-10063"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtingmonthly.com/uncategorized/bobcat-10063"
+    }
+  ],
+  "notes": "Metric figures as given by Yachting Monthly (26 ft 6 in, 14 ft, 2 ft 1 in, 4,480 lb). Plywood construction is prone to rot.",
+  "reviews": [
+    {
+      "publication": "Yachting Monthly",
+      "title": "Bobcat",
+      "date": "2009-07-09",
+      "url": "https://www.yachtingmonthly.com/uncategorized/bobcat-10063",
+      "summary": "A used-boat guide calling the Bobcat a cheap way to try multihull cruising, provided the plywood structure is sound."
+    }
+  ],
+  "builder_key": "O'Brien Boat Company",
+  "brand": "content/brands/o-brien-boat-company.json"
+}

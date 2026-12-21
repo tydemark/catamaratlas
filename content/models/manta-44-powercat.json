@@ -1,0 +1,37 @@
+{
+  "name": "Manta 44 PowerCat",
+  "builder": "Manta Catamarans",
+  "builder_country": "United States",
+  "type": "power",
+  "loa_m": 13.41,
+  "beam_m": 6.4,
+  "draft_m": 1.07,
+  "cabins": "3",
+  "history": "The Manta 44 PowerCat is a motor version of the Manta 42 sailing catamaran, built for liveaboard and long-range cruising. It has three staterooms, with the owner's cabin in the port hull.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.goodoldboat.com/saildata/boat/manta-38"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://worthavenueyachts.com/yachts-for-sale/2006-manta-44-powercat"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://worthavenueyachts.com/yachts-for-sale/2006-manta-44-powercat"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://worthavenueyachts.com/yachts-for-sale/2006-manta-44-powercat"
+    },
+    {
+      "field": "cabins",
+      "url": "https://worthavenueyachts.com/yachts-for-sale/2006-manta-44-powercat"
+    }
+  ],
+  "notes": "Figures from a 2006 boat listing.",
+  "reviews": [],
+  "brand": "content/brands/manta-catamarans.json",
+  "builder_key": "Manta Catamarans"
+}

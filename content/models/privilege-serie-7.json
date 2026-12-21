@@ -1,0 +1,66 @@
+{
+  "name": "Privilège Série 7",
+  "builder": "Privilège Marine",
+  "builder_country": "France",
+  "type": "cruising",
+  "first_year": 2016,
+  "loa_m": 22.7,
+  "beam_m": 10.9,
+  "draft_m": 2.45,
+  "displacement_kg": 44000.0,
+  "cabins": "5",
+  "history": "The Série 7 was a 74 ft flagship introduced in 2016, aimed at owners wanting a crewed ocean cruiser with five guest cabins. It is now listed as discontinued.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/models/7005-privilege-serie-7"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://itboat.com/models/7005-privilege-serie-7"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://itboat.com/models/7005-privilege-serie-7"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://itboat.com/models/7005-privilege-serie-7"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://itboat.com/models/7005-privilege-serie-7"
+    },
+    {
+      "field": "cabins",
+      "url": "https://itboat.com/models/7005-privilege-serie-7"
+    }
+  ],
+  "notes": "Displacement is half load. Discontinued; end year not given.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3",
+    "heads": "3",
+    "berths": "6",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.filovent.com/uk/catamaran/privilege-serie-7/103736.html"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.filovent.com/uk/catamaran/privilege-serie-7/103736.html"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.filovent.com/uk/catamaran/privilege-serie-7/103736.html"
+      }
+    ],
+    "layout_url": "https://www.filovent.com/uk/catamaran/privilege-serie-7/103736.html",
+    "layout_url_label": "Filovent Privilege Serie 7 charter listing",
+    "layout_note": "Single charter yacht listing with its deck plan; 2 more crew cabins"
+  },
+  "brand": "content/brands/privilege.json",
+  "builder_key": "Privilège"
+}

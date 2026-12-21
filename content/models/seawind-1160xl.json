@@ -1,0 +1,85 @@
+{
+  "name": "Seawind 1160XL",
+  "builder": "Seawind Catamarans",
+  "builder_country": "Australia",
+  "type": "cruising",
+  "first_year": 2025,
+  "loa_m": 11.83,
+  "beam_m": 6.6,
+  "history": "The 1160XL is the third generation of the 1160, a design first launched in 2004 and later sold in a simpler Lite version. The 2025 redesign brought a longer, wider hull, raised foredecks, carbon reinforcement and a bigger sail plan.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.boatingnz.co.nz/2025/09/seawind-1160xl-a-legendary-catamaran-reimagined-for-a-new-generation/"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.boatingnz.co.nz/2025/09/seawind-1160xl-a-legendary-catamaran-reimagined-for-a-new-generation/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boatingnz.co.nz/2025/09/seawind-1160xl-a-legendary-catamaran-reimagined-for-a-new-generation/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boatingnz.co.nz/2025/09/seawind-1160xl-a-legendary-catamaran-reimagined-for-a-new-generation/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boatingnz.co.nz/2025/09/seawind-1160xl-a-legendary-catamaran-reimagined-for-a-new-generation/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boatingnz.co.nz/2025/09/seawind-1160xl-a-legendary-catamaran-reimagined-for-a-new-generation/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boatsailmag.com/builders/seawind/"
+    }
+  ],
+  "notes": "Standard power twin 25 hp Yamaha outboards, with 50 hp outboards or 30 hp diesels as options and a hybrid in development. ISO Category A.",
+  "reviews": [
+    {
+      "publication": "Boating New Zealand",
+      "title": "Seawind 1160XL: a legendary catamaran reimagined for a new generation",
+      "date": "2025-09-18",
+      "url": "https://www.boatingnz.co.nz/2025/09/seawind-1160xl-a-legendary-catamaran-reimagined-for-a-new-generation/",
+      "summary": "Kirsten Thomas traces the 1160 line and sets out the more than 30 changes in the third-generation boat."
+    }
+  ],
+  "layout": {
+    "cabins": "3",
+    "heads": "2",
+    "berths": "6",
+    "galley": "down",
+    "helm": "twin protected helms",
+    "versions": [],
+    "layout_url": "https://yachtway.com/models/seawind-catamarans-1160xl/",
+    "layout_url_label": "YachtWay Seawind 1160XL model page",
+    "sources": [
+      {
+        "field": "galley",
+        "url": "https://www.boatingnz.co.nz/2025/09/seawind-1160xl-a-legendary-catamaran-reimagined-for-a-new-generation/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boatingnz.co.nz/2025/09/seawind-1160xl-a-legendary-catamaran-reimagined-for-a-new-generation/"
+      },
+      {
+        "field": "cabins",
+        "url": "https://yachtway.com/models/seawind-catamarans-1160xl/"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtway.com/models/seawind-catamarans-1160xl/"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/models/seawind-catamarans-1160xl/"
+      }
+    ],
+    "notes": "Galley in the starboard hull; forward cabin with a queen island berth."
+  },
+  "brand": "content/brands/seawind.json",
+  "builder_key": "Seawind"
+}

@@ -1,0 +1,68 @@
+{
+  "name": "Gitana 13 (ex Innovation Explorer)",
+  "builder": "Multiplast",
+  "designer": "Gilles Ollier",
+  "type": "racing",
+  "first_year": 2000,
+  "hulls_built": "1 (two sister ships built for Club Med and Team Adventure)",
+  "loa_m": 33.5,
+  "beam_m": 17.5,
+  "displacement_kg": 20000.0,
+  "sail_area_m2": 610.0,
+  "cabins": "none (racing)",
+  "history": "Launched in 2000 as Code Zero, the boat became Innovation Explorer and finished second in The Race under Loïck Peyron and Skip Novak. As Orange it took the 2002 Jules Verne Trophy for Bruno Peyron in 64 days, and Ellen MacArthur later dismasted it near the Kerguelens. Renamed Gitana 13, it set a 2008 passage record under Lionel Lemonchois.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/Innovation_Explorer"
+    },
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Innovation_Explorer"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Innovation_Explorer"
+    },
+    {
+      "field": "type",
+      "url": "https://en.wikipedia.org/wiki/Innovation_Explorer"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Innovation_Explorer"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/Innovation_Explorer"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Innovation_Explorer"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Innovation_Explorer"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Innovation_Explorer"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Innovation_Explorer"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Innovation_Explorer"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Innovation_Explorer"
+    }
+  ],
+  "notes": "Sail area is upwind; 800 m2 downwind. Wikipedia gives the 2008 record (43 days, 3 minutes, 18 seconds) both as San Francisco to Yokohama and as New York to San Francisco; the route is unresolved here. Sister of Club Med (maxi catamaran), already in the atlas.",
+  "reviews": [],
+  "builder_key": "Multiplast",
+  "brand": "content/brands/multiplast.json"
+}

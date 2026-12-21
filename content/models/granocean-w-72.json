@@ -1,0 +1,78 @@
+{
+  "name": "GranOcean W-72",
+  "builder": "GranOcean",
+  "builder_country": "China",
+  "designer": "Howard Apollonio (naval architecture), Gurit SP (engineering), Vripack (interior)",
+  "type": "power",
+  "loa_m": 21.98,
+  "beam_m": 10.0,
+  "draft_m": 1.3,
+  "displacement_kg": 50000.0,
+  "cabins": "up to 6 plus 2 crew (layout dependent)",
+  "history": "The W-72 made its European debut at the 2026 Cannes Yachting Festival as GranOcean's showcase for semi-custom building at production prices. Fold-out side wings widen the outdoor living space, and four layouts trade an owner suite against up to six guest cabins.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://granocean.com/w-72/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://granocean.com/w-72/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://granocean.com/w-72/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://granocean.com/w-72/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/granocean-w-72-a-custom-multiyacht-at-a-production-boat-price"
+    },
+    {
+      "field": "cabins",
+      "url": "https://granocean.com/w-72/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/granocean-w-72-a-custom-multiyacht-at-a-production-boat-price"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/granocean-w-72-a-custom-multiyacht-at-a-production-boat-price"
+    }
+  ],
+  "notes": "Multihulls World also names Stimson Marine Design alongside Howard Apollonio. Displacement of 50 t is Multihulls World's figure; the builder page gives none.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "GranOcean W-72 - A Custom Multiyacht at a Production-Boat Price",
+      "date": "2026-07-17",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/granocean-w-72-a-custom-multiyacht-at-a-production-boat-price",
+      "summary": "Dick Sawyer presents the W-72 as a Chinese-built semi-custom cat that offers custom choices of layout, galley position and interior style at a production-boat price."
+    }
+  ],
+  "layout": {
+    "cabins": "varies; layout D has 6 cabins plus 2 crew",
+    "helm": "flybridge (open or enclosed)",
+    "versions": [
+      "A: Open Flybridge, forward galley",
+      "B: Open Flybridge, midship galley",
+      "C: Enclosed Flybridge, owner suite in port hull",
+      "D: Open Flybridge, 6 cabins and 2 crew"
+    ],
+    "layout_url": "https://granocean.com/w-72/",
+    "layout_url_label": "GranOcean W-72 layouts (builder site)",
+    "sources": [
+      {
+        "field": "versions",
+        "url": "https://granocean.com/w-72/"
+      }
+    ],
+    "notes": "Galley can be up or down, forward or aft."
+  },
+  "brand": "content/brands/granocean.json",
+  "builder_key": "GranOcean"
+}

@@ -1,0 +1,108 @@
+{
+  "name": "Fountaine Pajot Samana 59",
+  "builder": "Fountaine Pajot",
+  "builder_country": "France",
+  "designer": "Berret-Racoupeau Design",
+  "type": "cruising",
+  "first_year": 2020,
+  "loa_m": 18.21,
+  "beam_m": 9.46,
+  "draft_m": 1.4,
+  "displacement_kg": 27000.0,
+  "sail_area_m2": 204.0,
+  "cabins": "5 plus crew cabin",
+  "history": "The Samana 59 arrived in 2020 near the top of the Fountaine Pajot sailing range, aimed at crewed charter and owners who employ a skipper. Its Maestro layout has five en suite cabins plus a crew cabin, with private deck entrances to the two aft cabins.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://sailboatdata.com/sailboat/samana-59/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailboatdata.com/sailboat/samana-59/"
+    },
+    {
+      "field": "designer",
+      "url": "https://sailboatdata.com/sailboat/samana-59/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/sailboat/samana-59/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatdata.com/sailboat/samana-59/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailboatdata.com/sailboat/samana-59/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailboatdata.com/sailboat/samana-59/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailboatdata.com/sailboat/samana-59/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailboatdata.com/sailboat/samana-59/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://sailmagazine.com/multihulls/boat-review-fountaine-pajot-samana-59/"
+    },
+    {
+      "field": "history",
+      "url": "https://sailmagazine.com/multihulls/boat-review-fountaine-pajot-samana-59/"
+    }
+  ],
+  "notes": "SAIL lists 58 ft 9 in LOA, 31 ft beam, 5 ft 5 in draft and 2,045 sq ft sail area. sailboatdata.com sail area is main (117 m2) plus genoa (87 m2). Alternative layouts move the galley into a hull or add crew quarters in both hulls.",
+  "reviews": [
+    {
+      "publication": "SAIL",
+      "title": "Boat Review: Fountaine Pajot Samana 59",
+      "date": "2022-01-05",
+      "url": "https://sailmagazine.com/multihulls/boat-review-fountaine-pajot-samana-59/",
+      "summary": "Adam Cort finds a spacious, luxurious boat best suited to crewed charter or an owner with a professional captain."
+    }
+  ],
+  "builder_key": "Fountaine Pajot",
+  "layout": {
+    "cabins": "5 to 6 guest cabins plus 2 skipper cabins in Lounge Maestro",
+    "heads": "4 guest bathrooms in Lounge Maestro",
+    "helm": "helm station at the foot of the mast, with all manoeuvres led to it",
+    "versions": [
+      "Lounge Maestro: owner's suite and bathroom, 2 double cabins, 1 bunk cabin, 3 bathrooms, 2 skipper cabins",
+      "Maestro",
+      "Charter: 6 cabins"
+    ],
+    "layout_url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-fpy-59s/",
+    "layout_url_label": "Fountaine Pajot's FPY 59S page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-fpy-59s/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-fpy-59s/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-fpy-59s/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-fpy-59s/"
+      },
+      {
+        "field": "layout_url",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-fpy-59s/"
+      }
+    ],
+    "notes": "The builder now sells this boat as the FPY 59S under its Fountaine Pajot Yachts brand; the page's image file names and alt text still read Samana 59. Plans are shown for galley-up and galley-down saloons, the flybridge, and the Maestro and Charter versions, so galley position depends on version. A second galley sits in the port hull by the crew cabins."
+  },
+  "brand": "content/brands/fountaine-pajot.json"
+}

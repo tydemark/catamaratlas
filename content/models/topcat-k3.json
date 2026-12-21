@@ -1,0 +1,56 @@
+{
+  "name": "Topcat K3",
+  "builder": "Topcat",
+  "builder_country": "Germany",
+  "type": "beach",
+  "first_year": 1999,
+  "loa_m": 4.92,
+  "beam_m": 2.21,
+  "displacement_kg": 138.0,
+  "sail_area_m2": 18.1,
+  "history": "The K3 is a 4.9 m Topcat introduced in 1999, sitting between the K2 and the smaller K4. It uses the same boardless hull concept as the rest of the range.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Topcat"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Topcat"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Topcat"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Topcat"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Topcat"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Topcat"
+    }
+  ],
+  "notes": "Sail area is main 14.9 m2 plus jib 3.2 m2; gennaker 16.3 m2 extra. Weight is hull weight.",
+  "reviews": [],
+  "brand": "content/brands/topcat.json",
+  "builder_key": "Topcat",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Topcat_K3.jpg/960px-Topcat_K3.jpg",
+      "commons_file": "Topcat K3.jpg",
+      "width": 1780,
+      "height": 1200,
+      "credit": "Killer queen1",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Topcat_K3.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

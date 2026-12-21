@@ -1,0 +1,57 @@
+{
+  "name": "Aquila 28 Molokai",
+  "builder": "Aquila Power Catamarans",
+  "builder_country": "China",
+  "type": "power",
+  "first_year": 2021,
+  "loa_m": 9.37,
+  "beam_m": 2.97,
+  "draft_m": 0.76,
+  "displacement_kg": 2796.85,
+  "history": "The 28 Molokai was Aquila's first dedicated fishing boat, with a hull developed from the work of Kirk Clark, who had built catamarans on Molokai for three decades. It arrived in 2021 alongside a Cuddy version with a small cabin.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://www.yachtbuyer.com/en/aquila/heritage"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://powerandmotoryacht.com/?p=6432"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://powerandmotoryacht.com/?p=6432"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://powerandmotoryacht.com/?p=6432"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://powerandmotoryacht.com/?p=6432"
+    },
+    {
+      "field": "history",
+      "url": "https://powerandmotoryacht.com/?p=6432"
+    }
+  ],
+  "notes": "Displacement is dry weight with twin 150 hp outboards (6,166 lb). Multihulls World lists beam as 8.60 m, which is clearly an error; Power & Motoryacht gives 9 ft 9 in.",
+  "reviews": [
+    {
+      "publication": "Power & Motoryacht",
+      "title": "Aquila 28 Molokai Sea Trial and Review",
+      "date": "2022-04-05",
+      "url": "https://powerandmotoryacht.com/?p=6432",
+      "summary": "Charlie Levine found it handled rough water well and trolled cleanly, calling it Aquila's first true fishing boat, with small requests for more shade and hatch supports."
+    }
+  ],
+  "layout": {
+    "versions": [],
+    "sources": [],
+    "notes": "Model page has a deck layout section for the standard version; no cabin or head counts given.",
+    "layout_url": "https://yachtway.com/models/aquila-28-molokai/",
+    "layout_url_label": "YachtWay Aquila 28 Molokai model page"
+  },
+  "brand": "content/brands/aquila.json",
+  "builder_key": "Aquila"
+}

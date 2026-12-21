@@ -1,0 +1,60 @@
+{
+  "name": "Swiss Cat 55",
+  "builder": "Swisscat Yachts",
+  "builder_country": "Switzerland",
+  "designer": "YDC (naval architecture), Amadio and Partners (design)",
+  "type": "performance cruising",
+  "loa_m": 16.9,
+  "beam_m": 8.2,
+  "draft_m": 0.66,
+  "displacement_kg": 14000.0,
+  "sail_area_m2": 171.0,
+  "history": "The SC55 was the first boat from Swisscat's new team and the first new Swiss Cat since 2017, presented at the Cannes Yachting Festival. It is a semi-custom cutter-rigged bluewater cruiser with inverted bows and wide side decks.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/swiss-cat-55-designed-for-blue-water"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/swiss-cat-55-designed-for-blue-water"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/swiss-cat-55-designed-for-blue-water"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/swiss-cat-55-designed-for-blue-water"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/swiss-cat-55-designed-for-blue-water"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/swiss-cat-55-designed-for-blue-water"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/review/catamaran/swiss-cat-55-glamorous-and-efficient"
+    }
+  ],
+  "notes": "Draft 0.66 m boards up, 2.9 m boards down. Sail area is upwind (mainsail 101 m2 plus genoa 70 m2); the spec page gives mainsail 103 m2. Sold as the 55 Gran Turismo in listings.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Swiss Cat 55 - Glamorous and efficient",
+      "url": "https://www.multihulls-world.com/review/catamaran/swiss-cat-55-glamorous-and-efficient",
+      "summary": "Issue 200 boat review of the new team's first semi-custom cat, praising its styling and generous sail plan."
+    }
+  ],
+  "layout": {
+    "versions": [],
+    "sources": [],
+    "layout_url": "https://www.catamaransite.com/brand/swisscat-55/",
+    "layout_url_label": "CatamaranSite SwissCat 55 page"
+  },
+  "brand": "content/brands/swisscat.json",
+  "builder_key": "Swisscat"
+}

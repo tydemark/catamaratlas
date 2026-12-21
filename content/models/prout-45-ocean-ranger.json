@@ -1,0 +1,37 @@
+{
+  "name": "Prout 45 Ocean Ranger",
+  "builder": "G. Prout & Sons",
+  "builder_country": "United Kingdom",
+  "designer": "Roland and Francis Prout",
+  "type": "historic",
+  "first_year": 1965,
+  "hulls_built": "about 10",
+  "loa_m": 13.72,
+  "history": "The Ocean Ranger was a 45 ft fibreglass offshore catamaran drawn by the Prout brothers to a brief from physiologist Dr Griffith Pugh. About ten were built before the design evolved into the Quasar.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/G._Prout_%26_Sons"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://uk.boats.com/reviews/prout-45-ocean-ranger-review/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://uk.boats.com/reviews/prout-45-ocean-ranger-review/"
+    }
+  ],
+  "notes": "Length is the nominal 45 ft. Not the same boat as the 1995 Prout 45 already in the atlas. Wikipedia lists it as the Prout Ranger 45, launched 1965.",
+  "reviews": [
+    {
+      "publication": "boats.com",
+      "title": "Prout 45 Ocean Ranger review",
+      "date": "2016-08-23",
+      "url": "https://uk.boats.com/reviews/prout-45-ocean-ranger-review/",
+      "summary": "A look at a project example that judges the hull a sound classic offshore cat needing a full interior and electrical refit."
+    }
+  ],
+  "brand": "content/brands/prout.json",
+  "builder_key": "Prout"
+}

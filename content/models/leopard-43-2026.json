@@ -1,0 +1,103 @@
+{
+  "name": "Leopard 43 (2026)",
+  "builder": "Robertson and Caine",
+  "builder_country": "South Africa",
+  "designer": "Simonis Voogd",
+  "type": "cruising",
+  "first_year": 2026,
+  "loa_m": 12.98,
+  "beam_m": 7.0,
+  "draft_m": 1.57,
+  "displacement_kg": 14728.0,
+  "sail_area_m2": 125.8,
+  "cabins": "3-4",
+  "history": "The current Leopard 43 replaces the Leopard 42 and made its world debut at the Cannes Yachting Festival in September 2026, followed by the Annapolis show in October. It adds reverse-bow, wave-piercing hulls, a mast three feet taller and glass solar panels in place of the stainless solar arch. Charter fleets run it as the Moorings 4300 and Sunsail 434.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.cruisingworld.com/sailboats/leopard-43-replaces-42-catamaran/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.leopardcatamarans.com/catamarans/leopard-52"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.cruisingworld.com/sailboats/leopard-43-replaces-42-catamaran/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.cruisingworld.com/sailboats/leopard-43-replaces-42-catamaran/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.leopardcatamarans.com/catamarans/leopard-43"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.leopardcatamarans.com/catamarans/leopard-43"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.leopardcatamarans.com/catamarans/leopard-43"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.leopardcatamarans.com/catamarans/leopard-43"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.leopardcatamarans.com/catamarans/leopard-43"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.cruisingworld.com/sailboats/leopard-43-replaces-42-catamaran/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.cruisingworld.com/sailboats/leopard-43-replaces-42-catamaran/"
+    }
+  ],
+  "notes": "Name disambiguated from the existing atlas entry 'Leopard 43' (2004 to 2007 design). sailboatdata.com lists it as the Leopard 43-2 (Moorings 4300-2). Builder figures used as published in metric. Standard engines 2 x 45 hp Yanmar.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Leopard 43 Replaces the Popular 42 Catamaran",
+      "date": "2026-09-09",
+      "url": "https://www.cruisingworld.com/sailboats/leopard-43-replaces-42-catamaran/",
+      "summary": "A launch report covering the sportier reverse-bow hulls, larger rig, forward-moved coachroof lounge and opening saloon door."
+    }
+  ],
+  "layout": {
+    "cabins": "3 or 4",
+    "helm": "helm beside the aft cockpit, next to the coachroof lounge",
+    "versions": [
+      "Owner's: full-width owner's stateroom in one hull with dressing area",
+      "Moorings 4300: 3 or 4 cabins",
+      "Sunsail 434: 4 cabins"
+    ],
+    "layout_url": "https://www.leopardcatamarans.com/catamarans/leopard-43",
+    "layout_url_label": "Leopard's Leopard 43 page, General Layout",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.cruisingworld.com/sailboats/leopard-43-replaces-42-catamaran/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.cruisingworld.com/sailboats/leopard-43-replaces-42-catamaran/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.cruisingworld.com/sailboats/leopard-43-replaces-42-catamaran/"
+      },
+      {
+        "field": "layout_url",
+        "url": "https://www.leopardcatamarans.com/catamarans/leopard-43"
+      }
+    ],
+    "notes": "The builder page shows layout views labelled Profile, Cabins, 4 Cabin, Salon and Flybridge. The old builder URL for the Leopard 42 now shows this model."
+  },
+  "builder_key": "Leopard",
+  "brand": "content/brands/leopard.json"
+}

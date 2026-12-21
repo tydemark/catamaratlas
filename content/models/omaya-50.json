@@ -1,0 +1,87 @@
+{
+  "name": "Omaya 50",
+  "builder": "Omaya Yachts",
+  "builder_country": "Bulgaria",
+  "designer": "i-Yacht",
+  "type": "power",
+  "first_year": 2024,
+  "loa_m": 14.98,
+  "beam_m": 8.39,
+  "draft_m": 1.05,
+  "displacement_kg": 20500.0,
+  "cabins": "3 or 4",
+  "history": "The Omaya 50 is the debut model of Elica Group's catamaran brand, launched in 2024 and given its world premiere at the 2025 Cannes Yachting Festival. It runs twin Yanmar diesels of 320 or 440 hp and offers an owner's layout with a full-hull master suite or a four-cabin charter layout.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/omaya-50-sleek-design-and-comfort"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.sail-world.com/news/275081/Elica-Group-launches-Omaya-Yachts"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/omaya-50-sleek-design-and-comfort"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.sail-world.com/news/275081/Elica-Group-launches-Omaya-Yachts"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/omaya-50-sleek-design-and-comfort"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/omaya-50-sleek-design-and-comfort"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/omaya-50-sleek-design-and-comfort"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/omaya-50-sleek-design-and-comfort"
+    },
+    {
+      "field": "cabins",
+      "url": "https://boattest.com/boats/omaya/50-2025"
+    }
+  ],
+  "notes": "Sail-World (May 2024) said launch was due that summer; Multihulls World (July 2024) said the first boat launched the previous summer. Crew cabins can be added in the forward peaks.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Omaya 50: sleek design and comfort",
+      "date": "2024-07-09",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/omaya-50-sleek-design-and-comfort",
+      "summary": "Introduces the 50 as a wide, comfortable power catamaran from a new Bulgarian yard with more hulls already on order."
+    }
+  ],
+  "layout": {
+    "cabins": "3 or 4",
+    "heads": "3 or 4",
+    "versions": [
+      "Owner's version",
+      "Charter version"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://boattest.com/boats/omaya/50-2025"
+      },
+      {
+        "field": "heads",
+        "url": "https://boattest.com/boats/omaya/50-2025"
+      },
+      {
+        "field": "versions",
+        "url": "https://boattest.com/boats/omaya/50-2025"
+      }
+    ],
+    "notes": "Owner's version has the master suite across the whole port hull and two ensuite doubles to starboard."
+  },
+  "brand": "content/brands/omaya.json",
+  "builder_key": "Omaya"
+}

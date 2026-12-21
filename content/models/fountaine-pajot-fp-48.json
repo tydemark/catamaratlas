@@ -1,0 +1,98 @@
+{
+  "name": "Fountaine Pajot FP 48",
+  "builder": "Fountaine Pajot",
+  "builder_country": "France",
+  "designer": "Berret-Racoupeau",
+  "type": "cruising",
+  "first_year": 2026,
+  "loa_m": 14.43,
+  "beam_m": 7.9,
+  "draft_m": 1.64,
+  "displacement_kg": 17700.0,
+  "sail_area_m2": 134.0,
+  "cabins": "3-4",
+  "history": "The FP 48 succeeded the Tanna 47 in 2026 and was shown at the builder's Open Days that July. It swaps the Tanna's L-shaped galley for a walk-through island galley with direct access to the forward cockpit, and places an elevated helm to port a few steps below the semi-flybridge lounge.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://sailboatdata.com/sailboat/fp-48/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/sailboat/fp-48/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatdata.com/sailboat/fp-48/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailboatdata.com/sailboat/fp-48/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailboatdata.com/sailboat/fp-48/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailboatdata.com/sailboat/fp-48/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailboatdata.com/sailboat/fp-48/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-fp48/"
+    },
+    {
+      "field": "history",
+      "url": "https://cyprus-mail.com/2026/08/28/new-releases-from-fountaine-pajot-fp55-and-fp48-analysis-and-comparison"
+    }
+  ],
+  "notes": "Displacement conflict: sailboatdata 17,700 kg; the builder's comparison table gives 16.7 t unloaded. Sail area is upwind (85 m2 main plus 49 m2 genoa); builder gives 140 m2 gennaker. Optional engines 2 x 80 hp diesel or 2 x 25 kW hybrid electric. Builder says 3 or 4 cabins and up to 10 berths; the Cyprus Mail piece (sponsored content) describes a five-cabin Quintet with a crew cabin.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3 or 4 (builder); Quintet described with 5 including a crew cabin",
+    "heads": "3 in Full Maestro",
+    "berths": "up to 10",
+    "galley": "up",
+    "helm": "elevated helm station to port, near the galley",
+    "versions": [
+      "Full Maestro: owner's suite and bathroom, 2 double cabins, 2 bathrooms",
+      "Classic Maestro",
+      "Quintet"
+    ],
+    "layout_url": "https://www.catamarans-fountaine-pajot.com/catamarans-a-voile/catamaran-fp48/",
+    "layout_url_label": "FP48 versions on catamarans-fountaine-pajot.com",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-fp48/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-fp48/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-fp48/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-fp48/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-fp48/"
+      },
+      {
+        "field": "helm",
+        "url": "https://cyprus-mail.com/2026/08/28/new-releases-from-fountaine-pajot-fp55-and-fp48-analysis-and-comparison"
+      }
+    ],
+    "notes": "Walk-through central island galley in the saloon. The builder page shows version images, but it was not confirmed that they are plans, so no plan link is given."
+  },
+  "builder_key": "Fountaine Pajot",
+  "brand": "content/brands/fountaine-pajot.json"
+}

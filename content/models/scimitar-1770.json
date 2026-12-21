@@ -1,0 +1,72 @@
+{
+  "name": "Scimitar 1770",
+  "builder": "Scimitar Power Catamarans",
+  "builder_country": "Australia",
+  "designer": "Scimitar Power Catamarans",
+  "type": "power",
+  "loa_m": 17.7,
+  "beam_m": 7.5,
+  "draft_m": 1.1,
+  "cabins": "4",
+  "history": "The 1770 is the flagship of the revived range, an aluminium long-range cruiser designed and built in Brisbane as a step up from the 1010 Flybridge. It is offered as a Flybridge, Pilot House or Sedan and was still in pre-production development in 2025.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.boatsonline.com.au/boat-research/scimitar/1770-flybridge/2025/77903"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boatsonline.com.au/boat-research/scimitar/1770-flybridge/2025/77903"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boatsonline.com.au/boat-research/scimitar/1770-flybridge/2025/77903"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boatsonline.com.au/boat-research/scimitar/1770-flybridge/2025/77903"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boatsonline.com.au/boat-research/scimitar/1770-flybridge/2025/77903"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boatsonline.com.au/boat-research/scimitar/1770-flybridge/2025/77903"
+    }
+  ],
+  "notes": "Aluminium hull, 3,000 L fuel, 25 kn maximum per listing. Cabin mix differs between the listing's spec table (1 king, 3 double) and its description.",
+  "reviews": [],
+  "layout": {
+    "cabins": "4",
+    "heads": "3",
+    "berths": "8",
+    "helm": "flybridge command station on the Flybridge version",
+    "versions": [
+      "Flybridge",
+      "Pilot House",
+      "Sedan"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boatsonline.com.au/boat-research/scimitar/1770-flybridge/2025/77903"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boatsonline.com.au/boat-research/scimitar/1770-flybridge/2025/77903"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boatsonline.com.au/boat-research/scimitar/1770-flybridge/2025/77903"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.boatsonline.com.au/boat-research/scimitar/1770-flybridge/2025/77903"
+      }
+    ],
+    "notes": "Split-level main deck per listing."
+  },
+  "brand": "content/brands/scimitar-boats.json",
+  "builder_key": "Scimitar Boats"
+}

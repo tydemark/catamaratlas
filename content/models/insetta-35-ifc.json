@@ -1,0 +1,46 @@
+{
+  "name": "Insetta 35 IFC",
+  "builder": "Insetta Boatworks",
+  "builder_country": "United States",
+  "type": "power",
+  "first_year": 2020,
+  "loa_m": 10.67,
+  "beam_m": 3.25,
+  "draft_m": 0.61,
+  "displacement_kg": 4989.52,
+  "history": "The 35 IFC (Insetta Foil Catamaran) arrived in late 2020 with stainless-steel foils linking asymmetric hulls, lifting the boat to damp the waves and letting it lean into turns. With up to 900 hp of outboards it cruises at about 41 knots and tops out near 51.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/insetta-35-ifc-foils-between-the-hulls"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/insetta-35-ifc-foils-between-the-hulls"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.sportfishingmag.com/story/boat-reviews/insetta-35-ifc-boat-review/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.sportfishingmag.com/story/boat-reviews/insetta-35-ifc-boat-review/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.sportfishingmag.com/story/boat-reviews/insetta-35-ifc-boat-review/"
+    }
+  ],
+  "notes": "LOA converted from 35 ft, beam from 10 ft 8 in, draft from 2 ft. Displacement converted from 11,000 lb, quoted as rigged dry weight with engines. First year is the launch coverage date (November 2020).",
+  "reviews": [
+    {
+      "publication": "Sport Fishing",
+      "title": "Insetta 35 IFC Boat Review",
+      "date": "2020-11-20",
+      "url": "https://www.sportfishingmag.com/story/boat-reviews/insetta-35-ifc-boat-review/",
+      "summary": "Chris Woodward credits the internal hydrofoil with a smooth, stable ride and good economy, with high aft freeboard and a tall console as the trade-offs."
+    }
+  ],
+  "brand": "content/brands/insetta-boatworks.json",
+  "builder_key": "Insetta Boatworks"
+}

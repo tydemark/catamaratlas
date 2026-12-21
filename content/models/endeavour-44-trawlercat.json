@@ -1,0 +1,107 @@
+{
+  "name": "Endeavour 44 TrawlerCat",
+  "builder": "Endeavour Catamaran Corp.",
+  "builder_country": "United States",
+  "type": "power",
+  "first_year": 2001,
+  "last_year": 2006,
+  "loa_m": 13.23,
+  "beam_m": 5.69,
+  "draft_m": 0.91,
+  "displacement_kg": 10341.91,
+  "cabins": "3",
+  "history": "The 44 TrawlerCat was built from 2001 to 2006 alongside the smaller TrawlerCat 36 and was Endeavour's best-selling model for several years. Its semi-displacement hulls and twin 240 hp Yanmar diesels give a cruise of 14 to 15 knots. Buyers could order the galley up in the saloon or down in a hull, and most chose the hull.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/endeavour/44-trawlercat-2001-06"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/endeavour"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/technical-specifications/endeavour-catamarans/endeavour-44"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/endeavour/44-trawlercat-2001-06"
+    },
+    {
+      "field": "last_year",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/endeavour/44-trawlercat-2001-06"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/endeavour/44-trawlercat-2001-06"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/endeavour/44-trawlercat-2001-06"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/endeavour/44-trawlercat-2001-06"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/endeavour/44-trawlercat-2001-06"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/endeavour/44-trawlercat-2001-06"
+    },
+    {
+      "field": "history",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/endeavour/44-trawlercat-2001-06"
+    }
+  ],
+  "notes": "Converted from 43 ft 5 in, 18 ft 8 in, 3 ft 0 in and 22,800 lb (HMY Powerboat Guide; listed as weight, condition not stated). Builder country taken from the atlas's existing Endeavour 44 sailing record. Builder name from HMY's Endeavour index.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3: master forward of the saloon on the bridge deck with centreline double, a guest cabin aft in each hull",
+    "heads": "2; master head in the starboard hull, dressing area in the port hull",
+    "berths": "Centreline double in master",
+    "galley": "down",
+    "helm": "semi-enclosed helm deck",
+    "versions": [
+      "Galley down in port hull (most boats)",
+      "Galley up in saloon (option)"
+    ],
+    "layout_url": "https://www.hmy.com/yachting/powerboat-guide/endeavour/44-trawlercat-2001-06",
+    "layout_url_label": "HMY Powerboat Guide floorplans",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.hmy.com/yachting/powerboat-guide/endeavour/44-trawlercat-2001-06"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.hmy.com/yachting/powerboat-guide/endeavour/44-trawlercat-2001-06"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.hmy.com/yachting/powerboat-guide/endeavour/44-trawlercat-2001-06"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.hmy.com/yachting/powerboat-guide/endeavour/44-trawlercat-2001-06"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.hmy.com/yachting/powerboat-guide/endeavour/44-trawlercat-2001-06"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.hmy.com/yachting/powerboat-guide/endeavour/44-trawlercat-2001-06"
+      },
+      {
+        "field": "layout_url",
+        "url": "https://www.hmy.com/yachting/powerboat-guide/endeavour/44-trawlercat-2001-06"
+      }
+    ]
+  },
+  "builder_key": "Endeavour Catamaran",
+  "brand": "content/brands/endeavour-catamaran.json"
+}

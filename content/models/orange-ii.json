@@ -1,0 +1,117 @@
+{
+  "name": "Orange II",
+  "builder": "Multiplast",
+  "builder_country": "France",
+  "designer": "Gilles Ollier",
+  "type": "racing",
+  "first_year": 2003,
+  "hulls_built": "1",
+  "loa_m": 36.8,
+  "beam_m": 18.0,
+  "draft_m": 2.5,
+  "displacement_kg": 30000.0,
+  "sail_area_m2": 800.0,
+  "cabins": "none (racing)",
+  "history": "Multiplast built Orange II in Vannes for Bruno Peyron, and in 2005 he sailed it round the world in 50 days, 16 hours and 20 minutes to take the Jules Verne Trophy, a record that stood until Groupama 3 beat it in 2010. After its sponsor left racing the boat sat at Multiplast for years. François Bich bought it in 2014, restored it and renamed it Vitalia II.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/Orange_II_(boat)"
+    },
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Orange_II_(boat)"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Orange_II_(boat)"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Orange_II_(boat)"
+    },
+    {
+      "field": "type",
+      "url": "https://en.wikipedia.org/wiki/Orange_II_(boat)"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Orange_II_(boat)"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/Orange_II_(boat)"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Orange_II_(boat)"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Orange_II_(boat)"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Orange_II_(boat)"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Orange_II_(boat)"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Orange_II_(boat)"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Orange_II_(boat)"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Orange_II_(boat)"
+    }
+  ],
+  "notes": "Draft 2.5 m with boards up; 5.5 m listed as the other figure. Sail area is upwind; 1,100 m2 downwind. Not the same boat as Orange (2002), which was Innovation Explorer.",
+  "reviews": [],
+  "builder_key": "Multiplast",
+  "brand": "content/brands/multiplast.json",
+  "commons_category": "Category:Orange II (ship, 2003)",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Orange_II.jpg/960px-Orange_II.jpg",
+      "commons_file": "Orange II.jpg",
+      "width": 3264,
+      "height": 2448,
+      "credit": "JP.GUYOMARD",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Orange_II.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Orange_II_Brest_2004.jpg/960px-Orange_II_Brest_2004.jpg",
+      "commons_file": "Orange II Brest 2004.jpg",
+      "width": 1280,
+      "height": 853,
+      "credit": "Bruno Girin from London, United Kingdom",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Orange_II_Brest_2004.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Orange-II.jpg/960px-Orange-II.jpg",
+      "commons_file": "Orange-II.jpg",
+      "width": 2560,
+      "height": 1920,
+      "credit": "Thejini",
+      "licence": "Public domain",
+      "licence_url": "",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Orange-II.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

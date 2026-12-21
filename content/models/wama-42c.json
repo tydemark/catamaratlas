@@ -1,0 +1,38 @@
+{
+  "name": "Wama 42C",
+  "builder": "Wama Yachts",
+  "builder_country": "Tunisia",
+  "type": "power",
+  "first_year": 2025,
+  "loa_m": 13.03,
+  "beam_m": 5.4,
+  "draft_m": 0.85,
+  "cabins": "3",
+  "history": "The 42C is Wama's aluminium sport cruiser with a carbon fibre superstructure, sleeping six guests in up to three cabins. It runs on twin 600 hp Mercury outboards as standard, with inboard options.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://yacht-zoo.com/yachts/wama-42c/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://yacht-zoo.com/yachts/wama-42c/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://yacht-zoo.com/yachts/wama-42c/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://yacht-zoo.com/yachts/wama-42c/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://yacht-zoo.com/yachts/wama-42c/"
+    }
+  ],
+  "notes": "Shown as Wama 42 at the 2025 Cannes Yachting Festival per Multihulls World. Year is from a 2025 broker listing.",
+  "reviews": [],
+  "brand": "content/brands/wama-yachts.json",
+  "builder_key": "Wama Yachts"
+}

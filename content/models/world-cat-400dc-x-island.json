@@ -1,0 +1,67 @@
+{
+  "name": "World Cat 400DC-X Island",
+  "builder": "World Cat",
+  "builder_country": "United States",
+  "type": "power",
+  "first_year": 2024,
+  "loa_m": 12.09,
+  "beam_m": 3.86,
+  "draft_m": 0.64,
+  "displacement_kg": 7484.0,
+  "cabins": "1",
+  "history": "The 400DC-X Island debuted at the 2024 Fort Lauderdale International Boat Show as the successor to the 400 DC-X, World Cat's largest dual console. It adds a standard L-lounge, extended swim platforms and a cabin berth with air conditioning and a walk-in shower head.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://www.sail-world.com/news/280994/World-Cat-debuts-new-400DC-X-Island"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://worldcat.com/spec-sheets/400dcx-island.pdf"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://worldcat.com/spec-sheets/400dcx-island.pdf"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://worldcat.com/spec-sheets/400dcx-island.pdf"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://worldcat.com/spec-sheets/400dcx-island.pdf"
+    },
+    {
+      "field": "cabins",
+      "url": "https://worldcat.com/spec-sheets/400dcx-island.pdf"
+    }
+  ],
+  "notes": "displacement_kg is approximate dry weight with power (16,500 lb). Draft is hull draft (25 in). Twin outboards up to 1,200 hp; fuel 464 US gal.",
+  "reviews": [],
+  "layout": {
+    "cabins": "1",
+    "heads": "1",
+    "berths": "1 port berth",
+    "helm": "dual console",
+    "versions": [],
+    "layout_url": "https://yachtway.com/models/world-cat-400dc-x-island",
+    "layout_url_label": "YachtWay World Cat 400DC-X Island page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://worldcat.com/spec-sheets/400dcx-island.pdf"
+      },
+      {
+        "field": "heads",
+        "url": "https://worldcat.com/spec-sheets/400dcx-island.pdf"
+      },
+      {
+        "field": "berths",
+        "url": "https://worldcat.com/spec-sheets/400dcx-island.pdf"
+      }
+    ],
+    "notes": "Optional summer kitchen and overnight package with generator."
+  },
+  "brand": "content/brands/world-cat.json",
+  "builder_key": "World Cat"
+}

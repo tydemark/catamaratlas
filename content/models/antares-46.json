@@ -1,0 +1,61 @@
+{
+  "name": "Antares 46",
+  "builder": "Antares Yachts",
+  "type": "cruising",
+  "loa_m": 14.5,
+  "beam_m": 7.4,
+  "draft_m": 1.3,
+  "displacement_kg": 12800.0,
+  "sail_area_m2": 189.0,
+  "history": "Antares announced the 46 in late 2025 as a more modern successor in its line of bluewater owner's catamarans that began with the 44. Multihulls World reported that buyers will be able to choose a galley-up or galley-down interior.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/technical-specifications/antares-yachts/antares-46"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/antares-yachts/antares-46"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/antares-yachts/antares-46"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/antares-yachts/antares-46"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/antares-yachts/antares-46"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/antares-46-a-welcome-touch-of-modernity"
+    }
+  ],
+  "notes": "Added in place of the requested Antares 48, which could not be verified. Sail area is mainsail 125 m2 plus genoa 64 m2. Announced, not yet launched, as of the November 2025 article.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Antares 46: a welcome touch of modernity",
+      "date": "2025-11-28",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/antares-46-a-welcome-touch-of-modernity",
+      "summary": "Dick Sawyer previews the forthcoming 46 and its choice of galley-up or galley-down layouts."
+    }
+  ],
+  "layout": {
+    "versions": [
+      "Galley up",
+      "Galley down"
+    ],
+    "sources": [
+      {
+        "field": "versions",
+        "url": "https://www.multihulls-world.com/news-catamaran-trimaran/antares-46-a-welcome-touch-of-modernity"
+      }
+    ]
+  },
+  "builder_key": "Antares",
+  "brand": "content/brands/antares.json"
+}

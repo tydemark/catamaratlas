@@ -1,0 +1,81 @@
+{
+  "name": "Prout 38 Manta",
+  "builder": "Prout Catamarans (South Africa)",
+  "builder_country": "South Africa",
+  "designer": "Feltham / Underwood / Prout",
+  "type": "classic cruising",
+  "first_year": 1989,
+  "last_year": 1997,
+  "hulls_built": "35",
+  "loa_m": 11.58,
+  "beam_m": 5.61,
+  "draft_m": 1.19,
+  "displacement_kg": 7711.07,
+  "cabins": "Varies (many kit-finished)",
+  "history": "The Manta was built in Richards Bay, South Africa, and is essentially a Prout Escale 39 with a shorter sugar-scoop stern. About 35 were made, many sold as kits for owners to finish, so interiors differ widely. It is unrelated to the later British-built Prout 38 of 1998.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.catamaransite.com/brand/prout-38-manta/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.catamaransite.com/brand/prout-38-manta/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.catamaransite.com/brand/prout-38-manta/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.catamaransite.com/brand/prout-38-manta/"
+    },
+    {
+      "field": "last_year",
+      "url": "https://www.catamaransite.com/brand/prout-38-manta/"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://www.catamaransite.com/brand/prout-38-manta/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.catamaransite.com/brand/prout-38-manta/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.catamaransite.com/brand/prout-38-manta/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.catamaransite.com/brand/prout-38-manta/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.catamaransite.com/brand/prout-38-manta/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.catamaransite.com/brand/prout-38-manta/"
+    },
+    {
+      "field": "history",
+      "url": "https://katamarans.com/product-tag/prout"
+    }
+  ],
+  "notes": "Beam 18.42 ft, draft 3.92 ft, displacement 17,000 lb, LWL 34 ft 6 in, mast 49 ft (catamaransite). Katamarans.com also gives about 35 built. Some listings call these 'Prout Manta 38'.",
+  "reviews": [],
+  "layout": {
+    "cabins": "Varies; usually follows Escale 39 arrangements",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.catamaransite.com/brand/prout-38-manta/"
+      }
+    ],
+    "notes": "Kit-finished boats have owner-designed interiors."
+  },
+  "builder_key": "Prout",
+  "brand": "content/brands/prout.json"
+}

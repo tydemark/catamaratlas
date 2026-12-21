@@ -1,0 +1,48 @@
+{
+  "name": "Mystère 5.0 XL",
+  "type": "beach",
+  "loa_m": 5.0,
+  "beam_m": 2.6,
+  "displacement_kg": 150.0,
+  "sail_area_m2": 17.5,
+  "cabins": "none",
+  "history": "The Mystère 5.0 XL is a 5 m two-person recreational beach cat carrying a main and jib on an 8.5 m mast.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.multihulls-world.com/technical-specifications/mystere-50-xl"
+    },
+    {
+      "field": "type",
+      "url": "https://www.multihulls-world.com/technical-specifications/mystere-50-xl"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/mystere-50-xl"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/mystere-50-xl"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/mystere-50-xl"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/mystere-50-xl"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.multihulls-world.com/technical-specifications/mystere-50-xl"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/technical-specifications/mystere-50-xl"
+    }
+  ],
+  "notes": "Sail area is main 13 m2 plus jib 4.5 m2. Builder, designer and launch year not given on the spec page.",
+  "reviews": [],
+  "builder_key": "Class rule or one-off build",
+  "brand": "content/brands/class-rule-or-one-off-build.json"
+}

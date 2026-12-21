@@ -1,0 +1,60 @@
+{
+  "name": "Hudson 47",
+  "builder": "Hudson Yacht Group (Hudson Powercat)",
+  "builder_country": "China",
+  "designer": "Stimson Marine Design",
+  "type": "power",
+  "loa_m": 14.33,
+  "beam_m": 6.9,
+  "displacement_kg": 21500.0,
+  "history": "The Hudson 47 has hulls by Stimson Marine Design and gives the whole starboard hull to the owner's suite. Twin 480 hp engines push it to 27 to 30 knots.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hudson-47-one-hull-dedicated-to-the-owner"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hudson-47-one-hull-dedicated-to-the-owner"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hudson-47-one-hull-dedicated-to-the-owner"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hudson-47-one-hull-dedicated-to-the-owner"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hudson-47-one-hull-dedicated-to-the-owner"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://tradeaboat.com.au/news-reviews/8016-review-hudson-powercat-hpc-48"
+    }
+  ],
+  "notes": "Beam and weight match the HPC 48, so the 47 may be a reworked version of the same platform (not confirmed).",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Hudson 47: One hull dedicated to the Owner",
+      "date": "2023-10-05",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hudson-47-one-hull-dedicated-to-the-owner",
+      "summary": "Dick Sawyer introduces the 47 as a fast cruising power cat built around a full-hull owner's suite and a large interior helm station."
+    }
+  ],
+  "layout": {
+    "helm": "interior helm with two-seat helm chair",
+    "versions": [],
+    "sources": [
+      {
+        "field": "helm",
+        "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hudson-47-one-hull-dedicated-to-the-owner"
+      }
+    ],
+    "notes": "Owner's suite fills the starboard hull."
+  },
+  "brand": "content/brands/hudson-powercats.json",
+  "builder_key": "Hudson Powercats"
+}

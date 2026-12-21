@@ -1,0 +1,38 @@
+{
+  "name": "ITA 15.49",
+  "builder": "ITA Catamarans",
+  "builder_country": "Italy",
+  "designer": "Yacht Design Collective",
+  "type": "performance cruising",
+  "first_year": 2022,
+  "loa_m": 15.49,
+  "beam_m": 7.8,
+  "draft_m": 1.2,
+  "history": "The 15.49 stretches the 14.99 with longer sugar scoops, larger hull ports and graduated daggerboards, and first splashed in July 2022. It was unveiled at that year's Cannes Yachting Festival.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/review/catamaran/ita1549-speed-luxury-and-comfort"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/ita-1549-design-and-performance"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/ita-1549-design-and-performance"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/ita-1549-design-and-performance"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/ita-1549-design-and-performance"
+    }
+  ],
+  "notes": "Multihulls World's test cites a Doyle wardrobe of over 1,600 sq ft but no upwind sail area.",
+  "reviews": [],
+  "brand": "content/brands/ita.json",
+  "builder_key": "ITA"
+}

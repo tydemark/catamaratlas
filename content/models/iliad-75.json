@@ -1,0 +1,45 @@
+{
+  "name": "Iliad 75",
+  "builder": "Iliad Catamarans",
+  "builder_country": "Australia",
+  "type": "power",
+  "loa_m": 23.0,
+  "beam_m": 9.57,
+  "history": "Iliad announced the 75 as its flagship in January 2024, two months after the 53E hybrid. It is designed for entertaining and long range at low speed, with layouts flexible enough for charter use.",
+  "sources": [
+    {
+      "field": "loa_m",
+      "url": "https://marineindustrynews.co.uk/iliad-75-catamaran/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://marineindustrynews.co.uk/iliad-75-catamaran/"
+    }
+  ],
+  "notes": "Range quoted as more than 4,000 nm at low speed.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3",
+    "heads": "3",
+    "berths": "6",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://yachtway.com/brands/iliad-yachts-for-sale/75/"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtway.com/brands/iliad-yachts-for-sale/75/"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/brands/iliad-yachts-for-sale/75/"
+      }
+    ],
+    "layout_url": "https://yachtway.com/brands/iliad-yachts-for-sale/75/",
+    "layout_url_label": "YachtWay Iliad 75 page"
+  },
+  "brand": "content/brands/iliad-catamarans.json",
+  "builder_key": "Iliad Catamarans"
+}

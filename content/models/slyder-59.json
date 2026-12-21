@@ -1,0 +1,42 @@
+{
+  "name": "Slyder 59",
+  "builder": "Slyder Catamarans",
+  "builder_country": "Germany",
+  "type": "performance cruising",
+  "loa_m": 17.99,
+  "beam_m": 8.68,
+  "draft_m": 1.3,
+  "displacement_kg": 17800.0,
+  "sail_area_m2": 172.0,
+  "history": "The 59 was presented in 2020 as the big sister of the Slyder 49, combining a racy hull with a luxury interior. It uses twin 25 kW electric motors.",
+  "sources": [
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/slyder-59-racy-and-luxurious"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/slyder-59-racy-and-luxurious"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/slyder-59-racy-and-luxurious"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/slyder-59-racy-and-luxurious"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/slyder-59-racy-and-luxurious"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/slyder-59-racy-and-luxurious"
+    }
+  ],
+  "notes": "Draft 1.3 m boards up, 2.7 m boards down. Light displacement 17.8 t. Sail area is mainsail 105 m2 plus genoa 67 m2; gennaker 205 m2. The current builder site does not list a 59.",
+  "reviews": [],
+  "brand": "content/brands/slyder.json",
+  "builder_key": "Slyder"
+}

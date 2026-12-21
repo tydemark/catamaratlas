@@ -1,0 +1,90 @@
+{
+  "name": "C-Cat 48",
+  "builder": "Comar Yachts (C-Catamarans)",
+  "builder_country": "Italy",
+  "designer": "François Perus",
+  "type": "performance cruising",
+  "first_year": 2021,
+  "loa_m": 14.96,
+  "beam_m": 7.3,
+  "draft_m": 0.9,
+  "displacement_kg": 9700.0,
+  "cabins": "3-4",
+  "history": "The C-Cat 48 followed the smaller C-Cat 37 and was drawn by the young French designer François Perus, with the first boat launched at Fiumicino in August 2021. It went on to win Multihull of the Year in 2023 and European Yacht of the Year 2023.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.comaryachts.it/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.comaryachts.it/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.nauticexpo.com/prod/comar-yachts/product-20137-613444.html"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.yachtingworld.com/yachts-and-gear/first-look-c-cat-48-133981"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.nauticexpo.com/prod/comar-yachts/product-20137-613444.html"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.nauticexpo.com/prod/comar-yachts/product-20137-613444.html"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.nauticexpo.com/prod/comar-yachts/product-20137-613444.html"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.nauticexpo.com/prod/comar-yachts/product-20137-613444.html"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.nauticexpo.com/prod/comar-yachts/product-20137-613444.html"
+    },
+    {
+      "field": "history",
+      "url": "https://www.comaryachts.it/"
+    }
+  ],
+  "notes": "Builder listing gives LOA 14.96 m and draft 0.90 m boards up / 2.95 m boards down; Yachting World's first look gives LOA 14.8 m and draft 0.57 to 2.2 m. Displacement 9,700 kg is the builder's figure (Yachting World also quotes 21,400 kg, unlabelled, likely maximum load).",
+  "reviews": [
+    {
+      "publication": "Yachting World",
+      "title": "First look: C-Cat 48",
+      "date": "2021-09-06",
+      "url": "https://www.yachtingworld.com/yachts-and-gear/first-look-c-cat-48-133981",
+      "summary": "Rupert Holmes previews the Italian performance cat ahead of its first launch near Rome, noting its lifting daggerboards and light build."
+    }
+  ],
+  "layout": {
+    "cabins": "3 or 4",
+    "helm": "twin wheels, optional internal wheelhouse",
+    "versions": [
+      "3-cabin",
+      "4-cabin"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.nauticexpo.com/prod/comar-yachts/product-20137-613444.html"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.nauticexpo.com/prod/comar-yachts/product-20137-613444.html"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.nauticexpo.com/prod/comar-yachts/product-20137-613444.html"
+      }
+    ]
+  },
+  "brand": "content/brands/c-catamarans.json",
+  "builder_key": "C-Catamarans"
+}

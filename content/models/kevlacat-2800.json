@@ -1,0 +1,27 @@
+{
+  "name": "Kevlacat 2800",
+  "builder": "Kevlacat",
+  "builder_country": "Australia",
+  "type": "power",
+  "loa_m": 8.28,
+  "draft_m": 0.41,
+  "history": "The Kevlacat 2800 is a fibreglass offshore fishing catamaran with twin outboards and a large cockpit. It has rod holders and storage for fishing gear and was sold on a trailer.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://yachtandboat.com.au/?p=489"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://shestakovyachtsales.com/yachts-for-sale/file/389902/1999_kevlacat_2800-kevlacat-english.pdf"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://shestakovyachtsales.com/yachts-for-sale/file/389902/1999_kevlacat_2800-kevlacat-english.pdf"
+    }
+  ],
+  "notes": "Figures from a 1999 boat listing; beam not reliably given.",
+  "reviews": [],
+  "brand": "content/brands/kevlacat.json",
+  "builder_key": "Kevlacat"
+}

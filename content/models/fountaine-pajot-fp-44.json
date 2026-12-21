@@ -1,0 +1,106 @@
+{
+  "name": "Fountaine Pajot FP 44",
+  "builder": "Fountaine Pajot",
+  "builder_country": "France",
+  "designer": "Berret-Racoupeau",
+  "type": "cruising",
+  "first_year": 2025,
+  "loa_m": 13.26,
+  "beam_m": 7.44,
+  "draft_m": 1.58,
+  "displacement_kg": 15200.0,
+  "sail_area_m2": 123.0,
+  "cabins": "3-4",
+  "history": "Introduced as a 2025 model, the FP 44 is a 13 m cruising catamaran from Berret-Racoupeau that took over from the Elba 45. Both guest cabins in the starboard hull have their own shower stalls, and a larger semi-flybridge than on the FP 41 gives two sunbeds above the cockpit.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://sailboatdata.com/sailboat/fp-44/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-new-44/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatdata.com/sailboat/fp-44/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailboatdata.com/sailboat/fp-44/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailboatdata.com/sailboat/fp-44/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailboatdata.com/sailboat/fp-44/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailboatdata.com/sailboat/fp-44/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-new-44/"
+    },
+    {
+      "field": "history",
+      "url": "https://sailboatdata.com/sailboat/fp-44/"
+    }
+  ],
+  "notes": "Sail area is the builder's upwind figure (78 m2 main plus 45 m2 genoa); gennaker 130 m2. Draft is maximum. Optional engines 2 x 57 hp diesel or 2 x 25 kW hybrid electric. sailboatdata says it replaces the Elba 45.",
+  "reviews": [
+    {
+      "publication": "Yachting World",
+      "title": "Double catamaran review: Fountaine Pajot 41 and Fountaine Pajot 44 tested",
+      "date": "2025-09-10",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/double-catamaran-review-fountaine-pajot-41-and-fountaine-pajot-44-tested",
+      "summary": "Finds the 44 much heavier than the old Bahia 46 but with more sail area, better en suite guest cabins and a bigger flybridge."
+    }
+  ],
+  "layout": {
+    "cabins": "3 or 4",
+    "heads": "3 or 4",
+    "berths": "6 to 8",
+    "galley": "up",
+    "helm": "mid-height double helm station",
+    "versions": [
+      "Maestro: owner's suite with bathroom and multifunction cabin or dressing area, 2 double cabins, 2 bathrooms",
+      "Full Maestro",
+      "Quatuor: 4 cabins"
+    ],
+    "layout_url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-new-44/",
+    "layout_url_label": "Fountaine Pajot's FP44 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-new-44/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-new-44/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-new-44/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-new-44/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-new-44/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.yachtingworld.com/reviews/boat-tests/double-catamaran-review-fountaine-pajot-41-and-fountaine-pajot-44-tested"
+      }
+    ],
+    "notes": "Galley is a central island in the saloon (Yachting World). Builder page shows Maestro, Full Maestro and Quatuor plans; cabin counts for Full Maestro and Quatuor are not stated in text."
+  },
+  "builder_key": "Fountaine Pajot",
+  "brand": "content/brands/fountaine-pajot.json"
+}

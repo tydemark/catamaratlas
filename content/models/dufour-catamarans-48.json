@@ -1,0 +1,108 @@
+{
+  "name": "Dufour Catamarans 48",
+  "builder": "JJL Catamarans (for Dufour Yachts, now Cervetti Catamarans)",
+  "builder_country": "Italy",
+  "designer": "Umberto Felci (Felci Yachts) with Lorenzo Giovannozzi",
+  "type": "cruising",
+  "hulls_built": "more than 70 (per builder profile)",
+  "loa_m": 14.7,
+  "beam_m": 7.96,
+  "draft_m": 1.3,
+  "displacement_kg": 14955.0,
+  "sail_area_m2": 120.0,
+  "cabins": "3-5",
+  "history": "Dufour commissioned its first catamaran from Felci Yachts and had it built in Forlì, with charter deliveries starting around 2019. The Forlì yard later carried on building the 48 under the Cervetti name after acquiring the shipyard.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.giornaledellavela.com/2022/09/09/dufour-catamarans-48/?lang=en"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.giornaledellavela.com/2022/09/09/dufour-catamarans-48/?lang=en"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.giornaledellavela.com/2022/09/09/dufour-catamarans-48/?lang=en"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://boatseekr.com/boat-builders/cervetti-catamarans"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.giornaledellavela.com/2022/09/09/dufour-catamarans-48/?lang=en"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.giornaledellavela.com/2022/09/09/dufour-catamarans-48/?lang=en"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.giornaledellavela.com/2022/09/09/dufour-catamarans-48/?lang=en"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.giornaledellavela.com/2022/09/09/dufour-catamarans-48/?lang=en"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.giornaledellavela.com/2022/09/09/dufour-catamarans-48/?lang=en"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boats.com/reviews/dufour-48-catamaran-review"
+    },
+    {
+      "field": "history",
+      "url": "https://boatseekr.com/boat-builders/cervetti-catamarans"
+    }
+  ],
+  "notes": "Beam 7.96 m per Giornale della Vela; Multihulls World gives 8.00 m. Sail area is mainsail 72 m2 plus jib 48 m2 (Multihulls World lists mainsail 76 m2). Launch year not stated; boats.com previewed it in February 2018 with charter deliveries expected in 2019.",
+  "reviews": [
+    {
+      "publication": "boats.com",
+      "title": "Dufour 48 Catamaran Review",
+      "date": "2018-02-13",
+      "url": "https://www.boats.com/reviews/dufour-48-catamaran-review",
+      "summary": "Zuzana Prochazka previews Dufour's first cat from drawings and specs, praising its outdoor living space and flexible three to five cabin layouts."
+    }
+  ],
+  "layout": {
+    "cabins": "3 to 5",
+    "heads": "up to 5",
+    "galley": "up",
+    "helm": "flybridge, single helm seat to starboard",
+    "versions": [
+      "3 to 5 cabin charter layouts",
+      "owner's version with port-hull master suite"
+    ],
+    "layout_url": "https://www.catamaransite.com/brand/dufour-48/",
+    "layout_url_label": "CatamaranSite Dufour 48 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boats.com/reviews/dufour-48-catamaran-review"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boats.com/reviews/dufour-48-catamaran-review"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.boats.com/reviews/dufour-48-catamaran-review"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boats.com/reviews/dufour-48-catamaran-review"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.boats.com/reviews/dufour-48-catamaran-review"
+      }
+    ],
+    "notes": "L-shaped galley and island to port on the main deck."
+  },
+  "brand": "content/brands/cervetti.json",
+  "builder_key": "Cervetti"
+}

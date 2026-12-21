@@ -1,0 +1,90 @@
+{
+  "name": "Fountaine Pajot Belize 43",
+  "builder": "Fountaine Pajot",
+  "builder_country": "France",
+  "designer": "Joubert-Nivelt",
+  "type": "cruising",
+  "first_year": 2000,
+  "loa_m": 13.0,
+  "beam_m": 7.0,
+  "draft_m": 1.3,
+  "displacement_kg": 8600.0,
+  "sail_area_m2": 110.93,
+  "history": "The Belize 43 arrived in 2000 as the replacement for the Venezia 42, growing the hull slightly in length and beam. It carried the Joubert-Nivelt design lineage of the 1990s range into the new decade.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://sailboatdata.com/sailboat/belize-43/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailboatdata.com/sailboat/belize-43/"
+    },
+    {
+      "field": "designer",
+      "url": "https://sailboatdata.com/sailboat/belize-43/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/sailboat/belize-43/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatdata.com/sailboat/belize-43/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailboatdata.com/sailboat/belize-43/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailboatdata.com/sailboat/belize-43/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailboatdata.com/sailboat/belize-43/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailboatdata.com/sailboat/belize-43/"
+    },
+    {
+      "field": "history",
+      "url": "https://sailboatdata.com/sailboat/belize-43/"
+    }
+  ],
+  "notes": "sailboatdata.com lists Joubert-Nivelt as designer and also links Flahault Design & Associates. Last year of production not found. Sail area is the reported figure.",
+  "reviews": [],
+  "builder_key": "Fountaine Pajot",
+  "layout": {
+    "cabins": "4",
+    "heads": "4",
+    "berths": "8 to 12",
+    "versions": [
+      "Maestro: owner's version aimed at bluewater cruising and living aboard"
+    ],
+    "layout_url": "https://www.theglobesailor.com/belize-43-specifications-sm846.html",
+    "layout_url_label": "GlobeSailor Fountaine Pajot Belize 43 page",
+    "sources": [
+      {
+        "field": "versions",
+        "url": "https://www.multihulls-world.com/review/catamaran/belize-43-maestro-an-owner-s-catamaran-ready-to-cruise"
+      },
+      {
+        "field": "cabins",
+        "url": "https://www.theglobesailor.com/belize-43-specifications-sm846.html"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.theglobesailor.com/belize-43-specifications-sm846.html"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.theglobesailor.com/belize-43-specifications-sm846.html"
+      }
+    ],
+    "notes": "Only the existence of an owner's Maestro version was confirmed (Multihulls World review teaser; full text paywalled). Cabin and head counts not found.",
+    "layout_note": "Charter specification page"
+  },
+  "brand": "content/brands/fountaine-pajot.json"
+}

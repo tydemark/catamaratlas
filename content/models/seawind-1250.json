@@ -1,0 +1,66 @@
+{
+  "name": "Seawind 1250",
+  "builder": "Seawind Catamarans",
+  "builder_country": "Vietnam",
+  "designer": "Fortabat Yacht Design",
+  "type": "cruising",
+  "loa_m": 12.45,
+  "beam_m": 6.8,
+  "displacement_kg": 8240.0,
+  "sail_area_m2": 85.0,
+  "history": "The 1250 is one of the mid-size cruisers from Seawind, the company Richard Ward founded in Australia in 1982 and whose production later moved to Vietnam. Multihulls World tested it on Sydney Harbour and singled out its light-air speed and the way the cockpit and saloon open into one space.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1250"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1250"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1250"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1250"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1250"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1250"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1250"
+    }
+  ],
+  "notes": "Sail area is mainsail 61 m2 plus genoa 24 m2 as listed by Multihulls World. Berths listed as 8-10. Country is the current build country per Multihulls World; early boats were built in Australia.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Seawind 1250, the versatile",
+      "url": "https://www.multihulls-world.com/review/catamaran/seawind-1250-the-versatile",
+      "summary": "Multihulls World's Sydney Harbour test praises light-wind pace and the open cockpit-to-saloon layout; the full verdict is paywalled."
+    }
+  ],
+  "layout": {
+    "cabins": "3 to 4",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://pdf.nauticexpo.com/pdf/seawind-catamarans/seawind-1250-brochure/20560-31594.html"
+      }
+    ],
+    "layout_url": "https://pdf.nauticexpo.com/pdf/seawind-catamarans/seawind-1250-brochure/20560-31594.html",
+    "layout_url_label": "Seawind 1250 brochure on NauticExpo",
+    "layout_note": "Builder brochure; layout page shows 3 and 4 cabin versions"
+  },
+  "builder_key": "Seawind",
+  "brand": "content/brands/seawind.json"
+}

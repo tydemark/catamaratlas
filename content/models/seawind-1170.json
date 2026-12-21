@@ -1,0 +1,105 @@
+{
+  "name": "Seawind 1170",
+  "builder": "Seawind Catamarans",
+  "builder_country": "Australia",
+  "designer": "Richard Ward",
+  "type": "cruising",
+  "loa_m": 11.96,
+  "beam_m": 6.5,
+  "draft_m": 1.14,
+  "displacement_kg": 8999.73,
+  "sail_area_m2": 72.74,
+  "cabins": "3",
+  "history": "The 1170 was Seawind's new 39 footer in 2024, with the first two hulls built at the company's Vietnam yard and later boats planned for a new yard in Turkey. It keeps the brand's outboard helms and trifold cockpit door in a three-cabin, galley-down plan.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.cruisingworld.com/sailboats/sailboat-review-seawind-1170/"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.cruisingworld.com/sailboats/sailboat-review-seawind-1170/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.cruisingworld.com/sailboats/sailboat-review-seawind-1170/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.cruisingworld.com/sailboats/sailboat-review-seawind-1170/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.cruisingworld.com/sailboats/sailboat-review-seawind-1170/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.cruisingworld.com/sailboats/sailboat-review-seawind-1170/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.cruisingworld.com/sailboats/sailboat-review-seawind-1170/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.cruisingworld.com/sailboats/sailboat-review-seawind-1170/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.cruisingworld.com/sailboats/sailboat-review-seawind-1170/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.cruisingworld.com/sailboats/sailboat-review-seawind-1170/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boatsailmag.com/builders/seawind/"
+    }
+  ],
+  "notes": "Converted from 39 ft 3 in, 21 ft 4 in, 3 ft 9 in, 19,841 lb and 783 sq ft. Launch year not stated; the test boat was a 2024 Boat of the Year entrant. Twin 29 hp Yanmar diesels.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Seawind 1170: The Ultimate Couples' Catamaran",
+      "date": "2024-08-01",
+      "url": "https://www.cruisingworld.com/sailboats/sailboat-review-seawind-1170/",
+      "summary": "Herb McCormick found the boat light on the helm and quick on a Chesapeake Bay test, close to 8 knots on a beam reach."
+    }
+  ],
+  "layout": {
+    "cabins": "3",
+    "heads": "2",
+    "berths": "6",
+    "galley": "down",
+    "helm": "twin helms outboard at cockpit sole level",
+    "versions": [],
+    "layout_url": "https://www.catamaransite.com/brand/seawind-1170/",
+    "layout_url_label": "CatamaranSite Seawind 1170 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.cruisingworld.com/sailboats/sailboat-review-seawind-1170/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.cruisingworld.com/sailboats/sailboat-review-seawind-1170/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.cruisingworld.com/sailboats/sailboat-review-seawind-1170/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.catamaransite.com/brand/seawind-1170/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.catamaransite.com/brand/seawind-1170/"
+      }
+    ],
+    "notes": "Owner's stateroom fills the port hull with an en suite head and walk-in shower; two doubles in the starboard hull either side of a straight-line galley. Saloon table lowers to a double berth."
+  },
+  "brand": "content/brands/seawind.json",
+  "builder_key": "Seawind"
+}

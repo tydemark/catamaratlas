@@ -1,0 +1,107 @@
+{
+  "name": "Tornado",
+  "builder_country": "United Kingdom",
+  "designer": "Rodney March",
+  "type": "racing",
+  "first_year": 1967,
+  "hulls_built": "4800",
+  "loa_m": 6.09,
+  "beam_m": 3.08,
+  "draft_m": 0.76,
+  "displacement_kg": 155.0,
+  "sail_area_m2": 21.94,
+  "history": "Rodney March drew the Tornado on the Isle of Sheppey in 1967, with help from Terry Pierce and Reg White, and it won the IYRU trials held in England to choose an Olympic catamaran. It was the Olympic multihull from Montreal 1976 until multihulls were dropped after Beijing 2008. A 2000s update added a double trapeze and spinnaker.",
+  "notes": "builder_country is the design origin (England). hulls_built is 'over 4,800' per the class association. Draft 0.76 m boards down, 0.15 m up. Sail area is main plus jib; spinnaker adds 25 m². Weight is hull weight.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Tornado_(sailboat)"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Tornado_(sailboat)"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Tornado_(sailboat)"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://www.tornado-class.org/the-class/tornado-class-history/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Tornado_(sailboat)"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Tornado_(sailboat)"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Tornado_(sailboat)"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Tornado_(sailboat)"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Tornado_(sailboat)"
+    },
+    {
+      "field": "history",
+      "url": "https://www.tornado-class.org/the-class/tornado-class-history/"
+    }
+  ],
+  "reviews": [
+    {
+      "publication": "International Tornado Class Association",
+      "title": "1997-2003 A Brief Tornado History",
+      "date": "2003",
+      "url": "https://www.tornado-class.org/the-class/tornado-class-history/",
+      "summary": "The class association's own account by John Forbes and Jim Young, covering the 1967 trials, Olympic years and the 1999 evaluation that brought in the double trapeze and spinnaker."
+    }
+  ],
+  "builder_key": "Class rule or one-off build",
+  "brand": "content/brands/class-rule-or-one-off-build.json",
+  "commons_category": "Category:Tornado (catamaran)",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/TornadoJPN_22.jpg",
+      "commons_file": "TornadoJPN 22.jpg",
+      "width": 833,
+      "height": 653,
+      "credit": "myself",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:TornadoJPN_22.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Tornadokils.jpg/960px-Tornadokils.jpg",
+      "commons_file": "Tornadokils.jpg",
+      "width": 1083,
+      "height": 712,
+      "credit": "Uwe Kils",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tornadokils.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Segelregatta_der_Tornado-Bootsklasse_zur_Kieler_Woche_1975_(Kiel_66.243).jpg/960px-Segelregatta_der_Tornado-Bootsklasse_zur_Kieler_Woche_1975_(Kiel_66.243).jpg",
+      "commons_file": "Segelregatta der Tornado-Bootsklasse zur Kieler Woche 1975 (Kiel 66.243).jpg",
+      "width": 1024,
+      "height": 681,
+      "credit": "Magnussen, Friedrich (1914-1987)",
+      "licence": "CC BY-SA 3.0 de",
+      "licence_url": "",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Segelregatta_der_Tornado-Bootsklasse_zur_Kieler_Woche_1975_(Kiel_66.243).jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

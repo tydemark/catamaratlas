@@ -1,0 +1,47 @@
+{
+  "name": "Xquisite 30 SportCat",
+  "builder": "Xquisite Yachts",
+  "builder_country": "South Africa",
+  "type": "beach",
+  "first_year": 2024,
+  "loa_m": 9.25,
+  "beam_m": 5.15,
+  "draft_m": 0.87,
+  "displacement_kg": 850.0,
+  "sail_area_m2": 80.0,
+  "history": "The 30 SportCat is a light open day-sailing catamaran introduced by Xquisite Yachts in 2024. It is built for fast fun sailing rather than cruising, with no real accommodation.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/sixty-solar-sail-new-from-xquisite"
+    },
+    {
+      "field": "first_year",
+      "url": "https://old.itboat.com/models/17940-xquisite-yachts-30-sportcat"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://old.itboat.com/models/17940-xquisite-yachts-30-sportcat"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://old.itboat.com/models/17940-xquisite-yachts-30-sportcat"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://old.itboat.com/models/17940-xquisite-yachts-30-sportcat"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/xquisite-yachts/xquisite-30-sportcat"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/xquisite-yachts/xquisite-30-sportcat"
+    }
+  ],
+  "notes": "Sail area is main 29 m2, jib 14 m2 and gennaker 37 m2 added together. Type set to beach as the closest fit for an open day-sailer.",
+  "reviews": [],
+  "brand": "content/brands/xquisite-yachts.json",
+  "builder_key": "Xquisite Yachts"
+}

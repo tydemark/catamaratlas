@@ -1,0 +1,47 @@
+{
+  "name": "Schionning G-Force 1400",
+  "builder": "Schionning Designs",
+  "builder_country": "Australia",
+  "designer": "Schionning Designs",
+  "type": "performance cruising",
+  "loa_m": 14.45,
+  "beam_m": 7.65,
+  "draft_m": 0.53,
+  "displacement_kg": 6600.0,
+  "sail_area_m2": 106.0,
+  "history": "The G-Force 1400 was the first boat in Schionning's G-Force range of light, fast cruising catamarans. Its listed draft is about half a metre, and interiors are finished to each owner's wishes, usually on the spartan side.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.katamarans.com/schionning-g-force-1400-c/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.katamarans.com/schionning-g-force-1400-c/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.katamarans.com/schionning-g-force-1400-c/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.katamarans.com/schionning-g-force-1400-c/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.katamarans.com/schionning-g-force-1400-c/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.katamarans.com/schionning-g-force-1400-c/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.katamarans.com/schionning-g-force-1400-c/"
+    }
+  ],
+  "notes": "Sail area is main 65 m2 plus headsail 41 m2. Draft as listed, 0.525 m.",
+  "reviews": [],
+  "brand": "content/brands/schionning-designs.json",
+  "builder_key": "Schionning Designs"
+}

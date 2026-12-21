@@ -1,0 +1,83 @@
+{
+  "name": "Hobie 21",
+  "builder": "Hobie Cat Company",
+  "builder_country": "United States",
+  "designer": "Hobie Alter",
+  "type": "beach",
+  "first_year": 1985,
+  "last_year": 1991,
+  "hulls_built": "about 1,200",
+  "loa_m": 6.48,
+  "beam_m": 2.91,
+  "draft_m": 0.66,
+  "displacement_kg": 256.28,
+  "sail_area_m2": 27.17,
+  "cabins": "none",
+  "history": "The Hobie 21 took the Hobie formula to a bigger, more powerful platform aimed at offshore and long-distance beach cat racing. Boats from 1985 to 1987 are known as the Classic, and the SE (Special Edition) of 1988 brought a taller rig, deeper hulls and a rotating wing mast. Hobie 21 crews dominated the Worrell 1000 in the late 1980s.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://goodoldboat.com/saildata/boat/hobie-21/"
+    },
+    {
+      "field": "builder",
+      "url": "https://goodoldboat.com/saildata/boat/hobie-21/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://goodoldboat.com/saildata/boat/hobie-21/"
+    },
+    {
+      "field": "designer",
+      "url": "https://goodoldboat.com/saildata/boat/hobie-21/"
+    },
+    {
+      "field": "type",
+      "url": "https://goodoldboat.com/saildata/boat/hobie-21/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://goodoldboat.com/saildata/boat/hobie-21/"
+    },
+    {
+      "field": "last_year",
+      "url": "https://goodoldboat.com/saildata/boat/hobie-21/"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://goodoldboat.com/saildata/boat/hobie-21/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://goodoldboat.com/saildata/boat/hobie-21/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://goodoldboat.com/saildata/boat/hobie-21/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://goodoldboat.com/saildata/boat/hobie-21/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://goodoldboat.com/saildata/boat/hobie-21/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://goodoldboat.com/saildata/boat/hobie-21/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://goodoldboat.com/saildata/boat/hobie-21/"
+    },
+    {
+      "field": "history",
+      "url": "https://goodoldboat.com/saildata/boat/hobie-21/"
+    }
+  ],
+  "notes": "All figures from a sailboat data listing (Good Old Boat saildata). LOA 21.25 ft, beam 9.54 ft, max draft 2.16 ft (0.50 ft boards up), displacement 565 lb. The same page's description gives 430 lb all-up, so weight is uncertain. Sail area is the larger mainsail (199.27 sq ft) plus jib (93.2 sq ft); the page also lists a smaller 136.26 sq ft main, and its text mentions a 280 sq ft main. Treat sail area as approximate.",
+  "reviews": [],
+  "builder_key": "Hobie Cat",
+  "brand": "content/brands/hobie-cat.json"
+}

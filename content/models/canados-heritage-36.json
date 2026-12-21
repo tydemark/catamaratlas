@@ -1,0 +1,55 @@
+{
+  "name": "Canados Heritage 36",
+  "builder": "Canados",
+  "builder_country": "Italy",
+  "type": "power",
+  "first_year": 2025,
+  "loa_m": 10.92,
+  "beam_m": 3.86,
+  "draft_m": 0.41,
+  "displacement_kg": 4300.0,
+  "cabins": "1",
+  "history": "The Heritage 36 was Canados' first step into high-performance day cruisers, with hulls inspired by a racing cat the yard had built, and it was shown at the 2025 Genoa boat show. Pure, Sport and Ultimate versions vary engines and hardtop, and it was the first Heritage model sold in the USA through Revolution Marine Group.",
+  "sources": [
+    {
+      "field": "loa_m",
+      "url": "https://www.pressmare.it/en/media/press-mare/2025-09-14/heritage-36-bow-rider-canados-take-power-catamaran-85769"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.pressmare.it/en/media/press-mare/2025-09-14/heritage-36-bow-rider-canados-take-power-catamaran-85769"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.pressmare.it/en/media/press-mare/2025-09-14/heritage-36-bow-rider-canados-take-power-catamaran-85769"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.pressmare.it/en/media/press-mare/2025-09-14/heritage-36-bow-rider-canados-take-power-catamaran-85769"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.pressmare.it/en/media/press-mare/2025-09-14/heritage-36-bow-rider-canados-take-power-catamaran-85769"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.pressmare.it/en/media/press-mare/2025-09-14/heritage-36-bow-rider-canados-take-power-catamaran-85769"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/heritage-36-inspired-by-offshore-racing"
+    }
+  ],
+  "notes": "Draft 0.41 to 0.79 m. Multihulls World gives different figures: LOA 10.55 m, beam 3.85 m, draft 0.40/0.77 m, displacement 5.5 t. first_year is the 2025 Genoa debut.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Heritage 36: Inspired by Offshore Racing",
+      "date": "2026-02-25",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/heritage-36-inspired-by-offshore-racing",
+      "summary": "Brieuc Maisonneuve traces the 36's hull back to a Canados racing cat and notes top speeds of 40 to 50 knots on twin outboards."
+    }
+  ],
+  "brand": "content/brands/heritage-canados.json",
+  "builder_key": "Heritage (Canados)"
+}

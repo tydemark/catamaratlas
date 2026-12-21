@@ -1,0 +1,38 @@
+{
+  "name": "Punch 1500 LC",
+  "builder": "Multicap Caraïbes",
+  "builder_country": "France",
+  "designer": "Mortain and Mavrikios",
+  "type": "cruising",
+  "loa_m": 15.0,
+  "beam_m": 8.1,
+  "displacement_kg": 10500.0,
+  "sail_area_m2": 114.0,
+  "history": "The 1500 was the larger of the Martinique-built Punch cruisers, offered in LC and DC versions. Its light wood-epoxy construction gives a displacement well below most production cats of its length.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/multicap-caraibes/punch-1500-lc"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/multicap-caraibes/punch-1500-lc"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/multicap-caraibes/punch-1500-lc"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/multicap-caraibes/punch-1500-lc"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/multicap-caraibes/punch-1500-lc"
+    }
+  ],
+  "notes": "Sail area is mainsail 74 m2 plus genoa 40 m2.",
+  "reviews": [],
+  "brand": "content/brands/punch.json",
+  "builder_key": "Punch"
+}

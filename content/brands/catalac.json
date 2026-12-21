@@ -1,0 +1,20 @@
+{
+  "name": "Catalac",
+  "listed": true,
+  "country": "United Kingdom",
+  "sources": [],
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Catalac_ashore.jpg/960px-Catalac_ashore.jpg",
+      "commons_file": "Catalac ashore.jpg",
+      "width": 1250,
+      "height": 835,
+      "credit": "Arrivisto",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Catalac_ashore.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

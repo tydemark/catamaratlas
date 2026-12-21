@@ -1,0 +1,93 @@
+{
+  "name": "Catana 70",
+  "builder": "Catana",
+  "builder_country": "France",
+  "designer": "Marc Lombard Yacht Design Group",
+  "type": "performance cruising",
+  "first_year": 2015,
+  "loa_m": 20.86,
+  "beam_m": 9.49,
+  "draft_m": 1.56,
+  "displacement_kg": 26500.0,
+  "sail_area_m2": 215.0,
+  "cabins": "3-4",
+  "history": "The Catana 70 is a Marc Lombard Yacht Design Group design first built in 2015 and the largest Catana on Boat-Specs' list of the yard's models. Its appendages lift to cut draft from 3.75 m to 1.56 m, and it steers from twin helm wheels behind a closed aft cockpit. Three- and four-cabin layouts are offered.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-70"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-70"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-70"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-70"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-70"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-70"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-70"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-70"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-70"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-70"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boat-specs.com/sailing/builders/catana"
+    }
+  ],
+  "notes": "Boat-Specs gives hull length 20.86 m only, recorded as loa_m. Draft 1.56 m appendages up, 3.75 m down. Light displacement. Sail area is upwind: mainsail 122 m2 plus genoa 93 m2. Boat-Specs says still in production; not checked against Catana's own site.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3 to 4",
+    "heads": "3 to 4",
+    "berths": "6 to 8",
+    "helm": "twin wheels",
+    "versions": [],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-70",
+    "layout_url_label": "Boat-Specs Catana 70 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-70"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-70"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-70"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-70"
+      }
+    ],
+    "notes": "One layout drawing shown in the Boat-Specs gallery."
+  },
+  "builder_key": "Catana",
+  "brand": "content/brands/catana.json"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "F50 (SailGP)",
+  "builder": "Core Builders Composites",
+  "type": "racing",
+  "first_year": 2019,
+  "hulls_built": "14",
+  "loa_m": 15.0,
+  "beam_m": 8.8,
+  "history": "The F50 is the one-design foiling catamaran of SailGP, adapted from the AC50s of the 2017 America's Cup. Three converted AC50s and three new boats from Core Builders Composites made up the first six-boat fleet in 2019, and the fleet has grown as new national teams joined. In 2026 the French team set a class record of 58.11 knots at the Germany Sail Grand Prix in Sassnitz.",
+  "notes": "Crew 6, with a 438 kg crew weight limit. Interchangeable wings of 18, 24 and 29 m.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/F50_(catamaran)"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/F50_(catamaran)"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/F50_(catamaran)"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/F50_(catamaran)"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/F50_(catamaran)"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/F50_(catamaran)"
+    }
+  ],
+  "reviews": [],
+  "builder_key": "Core Builders Composites",
+  "brand": "content/brands/core-builders-composites.json",
+  "commons_category": "Category:F50"
+}

@@ -1,0 +1,83 @@
+{
+  "name": "Nacra 5.2",
+  "builder": "Nacra (North American Catamaran Racing Association)",
+  "builder_country": "United States",
+  "designer": "Tom Roland",
+  "type": "beach",
+  "first_year": 1975,
+  "last_year": 1985,
+  "hulls_built": "2,600",
+  "loa_m": 5.18,
+  "beam_m": 2.44,
+  "draft_m": 0.76,
+  "displacement_kg": 158.76,
+  "sail_area_m2": 20.44,
+  "cabins": "none",
+  "history": "Tom Roland's Nacra 5.2 was the first production boat of the brand and launched the company in 1975. It was built as a one-design racer, was superseded by the Nacra 5.5 in 1979 and left production in 1985. By the mid 1990s it still had racing fleets in Australia, Europe, Japan and the United States.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/Nacra_5.2"
+    },
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Nacra_Sailing"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Nacra_5.2"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Nacra_5.2"
+    },
+    {
+      "field": "type",
+      "url": "https://en.wikipedia.org/wiki/Nacra_5.2"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Nacra_5.2"
+    },
+    {
+      "field": "last_year",
+      "url": "https://en.wikipedia.org/wiki/Nacra_5.2"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/Nacra_5.2"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Nacra_5.2"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Nacra_5.2"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Nacra_5.2"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Nacra_5.2"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Nacra_5.2"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Nacra_5.2"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Nacra_5.2"
+    }
+  ],
+  "notes": "Converted from 17 ft LOA, 8 ft beam, 2.5 ft draft (boards down; 6 in boards up), 350 lb, 220 sq ft total sail.",
+  "reviews": [],
+  "builder_key": "Nacra Sailing",
+  "brand": "content/brands/nacra-sailing.json"
+}

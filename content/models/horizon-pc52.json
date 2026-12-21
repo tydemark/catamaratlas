@@ -1,0 +1,104 @@
+{
+  "name": "Horizon PC52",
+  "builder": "Horizon Yachts (Horizon Power Catamarans)",
+  "builder_country": "Taiwan",
+  "type": "power",
+  "loa_m": 16.21,
+  "beam_m": 6.75,
+  "draft_m": 1.35,
+  "displacement_kg": 33301.84,
+  "cabins": "3",
+  "history": "The PC52 is the entry point to Horizon's power catamaran series, built with full resin infusion at the group's yard in Taiwan. Twin 550 hp Cummins QSB6.7 diesels on V-drives are mounted far aft, and three guest staterooms sit in the hulls and amidships. It is offered with open or enclosed flybridge.",
+  "sources": [
+    {
+      "field": "loa_m",
+      "url": "https://horizonyacht.com/models/pc/pc52"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://horizonyacht.com/models/pc/pc52"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://horizonyacht.com/models/pc/pc52"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://horizonyacht.com/models/pc/pc52"
+    },
+    {
+      "field": "cabins",
+      "url": "https://horizonyacht.com/models/pc/pc52"
+    },
+    {
+      "field": "builder",
+      "url": "https://powerandmotoryacht.com/boats/tested-horizon-pc74/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://powerandmotoryacht.com/boats/boat-tests/horizon-pc52-2/"
+    },
+    {
+      "field": "history",
+      "url": "https://powerandmotoryacht.com/boats/boat-tests/horizon-pc52-2/"
+    }
+  ],
+  "notes": "Builder figures used: LOA 53 ft 2 in, displacement 73,418 lb (33.3 t, condition not stated). P&MY (2015 test) lists LOA 51 ft 7 in, draft 4 ft 3 in and 60,451 lb; PassageMaker gives 60,451 lb dry. P&MY lists model year 2015; launch year not confirmed.",
+  "reviews": [
+    {
+      "publication": "Power & Motoryacht",
+      "title": "Horizon PC52",
+      "date": "2015-04-17",
+      "url": "https://powerandmotoryacht.com/boats/boat-tests/horizon-pc52-2/",
+      "summary": "Richard Thiel tests the 2015 boat, resin-infused at Horizon's Taiwan yard, on twin 550 hp Cummins diesels."
+    },
+    {
+      "publication": "PassageMaker",
+      "title": "Horizon PC52 maximizes the cat's virtues, minimizes the vices",
+      "url": "https://passagemaker.com/cruiser-reviews/horizon-pc52-maximizes-the-cats-virtues-minimizes-the-vices/",
+      "summary": "Reviews the boat after its Fort Lauderdale debut, noting the single Cummins QSB6.7 engine package and three-stateroom layout."
+    }
+  ],
+  "builder_key": "Horizon Power Cats",
+  "layout": {
+    "cabins": "3: two queen cabins with athwartships berths plus a third cabin with queen or twin singles",
+    "berths": "2 queens plus a queen or twin singles",
+    "galley": "up",
+    "helm": "flybridge",
+    "versions": [
+      "Open flybridge",
+      "Enclosed flybridge",
+      "Third cabin: queen or side-by-side singles"
+    ],
+    "layout_url": "https://horizonyacht.com/models/pc/pc52",
+    "layout_url_label": "Horizon's PC52 general arrangement",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://powerandmotoryacht.com/boats/boat-tests/horizon-pc52-2/"
+      },
+      {
+        "field": "berths",
+        "url": "https://powerandmotoryacht.com/boats/boat-tests/horizon-pc52-2/"
+      },
+      {
+        "field": "galley",
+        "url": "https://powerandmotoryacht.com/boats/boat-tests/horizon-pc52-2/"
+      },
+      {
+        "field": "helm",
+        "url": "https://horizonyacht.com/models/pc/pc52"
+      },
+      {
+        "field": "versions",
+        "url": "https://horizonyacht.com/models/pc/pc52"
+      },
+      {
+        "field": "layout_url",
+        "url": "https://horizonyacht.com/models/pc/pc52"
+      }
+    ],
+    "notes": "Head count not stated on the pages read. Galley is in the main-deck saloon. Horizon's page shows profile, bridge, main and lower deck drawings; Power & Motoryacht also shows a deck plan."
+  },
+  "brand": "content/brands/horizon-power-cats.json"
+}

@@ -1,0 +1,101 @@
+{
+  "name": "Prout Snowgoose 37",
+  "builder": "G. Prout & Sons",
+  "builder_country": "United Kingdom",
+  "designer": "Prout (in-house)",
+  "type": "classic cruising",
+  "first_year": 1978,
+  "last_year": 2002,
+  "loa_m": 11.28,
+  "beam_m": 4.58,
+  "draft_m": 0.63,
+  "displacement_kg": 5499.81,
+  "sail_area_m2": 52.95,
+  "history": "Geoffrey Prout started the Canvey Island firm in 1935 making folding canoes and dinghies, and it moved into catamarans in the 1950s with the Shearwater designs. The Snowgoose 37 followed the smaller Snowgoose 35 and was later joined by the Elite version, which added beam, a taller mast and refined hull lines. The company was dissolved in 2002.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/G._Prout_%26_Sons"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/G._Prout_%26_Sons"
+    },
+    {
+      "field": "designer",
+      "url": "https://sailboatlab.com/data_sheet/6743/0"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/G._Prout_%26_Sons"
+    },
+    {
+      "field": "last_year",
+      "url": "https://goodoldboat.com/saildata/boat/prout-snowgoose-elite-37/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatlab.com/data_sheet/6743/0"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailboatlab.com/data_sheet/6743/0"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailboatlab.com/data_sheet/6743/0"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailboatlab.com/data_sheet/6743/0"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailboatlab.com/data_sheet/6743/0"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/G._Prout_%26_Sons"
+    }
+  ],
+  "notes": "Good Old Boat says more than 500 Snowgoose 37 variants were built (about 200-300 of them Elites), but gives no firm count. sailboatlab gives 1983 as first built; Wikipedia's model table gives 1978 for the 37 and 1986 for the Elite. Elite details in history from Good Old Boat.",
+  "reviews": [],
+  "builder_key": "Prout",
+  "layout": {
+    "cabins": "Family: 3 doubles (owner's queen forward in the nacelle, two aft doubles); Open Plan: 2 aft doubles plus convertible forward settee",
+    "heads": "1, forward",
+    "berths": "Queen forward, two aft doubles",
+    "galley": "down",
+    "helm": "bulkhead",
+    "versions": [
+      "Family: forward cabin closed off by a bulkhead",
+      "Open Plan: horseshoe settee runs forward and converts to a berth"
+    ],
+    "layout_url": "https://www.catamaransite.com/brand/prout-37-snowgoose/",
+    "layout_url_label": "Catamaransite Snowgoose 37 layouts",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.katamarans.com/prout-snowgoose-37/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.katamarans.com/prout-snowgoose-37/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.katamarans.com/prout-snowgoose-37/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.katamarans.com/prout-snowgoose-37/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.catamaransite.com/brand/prout-37-snowgoose/"
+      }
+    ],
+    "notes": "Galley mid-hull with eye-level ports; nav station in the port hull; saloon headroom about 5 ft 8 in. Many Open Plan boats converted to Family."
+  },
+  "brand": "content/brands/prout.json"
+}

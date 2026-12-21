@@ -1,0 +1,75 @@
+{
+  "name": "Lightwave 38",
+  "builder": "Overell Stanton Yachts (later Lightwave Yachts)",
+  "builder_country": "Australia",
+  "designer": "Tony Grainger",
+  "type": "cruising",
+  "loa_m": 11.5,
+  "beam_m": 6.65,
+  "draft_m": 1.04,
+  "displacement_kg": 5000.0,
+  "sail_area_m2": 66.98,
+  "cabins": "3",
+  "history": "The Lightwave 38 is a Tony Grainger family cruiser with bluewater capability, built on Australia's Gold Coast and named Australia's multihull of the year in 2000. It is a stretched version of the near-identical Lightwave 35, with hulls extended aft for more speed. Three double cabins and a single head are standard, with an option to trade the aft starboard cabin for a second head.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://sailingmagazine.net/article-permalink-481.html"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/technical-specifications/lightwave-yachts/lightwave-38"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/lightwave-yachts/lightwave-38"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/lightwave-yachts/lightwave-38"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/lightwave-yachts/lightwave-38"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailingmagazine.net/article-permalink-481.html"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/lightwave-yachts/lightwave-38"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailingmagazine.net/article-permalink-481.html"
+    },
+    {
+      "field": "cabins",
+      "url": "https://sailingmagazine.net/article-permalink-481.html"
+    },
+    {
+      "field": "history",
+      "url": "https://sailingmagazine.net/article-permalink-481.html"
+    }
+  ],
+  "notes": "Draft converted from 3 ft 5 in and sail area from 721 sq ft (Sailing Magazine). Sailing Magazine gives 11,000 lb (4,989.52 kg) displacement against Multihulls World's 5,000 kg. Multihulls World lists main 47 m2 and genoa 19 m2. Builder per Sailing Magazine's test; Multihulls World lists Lightwave Yachts.",
+  "reviews": [
+    {
+      "publication": "Sailing Magazine",
+      "title": "Lightwave 38",
+      "date": "2001-08-07",
+      "url": "https://sailingmagazine.net/article-permalink-481.html",
+      "summary": "John Kretschmer rates it a well-planned family cruiser with a practical interior, lively light-air pace and a fair price against European and South African rivals."
+    },
+    {
+      "publication": "Multihulls World",
+      "title": "Lightwave 38: bright design for a family cruising cat",
+      "date": "2021-02-05",
+      "url": "https://www.multihulls-world.com/review/catamaran/lightwave-38-bright-design-for-a-family-cruising-cat",
+      "summary": "The test presents a bright, family-focused cruising cat that weighs onboard features against limited living space."
+    }
+  ],
+  "builder_key": "Lightwave Yachts",
+  "brand": "content/brands/lightwave-yachts.json"
+}

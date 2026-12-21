@@ -1,0 +1,27 @@
+{
+  "name": "Kevlacat 2400 Offshore",
+  "builder": "Kevlacat",
+  "builder_country": "Australia",
+  "type": "power",
+  "loa_m": 7.4,
+  "beam_m": 2.5,
+  "history": "The 2400 Offshore is a trailerable sportfishing power catamaran from Kevlacat, built on Queensland's Sunshine Coast. It is usually rigged with twin outboards.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://yachtandboat.com.au/?p=489"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boatsonline.com.au/boat-research/kevlacat/2400-offshore/2019/69472"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boatsonline.com.au/boat-research/kevlacat/2400-offshore/2019/69472"
+    }
+  ],
+  "notes": "Length listed as 7.40 m.",
+  "reviews": [],
+  "brand": "content/brands/kevlacat.json",
+  "builder_key": "Kevlacat"
+}

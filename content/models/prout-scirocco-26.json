@@ -1,0 +1,48 @@
+{
+  "name": "Prout Scirocco 26",
+  "builder": "G. Prout & Sons",
+  "builder_country": "United Kingdom",
+  "type": "classic cruising",
+  "first_year": 1982,
+  "loa_m": 7.92,
+  "displacement_kg": 2404.04,
+  "history": "The Scirocco 26 was Prout's small cruiser of the early 1980s, with low-aspect fixed keels and the yard's trademark central nacelle. Good Old Boat set it beside the Hirondelle and Iroquois as one of three British-bred catamarans of the period.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://goodoldboat.com/?p=115735"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/G._Prout_%26_Sons"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/G._Prout_%26_Sons"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://katamarans.com/product-tag/prout"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://goodoldboat.com/?p=115735"
+    },
+    {
+      "field": "history",
+      "url": "https://katamarans.com/product-tag/prout"
+    }
+  ],
+  "notes": "Also spelled Sirocco. Katamarans.com gives 1980 in places. LOA is the nominal 26 ft. Displacement is Good Old Boat's approximate 5,300 lb; sail area/displacement ratio 17.4.",
+  "reviews": [
+    {
+      "publication": "Good Old Boat",
+      "title": "Hirondelle... and Two More British-Bred Catamarans",
+      "date": "2025-06-06",
+      "url": "https://goodoldboat.com/?p=115735",
+      "summary": "Rob Mazza compares the Scirocco 26 with the Hirondelle and Iroquois as small British cruising cats."
+    }
+  ],
+  "builder_key": "Prout",
+  "brand": "content/brands/prout.json"
+}

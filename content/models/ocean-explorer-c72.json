@@ -1,0 +1,56 @@
+{
+  "name": "Ocean Explorer C72",
+  "builder": "Ocean Quality Systems (OQS)",
+  "builder_country": "Finland",
+  "designer": "German Frers",
+  "type": "performance cruising",
+  "first_year": 2020,
+  "loa_m": 22.0,
+  "beam_m": 10.8,
+  "draft_m": 0.85,
+  "displacement_kg": 25800.0,
+  "sail_area_m2": 250.0,
+  "history": "Announced in 2016, the C72 was nearing launch in 2020 with customer delivery set for spring 2021. Daggerboards take its draft from under a metre to 2.6 metres, and accommodation suits 6 to 10 guests depending on the charter programme.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/ocean-explorer-c-72-ocean-quality-systems-no-limit"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/ocean-explorer-c-72-ocean-quality-systems-no-limit"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/ocean-explorer-c-72-ocean-quality-systems-no-limit"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/ocean-explorer-c-72-ocean-quality-systems-no-limit"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/ocean-explorer-c-72-ocean-quality-systems-no-limit"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/ocean-explorer-c-72-ocean-quality-systems-no-limit"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/ocean-explorer-c-72-ocean-quality-systems-no-limit"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/ocean-explorer-c-72-ocean-quality-systems-no-limit"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/ocean-explorer-c-72-ocean-quality-systems-no-limit"
+    }
+  ],
+  "notes": "First year is the 2020 launch described as imminent. Draft 0.85 m boards up, 2.60 m boards down. Displacement is light. Sail area is upwind: mainsail 136 m2 plus solent 114 m2; the article also cites a total sail plan of 292 m2. The article gives both 2 x 100 kW Torqeedo electric motors and 2 x 110 hp Volvo D3 diesels.",
+  "reviews": [],
+  "brand": "content/brands/ocean-explorer.json",
+  "builder_key": "Ocean Explorer"
+}

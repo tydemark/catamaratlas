@@ -1,0 +1,88 @@
+{
+  "name": "Neel 43",
+  "builder": "Neel-Trimarans",
+  "builder_country": "France",
+  "designer": "Marc Lombard Yacht Design Group",
+  "type": "trimaran",
+  "first_year": 2021,
+  "loa_m": 13.11,
+  "beam_m": 7.5,
+  "draft_m": 1.51,
+  "displacement_kg": 9000.0,
+  "sail_area_m2": 101.82,
+  "cabins": "2 double",
+  "history": "The Neel 43 arrived in 2021 as the smallest boat in the range, bringing the cockloon layout to a 43-foot trimaran. A Duo version is also offered.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.neel-trimarans.com/gamme/neel-43"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Neel_Trimarans"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.neel-trimarans.com/gamme/neel-43"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.neel-trimarans.com/gamme/neel-43"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.neel-trimarans.com/gamme/neel-43"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.neel-trimarans.com/gamme/neel-43"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.neel-trimarans.com/gamme/neel-43"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.neel-trimarans.com/gamme/neel-43"
+    }
+  ],
+  "notes": "Converted from builder figures: 43 ft, beam 24.60 ft, draft 4.95 ft. Sail area is mainsail 630 sq ft plus genoa 466 sq ft. Displacement given as 9 t.",
+  "reviews": [],
+  "layout": {
+    "cabins": "2 double cabins",
+    "berths": "saloon converts to sleep up to 4; up to 10 aboard in total",
+    "galley": "up",
+    "helm": "triple-seat helm station reached from cockpit or deck",
+    "versions": [
+      "Standard",
+      "Duo"
+    ],
+    "layout_url": "https://www.neel-trimarans.com/gamme/neel-43",
+    "layout_url_label": "Neel-Trimarans Neel 43 page (layout image)",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.neel-trimarans.com/gamme/neel-43"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.neel-trimarans.com/gamme/neel-43"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.neel-trimarans.com/gamme/neel-43"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.neel-trimarans.com/gamme/neel-43"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.neel-trimarans.com/gamme/neel-43"
+      }
+    ],
+    "notes": "Galley up inferred from the single-level saloon and cockpit (cockloon) described on the page."
+  },
+  "brand": "content/brands/neel.json",
+  "builder_key": "Neel"
+}

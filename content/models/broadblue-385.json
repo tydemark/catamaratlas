@@ -1,0 +1,52 @@
+{
+  "name": "Broadblue 385",
+  "builder": "Broadblue Catamarans",
+  "builder_country": "United Kingdom",
+  "type": "cruising",
+  "loa_m": 11.78,
+  "beam_m": 5.98,
+  "displacement_kg": 7200.0,
+  "sail_area_m2": 77.0,
+  "cabins": "3 double",
+  "history": "The 385 is Broadblue's most prolific model and stays in the current range in updated form. Its three-cabin layout and twin 30 hp engines make it the mid-size family cruiser between the 346 and the 425 flagship.",
+  "sources": [
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/broadblue-catamarans/broadblue-385"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/broadblue-catamarans/broadblue-385"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/broadblue-catamarans/broadblue-385"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/broadblue-catamarans/broadblue-385"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.multihulls-world.com/technical-specifications/broadblue-catamarans/broadblue-385"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/review/catamaran/broadblue-346-a-new-british-boat"
+    }
+  ],
+  "notes": "Sail area is mainsail 27 m2 plus genoa 50 m2 as listed by Multihulls World (the split looks reversed on that page). Designer shown only as 'Broadblue Cat'. Later versions sold as 385 S2 and 385S3.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3 double",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.multihulls-world.com/technical-specifications/broadblue-catamarans/broadblue-385"
+      }
+    ]
+  },
+  "brand": "content/brands/broadblue.json",
+  "builder_key": "Broadblue"
+}

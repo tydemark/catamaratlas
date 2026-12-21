@@ -1,0 +1,56 @@
+{
+  "name": "Neo 560 Cat",
+  "builder": "Neo Yachts & Composites",
+  "builder_country": "Italy",
+  "designer": "Marco Veglia",
+  "type": "performance cruising",
+  "first_year": 2024,
+  "loa_m": 17.02,
+  "beam_m": 8.55,
+  "draft_m": 1.5,
+  "displacement_kg": 14500.0,
+  "sail_area_m2": 205.0,
+  "history": "The Neo 560 Cat was the yard's first multihull, premiered at Cannes in 2024 and built entirely in infused carbon and epoxy. Deep daggerboards and a 28-metre air draft let it be set up as a fast cruiser or a racing boat.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/neo-560-cat-deep-daggerboards-and-all-carbon-construction"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/neo-560-cat-deep-daggerboards-and-all-carbon-construction"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/neo-560-cat-deep-daggerboards-and-all-carbon-construction"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.katamarans.com/neo-560-cat/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.katamarans.com/neo-560-cat/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.katamarans.com/neo-560-cat/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.katamarans.com/neo-560-cat/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/neo-560-cat-deep-daggerboards-and-all-carbon-construction"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/neo-560-cat-deep-daggerboards-and-all-carbon-construction"
+    }
+  ],
+  "notes": "Draft 1.5 m boards up, 3.65 m boards down. Displacement is light. Sail area is upwind: mainsail 120 m2 plus jib 85 m2; Code 0 160 m2. First year is the 2024 Cannes premiere.",
+  "reviews": [],
+  "brand": "content/brands/neo-yachts-and-composites.json",
+  "builder_key": "Neo Yachts and Composites"
+}

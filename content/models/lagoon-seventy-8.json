@@ -1,0 +1,98 @@
+{
+  "name": "Lagoon Seventy 8",
+  "builder": "Lagoon (Construction Navale Bordeaux, Groupe Beneteau)",
+  "builder_country": "France",
+  "designer": "VPLP",
+  "type": "power",
+  "first_year": 2017,
+  "loa_m": 23.8,
+  "beam_m": 11.0,
+  "draft_m": 1.27,
+  "displacement_kg": 62101.78,
+  "cabins": "3 or 4 plus crew",
+  "history": "The Seventy 8 is the motor sister of Lagoon's Seventy 7 sailing catamaran, built by Construction Navale Bordeaux in a new yard set up for the Seventy series. It premiered at the Cannes Yachting Festival in September 2017. Layouts offer three or four guest staterooms with crew quarters, and power comes from twin diesels of 510 to 580 hp.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.yachtingmagazine.com/lagoon-seventy-eight-yacht-review"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.yachtingmagazine.com/lagoon-seventy-eight-yacht-review"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multicoques-mag.com/fiche-technique/lagoon-catamarans/lagoon-seventy-8"
+    },
+    {
+      "field": "first_year",
+      "url": "https://powerandmotoryacht.com/boats/first-look-lagoon-seventy8/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://powerandmotoryacht.com/boats/first-look-lagoon-seventy8/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://powerandmotoryacht.com/boats/first-look-lagoon-seventy8/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://powerandmotoryacht.com/boats/first-look-lagoon-seventy8/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://powerandmotoryacht.com/boats/first-look-lagoon-seventy8/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yachtingmagazine.com/lagoon-seventy-eight-yacht-review"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtingmagazine.com/lagoon-seventy-eight-yacht-review"
+    }
+  ],
+  "notes": "P&MY: LOA 78 ft 1 in, beam 36 ft 1 in, draft 4 ft 2 in, 136,911 lb; Multicoques Mag gives 23.8 m, 11 m and 62,200 kg, which agree. Engines: P&MY spec lists 510 hp John Deere, Yachting says 510 hp Volvo D11 standard; hull 1 had 580 hp John Deere N13s.",
+  "reviews": [
+    {
+      "publication": "Yachting",
+      "title": "On Board the Lagoon Seventy 8 Powercat",
+      "date": "2018-02-14",
+      "url": "https://www.yachtingmagazine.com/lagoon-seventy-eight-yacht-review",
+      "summary": "Chris Caswell reaches 20 knots on the John Deere-powered first hull and explains how it was developed alongside the Seventy 7."
+    },
+    {
+      "publication": "Power & Motoryacht",
+      "title": "First Look: Lagoon Seventy8",
+      "date": "2017-11-29",
+      "url": "https://powerandmotoryacht.com/boats/first-look-lagoon-seventy8/",
+      "summary": "Jason Y. Wood previews the Cannes debutante and its flexible layouts for owners and crew."
+    }
+  ],
+  "builder_key": "Lagoon",
+  "layout": {
+    "cabins": "4 to 6",
+    "berths": "8 to 16",
+    "helm": "helm on the flybridge",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.catamarans-lagoon.com/boats/seventy-8"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.catamarans-lagoon.com/boats/seventy-8"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.catamarans-lagoon.com/boats/seventy-8"
+      }
+    ],
+    "notes": "Versions section shows flybridge, aft galley, galley up and forward galley layouts.",
+    "layout_url": "https://www.catamarans-lagoon.com/boats/seventy-8",
+    "layout_url_label": "Lagoon Seventy 8 versions on catamarans-lagoon.com"
+  },
+  "brand": "content/brands/lagoon.json"
+}

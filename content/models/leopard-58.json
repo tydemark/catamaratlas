@@ -1,0 +1,100 @@
+{
+  "name": "Leopard 58",
+  "builder": "Robertson and Caine",
+  "builder_country": "South Africa",
+  "designer": "Simonis Voogd Design",
+  "type": "cruising",
+  "first_year": 2011,
+  "loa_m": 17.56,
+  "beam_m": 8.45,
+  "draft_m": 1.83,
+  "displacement_kg": 28000.0,
+  "sail_area_m2": 187.0,
+  "cabins": "3-7",
+  "history": "The Leopard 58 was the flagship of the Robertson and Caine range, built in Cape Town and sold into charter as the Moorings 5800. Simonis Voogd developed it from ideas first used on the Leopard 44, including double staterooms on the bridgedeck forward of the saloon. Layouts ran from two to six staterooms, with small crew berths in the forepeaks.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-58"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-58"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-58"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-58"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-58"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-58"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-58"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-58"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-58"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-58"
+    },
+    {
+      "field": "history",
+      "url": "https://sailmagazine.com/boats/boat-review-moorings-5800/"
+    }
+  ],
+  "notes": "Displacement is light. Sail area is upwind. Cabins 3 to 7 per boat-specs.com; Sail magazine gives two to six staterooms. Sail magazine lists 61,730 lb and 2,010 sq ft, consistent with boat-specs.com.",
+  "reviews": [
+    {
+      "publication": "Sail",
+      "title": "Boat Review: Moorings 5800",
+      "date": "2014-03-04",
+      "url": "https://sailmagazine.com/boats/boat-review-moorings-5800/",
+      "summary": "Charles J. Doane judges the charter twin of the Leopard 58 no performance boat but a strong pick for luxurious accommodation and entertaining space."
+    }
+  ],
+  "builder_key": "Leopard",
+  "layout": {
+    "cabins": "3 to 7",
+    "heads": "3 to 5",
+    "berths": "6 to 13",
+    "helm": "single helm wheel",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-58"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-58"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-58"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-58"
+      }
+    ],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-58",
+    "layout_url_label": "Boat-Specs Leopard 58 page"
+  },
+  "brand": "content/brands/leopard.json"
+}

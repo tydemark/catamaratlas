@@ -1,0 +1,108 @@
+{
+  "name": "Excess 14",
+  "builder": "Excess Catamarans (Groupe Beneteau)",
+  "builder_country": "France",
+  "designer": "VPLP",
+  "type": "performance cruising",
+  "first_year": 2022,
+  "loa_m": 13.97,
+  "beam_m": 7.87,
+  "draft_m": 1.48,
+  "displacement_kg": 12800.0,
+  "sail_area_m2": 123.0,
+  "cabins": "3-4",
+  "history": "The Excess 14 was the fourth model in the range and, unlike the original 12 and 15, which were based on Lagoon hulls, it uses a new hull design. VPLP handled structural analysis and keel hydrodynamics. Yachting World rated it a clear step forward for the brand, naming the Nautitech 44 Open and the Neel 47 trimaran as its closest rivals.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/excess-14-review"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://boat-specs.com/sailing/sailboats/excess-catamarans/excess-15"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/excess-14-review"
+    },
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/models/13991-excess-14"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://itboat.com/models/13991-excess-14"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/excess-14-review"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/excess-14-review"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/excess-14-review"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/excess-14-review"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/excess-14-review"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/excess-14-review"
+    }
+  ],
+  "notes": "loa_m is itboat's overall length; Yachting World gives hull length 13.34 m. displacement_kg is light (itboat gives 18 t full load). sail_area_m2 is standard mainsail 83 m2 plus genoa 40 m2; the Pulse Line rig carries 135 m2 upwind. Designer credit: Yachting World credits VPLP for structure and keel work. builder_country taken from boat-specs listing Excess Catamarans as French.",
+  "reviews": [
+    {
+      "publication": "Yachting World",
+      "title": "Excess 14 review: competitively priced performance catamaran",
+      "date": "2023-02-21",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/excess-14-review",
+      "summary": "Rupert Holmes calls it a good step forward for the brand while noting rivals that are roomier, better finished or quicker."
+    }
+  ],
+  "builder_key": "Excess",
+  "layout": {
+    "cabins": "3 or 4, plus optional skipper's cabin",
+    "heads": "3-cabin plan: one central bathroom in the owner's hull; 4-cabin plan: 4, each with separate shower",
+    "berths": "6 to 12",
+    "helm": "twin aft helm stations directly connected to the rudders",
+    "versions": [
+      "Owner's: 3 cabins, dressing room, optional extra berths",
+      "4 cabins, 4 bathrooms, optional skipper's cabin and Skylounge"
+    ],
+    "layout_url": "https://www.excess-catamarans.com/our-catamarans/excess-14",
+    "layout_url_label": "Excess 14 layouts on excess-catamarans.com",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://excess-catamarans.com/our-catamarans/excess-14/a-layout-unseen-on-the-market"
+      },
+      {
+        "field": "heads",
+        "url": "https://excess-catamarans.com/our-catamarans/excess-14/a-layout-unseen-on-the-market"
+      },
+      {
+        "field": "versions",
+        "url": "https://excess-catamarans.com/our-catamarans/excess-14/a-layout-unseen-on-the-market"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.excess-catamarans.com/our-catamarans/excess-14"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.excess-catamarans.com/our-catamarans/excess-14"
+      }
+    ],
+    "notes": "Excess's own layout page for the 14 describes the plans in text; a drawing could not be confirmed there, so layout_url is left null. Candidate: https://excess-catamarans.com/our-catamarans/excess-14/a-layout-unseen-on-the-market"
+  },
+  "brand": "content/brands/excess.json"
+}

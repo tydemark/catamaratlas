@@ -1,0 +1,87 @@
+{
+  "name": "JFA Long Island 87",
+  "builder": "JFA Yachts",
+  "builder_country": "France",
+  "designer": "Marc Lombard",
+  "type": "cruising",
+  "first_year": 2025,
+  "loa_m": 26.25,
+  "beam_m": 11.93,
+  "draft_m": 2.24,
+  "displacement_kg": 60000.0,
+  "sail_area_m2": 370.0,
+  "history": "The Long Island 87 is the yard's updated sailing model on the same 26.25 m platform as the 85, delivered in 2025 with a Darnet Design interior for ten guests and four crew. It keeps aluminium hulls with an epoxy-glass deck, and moves more living space onto a large flybridge with a bar and helm.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-87/"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-87/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-87/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-87/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-87/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-87/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-87/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-87/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-87/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-87/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-87/"
+    }
+  ],
+  "notes": "Light displacement. Sail area upwind; 485 m2 downwind. The builder page lists an owner's cabin, a four-berth kids' cabin, two guest cabins and crew cabins but gives no total. Yacht.de gives 58 t.",
+  "reviews": [
+    {
+      "publication": "Yacht",
+      "title": "Long Island 87: Kat for the big ride",
+      "date": "2026-10-14",
+      "url": "https://www.yacht.de/en/yachts/superyachts/long-island-87-kat-for-the-big-ride/",
+      "summary": "Martin Hager describes a long-range Lombard-designed cat built for ten guests and four crew, with a flybridge set up for use at sea and at anchor."
+    }
+  ],
+  "layout": {
+    "berths": "Owner's cabin across the coachroof; four-berth kids' cabin in the port hull",
+    "helm": "flybridge",
+    "versions": [],
+    "sources": [
+      {
+        "field": "berths",
+        "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-87/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-87/"
+      }
+    ]
+  },
+  "brand": "content/brands/jfa-yachts.json",
+  "builder_key": "JFA Yachts"
+}

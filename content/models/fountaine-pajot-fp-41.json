@@ -1,0 +1,108 @@
+{
+  "name": "Fountaine Pajot FP 41",
+  "builder": "Fountaine Pajot",
+  "builder_country": "France",
+  "designer": "Berret-Racoupeau",
+  "type": "cruising",
+  "first_year": 2025,
+  "loa_m": 12.1,
+  "beam_m": 6.92,
+  "draft_m": 1.35,
+  "displacement_kg": 12700.0,
+  "sail_area_m2": 100.0,
+  "cabins": "3-4",
+  "history": "The FP 41 is the smallest model in the FP-named sailing range that Fountaine Pajot introduced in 2025. It brought a central island galley, a semi-raised helm and a semi-flybridge lounge to a 12 m cruising catamaran, with diesel or hybrid electric propulsion.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://sailboatdata.com/sailboat/fp-41/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/sailboat/fp-41/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatdata.com/sailboat/fp-41/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailboatdata.com/sailboat/fp-41/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailboatdata.com/sailboat/fp-41/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailboatdata.com/sailboat/fp-41/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailboatdata.com/sailboat/fp-41/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/double-catamaran-review-fountaine-pajot-41-and-fountaine-pajot-44-tested"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/double-catamaran-review-fountaine-pajot-41-and-fountaine-pajot-44-tested"
+    }
+  ],
+  "notes": "Sail area is the builder's upwind figure (65 m2 main plus 35 m2 genoa); gennaker 110 m2. Draft is maximum. Optional engines 2 x 30 hp diesel or 2 x 25 kW hybrid electric (sailboatdata). Predecessor conflict: sailboatdata says it replaces the Astrea 42; Yachting World says it replaces the Isla 40. The builder's old Isla 40 page address now serves the FP41 page.",
+  "reviews": [
+    {
+      "publication": "Yachting World",
+      "title": "Double catamaran review: Fountaine Pajot 41 and Fountaine Pajot 44 tested",
+      "date": "2025-09-10",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/double-catamaran-review-fountaine-pajot-41-and-fountaine-pajot-44-tested",
+      "summary": "A twin test against the FP 44 that rates the 41 a clear step up from the Isla 40 in accommodation and finish, though heavier and with less sail area than the older Bahia 46."
+    }
+  ],
+  "layout": {
+    "cabins": "3 or 4, plus optional crew cabin",
+    "heads": "2 to 4; owner's suite has a large forward heads",
+    "berths": "6 to 8",
+    "galley": "up",
+    "helm": "mid-height double helm and manoeuvring station (semi-raised)",
+    "versions": [
+      "Maestro 2: owner's suite with private bathroom, 2 double cabins sharing 1 bathroom",
+      "Maestro 3",
+      "Quatuor 2: 4 cabins",
+      "Quatuor 4: 4 cabins",
+      "Optional crew cabin in Quatuor versions"
+    ],
+    "layout_url": "https://www.catamarans-fountaine-pajot.com/catamarans-a-voile/catamaran-fp41/",
+    "layout_url_label": "FP41 versions on catamarans-fountaine-pajot.com",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-isla-40/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-isla-40/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.yachtingworld.com/reviews/boat-tests/double-catamaran-review-fountaine-pajot-41-and-fountaine-pajot-44-tested"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-isla-40/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-isla-40/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.catamarans-fountaine-pajot.com/catamarans-a-voile/catamaran-fp41/"
+      }
+    ],
+    "notes": "Galley is a central island unit in the saloon (Yachting World). The builder's former Isla 40 URL now shows the FP41 page, which carries version images (Maestro, Quatuor) and a deck image but does not label them as plans, so no plan link is given."
+  },
+  "builder_key": "Fountaine Pajot",
+  "brand": "content/brands/fountaine-pajot.json"
+}

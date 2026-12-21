@@ -1,0 +1,91 @@
+{
+  "name": "Broadblue 346",
+  "builder": "Broadblue Catamarans",
+  "builder_country": "United Kingdom",
+  "designer": "Derick Reynolds, Darren Newton and Mark Jarvis",
+  "type": "cruising",
+  "first_year": 2007,
+  "loa_m": 10.2,
+  "beam_m": 4.85,
+  "draft_m": 1.01,
+  "displacement_kg": 4800.0,
+  "sail_area_m2": 47.0,
+  "cabins": "2 double, plus optional single berths",
+  "history": "The design began in 2007 as the Voyager 10, became the Broadblue 345, and returned as the 346 with the same hulls under a new deck and interior. When Broadblue was revived, production moved from China to Poland, with the rig and finishing completed in the UK.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.yachtingmonthly.com/reviews/yacht-reviews/broadblue-346-review-a-cat-with-nine-lives-well-two-actually"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.yachtingmonthly.com/reviews/yacht-reviews/broadblue-346-review-a-cat-with-nine-lives-well-two-actually"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yachtingmonthly.com/reviews/yacht-reviews/broadblue-346-review-a-cat-with-nine-lives-well-two-actually"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yachtingmonthly.com/reviews/yacht-reviews/broadblue-346-review-a-cat-with-nine-lives-well-two-actually"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.yachtingmonthly.com/reviews/yacht-reviews/broadblue-346-review-a-cat-with-nine-lives-well-two-actually"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.yachtingmonthly.com/reviews/yacht-reviews/broadblue-346-review-a-cat-with-nine-lives-well-two-actually"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.yachtingmonthly.com/reviews/yacht-reviews/broadblue-346-review-a-cat-with-nine-lives-well-two-actually"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yachtingmonthly.com/reviews/yacht-reviews/broadblue-346-review-a-cat-with-nine-lives-well-two-actually"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/review/catamaran/broadblue-346-a-new-british-boat"
+    }
+  ],
+  "notes": "first_year is the 2007 launch of the design as the Voyager 10; the 346 name came later. Sail area is main plus self-tacking jib. Multihulls World specs list beam 4.80 m and designer Darren Newton only.",
+  "reviews": [
+    {
+      "publication": "Yachting Monthly",
+      "title": "Broadblue 346 review: A cat with nine lives (well two actually)",
+      "date": "2025-06-27",
+      "url": "https://www.yachtingmonthly.com/reviews/yacht-reviews/broadblue-346-review-a-cat-with-nine-lives-well-two-actually",
+      "summary": "David Harding finds a roomy, sociable cruiser with a raised galley and shallow draught that sails respectably for a high-volume cat."
+    }
+  ],
+  "layout": {
+    "cabins": "2 double plus optional singles",
+    "heads": "1, optional second in the bow",
+    "galley": "up",
+    "helm": "single wheel in the cockpit, a few steps above the saloon",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yachtingmonthly.com/reviews/yacht-reviews/broadblue-346-review-a-cat-with-nine-lives-well-two-actually"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.yachtingmonthly.com/reviews/yacht-reviews/broadblue-346-review-a-cat-with-nine-lives-well-two-actually"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.yachtingmonthly.com/reviews/yacht-reviews/broadblue-346-review-a-cat-with-nine-lives-well-two-actually"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.yachtingmonthly.com/reviews/yacht-reviews/broadblue-346-review-a-cat-with-nine-lives-well-two-actually"
+      }
+    ],
+    "notes": "Master double in the starboard hull, second double aft to port; optional singles in the port hull and bow."
+  },
+  "brand": "content/brands/broadblue.json",
+  "builder_key": "Broadblue"
+}

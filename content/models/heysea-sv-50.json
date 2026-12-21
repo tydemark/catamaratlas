@@ -1,0 +1,46 @@
+{
+  "name": "Heysea SV 50",
+  "builder": "Heysea Yachts",
+  "builder_country": "China",
+  "type": "cruising",
+  "loa_m": 15.2,
+  "beam_m": 8.02,
+  "draft_m": 1.54,
+  "displacement_kg": 29700.0,
+  "sail_area_m2": 130.0,
+  "history": "The SV 50 is the entry model of Heysea's Seaview sailing range, built in FRP with flybridge steering and private or charter layouts. It is CE category A for 12 people and was listed from USD 1.02 million.",
+  "sources": [
+    {
+      "field": "loa_m",
+      "url": "https://www.heyseacatamaran.com/sailing-catamaran/50ft-sailing-catamaran"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.heyseacatamaran.com/sailing-catamaran/50ft-sailing-catamaran"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.heyseacatamaran.com/sailing-catamaran/50ft-sailing-catamaran"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.heyseacatamaran.com/sailing-catamaran/50ft-sailing-catamaran"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.heyseacatamaran.com/sailing-catamaran/50ft-sailing-catamaran"
+    },
+    {
+      "field": "history",
+      "url": "https://www.heyseacatamaran.com/sailing-catamaran/50ft-sailing-catamaran"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://multihulls-world.com/news-catamaran-trimaran/seaview-56-tranquil-cruising"
+    }
+  ],
+  "notes": "Displacement is full load. Sail area is approximate mainsail 80 m2 plus jib 50 m2.",
+  "reviews": [],
+  "brand": "content/brands/heysea.json",
+  "builder_key": "Heysea"
+}

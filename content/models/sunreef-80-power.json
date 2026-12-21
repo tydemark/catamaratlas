@@ -1,0 +1,152 @@
+{
+  "name": "Sunreef 80 Power",
+  "builder": "Sunreef Yachts",
+  "builder_country": "Poland",
+  "type": "power",
+  "first_year": 2019,
+  "last_year": 2025,
+  "loa_m": 23.93,
+  "beam_m": 11.99,
+  "draft_m": 1.68,
+  "cabins": "4 guest plus crew",
+  "history": "The 80 Power was the largest powercat Sunreef had built when it premiered at the 2019 Cannes Yachting Festival, with hull lines drawn specifically for propeller propulsion. Hull number two was built for tennis player Rafael Nadal. Sunreef offered around six lower-deck layouts and engines up to twin 1,200 hp MAN V8s.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://powerandmotoryacht.com/boats/new-boat-review-of-the-sunreef-80/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://powerandmotoryacht.com/boats/new-boat-review-of-the-sunreef-80/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://powerandmotoryacht.com/boats/new-boat-review-of-the-sunreef-80/"
+    },
+    {
+      "field": "last_year",
+      "url": "https://itboat.com/models/9928-80-power"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://powerandmotoryacht.com/boats/new-boat-review-of-the-sunreef-80/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://powerandmotoryacht.com/boats/new-boat-review-of-the-sunreef-80/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://powerandmotoryacht.com/boats/new-boat-review-of-the-sunreef-80/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://itboat.com/models/9928-80-power"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/review/catamaran/80-sunreef-power-luxury-power-and-delight-on-two-hulls"
+    }
+  ],
+  "notes": "first_year from P&MY (January 2020) citing 'last year's Cannes' premiere; itboat lists production 2018 to 2025 and status discontinued. itboat: 23.95 m LOA, 12 m beam, 1.7 m draft. Engines 2 x 575 to 2 x 1,200 hp.",
+  "reviews": [
+    {
+      "publication": "Power & Motoryacht",
+      "title": "New Boat: Sunreef 80",
+      "date": "2020-01-16",
+      "url": "https://powerandmotoryacht.com/boats/new-boat-review-of-the-sunreef-80/",
+      "summary": "Jeff Moser reviews hull one and its customisable layouts, noting Rafael Nadal's order for hull two."
+    },
+    {
+      "publication": "Multihulls World",
+      "title": "80 Sunreef Power: Luxury, power and delight on two hulls",
+      "date": "2020-03-20",
+      "url": "https://www.multihulls-world.com/review/catamaran/80-sunreef-power-luxury-power-and-delight-on-two-hulls",
+      "summary": "Tests hull two in Gdansk and calls it the largest powercat the Polish yard had built."
+    }
+  ],
+  "builder_key": "Sunreef",
+  "layout": {
+    "cabins": "4 standard (master, VIP, 2 doubles, all en suite); 3 or 5 optional; 1 crew cabin standard, up to 3",
+    "heads": "4 guest heads; 1 crew head standard, up to 3",
+    "berths": "4 doubles",
+    "galley": "down",
+    "versions": [
+      "Standard: 4 cabins, galley down",
+      "Option: 3 cabins",
+      "Option: extended master",
+      "Option: master cabin on main deck",
+      "Option: 4 cabins, galley up",
+      "Option: 4 cabins with twin crew cabins",
+      "Option: open galley or formal dining on main deck"
+    ],
+    "layout_url": "https://yachtbuyer.com/en/sunreef-yachts/new/80-sunreef-power",
+    "layout_url_label": "YachtBuyer deck plans",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://yachtbuyer.com/en/sunreef-yachts/new/80-sunreef-power"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtbuyer.com/en/sunreef-yachts/new/80-sunreef-power"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtbuyer.com/en/sunreef-yachts/new/80-sunreef-power"
+      },
+      {
+        "field": "galley",
+        "url": "https://yachtbuyer.com/en/sunreef-yachts/new/80-sunreef-power"
+      },
+      {
+        "field": "versions",
+        "url": "https://yachtbuyer.com/en/sunreef-yachts/new/80-sunreef-power"
+      },
+      {
+        "field": "layout_url",
+        "url": "https://yachtbuyer.com/en/sunreef-yachts/new/80-sunreef-power"
+      }
+    ],
+    "notes": "Galley down is the standard layout; the builder text places galley, crew quarters and crew mess off the aft cockpit. Page mentions an elevated interior navigation station in the saloon."
+  },
+  "brand": "content/brands/sunreef.json",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Sunreef_80_Power_ship_in_2021.03.jpg/960px-Sunreef_80_Power_ship_in_2021.03.jpg",
+      "commons_file": "Sunreef 80 Power ship in 2021.03.jpg",
+      "width": 4160,
+      "height": 3120,
+      "credit": "CAPTAIN RAJU",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sunreef_80_Power_ship_in_2021.03.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Sunreef_80_Power_ship_in_2021.01.jpg/960px-Sunreef_80_Power_ship_in_2021.01.jpg",
+      "commons_file": "Sunreef 80 Power ship in 2021.01.jpg",
+      "width": 4160,
+      "height": 3120,
+      "credit": "CAPTAIN RAJU",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sunreef_80_Power_ship_in_2021.01.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Sunreef_80_Power_ship_in_2021.02.jpg/960px-Sunreef_80_Power_ship_in_2021.02.jpg",
+      "commons_file": "Sunreef 80 Power ship in 2021.02.jpg",
+      "width": 4160,
+      "height": 3120,
+      "credit": "CAPTAIN RAJU",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sunreef_80_Power_ship_in_2021.02.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Safehaven Wildcat 53 Twin",
+  "builder": "Safehaven Marine",
+  "builder_country": "Ireland",
+  "type": "power",
+  "loa_m": 17.3,
+  "beam_m": 6.1,
+  "draft_m": 1.15,
+  "history": "The Wildcat 53 is a 16 m moulded-length workboat catamaran built for windfarm support and other offshore roles. It typically runs twin 750 hp Scania D16 diesels on waterjets or conventional shafts.",
+  "sources": [
+    {
+      "field": "loa_m",
+      "url": "https://www.safehavenmarine.com/wildcat-53-twin"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.safehavenmarine.com/wildcat-53-twin"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.safehavenmarine.com/wildcat-53-twin"
+    }
+  ],
+  "notes": "Moulded length 16 m. Engine options include Caterpillar C18, Volvo D16 and larger MAN or MTU units.",
+  "reviews": [],
+  "layout": {
+    "heads": "1",
+    "berths": "bunks in starboard hull",
+    "galley": "down",
+    "helm": "elevated helm with twin sprung seats",
+    "versions": [
+      "single level",
+      "twin deck"
+    ],
+    "sources": [
+      {
+        "field": "galley",
+        "url": "https://www.safehavenmarine.com/wildcat-53-twin"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.safehavenmarine.com/wildcat-53-twin"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.safehavenmarine.com/wildcat-53-twin"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.safehavenmarine.com/wildcat-53-twin"
+      }
+    ],
+    "notes": "Full galley in the port hull, wet room with toilet and shower, transit seating and dinette in the deckhouse. Single-level version exists as a separate page (not opened)."
+  },
+  "brand": "content/brands/safehaven-marine.json",
+  "builder_key": "Safehaven Marine"
+}

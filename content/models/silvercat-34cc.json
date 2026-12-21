@@ -1,0 +1,42 @@
+{
+  "name": "SilverCat 34CC",
+  "builder": "SilverCat",
+  "builder_country": "United Arab Emirates",
+  "type": "power",
+  "first_year": 2019,
+  "loa_m": 10.47,
+  "beam_m": 3.24,
+  "draft_m": 0.5,
+  "displacement_kg": 4000.0,
+  "history": "The 34CC is the entry centre-console model of the SilverCat range, powered by twin outboards of up to 300 hp each. It is offered in the brand's angler, family and offshore lines.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/models/17453-silvercat-boats-34cc"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://itboat.com/models/17453-silvercat-boats-34cc"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://itboat.com/models/17453-silvercat-boats-34cc"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://itboat.com/models/17453-silvercat-boats-34cc"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://itboat.com/models/17453-silvercat-boats-34cc"
+    },
+    {
+      "field": "history",
+      "url": "https://silvercatboats.com/"
+    }
+  ],
+  "notes": "Displacement is at half load. Maximum 10 people aboard.",
+  "reviews": [],
+  "brand": "content/brands/silvercat-boats.json",
+  "builder_key": "Silvercat Boats"
+}

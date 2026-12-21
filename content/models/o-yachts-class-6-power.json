@@ -1,0 +1,33 @@
+{
+  "name": "O Yachts Class 6 Power",
+  "builder": "O Yachts",
+  "builder_country": "Latvia",
+  "designer": "Dan Lévy and Laurent Bourgnon, naval architecture by ST Yachts Design",
+  "type": "power",
+  "loa_m": 19.12,
+  "beam_m": 9.05,
+  "displacement_kg": 11500.0,
+  "history": "The Class 6 Power adapts the sailing Class 6 platform as a hybrid motor catamaran with an electric motor in one hull and a diesel in the other, aiming for about one litre of fuel per nautical mile. Solar, full electric and professional versions for diving or expeditions were offered.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/class-6-power-the-aim-one-liter-per-nautical-mile"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/class-6-power-the-aim-one-liter-per-nautical-mile"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/class-6-power-the-aim-one-liter-per-nautical-mile"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/class-6-power-the-aim-one-liter-per-nautical-mile"
+    }
+  ],
+  "notes": "Displacement is light, ready to cruise, with 8 t load capacity. Propulsion: 15 kW electric motor plus an 82 to 110 hp diesel; announced April 2020.",
+  "reviews": [],
+  "brand": "content/brands/o-yachts.json",
+  "builder_key": "O-Yachts"
+}

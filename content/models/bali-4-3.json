@@ -1,0 +1,108 @@
+{
+  "name": "Bali 4.3",
+  "builder": "Bali Catamarans (Catana Group)",
+  "builder_country": "France",
+  "designer": "Xavier Faÿ (naval architect); concept by Olivier Poncin",
+  "type": "cruising",
+  "first_year": 2015,
+  "loa_m": 13.26,
+  "beam_m": 7.12,
+  "draft_m": 1.2,
+  "displacement_kg": 11300.0,
+  "sail_area_m2": 89.5,
+  "cabins": "3-4",
+  "history": "Introduced in 2015 as part of the new Bali line, the 4.3 Loft made its American debut at the Annapolis show that October and was a Cruising World Boat of the Year nominee. A drop-down transom and a lifting overhead door open the saloon into a single indoor and outdoor living area, and the forward deck between the hulls is solid and furnished. The 4.4 later took over its role in the range.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://cruisingworld.com/bali-43"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.spinsheet.com/boat-reviews/used-sailboat-review-bali-43-catamaran"
+    },
+    {
+      "field": "designer",
+      "url": "https://cruisingworld.com/bali-43"
+    },
+    {
+      "field": "first_year",
+      "url": "https://cruisingworld.com/bali-43"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://cruisingworld.com/bali-43"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-3"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-3"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-3"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-3"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-3"
+    },
+    {
+      "field": "history",
+      "url": "https://cruisingworld.com/bali-43"
+    }
+  ],
+  "notes": "loa_m converted from Cruising World's 43 ft 6 in; boat-specs gives hull length 12.7 m. First-year sources conflict: Cruising World says introduced 2015, boat-specs lists first hull 2018 and YACHT refers to 'the Bali 4.3 from 2017'. Replacement by the 4.4 per Multihulls World and YACHT. sail_area_m2 is the upwind total; displacement light.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Bali 4.3",
+      "date": "2016-05-26",
+      "url": "https://cruisingworld.com/bali-43",
+      "summary": "Herb McCormick reports that light air stopped a proper sail test, but the Boat of the Year judges agreed they had never seen anything like its convertible loft layout."
+    },
+    {
+      "publication": "SpinSheet",
+      "title": "Used Sailboat Review Bali 4.3 Catamaran",
+      "date": "2022-02-07",
+      "url": "https://www.spinsheet.com/boat-reviews/used-sailboat-review-bali-43-catamaran",
+      "summary": "Surveyor Tarn Kelsey rates the infused construction above average and the garage-door saloon close to genius, while flagging an exposed helm, a high boom and hardware details to check."
+    }
+  ],
+  "builder_key": "Bali",
+  "layout": {
+    "cabins": "3 to 4",
+    "heads": "2 to 4",
+    "berths": "6 to 10",
+    "helm": "flybridge, single wheel",
+    "versions": [],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-3",
+    "layout_url_label": "Boat-Specs Bali 4.3 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-3"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-3"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-3"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-3"
+      }
+    ],
+    "notes": "Aft cockpit, forward cockpit and flybridge. Seven layout drawings in the Boat-Specs gallery."
+  },
+  "brand": "content/brands/bali.json"
+}

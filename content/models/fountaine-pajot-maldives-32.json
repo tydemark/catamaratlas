@@ -1,0 +1,42 @@
+{
+  "name": "Fountaine Pajot Maldives 32",
+  "builder": "Fountaine Pajot",
+  "builder_country": "France",
+  "type": "cruising",
+  "first_year": 1988,
+  "loa_m": 9.6,
+  "beam_m": 5.3,
+  "displacement_kg": 3000.0,
+  "sail_area_m2": 55.0,
+  "history": "The Maldives 32 was a small Fountaine Pajot cruising catamaran first built in 1988. At under 10 m with a 55 m2 sloop rig, it sat below the larger Casamance in the late 1980s range.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/builder/fountaine-pajot/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/fountaine-pajot/maldives"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/fountaine-pajot/maldives"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/fountaine-pajot/maldives"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/fountaine-pajot/maldives"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/technical-specifications/fountaine-pajot/maldives"
+    }
+  ],
+  "notes": "Sail area is 38 m2 main plus 17 m2 jib (Multihulls World). sailboatdata's builder list gives LOA 9.75 m (32 ft).",
+  "reviews": [],
+  "builder_key": "Fountaine Pajot",
+  "brand": "content/brands/fountaine-pajot.json"
+}

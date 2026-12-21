@@ -1,0 +1,32 @@
+{
+  "name": "Noosa Cat 2300 Cuddy",
+  "builder": "Noosa Cat",
+  "builder_country": "Australia",
+  "type": "power",
+  "loa_m": 7.6,
+  "beam_m": 2.55,
+  "displacement_kg": 1495.0,
+  "history": "The 2300 is one of the smaller boats in the Noosa Cat range, built in Noosaville, Queensland, by a family firm that started in 1986. The cuddy version has a small forward cabin on a trailerable power catamaran hull.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://pdf.nauticexpo.com/pdf/noosa-cat-australia/noosa-cat-australia-p-l/21311-24261.html"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://pdf.nauticexpo.com/pdf/noosa-cat-australia/noosa-cat-australia-p-l/21311-24261.html"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://pdf.nauticexpo.com/pdf/noosa-cat-australia/noosa-cat-australia-p-l/21311-24261.html"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://pdf.nauticexpo.com/pdf/noosa-cat-australia/noosa-cat-australia-p-l/21311-24261.html"
+    }
+  ],
+  "notes": "Weight is the listed dry weight. Hardtop and sportsman versions of the 2300 were also sold.",
+  "reviews": [],
+  "brand": "content/brands/noosa-cat.json",
+  "builder_key": "Noosa Cat"
+}

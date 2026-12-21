@@ -1,0 +1,72 @@
+{
+  "name": "Mumby 48",
+  "builder": "Tim Mumby",
+  "builder_country": "Australia",
+  "designer": "Tim Mumby",
+  "type": "performance cruising",
+  "loa_m": 14.63,
+  "beam_m": 7.62,
+  "draft_m": 1.2,
+  "displacement_kg": 8500.0,
+  "cabins": "3 (owner's version) to 6 (charter)",
+  "history": "The Mumby 48 is an aluminium daggerboard catamaran designed and built by Tim Mumby, with listed examples dating from 2003 and 2010. Several now run crewed charters out of Phuket.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://phuket.boatshed.com/mumby_48-boat-104612.html"
+    },
+    {
+      "field": "designer",
+      "url": "https://phuket.boatshed.com/mumby_48-boat-104612.html"
+    },
+    {
+      "field": "type",
+      "url": "https://www.boatsonline.com.au/boats-for-sale/used/sailing-boats/mumby-48-owners-version/333331"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://phuket.boatshed.com/mumby_48-boat-104612.html"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://phuket.boatshed.com/mumby_48-boat-104612.html"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://phuket.boatshed.com/mumby_48-boat-104612.html"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://phuket.boatshed.com/mumby_48-boat-104612.html"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boatsonline.com.au/boat-research/mumby/48/2024/77219"
+    },
+    {
+      "field": "history",
+      "url": "https://www.filovent.com/us/yacht-charter/boat-model/Mumby_48/19130.html"
+    }
+  ],
+  "notes": "Figures are from a broker listing of a 2003 boat (draft is boards-up minimum). Boatshed lists 6 cabins and 10 berths for that boat; Boatsonline's 2024 entry gives 3 cabins, 1 head, beam 7.5 and draft 0.9 (units not stated) and 8 tons. Builds appear to vary boat to boat.",
+  "reviews": [],
+  "layout": {
+    "cabins": "Owner's version: master stateroom and two forward cabins; charter boats up to 6 cabins",
+    "versions": [
+      "Owner's version (3 cabins)",
+      "Charter (up to 6 cabins)"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boatsonline.com.au/boat-research/mumby/48/2024/77219"
+      },
+      {
+        "field": "versions",
+        "url": "https://phuket.boatshed.com/mumby_48-boat-104612.html"
+      }
+    ]
+  },
+  "brand": "content/brands/mumby.json",
+  "builder_key": "Mumby"
+}

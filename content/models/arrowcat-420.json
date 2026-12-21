@@ -1,0 +1,81 @@
+{
+  "name": "ArrowCat 420",
+  "builder": "ArrowCat",
+  "type": "power",
+  "loa_m": 12.73,
+  "beam_m": 4.5,
+  "draft_m": 0.46,
+  "cabins": "2 or 3",
+  "history": "The ArrowCat 420 is a semi-custom express cruising catamaran drawn for the short, steep seas of the Gulf of Mexico. Twin 350 hp Suzuki outboards give a quoted top speed of 40 knots and about 300 miles of range at 20 knots, while the 18-inch draft opens up shallow anchorages. An enclosed, air-conditioned saloon opens onto the aft deck, and the boat has been sold in Coupe and Flybridge forms.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://southernboating.com/boats/power-cats/arrowcat-420-express-cruiser"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://southernboating.com/boats/power-cats/arrowcat-420-express-cruiser"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://southernboating.com/boats/power-cats/arrowcat-420-express-cruiser"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://southernboating.com/boats/power-cats/arrowcat-420-express-cruiser"
+    },
+    {
+      "field": "cabins",
+      "url": "https://southernboating.com/boats/power-cats/arrowcat-420-express-cruiser"
+    },
+    {
+      "field": "history",
+      "url": "https://southernboating.com/boats/power-cats/arrowcat-420-express-cruiser"
+    }
+  ],
+  "notes": "Converted from 41 ft 9 in, 14 ft 9 in and 18 in (Southern Boating). Also marketed as the ArrowCat 42; Southern Boating uses both names. Coupe and Flybridge names come from broker listings seen in search results, not a page opened. Builder location and displacement not stated on pages read.",
+  "reviews": [
+    {
+      "publication": "Southern Boating",
+      "title": "ArrowCat 420 Express Cruiser",
+      "date": "2018-05-08",
+      "url": "https://southernboating.com/boats/power-cats/arrowcat-420-express-cruiser",
+      "summary": "Profiles a shallow-draft, semi-custom express cat built for Gulf conditions, quoting 40 knots on twin Suzuki 350s."
+    }
+  ],
+  "layout": {
+    "cabins": "Most popular: forward king cabin plus a second double cabin; 3-cabin layout available",
+    "heads": "1 with glass shower door (broker listing of a 2022 Coupe)",
+    "berths": "King forward plus a double",
+    "helm": "twin helm stations, main to starboard (2022 Coupe listing)",
+    "versions": [
+      "2 cabins (most popular)",
+      "3 cabins"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://southernboating.com/boats/power-cats/arrowcat-420-express-cruiser"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.multihullcompany.com/boat/arrowcat-42-coupe/"
+      },
+      {
+        "field": "berths",
+        "url": "https://southernboating.com/boats/power-cats/arrowcat-420-express-cruiser"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.multihullcompany.com/boat/arrowcat-42-coupe/"
+      },
+      {
+        "field": "versions",
+        "url": "https://southernboating.com/boats/power-cats/arrowcat-420-express-cruiser"
+      }
+    ],
+    "notes": "Semi-custom, so layouts vary by boat."
+  },
+  "builder_key": "ArrowCat",
+  "brand": "content/brands/arrowcat.json"
+}

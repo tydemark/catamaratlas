@@ -1,0 +1,67 @@
+{
+  "name": "Vision 444",
+  "builder": "Vision Yachts",
+  "builder_country": "South Africa",
+  "type": "cruising",
+  "loa_m": 13.12,
+  "beam_m": 7.58,
+  "draft_m": 1.23,
+  "cabins": "3",
+  "history": "The 444 is the model that built Vision's name, a three-cabin bluewater cruiser with an aft cabin and raised helm, adapted slightly for each owner. It was named Cruising World's 2024 Boat of the Year for best cruising catamaran under 50 feet.",
+  "sources": [
+    {
+      "field": "loa_m",
+      "url": "https://www.visionyachts.com"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.visionyachts.com"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.visionyachts.com"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.cruisingworld.com/sailboats/sailboat-review-vision-444/"
+    }
+  ],
+  "notes": "Cruising World notes the owners group numbered about 40 current and future owners in 2024, with Jubilee as hull 8.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Sailboat Review: Vision 444",
+      "date": "2024-06-07",
+      "url": "https://www.cruisingworld.com/sailboats/sailboat-review-vision-444/",
+      "summary": "Mark Pillsbury sails an owner-proven hull and finds a well-equipped bluewater cat with thoughtful systems and layout."
+    }
+  ],
+  "layout": {
+    "cabins": "3",
+    "heads": "3",
+    "galley": "up",
+    "helm": "raised cockpit helm",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.cruisingworld.com/sailboats/sailboat-review-vision-444/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.cruisingworld.com/sailboats/sailboat-review-vision-444/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.cruisingworld.com/sailboats/sailboat-review-vision-444/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.cruisingworld.com/sailboats/sailboat-review-vision-444/"
+      }
+    ],
+    "notes": "Owner cabin, forepeak guest cabin and aft cabin, each with head and shower. L-shaped galley to port in the saloon, forward-facing nav desk to starboard."
+  },
+  "brand": "content/brands/vision-yachts.json",
+  "builder_key": "Vision Yachts"
+}

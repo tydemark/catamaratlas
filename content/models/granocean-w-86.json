@@ -1,0 +1,68 @@
+{
+  "name": "GranOcean W-86",
+  "builder": "GranOcean",
+  "builder_country": "China",
+  "designer": "Howard Apollonio (naval architecture), Gurit SP (engineering), Vripack (interior)",
+  "type": "power",
+  "loa_m": 26.0,
+  "beam_m": 12.25,
+  "draft_m": 1.5,
+  "cabins": "4 plus crew quarters (Open Flybridge)",
+  "history": "The W-86 is the new flagship of the W-Series and the largest semi-custom GranOcean. An Owner's Edition moves the master suite up to its own deck, while the standard open-flybridge plan has four guest cabins and crew quarters.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://granocean.com/w-86/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://granocean.com/w-86/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://granocean.com/w-86/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://granocean.com/w-86/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://granocean.com/w-86/"
+    },
+    {
+      "field": "history",
+      "url": "https://granocean.com/w-86/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boote-magazin.de/en/boats/catamarans/from-china-to-cannes-granocean-unveils-22-metre-catamaran/"
+    }
+  ],
+  "notes": "Builder page gives beam as 12.25 m (40.19 ft) in the specification but 39.7 ft in the intro text.",
+  "reviews": [],
+  "layout": {
+    "cabins": "4 plus crew",
+    "helm": "flybridge (open or enclosed)",
+    "versions": [
+      "Open Flybridge, 4 cabins plus crew",
+      "Enclosed Flybridge",
+      "Owner's Edition with upper-deck owner suite"
+    ],
+    "layout_url": "https://granocean.com/w-86/",
+    "layout_url_label": "GranOcean W-86 layouts (builder site)",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://granocean.com/w-86/"
+      },
+      {
+        "field": "versions",
+        "url": "https://granocean.com/w-86/"
+      }
+    ],
+    "notes": "Galley can be up or down, forward or aft."
+  },
+  "brand": "content/brands/granocean.json",
+  "builder_key": "GranOcean"
+}

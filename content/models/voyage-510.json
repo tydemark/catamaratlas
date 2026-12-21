@@ -1,0 +1,68 @@
+{
+  "name": "Voyage 510",
+  "builder": "Voyage Yachts",
+  "builder_country": "South Africa",
+  "type": "cruising",
+  "first_year": 2025,
+  "loa_m": 15.8,
+  "displacement_kg": 19500.0,
+  "cabins": "4",
+  "history": "The 510 joined the range in July 2025 as a smaller sibling to the 590, with up to four identical en suite guest cabins plus two crew cabins. It has a raised helm with consolidated sail controls and a flybridge lounge.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://www.cruisingworld.com/sailboats/first-look-voyage-510-catamaran/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.cruisingworld.com/sailboats/first-look-voyage-510-catamaran/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.cruisingworld.com/sailboats/first-look-voyage-510-catamaran/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.cruisingworld.com/sailboats/first-look-voyage-510-catamaran/"
+    }
+  ],
+  "notes": "LOA converted from 51 ft 10 in; displacement from 42,990 lb. Beam given only as nearly 27 ft.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Voyage 510: Designed for Charter, but Great for Private Owners Too",
+      "date": "2026-06-04",
+      "url": "https://www.multihulls-world.com/review/catamaran/voyage-510-designed-for-charter-but-great-for-private-owners-too",
+      "summary": "A test of the charter-bred 510 that finds it equally suited to private owners (full text for subscribers)."
+    }
+  ],
+  "layout": {
+    "cabins": "4",
+    "galley": "up",
+    "helm": "raised helm station plus flybridge lounge",
+    "versions": [
+      "owner-selectable accommodation plans"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.cruisingworld.com/sailboats/first-look-voyage-510-catamaran/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.cruisingworld.com/sailboats/first-look-voyage-510-catamaran/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.cruisingworld.com/sailboats/first-look-voyage-510-catamaran/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.cruisingworld.com/sailboats/first-look-voyage-510-catamaran/"
+      }
+    ],
+    "notes": "Each guest cabin en suite; two en suite crew cabins."
+  },
+  "brand": "content/brands/voyage-yachts.json",
+  "builder_key": "Voyage Yachts"
+}

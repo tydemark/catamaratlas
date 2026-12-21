@@ -1,0 +1,65 @@
+{
+  "name": "Insetta 45",
+  "builder": "Insetta Boatworks",
+  "builder_country": "United States",
+  "type": "power",
+  "loa_m": 14.33,
+  "beam_m": 3.56,
+  "draft_m": 0.51,
+  "displacement_kg": 5669.9,
+  "cabins": "2",
+  "history": "The 45 is Insetta's flagship offshore center console, built to offshore racing specifications with full-beam bulkheads and a one-piece bonded deck. It was chosen as an official chase boat for the 35th America's Cup and offers outboard or Yanmar diesel sterndrive power.",
+  "sources": [
+    {
+      "field": "loa_m",
+      "url": "https://boatingmag.com/2019-insetta-i45c/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://boatingmag.com/2019-insetta-i45c/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://boatingmag.com/2019-insetta-i45c/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://boatingmag.com/2019-insetta-i45c/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://boatingmag.com/2019-insetta-i45c/"
+    }
+  ],
+  "notes": "Figures are for the 2019 I45C: LOA converted from 47 ft 0 in, beam from 11 ft 8 in, draft from 1 ft 8 in without engines, displacement from 12,500 lb dry weight. A builder directory gives LOA as 13.9 m. Fuel 660 US gal.",
+  "reviews": [
+    {
+      "publication": "Boating",
+      "title": "2019 Insetta I45C",
+      "date": "2019-01-01",
+      "url": "https://boatingmag.com/2019-insetta-i45c/",
+      "summary": "Buyers' guide entry covering the I45C's infused construction, two air-conditioned cabins and twin or quad outboard options."
+    }
+  ],
+  "layout": {
+    "cabins": "2",
+    "helm": "Center console",
+    "versions": [
+      "Twin or quad outboards",
+      "Twin diesel sterndrives"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://boatingmag.com/2019-insetta-i45c/"
+      },
+      {
+        "field": "versions",
+        "url": "https://boatingmag.com/2019-insetta-i45c/"
+      }
+    ],
+    "notes": "Two cabins below deck with air conditioning and heating as standard."
+  },
+  "brand": "content/brands/insetta-boatworks.json",
+  "builder_key": "Insetta Boatworks"
+}

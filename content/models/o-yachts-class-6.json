@@ -1,0 +1,69 @@
+{
+  "name": "O Yachts Class 6",
+  "builder": "O Yachts",
+  "builder_country": "Latvia",
+  "designer": "Dan Lévy and Laurent Bourgnon",
+  "type": "performance cruising",
+  "first_year": 2016,
+  "loa_m": 19.05,
+  "beam_m": 9.05,
+  "draft_m": 1.45,
+  "displacement_kg": 15000.0,
+  "sail_area_m2": 214.0,
+  "history": "The Class 6 was unveiled at Cannes in September 2016 as a 63 ft semi-custom cruiser for short-handed long-distance sailing, built around a carbon spine that carries a rotating mast. It was named Multihull of the Year 2021 and its central structure sits so close to the water that it is often likened to a trimaran.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.o-yachts.com/uk-class-6/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://boatindustry.com/news/24886/o-yachts-class-6-already-2-catamarans-sold"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/o-yachts-/o-yacht-class-6"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/o-yachts-/o-yacht-class-6"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.o-yachts.com/uk-class-6/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/o-yachts-/o-yacht-class-6"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/o-yachts-/o-yacht-class-6"
+    }
+  ],
+  "notes": "first_year is the boat's public presentation; first delivery was due late 2017. Sail area is mainsail 109 m2 plus genoa 105 m2 (Multihulls World); the builder's page gives mainsail 114 m2 and jib 56 m2. Draft is the fixed-keel version; daggerboards give 1.25 m. Builder gives 14 t light displacement.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "O Yachts Class 6: Cata or Trimaran?",
+      "date": "2021-03-25",
+      "url": "https://www.multihulls-world.com/review/catamaran/class-6-cata-or-trimaran",
+      "summary": "A test of the 63 ft semi-custom cruiser that praises its blend of speed, safety and comfort and its unusual near-trimaran central structure."
+    }
+  ],
+  "layout": {
+    "galley": "up",
+    "versions": [
+      "custom interior"
+    ],
+    "sources": [
+      {
+        "field": "galley",
+        "url": "https://boatindustry.com/news/24886/o-yachts-class-6-already-2-catamarans-sold"
+      }
+    ],
+    "notes": "Galley island in the deckhouse flanked by two bars; interior by Absolute Design and configured per owner."
+  },
+  "brand": "content/brands/o-yachts.json",
+  "builder_key": "O-Yachts"
+}

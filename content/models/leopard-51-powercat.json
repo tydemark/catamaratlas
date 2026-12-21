@@ -1,0 +1,103 @@
+{
+  "name": "Leopard 51 Powercat",
+  "builder": "Robertson and Caine",
+  "builder_country": "South Africa",
+  "designer": "Simonis Voogd",
+  "type": "power",
+  "loa_m": 15.54,
+  "beam_m": 7.64,
+  "draft_m": 0.98,
+  "displacement_kg": 18500.0,
+  "cabins": "3-4",
+  "history": "The Leopard 51 Powercat was a Simonis Voogd design powered by twin 370 hp Yanmar V8 diesels on shafts set in hull tunnels. Leopard quotes a 17.4 knot cruise and 25 knot top speed, and it is no longer in production, having been succeeded by the Leopard 53 Powercat. Trade-a-Boat judged it a good buy new or used after a Sydney Harbour trial.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.leopardcatamarans.com/news-and-events/blog/cheat-sheet-leopard-51-pc"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.leopardcatamarans.com/catamarans/leopard-52"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.leopardcatamarans.com/news-and-events/blog/cheat-sheet-leopard-51-pc"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.tradeaboat.com.au/news-reviews/12572-leopard-51-powercat"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.tradeaboat.com.au/news-reviews/12572-leopard-51-powercat"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.leopardcatamarans.com/news-and-events/blog/cheat-sheet-leopard-51-pc"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.tradeaboat.com.au/news-reviews/12572-leopard-51-powercat"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.leopardcatamarans.com/news-and-events/blog/cheat-sheet-leopard-51-pc"
+    },
+    {
+      "field": "history",
+      "url": "https://www.leopardcatamarans.com/news-and-events/blog/cheat-sheet-leopard-51-pc"
+    }
+  ],
+  "notes": "Draft converted from 3 ft 2.6 in. Leopard gives 40,785 lb (18,499.66 kg), matching Trade-a-Boat's 18,500 kg; the review also mentions about 20 tonnes on the dock. Trade-a-Boat says the model had sold over 100 units since its 2015 introduction (the sentence names the 53 PC, likely in error), so 2015 is a probable first year but left null. Builder taken from Leopard's general statement that Robertson and Caine build its range.",
+  "reviews": [
+    {
+      "publication": "Trade-a-Boat",
+      "title": "Leopard 51 Powercat",
+      "url": "https://www.tradeaboat.com.au/news-reviews/12572-leopard-51-powercat",
+      "summary": "A Sydney Harbour sea trial that praised the handling and value but disliked sharp edges on the laminated joinery."
+    }
+  ],
+  "layout": {
+    "cabins": "3 or 4",
+    "heads": "3 or 4, with 4 or 5 showers",
+    "berths": "6+1 or 8+2",
+    "galley": "up",
+    "helm": "flybridge helm to port; optional lower throttle station at the saloon nav desk",
+    "versions": [
+      "3 cabins, 3 heads",
+      "4 cabins, 4 heads"
+    ],
+    "layout_url": "https://www.theglobesailor.com/leopard-51-pc-specifications-sm3665.html",
+    "layout_url_label": "GlobeSailor Leopard 51 PC page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.leopardcatamarans.com/news-and-events/blog/cheat-sheet-leopard-51-pc"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.tradeaboat.com.au/news-reviews/12572-leopard-51-powercat"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.tradeaboat.com.au/news-reviews/12572-leopard-51-powercat"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.tradeaboat.com.au/news-reviews/12572-leopard-51-powercat"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.tradeaboat.com.au/news-reviews/12572-leopard-51-powercat"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.leopardcatamarans.com/news-and-events/blog/cheat-sheet-leopard-51-pc"
+      }
+    ],
+    "notes": "L-shaped galley in the saloon adjoining the aft deck.",
+    "layout_note": "Charter specification page"
+  },
+  "builder_key": "Leopard",
+  "brand": "content/brands/leopard.json"
+}

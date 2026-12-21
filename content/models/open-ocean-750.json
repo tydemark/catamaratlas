@@ -1,0 +1,63 @@
+{
+  "name": "Open Ocean 750",
+  "builder": "Two Oceans Marine",
+  "builder_country": "South Africa",
+  "designer": "Du Toit Yacht Design",
+  "type": "cruising",
+  "first_year": 2013,
+  "loa_m": 22.85,
+  "beam_m": 10.55,
+  "draft_m": 1.6,
+  "displacement_kg": 25000.0,
+  "sail_area_m2": 316.0,
+  "history": "HQ2, the Open Ocean 750 launched in Cape Town in 2013, is a custom luxury sailing catamaran with a rig designed and built by Southern Spars. It was laid out to sleep about 12, with owner and guest suites, children's cabins and crew quarters.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.charterworld.com/news/oceans-marine-du-toit-yacht-design-launch-75ft-open-ocean-750-sailing-catamaran-hq2"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.charterworld.com/news/oceans-marine-du-toit-yacht-design-launch-75ft-open-ocean-750-sailing-catamaran-hq2"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.charterworld.com/news/oceans-marine-du-toit-yacht-design-launch-75ft-open-ocean-750-sailing-catamaran-hq2"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.charterworld.com/news/oceans-marine-du-toit-yacht-design-launch-75ft-open-ocean-750-sailing-catamaran-hq2"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.charterworld.com/news/oceans-marine-du-toit-yacht-design-launch-75ft-open-ocean-750-sailing-catamaran-hq2"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.charterworld.com/news/oceans-marine-du-toit-yacht-design-launch-75ft-open-ocean-750-sailing-catamaran-hq2"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.charterworld.com/news/oceans-marine-du-toit-yacht-design-launch-75ft-open-ocean-750-sailing-catamaran-hq2"
+    },
+    {
+      "field": "history",
+      "url": "https://www.charterworld.com/news/oceans-marine-du-toit-yacht-design-launch-75ft-open-ocean-750-sailing-catamaran-hq2"
+    }
+  ],
+  "notes": "first_year inferred from a November 2013 article calling the boat recently launched. Displacement at design waterline. Sail area is mainsail 198.7 m2 plus 100% foretriangle 117.3 m2.",
+  "reviews": [],
+  "layout": {
+    "berths": "about 12",
+    "versions": [],
+    "sources": [
+      {
+        "field": "berths",
+        "url": "https://www.charterworld.com/news/oceans-marine-du-toit-yacht-design-launch-75ft-open-ocean-750-sailing-catamaran-hq2"
+      }
+    ],
+    "notes": "Port hull: owners' suite, guest suite, crew cabin forward. Starboard hull: guest suite aft, children's cabins forward with a V-berth convertible to a double."
+  },
+  "brand": "content/brands/two-oceans-marine.json",
+  "builder_key": "Two Oceans Marine"
+}

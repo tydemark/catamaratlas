@@ -1,0 +1,70 @@
+{
+  "name": "AC50",
+  "type": "racing",
+  "first_year": 2017,
+  "last_year": 2017,
+  "hulls_built": "6",
+  "loa_m": 15.0,
+  "beam_m": 8.47,
+  "draft_m": 2.4,
+  "displacement_kg": 2332.0,
+  "sail_area_m2": 100.0,
+  "history": "The AC50 was the wing-sailed foiling catamaran of the 2017 America's Cup in Bermuda, with each challenger allowed to build one boat. Team New Zealand won with a design led by Daniel Bernasconi, using a polyhedral daggerboard and crew pedalling to power the hydraulics. The class was converted into the F50 one-design for SailGP after the Cup moved to monohulls.",
+  "notes": "Development class, no single designer. Weight is hull weight, quoted as a range of 2,332 to 2,432 kg; the lower bound is used. LOA is hull length (LOH). Sail area is the wingsail. Crew 6. Peak speed 47.2 knots (Artemis 'Magic Blue').",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/AC50"
+    },
+    {
+      "field": "last_year",
+      "url": "https://en.wikipedia.org/wiki/AC50"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/AC50"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/AC50"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/AC50"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/AC50"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/AC50"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/AC50"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/AC50"
+    }
+  ],
+  "reviews": [],
+  "builder_key": "Class rule or one-off build",
+  "brand": "content/brands/class-rule-or-one-off-build.json",
+  "commons_category": "Category:AC50",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Oracle_Racing_AC50.jpg",
+      "commons_file": "Oracle Racing AC50.jpg",
+      "width": 906,
+      "height": 1059,
+      "credit": "Sharon L. Chapman",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Oracle_Racing_AC50.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

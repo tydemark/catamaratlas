@@ -1,0 +1,65 @@
+{
+  "name": "Fountaine Pajot Marquises 56",
+  "builder": "Fountaine Pajot",
+  "builder_country": "France",
+  "designer": "Jean Berret",
+  "type": "cruising",
+  "first_year": 1992,
+  "loa_m": 17.2,
+  "beam_m": 8.15,
+  "displacement_kg": 16800.0,
+  "history": "The Marquises 56 was Fountaine Pajot's large bluewater catamaran of the early 1990s, designed by Jean Berret and first built in 1992. It followed the Marquises 53 of 1991 and carried a 136 m2 mainsail on an 8.15 m beam.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/fountaine-pajot/marquises-56"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/builder/fountaine-pajot/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/fountaine-pajot/marquises-56"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/fountaine-pajot/marquises-56"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/fountaine-pajot/marquises-56"
+    },
+    {
+      "field": "history",
+      "url": "https://sailboatdata.com/builder/fountaine-pajot/"
+    }
+  ],
+  "notes": "Multihulls World gives 136 m2 mainsail only, so total sail area is left blank. sailboatdata's builder list gives LOA 17.07 m and first built 1992, and also lists a Marquises 53 from 1991. Engines 2 x 56 hp; 1,065 l water, 570 l fuel.",
+  "reviews": [],
+  "layout": {
+    "cabins": "5",
+    "heads": "4",
+    "berths": "12",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.theglobesailor.com/marquise-56-specifications-sm850.html"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.theglobesailor.com/marquise-56-specifications-sm850.html"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.theglobesailor.com/marquise-56-specifications-sm850.html"
+      }
+    ],
+    "layout_url": "https://www.theglobesailor.com/marquise-56-specifications-sm850.html",
+    "layout_url_label": "GlobeSailor Fountaine Pajot Marquise 56 page",
+    "layout_note": "Charter specification page; listed there as Marquise 56"
+  },
+  "builder_key": "Fountaine Pajot",
+  "brand": "content/brands/fountaine-pajot.json"
+}

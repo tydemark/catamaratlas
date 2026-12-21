@@ -1,0 +1,61 @@
+{
+  "name": "Outremer 50",
+  "builder": "Outremer Yachting",
+  "builder_country": "France",
+  "designer": "Gérard Danson",
+  "type": "performance cruising",
+  "loa_m": 15.1,
+  "beam_m": 7.8,
+  "displacement_kg": 10500.0,
+  "sail_area_m2": 149.0,
+  "history": "The Outremer 50 came from the yard's first era, when founder Gérard Danson grew the range beyond the original 40 footer and expanded the La Grande-Motte works. It set the pattern of a long, light cruising cat that the brand still follows.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.multihulls-world.com/technical-specifications/outremer-yachting/outremer-50"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/technical-specifications/outremer-yachting/outremer-50"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/technical-specifications/outremer-yachting/outremer-50"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/outremer-yachting/outremer-50"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/outremer-yachting/outremer-50"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/outremer-yachting/outremer-50"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/outremer-yachting/outremer-50"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/outremer-yachting/outremer-50"
+    },
+    {
+      "field": "history",
+      "url": "https://catamaran-outremer.com/en/?p=1581"
+    }
+  ],
+  "notes": "Sail area is mainsail 88 m2 plus genoa 61 m2; spinnaker 180 m2. Twin 38 hp engines. Production years not given on the page opened. Multihulls World also lists a separate Outremer 50 Light.",
+  "reviews": [],
+  "layout": {
+    "versions": [],
+    "sources": [],
+    "layout_url": "https://www.catamaransite.com/brand/outremer-50-s/",
+    "layout_url_label": "CatamaranSite Outremer 50 Standard page",
+    "layout_note": "Page covers the Outremer 50 Standard built 1990 to 2001"
+  },
+  "brand": "content/brands/outremer.json",
+  "builder_key": "Outremer"
+}

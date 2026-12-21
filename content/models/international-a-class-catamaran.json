@@ -1,0 +1,74 @@
+{
+  "name": "International A-Class catamaran",
+  "type": "racing",
+  "loa_m": 5.49,
+  "beam_m": 2.3,
+  "displacement_kg": 75.0,
+  "sail_area_m2": 13.94,
+  "history": "The A-Class is a development class created by the IYRU in the late 1950s, alongside the B, C and D catamaran classes. It began with just three limits on hull length, overall width and sail area, which have never changed; a minimum weight came later. In 2017 the class split into a foiling Open division and a non-foiling Classic division.",
+  "notes": "Box-rule class: LOA and beam are maximums, weight is the minimum, sail area is the maximum including the mast. Founded 'late 1950s' (no exact year). Singlehanded.",
+  "sources": [
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/International_A-class_catamaran"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/International_A-class_catamaran"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/International_A-class_catamaran"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/International_A-class_catamaran"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/International_A-class_catamaran"
+    }
+  ],
+  "reviews": [],
+  "builder_key": "Class rule or one-off build",
+  "brand": "content/brands/class-rule-or-one-off-build.json",
+  "commons_category": "Category:A-Catamaran",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/77/A-Cat_Catamaran_-_Ystad-2010.jpg",
+      "commons_file": "A-Cat Catamaran - Ystad-2010.jpg",
+      "width": 700,
+      "height": 900,
+      "credit": "Foto: Jonn Leffmann",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A-Cat_Catamaran_-_Ystad-2010.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Boyer_Mk_IV_A_class_catamaran.jpg/960px-Boyer_Mk_IV_A_class_catamaran.jpg",
+      "commons_file": "Boyer Mk IV A class catamaran.jpg",
+      "width": 2288,
+      "height": 1712,
+      "credit": "User:Yetanotheraccount1",
+      "licence": "Public domain",
+      "licence_url": "",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Boyer_Mk_IV_A_class_catamaran.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Acatfloiling.jpg/960px-Acatfloiling.jpg",
+      "commons_file": "Acatfloiling.jpg",
+      "width": 5479,
+      "height": 3653,
+      "credit": "IACAeditor",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Acatfloiling.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

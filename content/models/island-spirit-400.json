@@ -1,0 +1,47 @@
+{
+  "name": "Island Spirit 400",
+  "builder": "Fortuna Catamarans",
+  "builder_country": "South Africa",
+  "type": "cruising",
+  "first_year": 2001,
+  "loa_m": 12.12,
+  "beam_m": 6.73,
+  "draft_m": 0.91,
+  "displacement_kg": 6900.0,
+  "sail_area_m2": 83.0,
+  "history": "The Island Spirit 400 followed the 37 in 2001 as a larger South African built cruising catamaran. It was later reworked as the Island Spirit 401, launched in 2003.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://sailmagazine.com/boats/island-spirit-40/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.catamaransite.com/brand/fortuna/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailmagazine.com/boats/island-spirit-40/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailmagazine.com/boats/island-spirit-40/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailmagazine.com/boats/island-spirit-40/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailmagazine.com/boats/island-spirit-40/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailmagazine.com/boats/island-spirit-40/"
+    }
+  ],
+  "notes": "Figures from a SAIL review of the Island Spirit 40; also sold as the Island Spirit 40. Sail area is 100 percent foretriangle.",
+  "reviews": [],
+  "brand": "content/brands/fortuna-catamarans.json",
+  "builder_key": "Fortuna Catamarans"
+}

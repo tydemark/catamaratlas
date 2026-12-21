@@ -1,0 +1,101 @@
+{
+  "name": "Bali 5.4",
+  "builder": "Bali Catamarans (Catana Group)",
+  "builder_country": "France",
+  "designer": "Xavier Faÿ (naval architect); concept by Olivier Poncin",
+  "type": "cruising",
+  "first_year": 2018,
+  "loa_m": 16.8,
+  "beam_m": 8.74,
+  "draft_m": 1.48,
+  "displacement_kg": 20800.0,
+  "sail_area_m2": 158.0,
+  "cabins": "4-6",
+  "history": "The Bali 5.4 is the brand's flagship sailing catamaran, built in France by the Catana Group from 2018 and named Multihull of the Year in 2019. It can be fitted with four, five or six en suite guest cabins plus optional crew quarters in the forepeaks, which makes it popular for both private and crewed charter use.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.cruisingworld.com/story/sailboats/bali-54-boat-review/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.cruisingworld.com/story/sailboats/bali-54-boat-review/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.cruisingworld.com/story/sailboats/bali-54-boat-review/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-5-4"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-5-4"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-5-4"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-5-4"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-5-4"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-5-4"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.cruisingworld.com/story/sailboats/bali-54-boat-review/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-5-4"
+    }
+  ],
+  "notes": "loa_m is overall; hull length is 16.2 m. displacement_kg is light (MLC). sail_area_m2 is the upwind total (mainsail 98 m2 plus Solent 60 m2). boat-specs lists 4 to 8 cabins; Cruising World describes 4 to 6 guest cabins plus forepeak crew berths. boat-specs places the Multihull of the Year award in the 40 to 50 ft category.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Bali 5.4 Boat Review",
+      "date": "2020-08-20",
+      "url": "https://www.cruisingworld.com/story/sailboats/bali-54-boat-review/",
+      "summary": "Mark Pillsbury finds a smooth, comfortable ride and a lively helm, reaching up to 8 knots with the screecher set on a six-cabin test boat."
+    }
+  ],
+  "builder_key": "Bali",
+  "layout": {
+    "cabins": "4 to 8",
+    "heads": "4 to 6",
+    "berths": "8 to 14",
+    "helm": "flybridge, single wheel",
+    "versions": [],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-5-4",
+    "layout_url_label": "Boat-Specs Bali 5.4 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-5-4"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-5-4"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-5-4"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-5-4"
+      }
+    ],
+    "notes": "Aft cockpit, forward cockpit and flybridge. Nine layout drawings in the Boat-Specs gallery. Maximum cabin count likely includes crew cabins."
+  },
+  "brand": "content/brands/bali.json"
+}

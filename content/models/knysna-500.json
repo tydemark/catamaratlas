@@ -1,0 +1,98 @@
+{
+  "name": "Knysna 500",
+  "builder": "Knysna Yacht Company",
+  "builder_country": "South Africa",
+  "designer": "Angelo Lavranos",
+  "type": "cruising",
+  "loa_m": 15.24,
+  "beam_m": 7.96,
+  "draft_m": 1.44,
+  "displacement_kg": 13500.0,
+  "sail_area_m2": 125.0,
+  "cabins": "3",
+  "history": "Knysna Yacht Company is a small semi-custom yard in Knysna, South Africa, finishing only about four yachts a year. The 500, later offered as the 500 SE (Special Edition), is a sporty-looking Lavranos design with an owner's hull to port and two en-suite guest cabins to starboard. Reviewers have rated its finish among the best of the boutique builders.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://katamarans.com/knysna-500-se"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://multihulls-world.com/technical-specifications/knysna-yacht-company-pty-ltd/knysna-500"
+    },
+    {
+      "field": "designer",
+      "url": "https://multihulls-world.com/technical-specifications/knysna-yacht-company-pty-ltd/knysna-500"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://multihulls-world.com/technical-specifications/knysna-yacht-company-pty-ltd/knysna-500"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://multihulls-world.com/technical-specifications/knysna-yacht-company-pty-ltd/knysna-500"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://katamarans.com/knysna-500-se"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://multihulls-world.com/technical-specifications/knysna-yacht-company-pty-ltd/knysna-500"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://multihulls-world.com/technical-specifications/knysna-yacht-company-pty-ltd/knysna-500"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.bwsailing.com/cc/?p=28463"
+    },
+    {
+      "field": "history",
+      "url": "https://katamarans.com/knysna-500-se"
+    }
+  ],
+  "notes": "Sail area is main 75 m2 + genoa 50 m2. Draft is from the 500 SE page. Cabin count is the owner's layout described by Blue Water Sailing.",
+  "reviews": [
+    {
+      "publication": "Blue Water Sailing",
+      "title": "Knysna 500SE (Special Edition)",
+      "date": "2017-07-12",
+      "url": "https://www.bwsailing.com/cc/?p=28463",
+      "summary": "Jean Levine and Jeff Grossman tour the Special Edition and say they would be hard pressed to change anything in the design."
+    }
+  ],
+  "builder_key": "Knysna",
+  "layout": {
+    "cabins": "3 or 4 doubles",
+    "heads": "3 or 4",
+    "helm": "skipper seat in the cockpit under a bimini hatch",
+    "versions": [
+      "3 cabins, 3 heads",
+      "4 cabins, 4 heads"
+    ],
+    "layout_url": "https://www.catamaransite.com/brand/knysna-500/",
+    "layout_url_label": "CatamaranSite Knysna 500 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://pdf.nauticexpo.com/pdf/knysna-yacht-company-catamarans/knysna-500/56001-84316.html"
+      },
+      {
+        "field": "heads",
+        "url": "https://pdf.nauticexpo.com/pdf/knysna-yacht-company-catamarans/knysna-500/56001-84316.html"
+      },
+      {
+        "field": "helm",
+        "url": "https://pdf.nauticexpo.com/pdf/knysna-yacht-company-catamarans/knysna-500/56001-84316.html"
+      },
+      {
+        "field": "versions",
+        "url": "https://pdf.nauticexpo.com/pdf/knysna-yacht-company-catamarans/knysna-500/56001-84316.html"
+      }
+    ],
+    "notes": "Brochure text gives options for 3 or 4 double cabins and heads; no layout drawing was visible in the text version. A 500SE variant is mentioned."
+  },
+  "brand": "content/brands/knysna.json"
+}

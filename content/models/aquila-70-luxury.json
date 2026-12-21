@@ -1,0 +1,97 @@
+{
+  "name": "Aquila 70 Luxury",
+  "builder": "Aquila (built by Sino Eagle Group)",
+  "builder_country": "China",
+  "type": "power",
+  "first_year": 2021,
+  "loa_m": 21.18,
+  "beam_m": 8.2,
+  "draft_m": 1.45,
+  "displacement_kg": 43000.56,
+  "cabins": "4 to 6",
+  "history": "Unveiled in 2021, the 70 became Aquila's flagship and its first step into the motor yacht market after success with the 44 in the 40 ft class. Twin 1,000 hp Volvo D13 diesels are standard, and layouts run from four to six cabins with a full-beam master and crew quarters.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://powerandmotoryacht.com/boats/aquila-70-power-catamaran-review/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.tradeaboat.com.au/news-reviews/13705-power-catamaran-review-aquila-36-sport"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.multihulls-world.com/review/motor/aquila-70-luxury-twin-hulled-superyacht"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://powerandmotoryacht.com/boats/aquila-70-power-catamaran-review/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://powerandmotoryacht.com/boats/aquila-70-power-catamaran-review/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://powerandmotoryacht.com/boats/aquila-70-power-catamaran-review/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://powerandmotoryacht.com/boats/aquila-70-power-catamaran-review/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://powerandmotoryacht.com/boats/aquila-70-power-catamaran-review/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/review/motor/aquila-70-luxury-twin-hulled-superyacht"
+    }
+  ],
+  "notes": "Displacement 94,800 lb is dry; P&MY also cites about 100,000 lb. first_year: Multihulls World (September 2021) says it was unveiled at the beginning of the year; P&MY covered it in April 2021.",
+  "reviews": [
+    {
+      "publication": "Power & Motoryacht",
+      "title": "New Boat: Aquila 70 Power Catamaran",
+      "date": "2021-04-22",
+      "url": "https://powerandmotoryacht.com/boats/aquila-70-power-catamaran-review/",
+      "summary": "Charlie Levine presents the new flagship, its Volvo D13 power and the tested boat's master, two VIP cabins and crew cabin."
+    },
+    {
+      "publication": "Multihulls World",
+      "title": "Aquila 70 Luxury: Twin-hulled superyacht",
+      "date": "2021-09-22",
+      "url": "https://www.multihulls-world.com/review/motor/aquila-70-luxury-twin-hulled-superyacht",
+      "summary": "Tests the boat off Clearwater, Florida, as the yard's move up from the 40 ft market into motor yachts."
+    }
+  ],
+  "builder_key": "Aquila",
+  "layout": {
+    "cabins": "3 to 5: master plus 2 VIP cabins as listed, all en suite; 1 crew cabin",
+    "heads": "4 guest heads plus a day head and 1 crew head",
+    "berths": "1 king, 2 queens",
+    "versions": [],
+    "layout_url": "https://www.yachtbuyer.com/en/aquila/new/aquila-70",
+    "layout_url_label": "YachtBuyer deck plans",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yachtbuyer.com/en/aquila/new/aquila-70"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.yachtbuyer.com/en/aquila/new/aquila-70"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.yachtbuyer.com/en/aquila/new/aquila-70"
+      },
+      {
+        "field": "layout_url",
+        "url": "https://www.yachtbuyer.com/en/aquila/new/aquila-70"
+      }
+    ],
+    "notes": "YachtBuyer lists 3 to 5 cabins and up to 10 guests but does not itemise the optional layouts. Galley and helm position not stated."
+  },
+  "brand": "content/brands/aquila.json"
+}

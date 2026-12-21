@@ -1,0 +1,89 @@
+{
+  "name": "Extreme 40",
+  "builder": "TornadoSport",
+  "designer": "Yves Loday",
+  "type": "racing",
+  "first_year": 2005,
+  "loa_m": 12.0,
+  "beam_m": 7.0,
+  "displacement_kg": 1250.0,
+  "sail_area_m2": 100.0,
+  "history": "TornadoSport launched the carbon Extreme 40 in 2005, with Yves Loday's design scaling up the Olympic Tornado. It became the boat of the iShares Cup, later renamed the Extreme Sailing Series, known for short-course stadium racing close to spectators. The GC32 replaced it in the series in 2016.",
+  "notes": "Sail area is main plus jib; gennaker 110 m².",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Extreme_40"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Extreme_40"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Extreme_40"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Extreme_40"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Extreme_40"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Extreme_40"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Extreme_40"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Extreme_40"
+    }
+  ],
+  "reviews": [],
+  "builder_key": "TornadoSport",
+  "brand": "content/brands/tornadosport.json",
+  "commons_category": "Category:Extreme 40",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Artemis_Oman.jpg/960px-Artemis_Oman.jpg",
+      "commons_file": "Artemis Oman.jpg",
+      "width": 5326,
+      "height": 3550,
+      "credit": "Sander van der Borch",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Artemis_Oman.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Extreme_40s_racing_in_Cardiff_-_2014.JPG/960px-Extreme_40s_racing_in_Cardiff_-_2014.JPG",
+      "commons_file": "Extreme 40s racing in Cardiff - 2014.JPG",
+      "width": 1282,
+      "height": 855,
+      "credit": "Happysailor",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Extreme_40s_racing_in_Cardiff_-_2014.JPG",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Barcolana_46-Molino8.jpg/960px-Barcolana_46-Molino8.jpg",
+      "commons_file": "Barcolana 46-Molino8.jpg",
+      "width": 3264,
+      "height": 2448,
+      "credit": "Molino8",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Barcolana_46-Molino8.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

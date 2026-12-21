@@ -1,0 +1,74 @@
+{
+  "name": "Hudson Powercat HPC 48",
+  "builder": "Hudson Yacht Group",
+  "builder_country": "China",
+  "type": "power",
+  "loa_m": 14.47,
+  "beam_m": 6.9,
+  "displacement_kg": 21500.0,
+  "cabins": "3",
+  "history": "The HPC 48 was an early model of the Hudson Powercat line, built in Xiamen with a full-width master stateroom on the saloon deck and an enclosed lower helm. Twin 370 hp Yanmar V8 diesels on V-drives power it.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://tradeaboat.com.au/news-reviews/8016-review-hudson-powercat-hpc-48"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://tradeaboat.com.au/news-reviews/8016-review-hudson-powercat-hpc-48"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://tradeaboat.com.au/news-reviews/8016-review-hudson-powercat-hpc-48"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://tradeaboat.com.au/news-reviews/8016-review-hudson-powercat-hpc-48"
+    },
+    {
+      "field": "cabins",
+      "url": "https://tradeaboat.com.au/news-reviews/8016-review-hudson-powercat-hpc-48"
+    },
+    {
+      "field": "history",
+      "url": "https://tradeaboat.com.au/news-reviews/8016-review-hudson-powercat-hpc-48"
+    }
+  ],
+  "notes": "Displacement is the light-load weight. Trade-a-Boat's text gives maximum beam as 6.83 m against 6.9 m in its spec sheet.",
+  "reviews": [
+    {
+      "publication": "Trade-a-Boat",
+      "title": "Review: Hudson Powercat HPC 48",
+      "url": "https://tradeaboat.com.au/news-reviews/8016-review-hudson-powercat-hpc-48",
+      "summary": "The reviewer calls the HPC 48 a head-turning '4x4 of the sea', praising its full-width master cabin, enclosed lower helm and layout, with only the demo boat's bimini as a gripe."
+    }
+  ],
+  "layout": {
+    "cabins": "3",
+    "heads": "3",
+    "galley": "up",
+    "helm": "enclosed lower helm",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://tradeaboat.com.au/news-reviews/8016-review-hudson-powercat-hpc-48"
+      },
+      {
+        "field": "heads",
+        "url": "https://tradeaboat.com.au/news-reviews/8016-review-hudson-powercat-hpc-48"
+      },
+      {
+        "field": "galley",
+        "url": "https://tradeaboat.com.au/news-reviews/8016-review-hudson-powercat-hpc-48"
+      },
+      {
+        "field": "helm",
+        "url": "https://tradeaboat.com.au/news-reviews/8016-review-hudson-powercat-hpc-48"
+      }
+    ],
+    "notes": "Master stateroom full width on the saloon deck; port cabin with singles, starboard double; U-shaped galley to port in the saloon."
+  },
+  "brand": "content/brands/hudson-powercats.json",
+  "builder_key": "Hudson Powercats"
+}

@@ -1,0 +1,80 @@
+{
+  "name": "Heysea SV 60",
+  "builder": "Heysea Yachts",
+  "builder_country": "China",
+  "designer": "Bill Dixon (Dixon Yacht Design)",
+  "type": "cruising",
+  "loa_m": 18.3,
+  "beam_m": 8.8,
+  "draft_m": 1.05,
+  "displacement_kg": 33800.0,
+  "sail_area_m2": 175.0,
+  "cabins": "5 (owner version) or 6 (charter version)",
+  "history": "Designed by Dixon Yacht Design with Mediterranean crewed charter in mind, the SV 60 offers a five-cabin owner layout or six cabins for charter, each with its own bathroom. Crew live in the bows of both hulls, and an island galley sits on the port side of the saloon.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.heyseacatamaran.com/sailing-catamaran/60ft-sailing-catamaran"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.heyseacatamaran.com/sailing-catamaran/60ft-sailing-catamaran"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.heyseacatamaran.com/sailing-catamaran/60ft-sailing-catamaran"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.heyseacatamaran.com/sailing-catamaran/60ft-sailing-catamaran"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.heyseacatamaran.com/sailing-catamaran/60ft-sailing-catamaran"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.heyseacatamaran.com/sailing-catamaran/60ft-sailing-catamaran"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boatinternational.com/boat-presents/heysea-sv60-luxury-sailing-catamaran-review"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boatinternational.com/boat-presents/heysea-sv60-luxury-sailing-catamaran-review"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://multihulls-world.com/news-catamaran-trimaran/seaview-56-tranquil-cruising"
+    }
+  ],
+  "notes": "Displacement is half load (38.0 t full load). Sail area is approximate mainsail 110 m2 plus jib 65 m2. BOAT International (a paid feature for Heysea) gives draft as 1.6 m, against 1.05 m on the builder page.",
+  "reviews": [],
+  "layout": {
+    "cabins": "5 or 6",
+    "heads": "one per cabin (owner version)",
+    "galley": "up",
+    "versions": [
+      "Owner: 5 cabins",
+      "Charter: 6 cabins (5 doubles and a twin)"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boatinternational.com/boat-presents/heysea-sv60-luxury-sailing-catamaran-review"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.boatinternational.com/boat-presents/heysea-sv60-luxury-sailing-catamaran-review"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.boatinternational.com/boat-presents/heysea-sv60-luxury-sailing-catamaran-review"
+      }
+    ],
+    "notes": "Island galley on the port side of the saloon; crew quarters in both bows."
+  },
+  "brand": "content/brands/heysea.json",
+  "builder_key": "Heysea"
+}

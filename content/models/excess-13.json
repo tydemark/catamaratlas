@@ -1,0 +1,90 @@
+{
+  "name": "Excess 13",
+  "builder": "Excess Catamarans",
+  "designer": "Marc Lombard Yacht Design Group",
+  "type": "cruising",
+  "loa_m": 12.99,
+  "beam_m": 7.25,
+  "draft_m": 1.48,
+  "displacement_kg": 10650.0,
+  "sail_area_m2": 113.0,
+  "cabins": "3-4",
+  "history": "The Excess 13 was conceived by Excess Catamarans, with naval architecture by the Marc Lombard Yacht Design Group and interiors by Piaton Yacht Design. The owner's hull holds a cabin, a large forward bathroom and a dressing room, while the galley sits in the saloon and opens onto the cockpit. A Pulse Line version carries a taller rig with 122 m² of upwind sail.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.excess-catamarans.com/our-catamarans/excess-13"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.excess-catamarans.com/our-catamarans/excess-13"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.excess-catamarans.com/our-catamarans/excess-13"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.excess-catamarans.com/our-catamarans/excess-13"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.excess-catamarans.com/our-catamarans/excess-13"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.excess-catamarans.com/our-catamarans/excess-13"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.excess-catamarans.com/our-catamarans/excess-13"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.excess-catamarans.com/our-catamarans/excess-13"
+    },
+    {
+      "field": "history",
+      "url": "https://www.excess-catamarans.com/our-catamarans/excess-13"
+    }
+  ],
+  "notes": "LOA 12.99 m standard (15.30 m with options; hull length 12.38 m). Light displacement (MLC) marked provisional by the builder. Sail area is upwind: square-top mainsail 71 m2 plus overlapping genoa 42 m2. Launch year and builder country not stated on the page.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3 or 4",
+    "heads": "3 in the 4-cabin plan (owner's forward bathroom plus two guest bathrooms)",
+    "berths": "6 to 12",
+    "galley": "up",
+    "versions": [
+      "3 cabins",
+      "4 cabins: owner's hull plus 2 guest cabins with private bathrooms"
+    ],
+    "layout_url": "https://www.excess-catamarans.com/our-catamarans/excess-13",
+    "layout_url_label": "Excess's Excess 13 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.excess-catamarans.com/our-catamarans/excess-13"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.excess-catamarans.com/our-catamarans/excess-13"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.excess-catamarans.com/our-catamarans/excess-13"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.excess-catamarans.com/our-catamarans/excess-13"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.excess-catamarans.com/our-catamarans/excess-13"
+      }
+    ],
+    "notes": "Plans shown as lower deck 3 cabin, lower deck 4 cabin, and main deck (saloon and cockpits). Head count for the 3-cabin plan not stated."
+  },
+  "builder_key": "Excess",
+  "brand": "content/brands/excess.json"
+}

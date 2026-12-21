@@ -1,0 +1,101 @@
+{
+  "name": "Aventura 45",
+  "builder": "Aventura Catamarans",
+  "builder_country": "Tunisia",
+  "designer": "Lasta Design Studio (Sam Lasta)",
+  "type": "cruising",
+  "first_year": 2024,
+  "loa_m": 13.5,
+  "beam_m": 7.6,
+  "draft_m": 1.4,
+  "displacement_kg": 12000.0,
+  "sail_area_m2": 125.0,
+  "cabins": "3-6",
+  "history": "The 45 is the newest and largest sailing model, premiered at the 2024 Cannes Yachting Festival. It offers layouts from three to six cabins, some with owner's cabins reached from the cockpit, aimed at owners and charter fleets alike.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.yacht.de/en/yachts/catamarans/aventura-45-maximum-space-maximum-variance/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.yacht.de/en/yachts/catamarans/aventura-45-maximum-space-maximum-variance/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.yacht.de/en/yachts/catamarans/aventura-45-maximum-space-maximum-variance/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yacht.de/en/yachts/catamarans/aventura-45-maximum-space-maximum-variance/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yacht.de/en/yachts/catamarans/aventura-45-maximum-space-maximum-variance/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.yacht.de/en/yachts/catamarans/aventura-45-maximum-space-maximum-variance/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.yacht.de/en/yachts/catamarans/aventura-45-maximum-space-maximum-variance/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.yacht.de/en/yachts/catamarans/aventura-45-maximum-space-maximum-variance/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yacht.de/en/yachts/catamarans/aventura-45-maximum-space-maximum-variance/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yacht.de/en/yachts/catamarans/aventura-45-maximum-space-maximum-variance/"
+    }
+  ],
+  "notes": "Length is hull length. Displacement is empty weight. Sail area is main 74 m2 plus genoa 51 m2; Code Zero 85 m2 extra.",
+  "reviews": [
+    {
+      "publication": "YACHT",
+      "title": "Aventura 45: Maximum space, maximum variance",
+      "date": "2024-10-07",
+      "url": "https://www.yacht.de/en/yachts/catamarans/aventura-45-maximum-space-maximum-variance/",
+      "summary": "Michael Good's first look finds a well-considered, flexible mid-size cruiser with a base price of 689,000 euros including VAT."
+    }
+  ],
+  "layout": {
+    "cabins": "3-6",
+    "heads": "up to 4",
+    "berths": "8",
+    "versions": [
+      "3 cabins",
+      "4 cabins",
+      "5 cabins",
+      "6 cabins"
+    ],
+    "layout_url": "https://yachtway.com/models/aventura-45/",
+    "layout_url_label": "YachtWay Aventura 45 model page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yacht.de/en/yachts/catamarans/aventura-45-maximum-space-maximum-variance/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.yacht.de/en/yachts/catamarans/aventura-45-maximum-space-maximum-variance/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.yacht.de/en/yachts/catamarans/aventura-45-maximum-space-maximum-variance/"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/models/aventura-45/"
+      }
+    ],
+    "notes": "Optional skipper berths in the bows."
+  },
+  "brand": "content/brands/aventura.json",
+  "builder_key": "Aventura"
+}

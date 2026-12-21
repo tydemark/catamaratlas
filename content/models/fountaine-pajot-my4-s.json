@@ -1,0 +1,50 @@
+{
+  "name": "Fountaine Pajot MY4.S",
+  "builder": "Fountaine Pajot",
+  "builder_country": "France",
+  "type": "power",
+  "first_year": 2021,
+  "loa_m": 11.0,
+  "history": "The MY4.S is the smallest of Fountaine Pajot's motor yacht catamarans, announced in February 2021 at 11 m. Its launch came with a renaming of the power range, in which the MY40 became the MY5 and the MY44 became the MY6.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://www.yachtbuyer.com/en-gb/news/fountaine-pajot-launches-new-model-and-renames-existing-models"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yachtbuyer.com/en-gb/news/fountaine-pajot-launches-new-model-and-renames-existing-models"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtbuyer.com/en-gb/news/fountaine-pajot-launches-new-model-and-renames-existing-models"
+    }
+  ],
+  "notes": "Length from the yachtbuyer.com news piece (11 m, 36.1 ft); first year is the announcement date. Other specifications not confirmed.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3",
+    "heads": "2",
+    "berths": "6",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://yachtway.com/models/fountaine-pajot-my4s"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtway.com/models/fountaine-pajot-my4s"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/models/fountaine-pajot-my4s"
+      }
+    ],
+    "notes": "Model page has a deck layout section with two layout images.",
+    "layout_url": "https://yachtway.com/models/fountaine-pajot-my4s",
+    "layout_url_label": "YachtWay Fountaine Pajot MY4.S model page"
+  },
+  "builder_key": "Fountaine Pajot",
+  "brand": "content/brands/fountaine-pajot.json"
+}

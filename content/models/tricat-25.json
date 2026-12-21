@@ -1,0 +1,82 @@
+{
+  "name": "Tricat 25",
+  "builder": "Tricat",
+  "builder_country": "France",
+  "designer": "Jack Michal",
+  "type": "trimaran",
+  "first_year": 2006,
+  "hulls_built": "Over 80",
+  "loa_m": 7.7,
+  "beam_m": 2.52,
+  "displacement_kg": 750.0,
+  "sail_area_m2": 38.0,
+  "history": "Launched in 2006, the Tricat 25 became the yard's best seller with more than 80 built, and an Evolution version followed in 2014. It was replaced in 2024 by the Tricat 8.50.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/technical-specifications/tricat/tricat-25"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.bateaux.com/article/43219/tricat-des-trimarans-de-croisiere-malins-fabriques-en-bretagne"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/tricat/tricat-25"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.bateaux.com/article/43219/tricat-des-trimarans-de-croisiere-malins-fabriques-en-bretagne"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://www.bateaux.com/article/43219/tricat-des-trimarans-de-croisiere-malins-fabriques-en-bretagne"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/tricat/tricat-25"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/tricat/tricat-25"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/tricat/tricat-25"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/tricat/tricat-25"
+    }
+  ],
+  "notes": "The 2.52 m beam is the only figure given and is likely the folded beam. Sail area is mainsail 25 m2 plus jib 13 m2. Four berths.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Tricat 25 Evolution: it sails fast and it's easy",
+      "date": "2022-11-27",
+      "url": "https://www.multihulls-world.com/review/trimaran/tricat-25-evolution-it-sails-fast-and-it-s-easy",
+      "summary": "A test of the Evolution version that found it quick and simple to sail."
+    }
+  ],
+  "layout": {
+    "berths": "4",
+    "versions": [
+      "Tricat 25",
+      "Tricat 25 Evolution",
+      "Tricat 25 Sport"
+    ],
+    "sources": [
+      {
+        "field": "berths",
+        "url": "https://www.multihulls-world.com/technical-specifications/tricat/tricat-25"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.bateaux.com/article/43219/tricat-des-trimarans-de-croisiere-malins-fabriques-en-bretagne"
+      }
+    ]
+  },
+  "brand": "content/brands/tricat.json",
+  "builder_key": "Tricat"
+}

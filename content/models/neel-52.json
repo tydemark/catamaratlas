@@ -1,0 +1,101 @@
+{
+  "name": "Neel 52",
+  "builder": "Neel-Trimarans",
+  "builder_country": "France",
+  "designer": "Marc Lombard Yacht Design",
+  "type": "trimaran",
+  "first_year": 2023,
+  "loa_m": 15.9,
+  "beam_m": 8.8,
+  "draft_m": 1.9,
+  "displacement_kg": 12600.0,
+  "sail_area_m2": 166.0,
+  "cabins": "4-6",
+  "history": "Announced in 2022 and launched in September 2023, the Neel 52 succeeded the Neel 51 as the largest boat in the range. Layouts run from four to six double cabins, with an owner's cabin on one level or a larger saloon, and up to two crew berths.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.neel-trimarans.com/wp-content/uploads/2022/08/English-NEEL-52-de-MM214-US-BR3-3.pdf"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.neel-trimarans.com/new-neel-52/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.neel-trimarans.com/wp-content/uploads/2022/08/English-NEEL-52-de-MM214-US-BR3-3.pdf"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.neel-trimarans.com/wp-content/uploads/2022/08/English-NEEL-52-de-MM214-US-BR3-3.pdf"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.neel-trimarans.com/wp-content/uploads/2022/08/English-NEEL-52-de-MM214-US-BR3-3.pdf"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.neel-trimarans.com/wp-content/uploads/2022/08/English-NEEL-52-de-MM214-US-BR3-3.pdf"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.neel-trimarans.com/wp-content/uploads/2022/08/English-NEEL-52-de-MM214-US-BR3-3.pdf"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.neel-trimarans.com/new-neel-52/"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Neel_Trimarans"
+    }
+  ],
+  "notes": "Displacement is light. Sail area is mainsail 95 m2 plus genoa 71 m2; a larger 102 m2 mainsail is offered. Aluminium or carbon mast.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Sailboat Preview: Neel 52",
+      "date": "2024-06-05",
+      "url": "https://www.cruisingworld.com/sailboats/sailboat-preview-neel-52/",
+      "summary": "Cruising World presents it as a fast, good-looking trimaran pairing cruising comfort with racing-derived performance."
+    }
+  ],
+  "layout": {
+    "cabins": "4, 5 or 6 double cabins",
+    "berths": "0, 1 or 2 crew positions",
+    "galley": "up",
+    "helm": "triple-seat helm reached by side steps from cockpit or deck",
+    "versions": [
+      "Owner's cabin on one level",
+      "Large saloon",
+      "4, 5 or 6 cabins"
+    ],
+    "layout_url": "https://neel-trimarans.com/range/neel-52",
+    "layout_url_label": "Neel 52 layouts on neel-trimarans.com",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.neel-trimarans.com/new-neel-52/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.neel-trimarans.com/new-neel-52/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.cruisingworld.com/sailboats/sailboat-preview-neel-52/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.neel-trimarans.com/new-neel-52/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.neel-trimarans.com/new-neel-52/"
+      }
+    ],
+    "notes": "Galley is forward-facing in the open saloon beside the chart table."
+  },
+  "brand": "content/brands/neel.json",
+  "builder_key": "Neel"
+}

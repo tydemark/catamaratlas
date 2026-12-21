@@ -1,0 +1,57 @@
+{
+  "name": "Wharram Mana 24",
+  "builder": "James Wharram Designs",
+  "builder_country": "United Kingdom",
+  "designer": "James Wharram Designs",
+  "type": "classic cruising",
+  "loa_m": 7.16,
+  "beam_m": 3.85,
+  "draft_m": 0.47,
+  "displacement_kg": 1140.0,
+  "sail_area_m2": 19.6,
+  "history": "The Mana 24 is Wharram's trailer-sailer Cat Kit, with hulls the same length as his 1956 Atlantic catamaran Tangaroa. Kit production moved from Cornwall to Chesapeake Light Craft in Annapolis in 2025.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.wharram.com/?p=1420"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.wharram.com/?p=1420"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.wharram.com/?p=1420"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.wharram.com/?p=1420"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.wharram.com/?p=1420"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.wharram.com/?p=1420"
+    }
+  ],
+  "notes": "Displacement is approximate maximum; dry weight about 540 kg.",
+  "reviews": [],
+  "layout": {
+    "berths": "2 singles plus a double under the deck tent",
+    "versions": [],
+    "layout_url": "https://www.wharram.com/self-build-boats/mana24",
+    "layout_url_label": "Wharram Designs Mana 24 page",
+    "sources": [
+      {
+        "field": "berths",
+        "url": "https://www.wharram.com/?p=1420"
+      }
+    ],
+    "notes": "Bunks in each hull with about 0.90 m headroom over seat or bunk.",
+    "layout_note": "Designer page; bird's eye layout drawing"
+  },
+  "brand": "content/brands/wharram.json",
+  "builder_key": "Wharram"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Adventure Yachts",
+  "listed": true,
+  "full_name": "Adventure Yachts",
+  "found": true,
+  "country": "Thailand",
+  "founded": 2019,
+  "status": "active",
+  "website": "https://www.adventure.yachts",
+  "summary": "Adventure Yachts builds long-range power catamarans in Thailand and runs them in a crewed charter fleet that owners can join. Its first model, the 18 m AY60, made its European debut at the 2026 La Grande Motte multihull show.",
+  "makes": "long-range power catamarans",
+  "sources": [
+    "https://www.adventure.yachts",
+    "https://www.multihulls-world.com/news-catamaran-trimaran/ay60-making-its-world-premiere-at-la-grande-motte"
+  ]
+}

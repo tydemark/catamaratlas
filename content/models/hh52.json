@@ -1,0 +1,85 @@
+{
+  "name": "HH52",
+  "builder": "HH Catamarans",
+  "builder_country": "China",
+  "designer": "Morrelli & Melvin",
+  "type": "performance cruising",
+  "loa_m": 17.05,
+  "beam_m": 7.44,
+  "displacement_kg": 11110.0,
+  "sail_area_m2": 161.84,
+  "cabins": "2-3",
+  "history": "The HH52 is an evolution of the HH50 and shares its moulds, offered as the OC (half e-glass, half carbon) or the all-carbon SC. Owners choose twin aft helms or a forward cockpit with a central helm, and a parallel hybrid EcoDrive is an option.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/hh-catamarans/hh52"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/hh-catamarans/hh52"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/hh-catamarans/hh52"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/hh-catamarans/hh52"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/hh-catamarans/hh52"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.hhcatamarans.com/hh52"
+    },
+    {
+      "field": "history",
+      "url": "https://www.hhcatamarans.com/hh52"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://tradeonlytoday.com/post-type-feature/a-rising-multihull-brand/"
+    }
+  ],
+  "notes": "Sail area is mainsail 98.38 m2 plus jib 63.46 m2. Figures are Multihulls World's; the builder's spec tables are images.",
+  "reviews": [],
+  "layout": {
+    "cabins": "2 or 3",
+    "galley": "up",
+    "helm": "twin aft helms (OC/SC) or forward cockpit central helm (OCF/SCF)",
+    "versions": [
+      "OC, aft helms",
+      "SC (all carbon), aft helms",
+      "OCF, forward cockpit",
+      "SCF, forward cockpit",
+      "2-cabin",
+      "3-cabin"
+    ],
+    "layout_url": "https://www.hhcatamarans.com/hh52",
+    "layout_url_label": "HH52 general arrangements (builder site)",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.hhcatamarans.com/hh52"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.hhcatamarans.com/hh52"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.hhcatamarans.com/hh52"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.hhcatamarans.com/hh52"
+      }
+    ],
+    "notes": "Island galley standard, U-shaped galley optional; workshop option with Pullman berths."
+  },
+  "brand": "content/brands/hh.json",
+  "builder_key": "HH"
+}

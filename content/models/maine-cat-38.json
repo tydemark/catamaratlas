@@ -1,0 +1,37 @@
+{
+  "name": "Maine Cat 38",
+  "builder": "Maine Cat",
+  "builder_country": "United States",
+  "type": "performance cruising",
+  "loa_m": 11.58,
+  "beam_m": 6.4,
+  "displacement_kg": 4050.0,
+  "sail_area_m2": 73.9,
+  "history": "The Maine Cat 38 is an 11.6 m cruising catamaran from Maine Cat in the United States. At about 4 tonnes listed displacement it is light for its length.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.keelindex.com/boat/maine-cat-22"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/maine-cat/maine-cat-38"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/maine-cat/maine-cat-38"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/maine-cat/maine-cat-38"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/maine-cat/maine-cat-38"
+    }
+  ],
+  "notes": "Sail area is main 52.77 m2 plus jib 21.09 m2; genoa, gennaker and spinnaker listed separately.",
+  "reviews": [],
+  "brand": "content/brands/maine-cat.json",
+  "builder_key": "Maine Cat"
+}

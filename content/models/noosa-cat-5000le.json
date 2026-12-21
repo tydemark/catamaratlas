@@ -1,0 +1,31 @@
+{
+  "name": "Noosa Cat 5000LE",
+  "builder": "Noosa Cat",
+  "builder_country": "Australia",
+  "type": "power",
+  "loa_m": 15.4,
+  "beam_m": 4.5,
+  "draft_m": 1.2,
+  "history": "The 5000LE is a 15.4 m power catamaran, the largest Noosa Cat shown in the builder's catalogue. It extends the firm's offshore cruiser line beyond the 4400.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://pdf.nauticexpo.com/pdf/noosa-cat-australia/noosa-cat-australia-p-l/21311-24261.html"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://pdf.nauticexpo.com/pdf/noosa-cat-australia/noosa-cat-australia-p-l/21311-24261.html"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://pdf.nauticexpo.com/pdf/noosa-cat-australia/noosa-cat-australia-p-l/21311-24261.html"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://pdf.nauticexpo.com/pdf/noosa-cat-australia/noosa-cat-australia-p-l/21311-24261.html"
+    }
+  ],
+  "reviews": [],
+  "brand": "content/brands/noosa-cat.json",
+  "builder_key": "Noosa Cat"
+}

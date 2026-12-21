@@ -1,0 +1,100 @@
+{
+  "name": "Dragonfly 32",
+  "builder": "Quorning Boats",
+  "builder_country": "Denmark",
+  "designer": "Jens Quorning and Olsen Design",
+  "type": "trimaran",
+  "first_year": 2012,
+  "loa_m": 9.75,
+  "beam_m": 8.25,
+  "draft_m": 0.5,
+  "displacement_kg": 3420.0,
+  "sail_area_m2": 87.0,
+  "cabins": "2",
+  "history": "Launched in summer 2012, the Dragonfly 32 sits in the middle of the range and folds to 3.6 m for marina berths. The Evolution version added a taller rig and larger wave-piercing floats for more speed, alongside the shorter-rigged Touring.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.boat-specs.com/sailing/sailboats/quorning-boats/dragonfly-32-evolution"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Dragonfly_Trimarans"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boat-specs.com/sailing/sailboats/quorning-boats/dragonfly-32-evolution"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Dragonfly_Trimarans"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.dragonfly.dk/dragonfly-32"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/quorning-boats/dragonfly-32-evolution"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/quorning-boats/dragonfly-32-evolution"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boat-specs.com/sailing/sailboats/quorning-boats/dragonfly-32-evolution"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boat-specs.com/sailing/sailboats/quorning-boats/dragonfly-32-evolution"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boat-specs.com/sailing/sailboats/quorning-boats/dragonfly-32-evolution"
+    },
+    {
+      "field": "history",
+      "url": "https://www.dragonfly.dk/dragonfly-32"
+    }
+  ],
+  "notes": "Length 9.75 m is the builder's figure (not labelled LOA); boat-specs gives hull length 9.9 m for the Evolution. Beam, draft (appendages up; 1.9 m down), light displacement and upwind sail area (58 m2 main plus 29 m2 genoa) are for the Evolution version, first built 2019. Folded beam 3.60 m (builder).",
+  "reviews": [],
+  "layout": {
+    "cabins": "2",
+    "heads": "1",
+    "berths": "6",
+    "helm": "tiller standard, wheel optional",
+    "versions": [
+      "Touring",
+      "Evolution"
+    ],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/quorning-boats/dragonfly-32-touring",
+    "layout_url_label": "Boat-Specs Dragonfly 32 Touring page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boat-specs.com/sailing/sailboats/quorning-boats/dragonfly-32-evolution"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boat-specs.com/sailing/sailboats/quorning-boats/dragonfly-32-evolution"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.dragonfly.dk/dragonfly-32"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.dragonfly.dk/dragonfly-32"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.dragonfly.dk/dragonfly-32"
+      }
+    ],
+    "notes": "Headroom 1.93 m in the main cabin, 1.87 m in the toilet compartment."
+  },
+  "brand": "content/brands/dragonfly.json",
+  "builder_key": "Dragonfly"
+}

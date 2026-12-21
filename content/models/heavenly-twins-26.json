@@ -1,0 +1,101 @@
+{
+  "name": "Heavenly Twins 26",
+  "builder": "Heavenly Cruising Yachts Ltd",
+  "builder_country": "United Kingdom",
+  "designer": "Pat Patterson",
+  "type": "classic cruising",
+  "first_year": 1971,
+  "loa_m": 8.23,
+  "beam_m": 4.19,
+  "draft_m": 0.69,
+  "displacement_kg": 2540.12,
+  "sail_area_m2": 38.28,
+  "history": "Pat Patterson's Heavenly Twins was a British best-seller of the 1970s and stayed in production for 27 years. It packs two coachroofs, a central cockpit and canoe sterns into a 27 ft hull with an aft-stepped masthead rig. Successive marks added longer keels, a full-length nacelle, a solid foredeck and, on the HT27, standing headroom in the saloon.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://sailboatdata.com/?p=65084"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailboatdata.com/?p=65084"
+    },
+    {
+      "field": "designer",
+      "url": "https://sailboatdata.com/?p=65084"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/?p=65084"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatdata.com/?p=65084"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailboatdata.com/?p=65084"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailboatdata.com/?p=65084"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailboatdata.com/?p=65084"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailboatdata.com/?p=65084"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/review/catamaran/heavenly-twins-26/27-minimalist-adventure"
+    }
+  ],
+  "notes": "Sold as the 26 but LOA is 27 ft (LWL 21.5 ft). Variants: Mk1, Mk2, Mk2A, Mk3, Mk4 and HT27.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Heavenly Twins 26/27: Minimalist adventure",
+      "date": "2021-01-26",
+      "url": "https://www.multihulls-world.com/review/catamaran/heavenly-twins-26/27-minimalist-adventure",
+      "summary": "A used-boat feature presenting the Heavenly Twins as a long-running British minimalist cruiser and a sound buy when well restored."
+    }
+  ],
+  "builder_key": "Heavenly Cruising Yachts Ltd",
+  "layout": {
+    "cabins": "3 cabins, including twin private aft doubles",
+    "berths": "Up to 6, U-shaped dinette converts to a double",
+    "galley": "down",
+    "helm": "centre cockpit",
+    "versions": [
+      "26: original",
+      "27 (1989): stretched, stoop-through to a large aft double"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.catamaransite.com/brand/heavenly-twins-26/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.catamaransite.com/brand/heavenly-twins-26/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.catamaransite.com/brand/heavenly-twins-26/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.catamaransite.com/brand/heavenly-twins-26/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.catamaransite.com/brand/heavenly-twins-26/"
+      }
+    ],
+    "notes": "Full-length galley in the port hull. No plan drawing confirmed."
+  },
+  "brand": "content/brands/heavenly-cruising-yachts-ltd.json"
+}

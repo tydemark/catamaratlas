@@ -1,0 +1,33 @@
+{
+  "name": "Looping 45",
+  "builder": "Looping",
+  "builder_country": "France",
+  "designer": "Patrick Luscher",
+  "type": "cruising",
+  "loa_m": 13.7,
+  "beam_m": 7.4,
+  "displacement_kg": 8500.0,
+  "history": "The Looping 45 is a 13.7 m cruising catamaran from Patrick Luscher's Looping range of designs, listed with Tropic Composites.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/tropic-composites/looping-45"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/tropic-composites/looping-45"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/tropic-composites/looping-45"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/tropic-composites/looping-45"
+    }
+  ],
+  "notes": "Builder named on the spec page is Tropic Composites. Country follows the existing brand record on the site; not stated on the source page.",
+  "reviews": [],
+  "brand": "content/brands/looping.json",
+  "builder_key": "Looping"
+}

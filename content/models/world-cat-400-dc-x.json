@@ -1,0 +1,68 @@
+{
+  "name": "World Cat 400 DC-X",
+  "builder": "World Cat",
+  "builder_country": "United States",
+  "type": "power",
+  "last_year": 2024,
+  "loa_m": 12.09,
+  "beam_m": 3.86,
+  "draft_m": 0.64,
+  "displacement_kg": 6804.0,
+  "history": "The 400 DC-X was World Cat's 40 foot dual console flagship, praised in testing as comfortable, quick to the fishing grounds and frugal at slower speeds. It was replaced by the 400DC-X Island in 2024.",
+  "sources": [
+    {
+      "field": "last_year",
+      "url": "https://www.sail-world.com/news/280994/World-Cat-debuts-new-400DC-X-Island"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.saltwatersportsman.com/boat-test-world-cat-400-dc-x/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.saltwatersportsman.com/boat-test-world-cat-400-dc-x/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.saltwatersportsman.com/boat-test-world-cat-400-dc-x/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.saltwatersportsman.com/boat-test-world-cat-400-dc-x/"
+    }
+  ],
+  "notes": "Weight 15,000 lb as listed, not stated as dry or loaded. Max 850 hp per the 2019 test. last_year inferred from the successor's 2024 debut.",
+  "reviews": [
+    {
+      "publication": "Salt Water Sportsman",
+      "title": "Boat Test: World Cat 400 DC-X",
+      "date": "2019-10-07",
+      "url": "https://www.saltwatersportsman.com/boat-test-world-cat-400-dc-x/",
+      "summary": "Alex Suescun finds it a pleasure to drive, quick to the grounds and efficient enough at low speed for island hopping."
+    }
+  ],
+  "layout": {
+    "cabins": "1",
+    "heads": "1",
+    "berths": "2",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://yachtway.com/models/world-cat-400dc-x"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtway.com/models/world-cat-400dc-x"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/models/world-cat-400dc-x"
+      }
+    ],
+    "layout_url": "https://yachtway.com/models/world-cat-400dc-x",
+    "layout_url_label": "YachtWay World Cat 400DC-X page"
+  },
+  "brand": "content/brands/world-cat.json",
+  "builder_key": "World Cat"
+}

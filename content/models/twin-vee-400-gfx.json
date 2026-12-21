@@ -1,0 +1,58 @@
+{
+  "name": "Twin Vee 400 GFX",
+  "builder": "Twin Vee PowerCats",
+  "builder_country": "United States",
+  "designer": "Albert Nazarov and Pete Melvin",
+  "type": "power",
+  "first_year": 2022,
+  "loa_m": 12.19,
+  "beam_m": 3.66,
+  "draft_m": 0.69,
+  "history": "The 400 GFX is a quad-outboard center console from the Fort Pierce, Florida, builder that helped bring production power catamarans to market from the mid-1980s. In-house naval architect Albert Nazarov and chief designer Pete Melvin developed the hull. It carries 800 gallons of fuel for an estimated range of about 750 miles.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://anglersjournal.com/boats-gear/twin-vee-400-gfx-power-cat/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://anglersjournal.com/boats-gear/twin-vee-400-gfx-power-cat/"
+    },
+    {
+      "field": "designer",
+      "url": "https://anglersjournal.com/boats-gear/twin-vee-400-gfx-power-cat/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/models/14069-twin-vee-powercats-400-center-console-gfx"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://itboat.com/models/14069-twin-vee-powercats-400-center-console-gfx"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://itboat.com/models/14069-twin-vee-powercats-400-center-console-gfx"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://itboat.com/models/14069-twin-vee-powercats-400-center-console-gfx"
+    },
+    {
+      "field": "history",
+      "url": "https://anglersjournal.com/boats-gear/twin-vee-400-gfx-power-cat/"
+    }
+  ],
+  "notes": "Center console with no cabin; cabins left null. Engines up to 4 x 350 hp (1,400 hp total). first_year from itboat ('2022 to present'); Angler's Journal (March 2021) called it soon to be launched.",
+  "reviews": [
+    {
+      "publication": "Angler's Journal",
+      "title": "New Boat Report: Twin Vee 400 GFX",
+      "date": "2021-03-02",
+      "url": "https://anglersjournal.com/boats-gear/twin-vee-400-gfx-power-cat/",
+      "summary": "Gary Caputi previews the quad-outboard flagship and its 750-mile estimated range."
+    }
+  ],
+  "builder_key": "Twin Vee",
+  "brand": "content/brands/twin-vee.json"
+}

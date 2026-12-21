@@ -1,0 +1,48 @@
+{
+  "name": "Stealth 11.8",
+  "builder": "Asia Catamarans",
+  "builder_country": "Thailand",
+  "designer": "Alan Carwardine",
+  "type": "performance cruising",
+  "loa_m": 11.73,
+  "beam_m": 6.55,
+  "draft_m": 1.98,
+  "displacement_kg": 2721.55,
+  "history": "The 11.8 is a lightweight racer-cruiser from the Stealth series, built in vacuum-infused epoxy, foam and glass with carbon reinforcement. It pairs fine hulls with a covered cockpit and controls set up for short-handed sailing.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.catamaransite.com/brand/stealth-11-8/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.catamaransite.com/brand/stealth-11-8/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.catamaransite.com/brand/stealth-11-8/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.catamaransite.com/brand/stealth-11-8/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.catamaransite.com/brand/stealth-11-8/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.catamaransite.com/brand/stealth-11-8/"
+    }
+  ],
+  "notes": "Source gives 38.5, 21.5, 6.5 and 6000 lbs without length units; converted as feet. Draft is boards down.",
+  "reviews": [],
+  "layout": {
+    "versions": [],
+    "sources": [],
+    "layout_url": "https://www.catamaransite.com/brand/stealth-11-8/",
+    "layout_url_label": "CatamaranSite Stealth 11.8 page"
+  },
+  "brand": "content/brands/asia-catamarans.json",
+  "builder_key": "Asia Catamarans"
+}

@@ -1,0 +1,66 @@
+{
+  "name": "Antares 44 Hybrid",
+  "builder": "Antares Yachts",
+  "builder_country": "Argentina",
+  "designer": "Ted Clements",
+  "type": "cruising",
+  "loa_m": 13.6,
+  "beam_m": 6.6,
+  "draft_m": 1.2,
+  "displacement_kg": 8850.0,
+  "sail_area_m2": 101.0,
+  "cabins": "3",
+  "history": "The 44 Hybrid is the electric-drive version of the Antares 44, using twin 10 kW motors in place of diesels. By late 2023 Antares had been delivering this version instead of the GT for more than a year.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/videos-catamaran-trimaran/antares-44-hybrid-walkthrough"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.catamaransite.com/reference/antares-builder-interview-with-mark-silverstein/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/videos-catamaran-trimaran/antares-44-hybrid-walkthrough"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/videos-catamaran-trimaran/antares-44-hybrid-walkthrough"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/videos-catamaran-trimaran/antares-44-hybrid-walkthrough"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/videos-catamaran-trimaran/antares-44-hybrid-walkthrough"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/videos-catamaran-trimaran/antares-44-hybrid-walkthrough"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.multihulls-world.com/videos-catamaran-trimaran/antares-44-hybrid-walkthrough"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/videos-catamaran-trimaran/antares-44-hybrid-walkthrough"
+    }
+  ],
+  "notes": "Displacement is light displacement. Sail area is mainsail 57 m2 plus genoa 44 m2; gennaker 68 m2 extra. Designer credited for the Antares 44 line.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.multihulls-world.com/videos-catamaran-trimaran/antares-44-hybrid-walkthrough"
+      }
+    ]
+  },
+  "brand": "content/brands/antares.json",
+  "builder_key": "Antares"
+}

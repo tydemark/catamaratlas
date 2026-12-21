@@ -1,0 +1,29 @@
+{
+  "name": "Crowther Spindrift 40",
+  "builder": "Various builders, from Lock Crowther plans",
+  "builder_country": "Australia",
+  "designer": "Lock Crowther",
+  "type": "performance cruising",
+  "history": "The Spindrift 40 sits between the Spindrift 37 and 45 in Crowther's line of narrow-hulled cruising cats, many of them built as one-offs. Owners prize it as a fast, light-wind catamaran on a budget, though headroom and interior space are modest by modern standards.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.katamarans.com/owners-review/crowther-spindrift-40/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.katamarans.com/owners-review/crowther-spindrift-40/"
+    }
+  ],
+  "notes": "Reliable dimensions not found on pages opened; the owners interviewed estimate the beam at about 20 ft.",
+  "reviews": [
+    {
+      "publication": "Katamarans.com",
+      "title": "Crowther Spindrift 40 owner's review",
+      "url": "https://www.katamarans.com/owners-review/crowther-spindrift-40/",
+      "summary": "Owners of a 1988 one-off built in Gabon praise its speed, light-air pace and handling, and warn that older boats need their decks, beams and systems checked."
+    }
+  ],
+  "brand": "content/brands/crowther-design.json",
+  "builder_key": "Crowther Design"
+}

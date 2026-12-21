@@ -1,0 +1,62 @@
+{
+  "name": "Canados Heritage 67",
+  "builder": "Canados",
+  "builder_country": "Italy",
+  "designer": "Francesco Struglia",
+  "type": "power",
+  "loa_m": 20.29,
+  "beam_m": 6.1,
+  "draft_m": 1.6,
+  "history": "Announced in February 2026 as the flagship of the Heritage line, the 67 comes as a low coupe or as a flybridge with a second helm. Twin 1,200 hp MAN V8s with tunnel drives give a 30 knot cruise and 37 knot top speed, with first deliveries planned for late 2027.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.boote-magazin.de/en/boats/catamarans/canados-heritage-67-two-models-with-that-certain-something/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boote-magazin.de/en/boats/catamarans/canados-heritage-67-two-models-with-that-certain-something/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boote-magazin.de/en/boats/catamarans/canados-heritage-67-two-models-with-that-certain-something/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boote-magazin.de/en/boats/catamarans/canados-heritage-67-two-models-with-that-certain-something/"
+    },
+    {
+      "field": "history",
+      "url": "https://resident.com/press-releases/2026/02/21/revolution-marine-group-expands-heritage-line-with-new-canados-67-power-catamaran"
+    }
+  ],
+  "notes": "Draft is at half load.",
+  "reviews": [
+    {
+      "publication": "BOOTE",
+      "title": "Canados Heritage 67': Two models with that certain something",
+      "date": "2026-02-21",
+      "url": "https://www.boote-magazin.de/en/boats/catamarans/canados-heritage-67-two-models-with-that-certain-something/",
+      "summary": "Ralf Marquard outlines the coupe and flybridge versions of the new flagship and its 37 knot top speed."
+    }
+  ],
+  "layout": {
+    "helm": "main deck helm; flybridge version adds an upper helm",
+    "versions": [
+      "Coupe",
+      "Flybridge"
+    ],
+    "sources": [
+      {
+        "field": "versions",
+        "url": "https://www.boote-magazin.de/en/boats/catamarans/canados-heritage-67-two-models-with-that-certain-something/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boote-magazin.de/en/boats/catamarans/canados-heritage-67-two-models-with-that-certain-something/"
+      }
+    ]
+  },
+  "brand": "content/brands/heritage-canados.json",
+  "builder_key": "Heritage (Canados)"
+}

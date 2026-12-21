@@ -1,0 +1,66 @@
+{
+  "name": "Vandal 60",
+  "builder": "Vandal Marine",
+  "builder_country": "Netherlands",
+  "designer": "RWD",
+  "type": "power",
+  "first_year": 2025,
+  "loa_m": 19.7,
+  "beam_m": 5.5,
+  "draft_m": 1.0,
+  "cabins": "3",
+  "history": "Unveiled in June 2025, the Vandal 60 is a chase and shadow boat drawn with superyacht studio RWD, with an integrated foil that carries about 40 percent of its weight. Buyers choose quad Mercury V12 outboards or inboard Volvo IPS or Hamilton jets, for a 30 knot cruise and 700 nm range.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.yachtsandyachting.com/news/287192/Vandal-Marine-unveils-the-Vandal-60"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.yachtsandyachting.com/news/287192/Vandal-Marine-unveils-the-Vandal-60"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yachtsandyachting.com/news/287192/Vandal-Marine-unveils-the-Vandal-60"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yachtsandyachting.com/news/287192/Vandal-Marine-unveils-the-Vandal-60"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://old.itboat.com/models/17925-vandal-marine-60"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yachtsandyachting.com/news/287192/Vandal-Marine-unveils-the-Vandal-60"
+    }
+  ],
+  "notes": "itBoat lists LOA 19.10 m and GRP hull; the builder announcement gives 19.70 m and high-strength alloy. Announced as Vandal 60 Chase.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3",
+    "heads": "2",
+    "berths": "6",
+    "versions": [],
+    "layout_url": "https://yachtway.com/models/vandal-marine-60/",
+    "layout_url_label": "YachtWay Vandal Marine 60 model page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yachtsandyachting.com/news/287192/Vandal-Marine-unveils-the-Vandal-60"
+      },
+      {
+        "field": "heads",
+        "url": "https://old.itboat.com/models/17925-vandal-marine-60"
+      },
+      {
+        "field": "berths",
+        "url": "https://old.itboat.com/models/17925-vandal-marine-60"
+      }
+    ],
+    "notes": "Builder lists a range of cabin and WC configurations."
+  },
+  "brand": "content/brands/vandal-yachts.json",
+  "builder_key": "Vandal Yachts"
+}

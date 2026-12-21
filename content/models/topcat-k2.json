@@ -1,0 +1,42 @@
+{
+  "name": "Topcat K2",
+  "builder": "Topcat",
+  "builder_country": "Germany",
+  "type": "beach",
+  "first_year": 1995,
+  "loa_m": 5.17,
+  "beam_m": 2.44,
+  "displacement_kg": 155.0,
+  "sail_area_m2": 20.1,
+  "history": "The K2 is a 17 foot beach catamaran from TOPCAT GmbH, in production since 1995. Like other Topcats it sails without daggerboards.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Topcat"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Topcat"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Topcat"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Topcat"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Topcat"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Topcat"
+    }
+  ],
+  "notes": "Sail area is main 15.9 m2 plus jib 4.2 m2; gennaker 16.3 m2 extra. Weight is hull weight.",
+  "reviews": [],
+  "brand": "content/brands/topcat.json",
+  "builder_key": "Topcat"
+}

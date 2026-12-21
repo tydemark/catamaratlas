@@ -1,0 +1,106 @@
+{
+  "name": "Aquila 44",
+  "builder": "Sino Eagle Group",
+  "builder_country": "China",
+  "type": "power",
+  "first_year": 2014,
+  "loa_m": 13.44,
+  "beam_m": 6.56,
+  "draft_m": 0.81,
+  "displacement_kg": 18240.0,
+  "cabins": "3",
+  "history": "Aquila's 44 was introduced as an all-new power catamaran in 2014 and built by manufacturing partner Sino Eagle Group, headquartered in Shanghai. Reviewers treated it as a trawler alternative, with three en-suite cabins and economical slow cruising. It targets long-distance cruisers and charter fleets rather than speed, topping out at a little over 17 knots in early tests.",
+  "notes": "first_year inferred from boats.com review of May 2014 calling it 'all-new'. Displacement is light ship (Trade-a-Boat); boats.com gives 35,053 lb. Draft 2 ft 8 in from boats.com. Engines vary by test: twin 225 hp Volvo D4 (boats.com) or twin 300 hp Volvo D4-300 (Trade-a-Boat). Cabins: master plus two guest cabins, all en suite.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.tradeaboat.com.au/news-reviews/7940-aquila-44-power-catamaran-boat-review"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.tradeaboat.com.au/news-reviews/7940-aquila-44-power-catamaran-boat-review"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boats.com/reviews/aquila-44-power-catamaran-trawler-yes/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.tradeaboat.com.au/news-reviews/7940-aquila-44-power-catamaran-boat-review"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.tradeaboat.com.au/news-reviews/7940-aquila-44-power-catamaran-boat-review"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boats.com/reviews/aquila-44-power-catamaran-trawler-yes/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.tradeaboat.com.au/news-reviews/7940-aquila-44-power-catamaran-boat-review"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.tradeaboat.com.au/news-reviews/7940-aquila-44-power-catamaran-boat-review"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boats.com/reviews/aquila-44-power-catamaran-trawler-yes/"
+    }
+  ],
+  "reviews": [
+    {
+      "publication": "boats.com",
+      "title": "Aquila 44: Power Catamaran or Trawler? Yes.",
+      "date": "2014-05-13",
+      "url": "https://www.boats.com/reviews/aquila-44-power-catamaran-trawler-yes/",
+      "summary": "Lenny Rudow praises the space, privacy, economy and easy docking, while noting unconventional looks and modest top speed."
+    },
+    {
+      "publication": "Trade-a-Boat",
+      "title": "Aquila 44 Power Catamaran: Boat Review",
+      "url": "https://www.tradeaboat.com.au/news-reviews/7940-aquila-44-power-catamaran-boat-review",
+      "summary": "Tim van Duyl concludes the designers achieved an efficient, space-maximising cruiser suited to long-distance owners and charter operators."
+    }
+  ],
+  "builder_key": "Aquila",
+  "layout": {
+    "cabins": "3: owner's cabin forward plus a guest cabin in each hull",
+    "heads": "4 (en suite in each cabin, owner's with walk-in shower)",
+    "berths": "8 guests; saloon seating converts to an extra double",
+    "galley": "up",
+    "helm": "flybridge",
+    "versions": [],
+    "layout_url": "https://www.boats.com/reviews/aquila-44-power-catamaran-trawler-yes/",
+    "layout_url_label": "boats.com review with cabin plan",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://old.itboat.com/models/12133-aquila-44-yacht"
+      },
+      {
+        "field": "heads",
+        "url": "https://old.itboat.com/models/12133-aquila-44-yacht"
+      },
+      {
+        "field": "berths",
+        "url": "https://old.itboat.com/models/12133-aquila-44-yacht"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.boats.com/reviews/aquila-44-power-catamaran-trawler-yes/"
+      },
+      {
+        "field": "helm",
+        "url": "https://old.itboat.com/models/12133-aquila-44-yacht"
+      },
+      {
+        "field": "layout_url",
+        "url": "https://www.boats.com/reviews/aquila-44-power-catamaran-trawler-yes/"
+      }
+    ],
+    "notes": "itboat gives 3 cabins and 4 bathrooms; boats.com describes a private head per stateroom. Galley is aft in the main saloon."
+  },
+  "brand": "content/brands/aquila.json"
+}

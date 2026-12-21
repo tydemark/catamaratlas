@@ -1,0 +1,83 @@
+{
+  "name": "Vandal 46 Explorer",
+  "builder": "Vandal Marine",
+  "builder_country": "Netherlands",
+  "designer": "Espen Øino",
+  "type": "power",
+  "first_year": 2022,
+  "loa_m": 14.0,
+  "beam_m": 4.4,
+  "draft_m": 0.7,
+  "displacement_kg": 11400.0,
+  "cabins": "1",
+  "history": "The first two hulls of the Vandal Explorer debuted at the Cannes Yachting Festival in September 2022, styled by Espen Øino with a nod to the Land Rover Defender. An aluminium outboard cat with twin 425 hp Yamahas, it reaches about 43 knots and sleeps two in a single cabin.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://boatinternational.com/yachts/news/vandal-explorer-catamaran"
+    },
+    {
+      "field": "first_year",
+      "url": "https://boatinternational.com/yachts/news/vandal-explorer-catamaran"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://boatinternational.com/yachts/news/vandal-explorer-catamaran"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://boatinternational.com/yachts/news/vandal-explorer-catamaran"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://boatinternational.com/yachts/news/vandal-explorer-catamaran"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://boatinternational.com/yachts/news/vandal-explorer-catamaran"
+    },
+    {
+      "field": "cabins",
+      "url": "https://boatinternational.com/yachts/news/vandal-explorer-catamaran"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://old.itboat.com/models/17924-vandal-marine-46"
+    }
+  ],
+  "notes": "Displacement is full load. Multihulls World credits Jutson Marine Design as naval architect and lists 11.8 t; itBoat gives 14.02 m x 4.43 m x 0.80 m and GRP hull, which conflicts with the aluminium hull stated by Boat International and the builder.",
+  "reviews": [
+    {
+      "publication": "Boat International",
+      "title": "Wild Water: On board Espen Øino's Land Rover Defender-inspired catamaran",
+      "date": "2023-04-25",
+      "url": "https://boatinternational.com/yachts/news/vandal-explorer-catamaran",
+      "summary": "An onboard look at the aluminium Vandal Explorer, covering its off-road inspired styling and 43 knot top speed."
+    }
+  ],
+  "layout": {
+    "cabins": "1",
+    "heads": "1",
+    "berths": "2",
+    "versions": [],
+    "layout_url": "https://yachtway.com/models/vandal-marine-46/",
+    "layout_url_label": "YachtWay Vandal Marine 46 model page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://boatinternational.com/yachts/news/vandal-explorer-catamaran"
+      },
+      {
+        "field": "heads",
+        "url": "https://old.itboat.com/models/17924-vandal-marine-46"
+      },
+      {
+        "field": "berths",
+        "url": "https://old.itboat.com/models/17924-vandal-marine-46"
+      }
+    ],
+    "notes": "Model page has a deck layout section with two layout images; it names the boat Vandal Marine 46."
+  },
+  "brand": "content/brands/vandal-yachts.json",
+  "builder_key": "Vandal Yachts"
+}

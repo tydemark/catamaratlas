@@ -1,0 +1,125 @@
+{
+  "name": "Hobie Tiger",
+  "builder": "Hobie Cat Europe (later Hobie Cat USA)",
+  "builder_country": "France",
+  "designer": "Jacques Valer",
+  "type": "beach",
+  "first_year": 1995,
+  "hulls_built": "several hundred",
+  "loa_m": 5.51,
+  "beam_m": 2.6,
+  "draft_m": 0.71,
+  "displacement_kg": 180.08,
+  "sail_area_m2": 21.18,
+  "cabins": "none",
+  "history": "Jacques Valer designed the Tiger for Hobie Cat Europe as a Formula 18 racer. It quickly proved itself on the circuit, with twelve Tigers in the top 20 at the 2000 F18 Worlds, including winner Mitch Booth. Production moved to Hobie Cat in the United States in 2001, and the Wildcat later replaced it.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Tiger"
+    },
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Tiger"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Tiger"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Tiger"
+    },
+    {
+      "field": "type",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Tiger"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Tiger"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Tiger"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Tiger"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Tiger"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Tiger"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Tiger"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Tiger"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Tiger"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://www.boats.com/reviews/madforsailing-test-hobie-tiger/"
+    }
+  ],
+  "notes": "Sail area is upwind (main 183 sq ft plus jib 45 sq ft); the gennaker adds 226 sq ft. Draft with daggerboards down. Wikipedia gives 1995 as first build year; the boats.com test says first launched in 1996. Now out of production.",
+  "reviews": [
+    {
+      "publication": "boats.com (madforsailing)",
+      "title": "Hobie Tiger: madforsailing test",
+      "date": "2003-04-03",
+      "url": "https://www.boats.com/reviews/madforsailing-test-hobie-tiger/",
+      "summary": "A fast, powerful F18 that rewards experienced crews, let down by fiddly rigging and systems, scored 70 percent overall."
+    }
+  ],
+  "builder_key": "Hobie Cat",
+  "brand": "content/brands/hobie-cat.json",
+  "commons_category": "Category:Hobie Tiger",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/HobieCatTiger_SUVLM06_1.jpg",
+      "commons_file": "HobieCatTiger SUVLM06 1.jpg",
+      "width": 768,
+      "height": 1024,
+      "credit": "Hanninen Markku",
+      "licence": "CC BY-SA 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HobieCatTiger_SUVLM06_1.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/HobieCatTiger_SUVLM06_5.jpg/960px-HobieCatTiger_SUVLM06_5.jpg",
+      "commons_file": "HobieCatTiger SUVLM06 5.jpg",
+      "width": 994,
+      "height": 746,
+      "credit": "Hanninen Markku",
+      "licence": "CC BY-SA 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HobieCatTiger_SUVLM06_5.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/HobieCatTiger_SUVLM06_3.jpg/960px-HobieCatTiger_SUVLM06_3.jpg",
+      "commons_file": "HobieCatTiger SUVLM06 3.jpg",
+      "width": 984,
+      "height": 731,
+      "credit": "Hanninen Markku",
+      "licence": "CC BY-SA 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HobieCatTiger_SUVLM06_3.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

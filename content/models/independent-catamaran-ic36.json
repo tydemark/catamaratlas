@@ -1,0 +1,85 @@
+{
+  "name": "Independent Catamaran IC36",
+  "builder": "Independent Catamaran",
+  "builder_country": "Czech Republic",
+  "designer": "Tomas Jonas Janda with Vrtiska & Zak",
+  "type": "performance cruising",
+  "first_year": 2021,
+  "loa_m": 11.0,
+  "beam_m": 6.2,
+  "draft_m": 2.0,
+  "sail_area_m2": 60.0,
+  "cabins": "3",
+  "history": "The IC36 is a carbon and glass performance cat that breaks down to fit a 40 ft container and can be reassembled in about a day. It was first shown at the Cannes Yachting Festival in 2021 in Independence, Pacer and Raw versions, from family cruiser to stripped racer.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.boatnews.com/story/37921/ic36-a-catamaran-that-can-be-lived-in-and-dismantled-with-an-assertive-and-clever-design"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.katamarans.com/independent-catamaran-launch-the-aion-and-kairos/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://nauticexpo.com/prod/independent-catamaran/product-196073-556971.html"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://nauticexpo.com/prod/independent-catamaran/product-196073-556971.html"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://nauticexpo.com/prod/independent-catamaran/product-196073-556971.html"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://nauticexpo.com/prod/independent-catamaran/product-196073-556971.html"
+    },
+    {
+      "field": "cabins",
+      "url": "https://nauticexpo.com/prod/independent-catamaran/product-196073-556971.html"
+    }
+  ],
+  "notes": "Draft 0.85 m boards up, 2.0 m boards down. Weight 2.2 to 2.8 t on the builder listing; BoatNews gives 2.2 t for the bare racing version and 2.95 t for the boat shown at Cannes. Sail area is mainsail 42 m2 plus jib 18 m2 per the builder listing; BoatNews describes a 60 m2 mainsail on a wing mast, so the figures conflict. Twin 6 kW Oceanvolt electric motors.",
+  "reviews": [
+    {
+      "publication": "BoatNews",
+      "title": "IC36: A catamaran that can be lived in and dismantled, with an assertive and clever design",
+      "date": "2021-09-23",
+      "url": "https://www.boatnews.com/story/37921/ic36-a-catamaran-that-can-be-lived-in-and-dismantled-with-an-assertive-and-clever-design",
+      "summary": "Briag Merlet found a fast, container-shippable 36 footer with a more liveable interior than its racing looks suggest."
+    }
+  ],
+  "layout": {
+    "cabins": "3",
+    "heads": "1",
+    "berths": "6 to 8",
+    "versions": [
+      "IC36 Independence",
+      "IC36 Pacer",
+      "IC36 Raw"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://nauticexpo.com/prod/independent-catamaran/product-196073-556971.html"
+      },
+      {
+        "field": "berths",
+        "url": "https://nauticexpo.com/prod/independent-catamaran/product-196073-556971.html"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boatnews.com/story/37921/ic36-a-catamaran-that-can-be-lived-in-and-dismantled-with-an-assertive-and-clever-design"
+      },
+      {
+        "field": "versions",
+        "url": "https://nauticexpo.com/prod/independent-catamaran/product-196073-556971.html"
+      }
+    ],
+    "notes": "Bunk berths in the port hull, a triple cabin aft, one head forward, and both an interior galley and one built into the cockpit table."
+  },
+  "brand": "content/brands/independent-catamaran.json",
+  "builder_key": "Independent Catamaran"
+}

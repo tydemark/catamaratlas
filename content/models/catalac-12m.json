@@ -1,0 +1,94 @@
+{
+  "name": "Catalac 12M",
+  "builder": "Catalac",
+  "builder_country": "United Kingdom",
+  "designer": "Tom Lack",
+  "type": "classic cruising",
+  "hulls_built": "27",
+  "loa_m": 12.45,
+  "beam_m": 5.33,
+  "draft_m": 0.94,
+  "displacement_kg": 8391.46,
+  "sail_area_m2": 69.31,
+  "history": "The 12M, also sold as the Catalac 41, was the largest of the Catalac range, with 27 built. It follows the family pattern of bridgedeck berths forward, a galley in one hull and a sheltered aft cockpit with wheel steering.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    }
+  ],
+  "notes": "LWL about 36 ft (estimated on Wikipedia). Sail area is main 336 + genoa 410 sq ft. Displacement is dry.",
+  "reviews": [],
+  "layout": {
+    "cabins": "Two main berths on the bridgedeck forward of the saloon, occasional singles in the hulls",
+    "heads": "1 head and shower",
+    "berths": "7",
+    "galley": "down",
+    "helm": "wheel in sheltered aft cockpit",
+    "versions": [],
+    "layout_url": "https://www.catamaransite.com/reference/catalac_12m/",
+    "layout_url_label": "CatamaranSite Catalac 12M page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+      },
+      {
+        "field": "heads",
+        "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+      },
+      {
+        "field": "galley",
+        "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+      },
+      {
+        "field": "helm",
+        "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.catamaransite.com/reference/catalac_12m/"
+      }
+    ],
+    "notes": "Range-wide description from Wikipedia.",
+    "layout_note": "Factory built some semi-custom interiors"
+  },
+  "builder_key": "Catalac",
+  "brand": "content/brands/catalac.json"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Oceanwalker S60e",
+  "builder": "Revolution Marine Group (Oceanwalker)",
+  "builder_country": "China",
+  "type": "power",
+  "first_year": 2026,
+  "loa_m": 18.29,
+  "history": "Unveiled in June 2025, the S60e is the solar-electric version of the S60, with twin 150 kW electric motors, lithium phosphate batteries, a 10 kW solar array and two 45 kW generators for up to 800 nautical miles of range. The first boat was due for delivery to Club Ki'ama Bahamas in April 2026.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.yachtbuyer.com/en-us/news/introducing-oceanwalker-s60e-revolution-marine-unveils-solar-electric-60-foot-catamaran"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.yachtbuyer.com/en-us/news/introducing-oceanwalker-s60e-revolution-marine-unveils-solar-electric-60-foot-catamaran"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yachtbuyer.com/en-us/news/introducing-oceanwalker-s60e-revolution-marine-unveils-solar-electric-60-foot-catamaran"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtbuyer.com/en-us/news/introducing-oceanwalker-s60e-revolution-marine-unveils-solar-electric-60-foot-catamaran"
+    }
+  ],
+  "notes": "LOA converted from 60 ft. First year is the scheduled first delivery. Top speed 12 knots, cruise 7 to 8 knots.",
+  "reviews": [],
+  "brand": "content/brands/oceanwalker-yachts.json",
+  "builder_key": "Oceanwalker Yachts"
+}

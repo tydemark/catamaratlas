@@ -1,0 +1,106 @@
+{
+  "name": "Seawind 1600",
+  "builder": "Seawind Catamarans",
+  "builder_country": "Australia",
+  "designer": "Reichel/Pugh Yacht Design",
+  "type": "performance cruising",
+  "first_year": 2018,
+  "loa_m": 15.74,
+  "beam_m": 7.9,
+  "draft_m": 2.6,
+  "displacement_kg": 13000.0,
+  "sail_area_m2": 144.5,
+  "cabins": "3-4",
+  "history": "The Seawind 1600 is the builder's largest catamaran, a 52 footer drawn by Reichel/Pugh to balance luxury cruising with real sailing pace. It carries twin daggerboards and is built in Vietnam with standard 57 hp or optional 80 hp diesels. Three and four cabin layouts are offered.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.boat-specs.com/sailing/sailboats/seawind-catamarans/seawind-1600"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boat-specs.com/sailing/sailboats/seawind-catamarans/seawind-1600"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boat-specs.com/sailing/sailboats/seawind-catamarans/seawind-1600"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boat-specs.com/sailing/sailboats/seawind-catamarans/seawind-1600"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/seawind-catamarans/seawind-1600"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/seawind-catamarans/seawind-1600"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/seawind-catamarans/seawind-1600"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boat-specs.com/sailing/sailboats/seawind-catamarans/seawind-1600"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boat-specs.com/sailing/sailboats/seawind-catamarans/seawind-1600"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boat-specs.com/sailing/sailboats/seawind-catamarans/seawind-1600"
+    },
+    {
+      "field": "history",
+      "url": "https://www.cruisingworld.com/story/sailboats/catamaran-boat-review-seawind-1600/"
+    }
+  ],
+  "notes": "loa_m is hull length per boat-specs.com; Cruising World gives LOA as 52 ft. Draft 2.6 m is boards down, 0.54 m boards up. Displacement is light. Sail area is upwind. Australian company, built in Vietnam.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Seawind 1600 Boat Review",
+      "date": "2020-07-20",
+      "url": "https://www.cruisingworld.com/story/sailboats/catamaran-boat-review-seawind-1600/",
+      "summary": "Mark Pillsbury calls it a long-range cruiser that sails as well as it looks, logging 8.5 knots under spinnaker in 13 knots of wind, though the price is high."
+    }
+  ],
+  "builder_key": "Seawind",
+  "layout": {
+    "cabins": "3",
+    "galley": "up",
+    "helm": "twin protected helms plus inside nav station",
+    "versions": [
+      "Passagemaker Edition"
+    ],
+    "layout_url": "https://www.seawindcats.com/seawind-1600/",
+    "layout_url_label": "Seawind's 1600 page (general arrangement)",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.seawindcats.com/seawind-1600/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.seawindcats.com/seawind-1600/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.seawindcats.com/seawind-1600/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.seawindcats.com/seawind-1600/"
+      },
+      {
+        "field": "layout_url",
+        "url": "https://www.seawindcats.com/seawind-1600/"
+      }
+    ],
+    "notes": "GA image Seawind-1600-GA.jpg on the builder page."
+  },
+  "brand": "content/brands/seawind.json"
+}

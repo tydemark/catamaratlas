@@ -1,0 +1,47 @@
+{
+  "name": "EndeavourCat 36",
+  "builder": "Endeavour Catamaran",
+  "builder_country": "United States",
+  "designer": "Endeavour Design Group",
+  "type": "cruising",
+  "first_year": 1998,
+  "loa_m": 10.97,
+  "beam_m": 4.57,
+  "draft_m": 0.86,
+  "displacement_kg": 4196.0,
+  "history": "The EndeavourCat 36 is a sailing cruiser developed from the EndeavourCat 34, adding a wide walkway across the stern. It was built in a small series from the late 1990s.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://goodoldboat.com/saildata/boat/endeavourcat/"
+    },
+    {
+      "field": "designer",
+      "url": "https://goodoldboat.com/saildata/boat/endeavourcat/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://goodoldboat.com/saildata/boat/endeavourcat/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://goodoldboat.com/saildata/boat/endeavourcat/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://goodoldboat.com/saildata/boat/endeavourcat/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://goodoldboat.com/saildata/boat/endeavourcat/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://goodoldboat.com/saildata/boat/endeavourcat/"
+    }
+  ],
+  "notes": "First year 1998 per the construction table; description says late 1990s or early 2000s.",
+  "reviews": [],
+  "brand": "content/brands/endeavour-catamaran.json",
+  "builder_key": "Endeavour Catamaran"
+}

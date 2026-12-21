@@ -1,0 +1,67 @@
+{
+  "name": "Switch 51",
+  "builder": "Sud Composites",
+  "builder_country": "France",
+  "designer": "VPLP",
+  "type": "cruising",
+  "first_year": 2000,
+  "last_year": 2007,
+  "hulls_built": "18",
+  "loa_m": 15.32,
+  "beam_m": 7.7,
+  "draft_m": 1.12,
+  "displacement_kg": 14000.0,
+  "history": "The 51 was Switch's first model, an ocean-cruising catamaran sold mainly to skipper-owners who sailed it themselves. Its success let Sud Composites move up to the 55.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.catamaransite.com/brand/switch-51/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.catamaransite.com/brand/switch-51/"
+    },
+    {
+      "field": "last_year",
+      "url": "https://www.catamaransite.com/brand/switch-51/"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://www.catamaransite.com/brand/switch-51/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.catamaransite.com/brand/switch-51/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.catamaransite.com/brand/switch-51/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.catamaransite.com/brand/switch-51/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.catamaransite.com/brand/switch-51/"
+    },
+    {
+      "field": "history",
+      "url": "https://multihulls-world.com/review/catamaran/switch-55-a-haute-couture-catamaran"
+    }
+  ],
+  "notes": "Converted from 50 ft 3 in, 25 ft 3 in and 3 ft 8 in. Displacement given only as 14 tons (unit not specified; taken as metric). Multihulls World says about 15 units went to skipper-owners; CatamaranSite gives 18 built.",
+  "reviews": [],
+  "layout": {
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.catamaransite.com/brand/switch-51/"
+      }
+    ],
+    "notes": "Two aft master cabins and a double-size forward V-berth in the port hull."
+  },
+  "brand": "content/brands/switch-catamarans.json",
+  "builder_key": "Switch Catamarans"
+}

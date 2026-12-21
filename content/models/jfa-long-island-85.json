@@ -1,0 +1,111 @@
+{
+  "name": "JFA Long Island 85",
+  "builder": "JFA Yachts",
+  "builder_country": "France",
+  "designer": "Marc Lombard",
+  "type": "cruising",
+  "first_year": 2014,
+  "loa_m": 26.25,
+  "beam_m": 11.93,
+  "draft_m": 2.24,
+  "displacement_kg": 56000.0,
+  "sail_area_m2": 370.0,
+  "cabins": "3 to 5",
+  "history": "JFA launched the first Long Island 85 in 2014, an aluminium-hulled sloop with a composite superstructure aimed at owners planning long voyages with a small crew. Later hulls such as NDS Evolution (2018) added a full-beam owner's suite, an enclosable flybridge and a stern tender lift.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-catamaran-85/"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-catamaran-85/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-catamaran-85/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-catamaran-85/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boote-magazin.de/en/boats/motor-yachts/jfa-launched-the-first-long-island-85/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-catamaran-85/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-catamaran-85/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-catamaran-85/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-catamaran-85/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-catamaran-85/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-catamaran-85/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boote-magazin.de/en/boats/motor-yachts/jfa-launched-the-first-long-island-85/"
+    }
+  ],
+  "notes": "Displacement is the light figure for NDS Evolution (2018); Boote quotes about 60 t for the first boat. Sail area is upwind (485 m2 downwind). Owner layouts with 3, 4 or 5 cabins are offered, plus crew cabins.",
+  "reviews": [
+    {
+      "publication": "Boote",
+      "title": "JFA launched the first Long Island 85",
+      "date": "2014-04-13",
+      "url": "https://www.boote-magazin.de/en/boats/motor-yachts/jfa-launched-the-first-long-island-85/",
+      "summary": "Martin Hager reports the launch of the first boat, a 60-tonne aluminium cat with a 38 m mast and Marc Lombard lines."
+    }
+  ],
+  "layout": {
+    "cabins": "3 to 5 plus crew",
+    "berths": "Full-beam owner's suite forward of the saloon; children's cabin with three berths in the port hull",
+    "galley": "down",
+    "helm": "flybridge",
+    "versions": [
+      "3-cabin",
+      "4-cabin",
+      "5-cabin"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-catamaran-85/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-catamaran-85/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-catamaran-85/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-catamaran-85/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-catamaran-85/"
+      }
+    ],
+    "notes": "On NDS Evolution the galley sits forward with the crew mess, below the main deck level."
+  },
+  "brand": "content/brands/jfa-yachts.json",
+  "builder_key": "JFA Yachts"
+}

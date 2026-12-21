@@ -1,0 +1,37 @@
+{
+  "name": "Noosa Cat 4400 Walkabout Express",
+  "builder": "Noosa Cat",
+  "builder_country": "Australia",
+  "type": "power",
+  "loa_m": 13.06,
+  "beam_m": 4.5,
+  "draft_m": 0.52,
+  "displacement_kg": 8900.0,
+  "history": "The 4400 sits at the top of the Noosa Cat production range. Noosa Cat was early to fit Volvo Penta IPS pod drives to a power catamaran, which brought it Australian boat of the year awards in 2006.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://pdf.nauticexpo.com/pdf/noosa-cat-australia/noosa-cat-australia-p-l/21311-24261.html"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://pdf.nauticexpo.com/pdf/noosa-cat-australia/noosa-cat-australia-p-l/21311-24261.html"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://pdf.nauticexpo.com/pdf/noosa-cat-australia/noosa-cat-australia-p-l/21311-24261.html"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://pdf.nauticexpo.com/pdf/noosa-cat-australia/noosa-cat-australia-p-l/21311-24261.html"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://pdf.nauticexpo.com/pdf/noosa-cat-australia/noosa-cat-australia-p-l/21311-24261.html"
+    }
+  ],
+  "notes": "Weight 8.9 t as listed in the review in the builder catalogue.",
+  "reviews": [],
+  "brand": "content/brands/noosa-cat.json",
+  "builder_key": "Noosa Cat"
+}

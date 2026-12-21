@@ -1,0 +1,56 @@
+{
+  "name": "Delos Explorer 53",
+  "builder": "Stradbroke Yachts",
+  "builder_country": "Australia",
+  "designer": "De Villiers (Villiers Marine Design)",
+  "type": "cruising",
+  "hulls_built": "1",
+  "loa_m": 16.0,
+  "beam_m": 7.7,
+  "draft_m": 1.2,
+  "displacement_kg": 16340.0,
+  "sail_area_m2": 154.5,
+  "history": "Delos 2.0 is an expedition catamaran ordered by the crew of the YouTube channel SV Delos to replace their Amel Super Maramu, adapted from an existing De Villiers design. It is built in aluminium near Brisbane with a diesel-electric hybrid drive, 40 kWh of batteries and rainwater catchment, and was due to launch at the end of 2025.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/delos-53-explorer-yet-more-youtubers-switching-to-a-multihull"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yachtingworld.com/yachts-and-gear/delos-explorer-53-first-look-the-adventure-yacht-designed-for-youtubers-158394"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yachtingworld.com/yachts-and-gear/delos-explorer-53-first-look-the-adventure-yacht-designed-for-youtubers-158394"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.yachtingworld.com/yachts-and-gear/delos-explorer-53-first-look-the-adventure-yacht-designed-for-youtubers-158394"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.yachtingworld.com/yachts-and-gear/delos-explorer-53-first-look-the-adventure-yacht-designed-for-youtubers-158394"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/delos-53-explorer-yet-more-youtubers-switching-to-a-multihull"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtingworld.com/yachts-and-gear/delos-explorer-53-first-look-the-adventure-yacht-designed-for-youtubers-158394"
+    }
+  ],
+  "notes": "Builder site calls it the Delos 53 Electric Hybrid. Hulls built is the single commissioned boat known. Nanni N4.80 diesel plus 2 x 25 kW electric motors.",
+  "reviews": [
+    {
+      "publication": "Yachting World",
+      "title": "Delos Explorer 53 first look: The adventure yacht designed for Youtubers",
+      "date": "2025-06-05",
+      "url": "https://www.yachtingworld.com/yachts-and-gear/delos-explorer-53-first-look-the-adventure-yacht-designed-for-youtubers-158394",
+      "summary": "Toby Hodges previews the aluminium hybrid expedition cat being built near Brisbane for the SV Delos crew."
+    }
+  ],
+  "brand": "content/brands/stradbroke-yachts.json",
+  "builder_key": "Stradbroke Yachts"
+}

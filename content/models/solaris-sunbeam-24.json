@@ -1,0 +1,42 @@
+{
+  "name": "Solaris Sunbeam 24",
+  "builder": "Solaris Catamarans Ltd",
+  "builder_country": "United Kingdom",
+  "designer": "Derek Kelsall",
+  "type": "classic cruising",
+  "loa_m": 7.32,
+  "beam_m": 4.27,
+  "draft_m": 1.0,
+  "displacement_kg": 1991.0,
+  "history": "The Sunbeam 24 is a small GRP cruising catamaran from Solaris, designed by Derek Kelsall. It has a sloop rig and sleeps five, with the galley and navigation station in the hulls.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.catamaransite.com/brand/solaris/"
+    },
+    {
+      "field": "designer",
+      "url": "https://torbay.boatshed.com/solaris_sunbeam_24-boat-140070.html"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://torbay.boatshed.com/solaris_sunbeam_24-boat-140070.html"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://torbay.boatshed.com/solaris_sunbeam_24-boat-140070.html"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://torbay.boatshed.com/solaris_sunbeam_24-boat-140070.html"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://torbay.boatshed.com/solaris_sunbeam_24-boat-140070.html"
+    }
+  ],
+  "notes": "Figures from a 1994 boat listing.",
+  "reviews": [],
+  "brand": "content/brands/solaris-catamarans-ltd.json",
+  "builder_key": "Solaris Catamarans Ltd"
+}

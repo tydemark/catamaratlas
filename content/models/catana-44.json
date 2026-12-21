@@ -1,0 +1,66 @@
+{
+  "name": "Catana 44",
+  "builder": "Catana",
+  "builder_country": "France",
+  "designer": "Lock Crowther / Christophe Barreau",
+  "type": "performance cruising",
+  "first_year": 1992,
+  "loa_m": 13.41,
+  "beam_m": 7.01,
+  "draft_m": 0.79,
+  "displacement_kg": 7584.06,
+  "sail_area_m2": 102.19,
+  "history": "The Catana 44 dates from 1992, a fibreglass cruising catamaran with twin daggerboards and a fractional sloop rig, credited to Lock Crowther and Christophe Barreau. Owners have taken it on long passages, with recorded entries in the Salty Dawg Caribbean Rally and the Pacific Puddle Jump and a completed circumnavigation in 2011.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.keelindex.com/boat/catana-44"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.keelindex.com/boat/catana-44"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.keelindex.com/boat/catana-44"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/builder/catana-fra"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.keelindex.com/boat/catana-44"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.keelindex.com/boat/catana-44"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.keelindex.com/boat/catana-44"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.keelindex.com/boat/catana-44"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.keelindex.com/boat/catana-44"
+    },
+    {
+      "field": "history",
+      "url": "https://www.keelindex.com/boat/catana-44"
+    }
+  ],
+  "notes": "Converted from 44 ft, 23 ft, 2.58 ft (boards up; 7.18 ft / 2.19 m boards down), 16,720 lb and 1,100 sq ft. The sailboatdata page for this model failed to load; keelindex figures appear to follow the same dataset.",
+  "reviews": [],
+  "builder_key": "Catana",
+  "layout": {
+    "versions": [],
+    "sources": [],
+    "layout_url": "https://www.catamaransite.com/brand/catana-44/",
+    "layout_url_label": "CatamaranSite Catana 44 page"
+  },
+  "brand": "content/brands/catana.json"
+}

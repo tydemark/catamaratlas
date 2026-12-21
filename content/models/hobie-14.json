@@ -1,0 +1,80 @@
+{
+  "name": "Hobie 14",
+  "builder": "Hobie Cat",
+  "builder_country": "United States",
+  "designer": "Hobie Alter",
+  "type": "beach",
+  "first_year": 1967,
+  "last_year": 2004,
+  "loa_m": 4.27,
+  "beam_m": 2.34,
+  "draft_m": 0.2,
+  "displacement_kg": 108.86,
+  "sail_area_m2": 13.75,
+  "history": "The Hobie 14 was the first boat Hobie Cat ever produced, drawn by Hobie Alter in 1967. Built in the United States until 2004 and in Europe until the late 2000s, it is sailed singlehanded or by two. It remains a World Sailing competition class.",
+  "notes": "last_year is US production end; European production ran to the late 2000s. Family of similar designs exceeded 200,000 boats (not this model alone).",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Hobie_14"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Hobie_14"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Hobie_14"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Hobie_14"
+    },
+    {
+      "field": "last_year",
+      "url": "https://en.wikipedia.org/wiki/Hobie_14"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Hobie_14"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Hobie_14"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Hobie_14"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Hobie_14"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Hobie_14"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Hobie_14"
+    }
+  ],
+  "reviews": [],
+  "builder_key": "Hobie Cat",
+  "brand": "content/brands/hobie-cat.json",
+  "commons_category": "Category:Hobie 14",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Schuetzing_am_Chiemsee.jpg/960px-Schuetzing_am_Chiemsee.jpg",
+      "commons_file": "Schuetzing am Chiemsee.jpg",
+      "width": 1280,
+      "height": 960,
+      "credit": "InterPixel.de at German Wikipedia",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Schuetzing_am_Chiemsee.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

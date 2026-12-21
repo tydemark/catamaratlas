@@ -1,0 +1,82 @@
+{
+  "name": "Topcat K1",
+  "builder": "TOPCAT GmbH",
+  "builder_country": "Germany",
+  "type": "beach",
+  "first_year": 1993,
+  "hulls_built": "2,920 (by 2013)",
+  "loa_m": 5.5,
+  "beam_m": 2.5,
+  "displacement_kg": 154.0,
+  "sail_area_m2": 22.1,
+  "cabins": "none",
+  "history": "Klaus Enzmann built the first Topcat prototype in 1975, and TOPCAT GmbH followed in 1979. The modular K series was developed from 1993, with the K1 as the largest, an 18 ft boat with wave-piercing bows aimed at racing and heavier crews. The 2027 generation brought epoxy hulls and a new hull shape.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://topcat.de/en/boats/k1/848/topcat-k1-regatta"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://topcat.de/en/boats/k1/848/topcat-k1-regatta"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://topcat.de/en/boats/k1/848/topcat-k1-regatta"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://topcat.de/en/boats/k1/848/topcat-k1-regatta"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://topcat.de/en/boats/k1/848/topcat-k1-regatta"
+    },
+    {
+      "field": "type",
+      "url": "https://topcat.de/en/boats/k1/848/topcat-k1-regatta"
+    },
+    {
+      "field": "cabins",
+      "url": "https://topcat.de/en/boats/k1/848/topcat-k1-regatta"
+    },
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Topcat_K1"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Topcat_K1"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Topcat_K1"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/Topcat_K1"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Topcat_K1"
+    }
+  ],
+  "notes": "Specs are for the current K1 Regatta. Weight is 'from 154 kg' depending on fit-out. Sail area is main 16.7 m2 plus jib 5.4 m2; reacher 18.8 m2. Individual designer not stated.",
+  "reviews": [],
+  "builder_key": "Topcat",
+  "brand": "content/brands/topcat.json",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Catamarans_l%C3%A9gers_TOPCAT_K1_(1).JPG/960px-Catamarans_l%C3%A9gers_TOPCAT_K1_(1).JPG",
+      "commons_file": "Catamarans légers TOPCAT K1 (1).JPG",
+      "width": 7360,
+      "height": 4912,
+      "credit": "Jean-Pierre Bazard",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Catamarans_légers_TOPCAT_K1_(1).JPG",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

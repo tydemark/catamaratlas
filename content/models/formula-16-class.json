@@ -1,0 +1,59 @@
+{
+  "name": "Formula 16 (class)",
+  "builder": "Various (AHPC Viper, Falcon, Nacra F16 and others)",
+  "type": "beach",
+  "first_year": 2001,
+  "loa_m": 5.0,
+  "beam_m": 2.5,
+  "displacement_kg": 107.0,
+  "sail_area_m2": 18.7,
+  "cabins": "none",
+  "history": "The Formula 16 class was founded in spring 2001 as a more flexible box rule following the F18's success. The same boat races singlehanded without a jib or doublehanded with one. World Sailing granted it recognised status in November 2010.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/Formula_16"
+    },
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Formula_16"
+    },
+    {
+      "field": "type",
+      "url": "https://en.wikipedia.org/wiki/Formula_16"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Formula_16"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Formula_16"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Formula_16"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Formula_16"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Formula_16"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Formula_16"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Formula_16"
+    }
+  ],
+  "notes": "Box rule maxima: length 5 m, beam 2.5 m, mast 8.5 m. Weight is the doublehanded minimum (104 kg singlehanded). Sail area is maximum main 15 m2 plus jib 3.7 m2; spinnaker 17.5 m2.",
+  "reviews": [],
+  "builder_key": "Nacra Sailing",
+  "brand": "content/brands/nacra-sailing.json",
+  "commons_category": "Category:Formula 16 (sailboat)"
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Endeavour 44",
+  "builder": "Endeavour Catamaran Corp.",
+  "builder_country": "United States",
+  "designer": "Endeavour Design Group",
+  "type": "cruising",
+  "loa_m": 13.25,
+  "beam_m": 5.73,
+  "displacement_kg": 6700.0,
+  "cabins": "3",
+  "history": "Endeavour Catamaran Corporation of Clearwater, Florida, built the 44 sailing catamaran in the early 2000s. It is a fibreglass fractional sloop with fixed keels for shallow draft and twin inboard diesels. The interior has three cabins, two heads and around 6 ft 8 in of saloon headroom.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://goodoldboat.com/saildata/boat/endeavourcat-44/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/technical-specifications/endeavour-catamarans/endeavour-44"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/endeavour-catamarans/endeavour-44"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/endeavour-catamarans/endeavour-44"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/endeavour-catamarans/endeavour-44"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/endeavour-catamarans/endeavour-44"
+    },
+    {
+      "field": "cabins",
+      "url": "https://goodoldboat.com/saildata/boat/endeavourcat-44/"
+    },
+    {
+      "field": "history",
+      "url": "https://goodoldboat.com/saildata/boat/endeavourcat-44/"
+    }
+  ],
+  "notes": "Good Old Boat gives 43.5 ft LOA, 18.87 ft beam and 14,770 lb, matching Multihulls World. Multihulls World lists only a 76 m2 mainsail, so total sail area is left null. Good Old Boat cites a 2001 example and boats from about 2002 to 2005; first year left null.",
+  "reviews": [],
+  "builder_key": "Endeavour Catamaran",
+  "brand": "content/brands/endeavour-catamaran.json"
+}

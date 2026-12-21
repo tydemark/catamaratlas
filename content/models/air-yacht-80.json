@@ -1,0 +1,57 @@
+{
+  "name": "Air Yacht 80",
+  "builder": "Air Yacht",
+  "designer": "Berret-Racoupeau Yacht Design",
+  "type": "performance cruising",
+  "loa_m": 23.93,
+  "beam_m": 10.04,
+  "draft_m": 1.2,
+  "cabins": "4 guest plus crew cabin",
+  "history": "The Air Yacht 80 is a carbon fibre catamaran with wave-piercing bows, lifting rudders and daggerboards, planned as a short-handed performance cruiser with superyacht comfort. The first hull was being marketed for 2028 delivery at around 13.5 million euros, with a second hull under discussion.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://boatinternational.com/yachts-for-sale/air-yacht-80-custom-2028"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://boatinternational.com/yachts-for-sale/air-yacht-80-custom-2028"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://boatinternational.com/yachts-for-sale/air-yacht-80-custom-2028"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://boatinternational.com/yachts-for-sale/air-yacht-80-custom-2028"
+    },
+    {
+      "field": "cabins",
+      "url": "https://boatinternational.com/yachts-for-sale/air-yacht-80-custom-2028"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtingworld.com/promotional-feature/air-yacht-80-a-dream-package-150824"
+    }
+  ],
+  "notes": "Weight quoted as 29.5 t (Yachting World), 30 t (airyacht.com) and 34 t (Yachtzoo); none is labelled displacement. Draft 1.2 m is the maximum listed with boards up. airyacht.com also refers to the boat as 77 ft / 24 m.",
+  "reviews": [],
+  "layout": {
+    "cabins": "4",
+    "berths": "8 to 10 guests",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yachtingworld.com/promotional-feature/air-yacht-80-a-dream-package-150824"
+      },
+      {
+        "field": "berths",
+        "url": "https://boatinternational.com/yachts-for-sale/air-yacht-80-custom-2028"
+      }
+    ],
+    "notes": "Owner's stateroom, VIP and guest suites, a study that converts to a fourth suite, and a separate crew cabin."
+  },
+  "brand": "content/brands/air-yacht.json",
+  "builder_key": "Air Yacht"
+}

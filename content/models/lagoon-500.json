@@ -1,0 +1,129 @@
+{
+  "name": "Lagoon 500",
+  "builder": "Lagoon",
+  "builder_country": "France",
+  "designer": "Van Peteghem/Lauriot-Prevost (VPLP)",
+  "type": "cruising",
+  "first_year": 2005,
+  "last_year": 2012,
+  "hulls_built": "150",
+  "loa_m": 15.54,
+  "beam_m": 8.53,
+  "draft_m": 1.4,
+  "displacement_kg": 17603.0,
+  "sail_area_m2": 160.2,
+  "cabins": "3 to 5",
+  "history": "Introduced in 2005 as a larger follow-up to the Lagoon 440, the 500 carried a raised flybridge helm and came in owner's and charter layouts. Lagoon built 150 before the Lagoon 52 took its place in 2011.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_500"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_500"
+    },
+    {
+      "field": "last_year",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_500"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_500"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatdata.com/sailboat/lagoon-500/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_500"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_500"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_500"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_500"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_500"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_500"
+    }
+  ],
+  "notes": "Specs match on Wikipedia and sailboatdata.com. Sail area is Wikipedia's upwind figure; sailboatdata.com reports 110.83 m2 (likely main and jib only). Owner's version 3 or 4 cabins, charter version 4 or 5.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Lagoon 500",
+      "date": "2006-05-03",
+      "url": "https://www.cruisingworld.com/sailboats/lagoon-500-higher-level-luxury/",
+      "summary": "Jeremy McGeary found the 500 comfortable and well built with a commanding flybridge helm, though better suited to owners who can call on professional crew."
+    }
+  ],
+  "builder_key": "Lagoon",
+  "layout": {
+    "cabins": "3 to 5",
+    "heads": "3 to 5",
+    "berths": "6 to 14",
+    "helm": "single helm wheel",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-500"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-500"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-500"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-500"
+      }
+    ],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-500",
+    "layout_url_label": "Boat-Specs Lagoon 500 page"
+  },
+  "brand": "content/brands/lagoon.json",
+  "commons_category": "Category:Lagoon 500",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/At_Fuerteventura_2022_104.jpg/960px-At_Fuerteventura_2022_104.jpg",
+      "commons_file": "At Fuerteventura 2022 104.jpg",
+      "width": 4161,
+      "height": 6120,
+      "credit": "Mike Peel (www.mikepeel.net)",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:At_Fuerteventura_2022_104.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/At_Fuerteventura_2022_107.jpg/960px-At_Fuerteventura_2022_107.jpg",
+      "commons_file": "At Fuerteventura 2022 107.jpg",
+      "width": 4199,
+      "height": 6648,
+      "credit": "Mike Peel (www.mikepeel.net)",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:At_Fuerteventura_2022_107.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

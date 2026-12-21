@@ -1,0 +1,103 @@
+{
+  "name": "Lagoon 400",
+  "builder": "Lagoon",
+  "builder_country": "France",
+  "designer": "Van Peteghem/Lauriot-Prevost (VPLP)",
+  "type": "cruising",
+  "first_year": 2009,
+  "last_year": 2017,
+  "hulls_built": "264 (original version; S2 not counted)",
+  "loa_m": 11.97,
+  "beam_m": 7.25,
+  "draft_m": 1.21,
+  "displacement_kg": 10220.0,
+  "sail_area_m2": 83.9,
+  "cabins": "up to 4",
+  "history": "Developed from the Lagoon 410, the 400 put comfort ahead of outright speed. Lagoon built 264 of the original version from 2009 to 2012, then an S2 version with improved galley storage, a new electrical panel and minor layout changes until 2017. The Lagoon 40 succeeded it.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_400"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_400"
+    },
+    {
+      "field": "last_year",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_400"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_400"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_400"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_400"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_400"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_400"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_400"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_400"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_400"
+    }
+  ],
+  "notes": "Displacement is the original version; the S2 is 10,350 kg. Sail area is the upwind total. Draft is with standard twin keels.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Lagoon 400 Sailboat Review",
+      "date": "2010-04-06",
+      "url": "https://www.cruisingworld.com/sailboats/lagoon-400-home-thats-home-afloat/",
+      "summary": "Steve Callahan judged the 400 a roomy, comfort-led cat that sails and motors well when not pinched too close to the wind."
+    }
+  ],
+  "builder_key": "Lagoon",
+  "layout": {
+    "cabins": "3 to 4",
+    "heads": "2 to 4",
+    "berths": "6 to 12",
+    "helm": "single helm wheel",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-400"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-400"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-400"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-400"
+      }
+    ],
+    "notes": "Page covers the original Lagoon 400 (2009 to 2012); the later 400 S2 has a separate Boat-Specs page.",
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-400",
+    "layout_url_label": "Boat-Specs Lagoon 400 page"
+  },
+  "brand": "content/brands/lagoon.json"
+}

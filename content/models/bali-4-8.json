@@ -1,0 +1,93 @@
+{
+  "name": "Bali 4.8",
+  "builder": "Bali Catamarans (Catana Group)",
+  "builder_country": "France",
+  "designer": "Xavier Faÿ",
+  "type": "cruising",
+  "first_year": 2020,
+  "loa_m": 14.86,
+  "beam_m": 7.88,
+  "draft_m": 1.35,
+  "displacement_kg": 15300.0,
+  "sail_area_m2": 128.0,
+  "cabins": "3-7",
+  "history": "The Bali 4.8 is a Xavier Faÿ design first built in 2020 and still in production. It pairs an aft cockpit with a forward cockpit, as other Bali models do, and adds a flybridge with a single helm wheel. Layouts run from three to seven cabins with four to six heads.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-8"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-62"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-8"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-8"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-8"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-8"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-8"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-8"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-8"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-8"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-8"
+    }
+  ],
+  "notes": "LOA 14.86 m; hull length 14.28 m. Light displacement (MLC). Sail area is upwind: mainsail 81 m2 plus Solent 47 m2. Boat-Specs names the builder as Catana; builder country taken from the same site's Catana 62 page. Maximum of 7 cabins likely counts crew or convertible cabins.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3 to 7",
+    "heads": "4 to 6",
+    "berths": "6 to 13",
+    "helm": "flybridge, single wheel",
+    "versions": [],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-8",
+    "layout_url_label": "Boat-Specs Bali 4.8 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-8"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-8"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-8"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-8"
+      }
+    ],
+    "notes": "Cockpits: aft, forward and flybridge. Layout drawings from Catana's commercial documentation shown in the Boat-Specs gallery."
+  },
+  "builder_key": "Bali",
+  "brand": "content/brands/bali.json"
+}

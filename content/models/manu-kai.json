@@ -1,0 +1,61 @@
+{
+  "name": "Manu Kai",
+  "builder": "Woody Brown and Alfred Kumalae",
+  "builder_country": "United States (Hawaii)",
+  "designer": "Woody Brown",
+  "type": "historic",
+  "first_year": 1947,
+  "last_year": 1947,
+  "hulls_built": "1",
+  "loa_m": 11.58,
+  "history": "Glider pilot and surfer Woody Brown drew the Manu Kai (\"Sea Bird\") in 1947 and built the 38-foot double canoe with Alfred Kumalae in Hawaii. She was reputedly among the fastest sailing craft of her day and is often called the first modern ocean-going catamaran, although Wikipedia flags that claim as uncited. Her success fed directly into the Waikiki catamaran scene and the later C/S/K design partnership.",
+  "notes": "Wikipedia spells the co-builder 'Kumalai' and adds Rudy Choy as a builder; Proafile names Woody Brown and Alfred Kumalae. Length (38 ft) comes from Proafile.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://proafile.com/multihull-boats/article/manu-kai-hawaiian-double-canoe"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Woody_Brown_(surfer)"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Woody_Brown_(surfer)"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://proafile.com/multihull-boats/article/manu-kai-hawaiian-double-canoe"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Woody_Brown_(surfer)"
+    }
+  ],
+  "reviews": [
+    {
+      "publication": "Proafile",
+      "title": "Manu Kai: Hawaiian double canoe",
+      "date": "2005-03-08",
+      "url": "https://proafile.com/multihull-boats/article/manu-kai-hawaiian-double-canoe",
+      "summary": "Outlines a 23-foot trailerable double-canoe concept inspired by the original 1947 Manu Kai, for which no plans were ever drawn."
+    }
+  ],
+  "builder_key": "Woody Brown and Alfred Kumalae",
+  "brand": "content/brands/woody-brown-and-alfred-kumalae.json",
+  "commons_category": "Category:Manu Kai (ship)",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Waikiki_-_panoramio_(12).jpg/960px-Waikiki_-_panoramio_(12).jpg",
+      "commons_file": "Waikiki - panoramio (12).jpg",
+      "width": 2724,
+      "height": 2045,
+      "credit": "nick hoke",
+      "licence": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Waikiki_-_panoramio_(12).jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

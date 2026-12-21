@@ -1,0 +1,43 @@
+{
+  "name": "Aquila 32 Sport",
+  "builder": "Aquila Power Catamarans",
+  "builder_country": "China",
+  "type": "power",
+  "first_year": 2019,
+  "loa_m": 9.93,
+  "beam_m": 3.85,
+  "displacement_kg": 5700.0,
+  "history": "The 32 Sport opened Aquila's outboard-powered sport range in 2019 together with the 36 Sport. It runs on twin Mercury Verado outboards of up to 250 hp each.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://www.yachtbuyer.com/en/aquila/heritage"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/aquila/aquila-32-sport"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/aquila/aquila-32-sport"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/aquila/aquila-32-sport"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/technical-specifications/aquila/aquila-32-sport"
+    }
+  ],
+  "reviews": [],
+  "layout": {
+    "versions": [],
+    "sources": [],
+    "layout_url": "https://www.catamaransite.com/brand/aquila-32-sport/",
+    "layout_url_label": "CatamaranSite Aquila 32 Sport page",
+    "layout_note": "Deck layout drawing of this open power catamaran"
+  },
+  "brand": "content/brands/aquila.json",
+  "builder_key": "Aquila"
+}

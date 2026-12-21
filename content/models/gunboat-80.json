@@ -1,0 +1,87 @@
+{
+  "name": "Gunboat 80",
+  "builder": "Gunboat (Grand Large Yachting)",
+  "builder_country": "France",
+  "designer": "VPLP (naval architecture), Chedal Anglay Design (layout)",
+  "type": "performance cruising",
+  "first_year": 2023,
+  "loa_m": 24.65,
+  "beam_m": 10.25,
+  "draft_m": 1.3,
+  "displacement_kg": 27000.0,
+  "sail_area_m2": 407.0,
+  "history": "The Gunboat 80 grew out of the Gunboat 68 and is the brand's flagship, with the first hull, Highland Fling XVIII, launched for sea trials in summer 2023. Owners choose between an interior helm or twin exterior helms, galley-up layouts and options such as a fly lounge.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/gunboat-80-the-catamaran-of-every-superlative"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/gunboat-80-the-catamaran-of-every-superlative"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/gunboat-80-the-catamaran-of-every-superlative"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/gunboat-80-the-catamaran-of-every-superlative"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/gunboat-80-the-catamaran-of-every-superlative"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/gunboat-80-the-catamaran-of-every-superlative"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/gunboat-80-the-catamaran-of-every-superlative"
+    },
+    {
+      "field": "history",
+      "url": "https://www.gunboat.com/series/gunboat80"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.denisonyachtsales.com/brands/gunboat-catamarans"
+    }
+  ],
+  "notes": "Draft 1.30 m with daggerboards up, 2.20 m down. Light displacement is 27 or 28 t depending on version.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Gunboat 80: The catamaran of every superlative",
+      "date": "2023-08-04",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/gunboat-80-the-catamaran-of-every-superlative",
+      "summary": "Emmanuel van Deth describes the first 80 as a very light, very powerful VPLP design with a customisable owner and guest layout plus quarters for three crew."
+    }
+  ],
+  "layout": {
+    "galley": "up",
+    "helm": "interior helm or dual exterior helms",
+    "versions": [
+      "Interior helm, U-shaped galley-up with bar",
+      "Dual exterior helms, island galley-up with bar"
+    ],
+    "sources": [
+      {
+        "field": "galley",
+        "url": "https://www.gunboat.com/series/gunboat80"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.gunboat.com/series/gunboat80"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.gunboat.com/series/gunboat80"
+      }
+    ],
+    "notes": "Owner's cabin, customisable guest cabins with en-suites, and crew quarters for three."
+  },
+  "brand": "content/brands/gunboat.json",
+  "builder_key": "Gunboat"
+}

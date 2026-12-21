@@ -1,0 +1,80 @@
+{
+  "name": "YOT 41",
+  "builder": "YOT Power Catamarans (Catana Group)",
+  "builder_country": "France",
+  "designer": "J&J Design (styling)",
+  "type": "power",
+  "first_year": 2024,
+  "loa_m": 12.57,
+  "beam_m": 4.49,
+  "cabins": "2",
+  "history": "The YOT 41 followed the 36 a year later and debuted at the 2024 Cannes Yachting Festival. It runs twin Mercury V10 400 outboards for a quoted 40 knots and has two ensuite cabins.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://yot-power-catamarans.com"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boote-magazin.de/en/boats/catamarans/yot-36-catamaran-with-more-power-and-electric-drive/"
+    },
+    {
+      "field": "designer",
+      "url": "https://catamaranguru.com/yot-power-catamarans/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.mby.com/boat-shows-and-events/cannes-yachting-festival/new-boats-at-cannes-boat-show-2024-yot-41-132498"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.mby.com/boat-shows-and-events/cannes-yachting-festival/new-boats-at-cannes-boat-show-2024-yot-41-132498"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.mby.com/boat-shows-and-events/cannes-yachting-festival/new-boats-at-cannes-boat-show-2024-yot-41-132498"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.mby.com/boat-shows-and-events/cannes-yachting-festival/new-boats-at-cannes-boat-show-2024-yot-41-132498"
+    }
+  ],
+  "notes": "Fold-down aft platforms take the beam past 19 ft (5.79 m).",
+  "reviews": [
+    {
+      "publication": "Motor Boat & Yachting",
+      "title": "New boats at Cannes Boat Show 2024: YOT 41",
+      "date": "2024-08-12",
+      "url": "https://www.mby.com/boat-shows-and-events/cannes-yachting-festival/new-boats-at-cannes-boat-show-2024-yot-41-132498",
+      "summary": "A first look at the 41 ahead of its Cannes debut, covering its four-seat sheltered helm and midships galley."
+    }
+  ],
+  "layout": {
+    "cabins": "2",
+    "heads": "2",
+    "galley": "up",
+    "helm": "Four helm seats behind a wraparound screen",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.mby.com/boat-shows-and-events/cannes-yachting-festival/new-boats-at-cannes-boat-show-2024-yot-41-132498"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.mby.com/boat-shows-and-events/cannes-yachting-festival/new-boats-at-cannes-boat-show-2024-yot-41-132498"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.mby.com/boat-shows-and-events/cannes-yachting-festival/new-boats-at-cannes-boat-show-2024-yot-41-132498"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.mby.com/boat-shows-and-events/cannes-yachting-festival/new-boats-at-cannes-boat-show-2024-yot-41-132498"
+      }
+    ],
+    "notes": "Galley midships beside a settee."
+  },
+  "brand": "content/brands/yot.json",
+  "builder_key": "YOT"
+}

@@ -1,0 +1,85 @@
+{
+  "name": "NYX 42C",
+  "builder": "NYX Catamarans",
+  "builder_country": "China",
+  "designer": "Simonis Voogd Design",
+  "type": "cruising",
+  "loa_m": 12.55,
+  "beam_m": 6.75,
+  "draft_m": 1.5,
+  "displacement_kg": 12000.0,
+  "sail_area_m2": 90.0,
+  "cabins": "2-4",
+  "history": "The NYX 42C is a 42-foot flybridge cruiser whose side terraces fold out to widen the aft deck, aimed at private owners and charter. The 42CEP version, announced in 2026, swaps the twin diesels for all-electric or hybrid drive.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://ca.boats.com/sailing-boats/2026-nyx-42c-10004275"
+    },
+    {
+      "field": "designer",
+      "url": "https://ca.boats.com/sailing-boats/2026-nyx-42c-10004275"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.nauticexpo.com/prod/nyx-catamarans/product-4598229-622044.html"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.nauticexpo.com/prod/nyx-catamarans/product-4598229-622044.html"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.nauticexpo.com/prod/nyx-catamarans/product-4598229-622044.html"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.nauticexpo.com/prod/nyx-catamarans/product-4598229-622044.html"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/nyx-42cep-all-electric-or-hybrid"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.nauticexpo.com/prod/nyx-catamarans/product-4598229-622044.html"
+    },
+    {
+      "field": "history",
+      "url": "https://ca.boats.com/sailing-boats/2026-nyx-42c-10004275"
+    }
+  ],
+  "notes": "Displacement 12,000 kg light, 18,000 kg max. Sail area is mainsail 56 m2 plus self-tacking jib 34 m2; a 60 m2 square-top main is optional. boats.com also shows LOA 12.8 m in one table.",
+  "reviews": [],
+  "layout": {
+    "cabins": "2, 3 or 4 cabins",
+    "berths": "8 in double cabins, up to 12 with occasional berths",
+    "helm": "flybridge",
+    "versions": [
+      "2 cabins",
+      "3 cabins",
+      "4 cabins"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.nauticexpo.com/prod/nyx-catamarans/product-4598229-622044.html"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.nauticexpo.com/prod/nyx-catamarans/product-4598229-622044.html"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.nauticexpo.com/prod/nyx-catamarans/product-4598229-622044.html"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.nauticexpo.com/prod/nyx-catamarans/product-4598229-622044.html"
+      }
+    ],
+    "notes": "Helm position inferred from the flybridge described; exact station not stated."
+  },
+  "brand": "content/brands/nyx.json",
+  "builder_key": "NYX"
+}

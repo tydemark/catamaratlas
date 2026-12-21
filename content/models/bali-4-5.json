@@ -1,0 +1,93 @@
+{
+  "name": "Bali 4.5",
+  "builder": "Bali Catamarans (Catana Group)",
+  "builder_country": "France",
+  "designer": "Xavier Faÿ",
+  "type": "cruising",
+  "first_year": 2015,
+  "loa_m": 13.6,
+  "beam_m": 7.42,
+  "draft_m": 1.22,
+  "displacement_kg": 11600.0,
+  "sail_area_m2": 109.0,
+  "cabins": "2-6",
+  "history": "The Bali 4.5, drawn by Xavier Faÿ and first built in 2015, was one of the early models of the Bali range. It combines an aft cockpit with a forward cockpit and steers from twin helm wheels. Layouts run from two to six cabins with two to four heads.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-5"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-62"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-5"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-5"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-5"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-5"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-5"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-5"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-5"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-5"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-5"
+    }
+  ],
+  "notes": "LOA 13.6 m; hull length 13.0 m. Light displacement (MLC). Sail area is upwind: mainsail 70 m2 plus Solent 39 m2. Boat-Specs lists it as still in production; last_year left null. 'One of the early models' rests on its 2015 first-built year, the earliest Bali on Boat-Specs' Catana list.",
+  "reviews": [],
+  "layout": {
+    "cabins": "2 to 6",
+    "heads": "2 to 4",
+    "berths": "4 to 10",
+    "helm": "twin wheels",
+    "versions": [],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-5",
+    "layout_url_label": "Boat-Specs Bali 4.5 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-5"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-5"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-5"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-5"
+      }
+    ],
+    "notes": "Cockpits: aft and forward. Layout drawings shown in the Boat-Specs gallery."
+  },
+  "builder_key": "Bali",
+  "brand": "content/brands/bali.json"
+}

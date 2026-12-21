@@ -1,0 +1,94 @@
+{
+  "name": "Dart 18",
+  "builder": "Panthercraft (original); Windsport International (licence holder since 2012)",
+  "builder_country": "United Kingdom",
+  "designer": "Panthercraft",
+  "type": "beach",
+  "hulls_built": "8350",
+  "loa_m": 5.48,
+  "beam_m": 2.28,
+  "displacement_kg": 130.0,
+  "sail_area_m2": 16.08,
+  "history": "Panthercraft, formed in 1969, designed the Dart 18 as a strict one-design glassfibre beach cat, and the first boat, built in Falmouth, Cornwall, now belongs to the National Maritime Museum Cornwall. Tight class rules have kept the original concept largely intact while allowing gradual improvement. More than 8,350 have been built, and the class sails in over 16 countries on four continents.",
+  "notes": "Exact launch year not stated on Wikipedia (Panthercraft formed 1969). hulls_built is 'more than 8,350' as of 2016. Sail area is main plus jib; a 15.5 m² spinnaker exists but is not racing-legal. Weight is hull weight.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Dart_18"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Dart_18"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Dart_18"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/Dart_18"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Dart_18"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Dart_18"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Dart_18"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Dart_18"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Dart_18"
+    }
+  ],
+  "reviews": [],
+  "builder_key": "Panthercraft and Windsport",
+  "brand": "content/brands/panthercraft-and-windsport.json",
+  "commons_category": "Category:Dart 18",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Dart_start.jpg",
+      "commons_file": "Dart start.jpg",
+      "width": 800,
+      "height": 532,
+      "credit": "Margje t at Dutch Wikipedia",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dart_start.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/StrandEgmondaanZee-6.jpg/960px-StrandEgmondaanZee-6.jpg",
+      "commons_file": "StrandEgmondaanZee-6.jpg",
+      "width": 2848,
+      "height": 2134,
+      "credit": "Coenen",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:StrandEgmondaanZee-6.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/StrandEgmondaanZee-7.jpg/960px-StrandEgmondaanZee-7.jpg",
+      "commons_file": "StrandEgmondaanZee-7.jpg",
+      "width": 2848,
+      "height": 2134,
+      "credit": "Coenen",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:StrandEgmondaanZee-7.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

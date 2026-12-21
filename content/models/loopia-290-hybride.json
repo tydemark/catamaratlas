@@ -1,0 +1,22 @@
+{
+  "name": "Loopia 290 Hybride",
+  "builder": "Sea Loop Marine",
+  "builder_country": "France",
+  "designer": "Marc Lombard Yacht Design Group",
+  "type": "power",
+  "history": "Shown at the Grand Pavois La Rochelle in September 2026, the hybrid Loopia 290 pairs two Mercury 115 hp petrol outboards with BlueNav electric drives, using the engines for passages and the electric pods for manoeuvring and quiet approaches to anchorages. Sea Loop Marine quotes about 25 knots top speed, 17 knots cruising and a range of around 200 nautical miles.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://figaronautisme.meteoconsult.fr/actus-nautisme-bateaux/2026-09-21/92461-sea-loop-marine-fait-evoluer-le-loopia-290-avec-une-version-hybride-et-une-declinaison-taillee-pour-la-peche"
+    },
+    {
+      "field": "history",
+      "url": "https://figaronautisme.meteoconsult.fr/actus-nautisme-bateaux/2026-09-21/92461-sea-loop-marine-fait-evoluer-le-loopia-290-avec-une-version-hybride-et-une-declinaison-taillee-pour-la-peche"
+    }
+  ],
+  "notes": "Same 29 ft platform as the Family version, but the hybrid article gives no separate dimensions or weight, so those are left null. BlueNav adds 360 degree docking, sideways moves and a virtual anchor.",
+  "reviews": [],
+  "brand": "content/brands/loopia-cats.json",
+  "builder_key": "Loopia Cats"
+}

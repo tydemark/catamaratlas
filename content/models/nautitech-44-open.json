@@ -1,0 +1,86 @@
+{
+  "name": "Nautitech 44 Open",
+  "builder": "Nautitech Catamarans (Bavaria Yachts)",
+  "builder_country": "France",
+  "designer": "Marc Lombard (naval architect); interior by Christophe Chedal-Anglay",
+  "type": "performance cruising",
+  "first_year": 2021,
+  "loa_m": 13.3,
+  "beam_m": 7.36,
+  "draft_m": 1.45,
+  "displacement_kg": 10900.0,
+  "sail_area_m2": 106.1,
+  "cabins": "3-4",
+  "history": "Nautitech's first entirely new design in more than six years, the 44 Open was developed in 14 months during the pandemic with input from owners and dealers, and aimed at owner-operators rather than charter fleets. Hull 1 was christened quietly at Rochefort on 13 December 2021. It carries forward the open saloon-to-cockpit layout introduced on the 40 Open.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/nautitech-44-open-a-quiet-launch-for-a-much-awaited-catamaran"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/nautitech-44-open-a-quiet-launch-for-a-much-awaited-catamaran"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/nautitech-44-open-a-quiet-launch-for-a-much-awaited-catamaran"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/nautitech-44-open-a-quiet-launch-for-a-much-awaited-catamaran"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/nautitech-44-open-review"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/nautitech-44-open-review"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/nautitech-44-open-review"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/nautitech-44-open-review"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/nautitech-44-open-a-quiet-launch-for-a-much-awaited-catamaran"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/nautitech-44-open-review"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/nautitech-44-open-review"
+    }
+  ],
+  "notes": "displacement_kg is Yachting World's designed light displacement; Multihulls World gives 10.7 t. sail_area_m2 per Multihulls World; Yachting World gives 110 m2 with the self-tacking jib and 133 m2 with the genoa. Cabins: three cabins plus an optional forward 'SmartRoom'. Builder ownership by Bavaria per Sail's 40 Open review.",
+  "reviews": [
+    {
+      "publication": "Yachting World",
+      "title": "Nautitech 44 Open review: space and performance?",
+      "date": "2022-07-26",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/nautitech-44-open-review",
+      "summary": "François Tregouet finds a well-founded boat that balances comfort and speed, with slippery non-slip in the wet his only real complaint."
+    }
+  ],
+  "builder_key": "Nautitech",
+  "layout": {
+    "cabins": "2 to 4",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://multihullcompany.com/model/nautitech-44"
+      }
+    ],
+    "notes": "Dealer model page lists five layouts: owner 3-cabin, 3 or 2 cabins with a smart room, and 4 cabins.",
+    "layout_url": "https://multihullcompany.com/model/nautitech-44",
+    "layout_url_label": "Nautitech 44 Open layouts on The Multihull Company"
+  },
+  "brand": "content/brands/nautitech.json"
+}

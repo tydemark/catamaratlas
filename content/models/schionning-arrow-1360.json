@@ -1,0 +1,37 @@
+{
+  "name": "Schionning Arrow 1360",
+  "builder": "Schionning Designs",
+  "builder_country": "Australia",
+  "designer": "Schionning Designs",
+  "type": "performance cruising",
+  "loa_m": 13.6,
+  "beam_m": 7.4,
+  "displacement_kg": 7000.0,
+  "history": "The Arrow 1360 is a 13.6 m design in the Schionning Arrow series, the firm's most popular range of performance cruisers. Like other Schionning designs it is sold as plans and kits for amateur and professional builders, so each boat differs in fit-out.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.katamarans.com/schionning-g-force-1400-c/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/arrow-1360"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/arrow-1360"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/arrow-1360"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/arrow-1360"
+    }
+  ],
+  "notes": "Sails listed separately: main 70 m2, jib 34 m2, genoa 80 m2, gennaker 145 m2.",
+  "reviews": [],
+  "brand": "content/brands/schionning-designs.json",
+  "builder_key": "Schionning Designs"
+}

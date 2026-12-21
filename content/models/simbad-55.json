@@ -1,0 +1,80 @@
+{
+  "name": "Simbad 55",
+  "builder": "Simbad Yachts",
+  "builder_country": "Spain",
+  "designer": "Pierre Delion (naval architecture), Darnet Design (interior)",
+  "type": "cruising",
+  "loa_m": 17.59,
+  "beam_m": 8.92,
+  "draft_m": 1.64,
+  "displacement_kg": 28000.0,
+  "sail_area_m2": 173.0,
+  "cabins": "2 to 5 including crew",
+  "history": "The 55 is Simbad's first model, a family bluewater catamaran built by a 100-strong team at the company's Alicante yard. It comes in three trims, from the Select with aluminium spars to the Legend with a carbon rig and full electric sail handling.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/simbad-55-built-for-adventure"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/simbad-55-built-for-adventure"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/simbad-55-built-for-adventure"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/simbad-55-built-for-adventure"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/simbad-55-built-for-adventure"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/simbad-55-built-for-adventure"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yachtingworld.com/promotional-feature/get-afloat-more-easily-than-ever-with-a-bluewater-catamaran-from-simbad-yachts-162430"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtingworld.com/promotional-feature/get-afloat-more-easily-than-ever-with-a-bluewater-catamaran-from-simbad-yachts-162430"
+    }
+  ],
+  "notes": "Designer conflict: Multihulls World credits naval architect Pierre Delion with Darnet Design for the interior; Yachting World says Franck Darnet penned the boat. Displacement 28 t (61,750 lb).",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Simbad 55, built for adventure",
+      "date": "2026-03-23",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/simbad-55-built-for-adventure",
+      "summary": "Emmanuel van Deth introduces the Delion-designed 55 as a new Spanish bluewater cruiser."
+    }
+  ],
+  "layout": {
+    "cabins": "2 to 5 including crew quarters",
+    "versions": [
+      "Galley up",
+      "Galley down",
+      "Select",
+      "Ultra",
+      "Legend"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yachtingworld.com/promotional-feature/get-afloat-more-easily-than-ever-with-a-bluewater-catamaran-from-simbad-yachts-162430"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.yachtingworld.com/promotional-feature/get-afloat-more-easily-than-ever-with-a-bluewater-catamaran-from-simbad-yachts-162430"
+      }
+    ]
+  },
+  "brand": "content/brands/simbad-yachts.json",
+  "builder_key": "Simbad Yachts"
+}

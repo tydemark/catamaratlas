@@ -1,0 +1,72 @@
+{
+  "name": "World Cat 280 DC-X",
+  "builder": "World Cat",
+  "builder_country": "United States",
+  "type": "power",
+  "loa_m": 8.38,
+  "beam_m": 2.79,
+  "draft_m": 0.36,
+  "displacement_kg": 3583.38,
+  "history": "The 280 DC-X is World Cat's dual-console day boat on a 27-foot twin-hull platform, with the beam carried right forward for wide bow seating. It is rated for up to 450 hp of twin outboards and carries 220 gallons of fuel. Boating tested it on twin Yamaha F200s at 46.5 mph and praised its rough-water seakeeping.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://worldcat.com/models/280dc-x/"
+    },
+    {
+      "field": "builder",
+      "url": "https://worldcat.com/models/280dc-x/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://worldcat.com/models/280dc-x/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://worldcat.com/models/280dc-x/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://worldcat.com/models/280dc-x/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://worldcat.com/models/280dc-x/"
+    },
+    {
+      "field": "history",
+      "url": "https://boatingmag.com/?p=70978"
+    }
+  ],
+  "notes": "Converted from World Cat's 27 ft 6 in, 9 ft 2 in, 14 in draft and about 7,900 lb dry weight with power (a dry weight, not loaded displacement). Boating lists beam 9 ft 6 in, maximum draft 3 ft 0 in and approximate displacement 7,250 lb. Builder country from World Cat's US base (existing World Cat record). No cabin; enclosed head in the console.",
+  "reviews": [
+    {
+      "publication": "Boating",
+      "title": "World Cat 280 DC-X Boat Test",
+      "date": "2019-04-10",
+      "url": "https://boatingmag.com/?p=70978",
+      "summary": "Pete McDonald finds the twin hulls give strong seakeeping and a boat that suits both fishing and family days out."
+    }
+  ],
+  "layout": {
+    "cabins": "None (day boat)",
+    "heads": "1 enclosed head in the console",
+    "helm": "dual console",
+    "versions": [],
+    "layout_url": "https://yachtway.com/brands/world-cat-yachts-for-sale/280dc-x/",
+    "layout_url_label": "YachtWay World Cat 280DC-X page",
+    "sources": [
+      {
+        "field": "heads",
+        "url": "https://worldcat.com/models/280dc-x/"
+      },
+      {
+        "field": "helm",
+        "url": "https://worldcat.com/models/280dc-x/"
+      }
+    ],
+    "notes": "Convertible double-wide port cockpit seat and bow lounge seating for six."
+  },
+  "builder_key": "World Cat",
+  "brand": "content/brands/world-cat.json"
+}

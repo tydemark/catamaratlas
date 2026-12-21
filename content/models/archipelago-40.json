@@ -1,0 +1,47 @@
+{
+  "name": "Archipelago 40",
+  "builder": "Archipelago Yachts",
+  "builder_country": "United Kingdom",
+  "type": "power",
+  "first_year": 2024,
+  "loa_m": 12.5,
+  "beam_m": 5.8,
+  "draft_m": 0.8,
+  "displacement_kg": 18000.0,
+  "cabins": "2-3",
+  "history": "The A40 is the entry point to the Archipelago range, an ocean-capable aluminium catamaran with a quoted range of about 2,000 nautical miles. It went into production in 2024.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/models/16667-archipelago-yachting-40"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://itboat.com/models/16667-archipelago-yachting-40"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://itboat.com/models/16667-archipelago-yachting-40"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://itboat.com/models/16667-archipelago-yachting-40"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://itboat.com/models/16667-archipelago-yachting-40"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.mby.com/?p=136333"
+    },
+    {
+      "field": "history",
+      "url": "https://www.mby.com/?p=136333"
+    }
+  ],
+  "notes": "Displacement is at full load. itboat lists 2 guest cabins; Motor Boat & Yachting says 2 or 3.",
+  "reviews": [],
+  "brand": "content/brands/archipelago-yachts.json",
+  "builder_key": "Archipelago Yachts"
+}

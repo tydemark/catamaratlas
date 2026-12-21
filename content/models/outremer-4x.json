@@ -1,0 +1,97 @@
+{
+  "name": "Outremer 4X",
+  "builder": "Outremer Yachting",
+  "builder_country": "France",
+  "designer": "Frédéric Neuman and Christophe Barreau",
+  "type": "performance cruising",
+  "first_year": 2016,
+  "loa_m": 14.62,
+  "beam_m": 7.15,
+  "draft_m": 2.15,
+  "displacement_kg": 8200.0,
+  "sail_area_m2": 124.0,
+  "cabins": "3 or 4",
+  "history": "The 4X is the performance version of the Outremer 45, using the same hulls lengthened aft with a rotating carbon mast, revised appendages and carbon reinforcement. Multihull record holder Loïck Peyron advised on the deck layout and line handling. It won the multihull category of European Yacht of the Year 2016/17.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://boat-specs.com/outremer-yachting/outremer-4x"
+    },
+    {
+      "field": "builder",
+      "url": "https://boat-specs.com/outremer-yachting/outremer-4x"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://boat-specs.com/outremer-yachting/outremer-4x"
+    },
+    {
+      "field": "designer",
+      "url": "https://boat-specs.com/outremer-yachting/outremer-4x"
+    },
+    {
+      "field": "first_year",
+      "url": "https://boat-specs.com/outremer-yachting/outremer-4x"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://boat-specs.com/outremer-yachting/outremer-4x"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://boat-specs.com/outremer-yachting/outremer-4x"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://boat-specs.com/outremer-yachting/outremer-4x"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://boat-specs.com/outremer-yachting/outremer-4x"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://boat-specs.com/outremer-yachting/outremer-4x"
+    },
+    {
+      "field": "cabins",
+      "url": "https://boat-specs.com/outremer-yachting/outremer-4x"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtingworld.com/boat-test/outremer-4x-on-test-a-high-performance-liveaboard-cruiser-that-is-built-to-last-106177"
+    }
+  ],
+  "notes": "LOA 14.62 m is overall; hull length is 13.77 m. Draft is boards down (0.9 m boards up). Displacement is light; maximum 11,100 kg. Sail area is upwind (main 69 m² plus solent 55 m²). Yachting World lists beam as 7.10 m and draught as 1.0 to 2.0 m.",
+  "reviews": [
+    {
+      "publication": "Yachting World",
+      "title": "Outremer 4X on test: a high-performance liveaboard cruiser that is built to last",
+      "date": "2017-07-07",
+      "url": "https://www.yachtingworld.com/boat-test/outremer-4x-on-test-a-high-performance-liveaboard-cruiser-that-is-built-to-last-106177",
+      "summary": "Toby Hodges finds the 4X a smooth, quick and engaging long-distance cruiser, with a sparse interior and high price as the trade-offs."
+    }
+  ],
+  "builder_key": "Outremer",
+  "layout": {
+    "cabins": "3 or 4",
+    "versions": [
+      "3 cabins",
+      "4 cabins"
+    ],
+    "layout_url": "https://catamaran-outremer.com/en/catamarans/outremer-4x/",
+    "layout_url_label": "Outremer's Outremer 4X page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://catamaran-outremer.com/en/catamarans/outremer-4x/"
+      },
+      {
+        "field": "versions",
+        "url": "https://catamaran-outremer.com/en/catamarans/outremer-4x/"
+      }
+    ],
+    "notes": "The plan images on the 4X page carry Outremer 45 file names, so the 4X shares or reuses the 45's interior drawings. Head count and helm not stated."
+  },
+  "brand": "content/brands/outremer.json"
+}

@@ -1,0 +1,71 @@
+{
+  "name": "Vision 444 ES",
+  "builder": "Vision Yachts",
+  "builder_country": "South Africa",
+  "type": "cruising",
+  "first_year": 2023,
+  "loa_m": 13.54,
+  "beam_m": 7.58,
+  "draft_m": 1.23,
+  "displacement_kg": 11000.0,
+  "sail_area_m2": 109.0,
+  "cabins": "3",
+  "history": "The ES version adds an extended stern scoop to the 444 hull, taking overall length to 13.54 m. It was a 2025 Cruising World Boat of the Year finalist in the same class its sister won.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/models/17936-vision-yachts-444-es"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.visionyachts.com"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.visionyachts.com"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.visionyachts.com"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://itboat.com/models/17936-vision-yachts-444-es"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://itboat.com/models/17936-vision-yachts-444-es"
+    },
+    {
+      "field": "cabins",
+      "url": "https://itboat.com/models/17936-vision-yachts-444-es"
+    }
+  ],
+  "notes": "Displacement is unloaded. Sail area is main 77 m2 plus jib 32 m2. itBoat gives 7.60 m beam and 1.17 m draft against the builder's 7.58 m and 1.23 m.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3",
+    "heads": "3",
+    "berths": "6",
+    "versions": [],
+    "layout_url": "https://yachtway.com/models/vision-yachts-444-es/",
+    "layout_url_label": "YachtWay Vision 444 ES model page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://itboat.com/models/17936-vision-yachts-444-es"
+      },
+      {
+        "field": "heads",
+        "url": "https://itboat.com/models/17936-vision-yachts-444-es"
+      },
+      {
+        "field": "berths",
+        "url": "https://itboat.com/models/17936-vision-yachts-444-es"
+      }
+    ],
+    "notes": "Model page has a deck layout section with two layout images."
+  },
+  "brand": "content/brands/vision-yachts.json",
+  "builder_key": "Vision Yachts"
+}

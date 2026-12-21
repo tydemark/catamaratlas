@@ -1,0 +1,95 @@
+{
+  "name": "PowerCat 2600 Sports Targa",
+  "builder": "Powercat Marine",
+  "builder_country": "Australia",
+  "type": "power",
+  "loa_m": 7.75,
+  "beam_m": 2.5,
+  "displacement_kg": 2200.0,
+  "cabins": "1",
+  "history": "The 2600 Sports Targa is a trailerable outboard catamaran from Powercat Marine of Caboolture, Queensland, a builder associated with the Shaw family. It has been in production long enough to be reviewed in 2003 on twin 130 hp Yamaha two-strokes and again in 2015 on twin Suzuki DF140 four-strokes. Both tests credit the twin hulls with a dry, stable ride in rough water.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.tradeaboat.com.au/news-reviews/7889-powercat-2600-sports-targa-boat-review"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.tradeaboat.com.au/news-reviews/7889-powercat-2600-sports-targa-boat-review"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.tradeaboat.com.au/news-reviews/7889-powercat-2600-sports-targa-boat-review"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.tradeaboat.com.au/news-reviews/7889-powercat-2600-sports-targa-boat-review"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.tradeaboat.com.au/news-reviews/7889-powercat-2600-sports-targa-boat-review"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.tradeaboat.com.au/news-reviews/7889-powercat-2600-sports-targa-boat-review"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.tradeaboat.com.au/news-reviews/7889-powercat-2600-sports-targa-boat-review"
+    },
+    {
+      "field": "history",
+      "url": "https://yachtandboat.com.au/?p=348"
+    }
+  ],
+  "notes": "TradeABoat (issue 463, 2015) gives LOA 7.75 m, beam 2.5 m and approximate weight 2,200 kg (not a displacement). Yacht and Boat (January 2003) gives LOA 7.7 m and about 2.5 t on the water with crew and fuel. Recommended power twin 115 to 150 hp. The 2003 boat had its cabin and head in the starboard hull; the 2015 boat has a forward cabin with head, so the layout has changed over time.",
+  "reviews": [
+    {
+      "publication": "Yacht and Boat",
+      "title": "Powercat 2600 Sports Targa Review",
+      "date": "2003-01-01",
+      "url": "https://yachtandboat.com.au/?p=348",
+      "summary": "Warren Steptoe finds a stable, dry, upmarket cat that reached 40 knots on twin 130s but makes a heavy tow."
+    },
+    {
+      "publication": "TradeABoat",
+      "title": "PowerCat 2600 Sports Targa: Boat Review",
+      "url": "https://www.tradeaboat.com.au/news-reviews/7889-powercat-2600-sports-targa-boat-review",
+      "summary": "Tests twin Suzuki 140s to 37.5 knots and rates the boat well built for touring, fishing, diving and family use."
+    }
+  ],
+  "layout": {
+    "cabins": "1 forward cabin (2015 boat)",
+    "heads": "1 built into the cabin",
+    "berths": "Near king-size double; rear lounger converts to a double",
+    "helm": "targa with dual helm seat to port",
+    "versions": [
+      "2003: cabin and head in starboard hull",
+      "2015: forward cabin with head"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.tradeaboat.com.au/news-reviews/7889-powercat-2600-sports-targa-boat-review"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.tradeaboat.com.au/news-reviews/7889-powercat-2600-sports-targa-boat-review"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.tradeaboat.com.au/news-reviews/7889-powercat-2600-sports-targa-boat-review"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.tradeaboat.com.au/news-reviews/7889-powercat-2600-sports-targa-boat-review"
+      },
+      {
+        "field": "versions",
+        "url": "https://yachtandboat.com.au/?p=348"
+      }
+    ]
+  },
+  "builder_key": "Powercat Marine",
+  "brand": "content/brands/powercat-marine.json"
+}

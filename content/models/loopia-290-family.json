@@ -1,0 +1,80 @@
+{
+  "name": "Loopia 290 Family",
+  "builder": "Sea Loop Marine",
+  "builder_country": "France",
+  "designer": "Marc Lombard Design Group",
+  "type": "power",
+  "loa_m": 9.0,
+  "beam_m": 3.9,
+  "draft_m": 0.53,
+  "displacement_kg": 4200.0,
+  "history": "The Loopia 290 Family is a fully electric day boat on a flat, step-free deck, developed with APF France Handicap Vendée so crew with reduced mobility can move around freely. It runs two 40 kW motors from 92 kWh of batteries, with a quoted top speed of 16 knots, and the first boat was under construction in late 2026 for a launch in early 2027.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/loopia-290-family-an-inclusive-eco-friendly-powercat"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/loopia-290-family-an-inclusive-eco-friendly-powercat"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/loopia-290-family-an-inclusive-eco-friendly-powercat"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boote-magazin.de/en/boats/electric-boats/loopia-290-one-platform-for-many-possibilities/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/sea-loop-marine/loopia-290-family"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boote-magazin.de/en/boats/electric-boats/loopia-290-one-platform-for-many-possibilities/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/sea-loop-marine-the-loopia-290-moves-into-production"
+    }
+  ],
+  "notes": "LOA 9.00 m includes the bathing platform; hull length 8.50 m (BOOTE). Day boat for up to 20 people per BOOTE; no overnight berths. Launch scheduled for early 2027, so first_year left null. Price quoted at 270,000 euros excluding tax.",
+  "reviews": [
+    {
+      "publication": "BOOTE",
+      "title": "Loopia 290: One platform for many possibilities",
+      "date": "2026-04-30",
+      "url": "https://www.boote-magazin.de/en/boats/electric-boats/loopia-290-one-platform-for-many-possibilities/",
+      "summary": "A first look that praises the open, accessible deck and modular plan, while noting that performance figures still rest on the designers' calculations."
+    }
+  ],
+  "layout": {
+    "heads": "1 (under the helm seat, closed off with a curtain)",
+    "galley": "up",
+    "helm": "single helm station on the open deck",
+    "versions": [
+      "Family (electric)",
+      "Hybride",
+      "Fishing (in development)",
+      "Diving (planned)"
+    ],
+    "sources": [
+      {
+        "field": "heads",
+        "url": "https://www.boote-magazin.de/en/boats/electric-boats/loopia-290-one-platform-for-many-possibilities/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.multihulls-world.com/news-catamaran-trimaran/loopia-290-family-an-inclusive-eco-friendly-powercat"
+      },
+      {
+        "field": "versions",
+        "url": "https://figaronautisme.meteoconsult.fr/actus-nautisme-bateaux/2026-09-21/92461-sea-loop-marine-fait-evoluer-le-loopia-290-avec-une-version-hybride-et-une-declinaison-taillee-pour-la-peche"
+      }
+    ],
+    "notes": "Open platform with benches and an L-shaped galley on deck; no cabins."
+  },
+  "brand": "content/brands/loopia-cats.json",
+  "builder_key": "Loopia Cats"
+}

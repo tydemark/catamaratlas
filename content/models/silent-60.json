@@ -1,0 +1,91 @@
+{
+  "name": "Silent 60",
+  "builder": "Silent Yachts",
+  "designer": "Albert Nazarov (styling)",
+  "type": "power",
+  "loa_m": 17.99,
+  "beam_m": 8.99,
+  "cabins": "4 to 6",
+  "history": "The Silent 60 is a solar-electric catamaran from the company Michael and Heike Köhler founded after their Solar Wave 46 prototype of 2009, following the Silent 64 of 2016 and the Silent 55. Roof panels produce up to 17 kWp, and buyers choose from three motor and battery packages with a diesel generator as backup. An optional kite can add up to three knots.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://powerandmotoryacht.com/boats/silent-60-solar-electric-motoryacht-review/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.mby.com/news/silent-60-new-hull-electric-yacht-110256"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.mby.com/news/silent-60-new-hull-electric-yacht-110256"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.mby.com/news/silent-60-new-hull-electric-yacht-110256"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.mby.com/news/silent-60-new-hull-electric-yacht-110256"
+    },
+    {
+      "field": "history",
+      "url": "https://powerandmotoryacht.com/boats/silent-60-solar-electric-motoryacht-review/"
+    }
+  ],
+  "notes": "Metric figures as printed by Motor Boat & Yachting (59 ft 0 in, 29 ft 6 in). MBY notes a builder figure of 29 tons without calling it displacement, so displacement left null. Power & Motoryacht tested hull 3 in Fort Lauderdale; launch year not stated on pages read. Builds in Italy, Thailand and Turkey per Power & Motoryacht.",
+  "reviews": [
+    {
+      "publication": "Power & Motoryacht",
+      "title": "A Silent Future?",
+      "date": "2022-09-30",
+      "url": "https://powerandmotoryacht.com/boats/silent-60-solar-electric-motoryacht-review/",
+      "summary": "Gary Reich trials hull 3 and finds a quiet, premium cat built for slow solar cruising rather than speed."
+    },
+    {
+      "publication": "Motor Boat & Yachting",
+      "title": "Silent 60: new hull for electric yacht",
+      "date": "2022-08-18",
+      "url": "https://www.mby.com/news/silent-60-new-hull-electric-yacht-110256",
+      "summary": "Alan Harper previews the revised hull and flybridge ahead of the Cannes debut."
+    }
+  ],
+  "layout": {
+    "cabins": "4 standard, up to 6 en suite cabins in the hulls including one for crew; optional full-beam owner's suite forward on the main deck",
+    "heads": "4 (Power & Motoryacht test boat)",
+    "helm": "flybridge with hydraulic hard top",
+    "versions": [
+      "4 staterooms",
+      "Up to 6 cabins incl. crew",
+      "Option: main-deck owner's suite forward",
+      "Option: forward saloon door to bow seating"
+    ],
+    "layout_url": "https://www.mby.com/news/silent-60-new-hull-electric-yacht-110256",
+    "layout_url_label": "Motor Boat & Yachting article with layout",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.mby.com/news/silent-60-new-hull-electric-yacht-110256"
+      },
+      {
+        "field": "heads",
+        "url": "https://powerandmotoryacht.com/boats/silent-60-solar-electric-motoryacht-review/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.mby.com/news/silent-60-new-hull-electric-yacht-110256"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.mby.com/news/silent-60-new-hull-electric-yacht-110256"
+      },
+      {
+        "field": "layout_url",
+        "url": "https://www.mby.com/news/silent-60-new-hull-electric-yacht-110256"
+      }
+    ],
+    "notes": "Galley position not stated. MBY's gallery includes a layout drawing."
+  },
+  "builder_key": "Silent Yachts",
+  "brand": "content/brands/silent-yachts.json"
+}

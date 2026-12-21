@@ -1,0 +1,105 @@
+{
+  "name": "Catalac 8M",
+  "builder": "Tom Lack Catamarans",
+  "builder_country": "United Kingdom",
+  "designer": "Tom Lack",
+  "type": "classic cruising",
+  "hulls_built": "216",
+  "loa_m": 8.23,
+  "beam_m": 4.17,
+  "draft_m": 0.71,
+  "displacement_kg": 2721.55,
+  "sail_area_m2": 35.86,
+  "cabins": "5 berths",
+  "history": "Tom Lack began by building Bill O'Brien's Bobcats in marine ply before moving to his own GRP Catalacs at Christchurch, Dorset. The 8M shares its hulls with the larger 9M and became the most popular model in the range, gaining a skeg and fixed rudders around 1980 to improve windward ability. Its vee hulls dry out upright and many have crossed the Atlantic.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.yachtsnet.co.uk/archives/catalac-8m/catalac-8m.htm"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.yachtsnet.co.uk/archives/catalac-8m/catalac-8m.htm"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yachtsnet.co.uk/archives/catalac-8m/catalac-8m.htm"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtsnet.co.uk/archives/catalac-8m/catalac-8m.htm"
+    }
+  ],
+  "notes": "Displacement is Wikipedia's dry figure of 6,000 lb; Yachtsnet gives 3,000 kg. Beam 13 ft 8 in per Wikipedia, 13 ft 6 in per Yachtsnet. Sail area is main and genoa per Yachtsnet. Yachtsnet says the 8M followed the 9M in 1975 and Tom Lack production ended about 1985; Wikipedia gives the company as founded 1976 and closed 1986, so years are left null.",
+  "reviews": [],
+  "builder_key": "Catalac",
+  "layout": {
+    "cabins": "Double cabin forward (starboard hull); single berth in port hull (mid with inboards, aft with outboard)",
+    "heads": "1, forward port hull",
+    "berths": "Saloon settee makes two singles or a queen with the table",
+    "galley": "down",
+    "helm": "wheel in sheltered aft cockpit",
+    "versions": [
+      "Single outboard: single berth aft in port hull",
+      "Twin Yanmar 1GM10 inboards: single berth mid port hull"
+    ],
+    "layout_url": "https://www.catamaransite.com/brand/catalac-8m/",
+    "layout_url_label": "Catamaransite Catalac 8M layouts",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.catamaransite.com/brand/catalac-8m/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.catamaransite.com/brand/catalac-8m/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.catamaransite.com/brand/catalac-8m/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.catamaransite.com/brand/catalac-8m/"
+      },
+      {
+        "field": "helm",
+        "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.catamaransite.com/brand/catalac-8m/"
+      }
+    ],
+    "notes": "Galley in the starboard hull. Hull headroom 6 ft 4 in."
+  },
+  "brand": "content/brands/catalac.json"
+}

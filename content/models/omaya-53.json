@@ -1,0 +1,37 @@
+{
+  "name": "Omaya 53",
+  "builder": "Omaya Yachts",
+  "builder_country": "Bulgaria",
+  "type": "power",
+  "loa_m": 16.03,
+  "beam_m": 8.93,
+  "draft_m": 1.05,
+  "cabins": "4",
+  "history": "The Omaya 53 is the builder's second model, announced in 2026 and still in development. It is planned with twin Volvo Penta D6-IPS400 diesels for a 15 knot cruise and four cabins for eight guests.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.yachtbuyer.com/en/omaya/for-sale/omaya-53"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yachtbuyer.com/en/omaya/for-sale/omaya-53"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yachtbuyer.com/en/omaya/for-sale/omaya-53"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.yachtbuyer.com/en/omaya/for-sale/omaya-53"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yachtbuyer.com/en/omaya/for-sale/omaya-53"
+    }
+  ],
+  "notes": "In development; figures are from a listing page and may change. Draft is at full load.",
+  "reviews": [],
+  "brand": "content/brands/omaya.json",
+  "builder_key": "Omaya"
+}

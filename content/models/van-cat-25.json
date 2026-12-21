@@ -1,0 +1,60 @@
+{
+  "name": "Van Cat 25",
+  "builder": "Kaori Concept",
+  "designer": "Gildas Plessis (G Plessis & Associés Yacht Design)",
+  "type": "cruising",
+  "loa_m": 7.65,
+  "beam_m": 4.55,
+  "draft_m": 0.8,
+  "displacement_kg": 1800.0,
+  "sail_area_m2": 33.0,
+  "history": "The Van Cat 25 was presented in 2026 as a small cruising cat built around the freedom of a camper van, with a composite hull and room for six or seven to sleep. Kaori Concept planned to show the project at the Grand Pavois La Rochelle, with an all-power version under study.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/van-cat-25-the-catamaran-inspired-by-the-camper-van"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/van-cat-25-the-catamaran-inspired-by-the-camper-van"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/van-cat-25-the-catamaran-inspired-by-the-camper-van"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/van-cat-25-the-catamaran-inspired-by-the-camper-van"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/van-cat-25-the-catamaran-inspired-by-the-camper-van"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/van-cat-25-the-catamaran-inspired-by-the-camper-van"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/van-cat-25-the-catamaran-inspired-by-the-camper-van"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/van-cat-25-the-catamaran-inspired-by-the-camper-van"
+    }
+  ],
+  "notes": "Project stage at time of article (July 2026). Displacement is the estimated light weight (2,400 kg loaded). Sail area is upwind (main 23 m2 plus jib 10 m2). Berths 6 to 7.",
+  "reviews": [],
+  "layout": {
+    "berths": "6 to 7",
+    "versions": [],
+    "sources": [
+      {
+        "field": "berths",
+        "url": "https://www.multihulls-world.com/news-catamaran-trimaran/van-cat-25-the-catamaran-inspired-by-the-camper-van"
+      }
+    ]
+  },
+  "brand": "content/brands/van-cat.json",
+  "builder_key": "Van Cat"
+}

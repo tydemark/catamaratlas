@@ -1,0 +1,139 @@
+{
+  "name": "Lagoon 560",
+  "builder": "Lagoon",
+  "builder_country": "France",
+  "designer": "Van Peteghem/Lauriot-Prevost (VPLP); exterior by Patrick le Quement; interior by Nauta Design",
+  "type": "cruising",
+  "first_year": 2010,
+  "last_year": 2019,
+  "loa_m": 17.07,
+  "beam_m": 9.44,
+  "draft_m": 1.5,
+  "displacement_kg": 32000.0,
+  "sail_area_m2": 207.0,
+  "cabins": "3 to 5",
+  "history": "The 560 replaced the Lagoon 57 as an offshore cruiser and charter yacht with accommodation over several levels. An improved S2 version arrived in 2014, and production ended in 2019.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_560"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_560"
+    },
+    {
+      "field": "last_year",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_560"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_560"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_560"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_560"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_560"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_560"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_560"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_560"
+    }
+  ],
+  "notes": "LOA is Wikipedia's 56 ft figure converted. Sail area is the upwind total. Sleeps six to nine.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Lagoon 560 Sailboat Review",
+      "date": "2011-10-12",
+      "url": "https://www.cruisingworld.com/sailboats/lagoon-560-all-comforts-home/",
+      "summary": "Mark Pillsbury saw the 560 as a spacious, good-sailing cat for long passages and extended stays at anchor, best matched to committed cruisers."
+    },
+    {
+      "publication": "Sail",
+      "title": "Lagoon 560",
+      "date": "2012-03-14",
+      "url": "https://sailmagazine.com/boats/lagoon-560-2/",
+      "summary": "Andrew Burton found it comfortable and yacht-like, easy to handle under sail and power, with strong family appeal."
+    }
+  ],
+  "builder_key": "Lagoon",
+  "layout": {
+    "cabins": "4 to 5",
+    "berths": "8 to 12",
+    "helm": "single helm wheel",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-560-s2"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-560-s2"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-560-s2"
+      }
+    ],
+    "notes": "Page covers the Lagoon 560 S2 (from 2014), the updated version of the 560.",
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-560-s2",
+    "layout_url_label": "Boat-Specs Lagoon 560 S2 page"
+  },
+  "brand": "content/brands/lagoon.json",
+  "commons_category": "Category:Lagoon 560",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Catamaran_de_croisi%C3%A8re_Lagoon_560.JPG/960px-Catamaran_de_croisi%C3%A8re_Lagoon_560.JPG",
+      "commons_file": "Catamaran de croisière Lagoon 560.JPG",
+      "width": 4752,
+      "height": 3168,
+      "credit": "Jean-Pierre Bazard",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Catamaran_de_croisière_Lagoon_560.JPG",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Catamarans_de_croisi%C3%A8re_Lagoon_620_et_560_(1).JPG/960px-Catamarans_de_croisi%C3%A8re_Lagoon_620_et_560_(1).JPG",
+      "commons_file": "Catamarans de croisière Lagoon 620 et 560 (1).JPG",
+      "width": 4752,
+      "height": 3168,
+      "credit": "Jean-Pierre Bazard",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Catamarans_de_croisière_Lagoon_620_et_560_(1).JPG",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Catamarans_de_croisi%C3%A8re_Lagoon_620_et_560_(2).JPG/960px-Catamarans_de_croisi%C3%A8re_Lagoon_620_et_560_(2).JPG",
+      "commons_file": "Catamarans de croisière Lagoon 620 et 560 (2).JPG",
+      "width": 4752,
+      "height": 3168,
+      "credit": "Jean-Pierre Bazard",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Catamarans_de_croisière_Lagoon_620_et_560_(2).JPG",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

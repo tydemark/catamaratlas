@@ -1,0 +1,16 @@
+{
+  "name": "Gunboat",
+  "listed": true,
+  "full_name": "Gunboat",
+  "found": true,
+  "country": "France (founded in the USA)",
+  "founded": 2002,
+  "status": "active",
+  "website": "https://www.gunboat.com/",
+  "summary": "Gunboat makes fast, high-tech luxury sailing catamarans that pair racing-boat construction with full cruising interiors. Since 2016 the brand has belonged to Grand Large Yachting, which builds the boats at La Grande-Motte in France.",
+  "makes": "luxury performance sailing catamarans",
+  "sources": [
+    "https://www.gunboat.com/series/gunboat80",
+    "https://www.denisonyachtsales.com/brands/gunboat-catamarans"
+  ]
+}

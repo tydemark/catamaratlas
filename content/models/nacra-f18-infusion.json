@@ -1,0 +1,107 @@
+{
+  "name": "Nacra F18 Infusion",
+  "builder": "Nacra Sailing",
+  "builder_country": "Netherlands and United States",
+  "designer": "Morrelli & Melvin with Peter Vink and Gunnar Larsen",
+  "type": "beach",
+  "first_year": 2007,
+  "loa_m": 5.52,
+  "beam_m": 2.6,
+  "displacement_kg": 180.08,
+  "sail_area_m2": 21.27,
+  "cabins": "none",
+  "history": "Nacra launched the Infusion in January 2007 as a one-design Formula 18, drawn mainly by Morrelli & Melvin. It went through Mk2 (2011), Mk2.5 (2014) and an epoxy Mk3 (2018) updates, and won the F18 Worlds in 2008, 2009 and 2013 to 2015. It also served as the basis for the F18 Evolution and the Nacra F20 Carbon.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/Nacra_F18_Infusion"
+    },
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Nacra_F18_Infusion"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Nacra_F18_Infusion"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Nacra_F18_Infusion"
+    },
+    {
+      "field": "type",
+      "url": "https://en.wikipedia.org/wiki/Nacra_F18_Infusion"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Nacra_F18_Infusion"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Nacra_F18_Infusion"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Nacra_F18_Infusion"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Nacra_F18_Infusion"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Nacra_F18_Infusion"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Nacra_F18_Infusion"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Nacra_F18_Infusion"
+    }
+  ],
+  "notes": "Sail area is upwind (main plus jib); spinnaker 226 sq ft. Builder field on Wikipedia is blank; brand is Nacra Sailing.",
+  "reviews": [],
+  "builder_key": "Nacra Sailing",
+  "brand": "content/brands/nacra-sailing.json",
+  "commons_category": "Category:Nacra F18 Infusion",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/NACRA_F18_Infusion_Formula_18_catamaran_sailboat_4224.jpg/960px-NACRA_F18_Infusion_Formula_18_catamaran_sailboat_4224.jpg",
+      "commons_file": "NACRA F18 Infusion Formula 18 catamaran sailboat 4224.jpg",
+      "width": 1049,
+      "height": 1373,
+      "credit": "Ahunt",
+      "licence": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:NACRA_F18_Infusion_Formula_18_catamaran_sailboat_4224.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/NACRA_F18_Infusion_Formula_18_catamaran_sailboat_4227.jpg/960px-NACRA_F18_Infusion_Formula_18_catamaran_sailboat_4227.jpg",
+      "commons_file": "NACRA F18 Infusion Formula 18 catamaran sailboat 4227.jpg",
+      "width": 1765,
+      "height": 2045,
+      "credit": "Ahunt",
+      "licence": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:NACRA_F18_Infusion_Formula_18_catamaran_sailboat_4227.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/01-Texel_-_Round_of_Texel_2014_-040.JPG/960px-01-Texel_-_Round_of_Texel_2014_-040.JPG",
+      "commons_file": "01-Texel - Round of Texel 2014 -040.JPG",
+      "width": 4752,
+      "height": 3168,
+      "credit": "Pa3ems",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:01-Texel_-_Round_of_Texel_2014_-040.JPG",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

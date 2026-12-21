@@ -1,0 +1,80 @@
+{
+  "name": "Odisea 55",
+  "builder": "Wama Yachts",
+  "builder_country": "Tunisia",
+  "type": "performance cruising",
+  "loa_m": 17.35,
+  "beam_m": 8.91,
+  "draft_m": 0.98,
+  "displacement_kg": 14990.0,
+  "cabins": "3 or 4",
+  "history": "The Odisea 55 sits between the 48 and the 64 in the Odisea range and was presented in 2026 with inverted bows, centreboards and a compact cockpit with no flybridge. Its helm sits at mid height behind the coachroof, and large solar areas on the roof and bimini support a propulsion system the builder says was chosen to extend range.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-55-aluminum-construction-and-long-range"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-64-the-flagship-of-the-new-sailing-range-from-wama-yachts"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-55-aluminum-construction-and-long-range"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-55-aluminum-construction-and-long-range"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.nauticexpo.com/prod/luxolor-boats/product-4597540-619374.html"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-55-aluminum-construction-and-long-range"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-55-aluminum-construction-and-long-range"
+    }
+  ],
+  "notes": "Draft 0.98 m boards up, 2.10 m boards down (NauticExpo listing). Price from 1.5 million euros before tax. Builder country taken from the Wama Yachts articles.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3 or 4",
+    "heads": "3 or 4",
+    "berths": "6 or 8",
+    "galley": "up",
+    "helm": "Mid-height bulkhead helm behind the coachroof with a two-position wheel",
+    "versions": [
+      "3-cabin",
+      "4-cabin"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-55-aluminum-construction-and-long-range"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.nauticexpo.com/prod/luxolor-boats/product-4597540-619374.html"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.nauticexpo.com/prod/luxolor-boats/product-4597540-619374.html"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-55-aluminum-construction-and-long-range"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-55-aluminum-construction-and-long-range"
+      }
+    ],
+    "notes": "Galley on the port side of the saloon with a central island; a door leads from the saloon to the forward cockpit."
+  },
+  "brand": "content/brands/odisea.json",
+  "builder_key": "Odisea"
+}

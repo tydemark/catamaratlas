@@ -1,0 +1,47 @@
+{
+  "name": "Aventura 37 Explorer",
+  "builder": "Aventura Catamarans",
+  "builder_country": "Tunisia",
+  "designer": "Lasta Design Studio",
+  "type": "power",
+  "loa_m": 10.9,
+  "beam_m": 5.94,
+  "draft_m": 1.0,
+  "displacement_kg": 8000.0,
+  "cabins": "3-4",
+  "history": "The 37 Explorer is a trawler-style power catamaran built on the 37 sailing hulls, with the rig removed, a longer stern and bigger engines. It cruises at 8 to 12 knots and was launched in 2026.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/aventura-37-explorer-is-slow-life-cruising-finally-going-to-catch-on"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/aventura-37-explorer-is-slow-life-cruising-finally-going-to-catch-on"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/aventura-37-explorer-is-slow-life-cruising-finally-going-to-catch-on"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/aventura-37-explorer-is-slow-life-cruising-finally-going-to-catch-on"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/aventura-37-explorer-is-slow-life-cruising-finally-going-to-catch-on"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/aventura-37-explorer-is-slow-life-cruising-finally-going-to-catch-on"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/aventura-37-explorer-is-slow-life-cruising-finally-going-to-catch-on"
+    }
+  ],
+  "notes": "Aventura's own site gives the Explorer as 11.60 m; Multihulls World gives 10.9 m. Engines 57 to 115 hp each.",
+  "reviews": [],
+  "brand": "content/brands/aventura.json",
+  "builder_key": "Aventura"
+}

@@ -1,0 +1,122 @@
+{
+  "name": "Leopard 45",
+  "builder": "Robertson and Caine",
+  "builder_country": "South Africa",
+  "designer": "Simonis Voogd Design, with Robertson and Caine's in-house team",
+  "type": "cruising",
+  "first_year": 2017,
+  "loa_m": 13.72,
+  "beam_m": 7.36,
+  "draft_m": 1.5,
+  "displacement_kg": 14500.0,
+  "sail_area_m2": 123.4,
+  "cabins": "3-4",
+  "history": "Robertson and Caine unveiled the Leopard 45 in late 2016 as the successor to the Leopard 44, the last Morrelli and Melvin design left in the range. It carried over the angular styling, near-plumb bows and hard chines first seen on the Leopard 40, and moved the galley forward to open up the saloon. Owner and charter layouts were offered from the start, and the boat went straight into the Moorings and Sunsail fleets.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-45"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-45"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boats.com/reviews/leopard-45-new-sailing-catamaran-from-robertson-and-caine"
+    },
+    {
+      "field": "first_year",
+      "url": "https://boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-45"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-45"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-45"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-45"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-45"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-45"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boats.com/reviews/leopard-45-new-sailing-catamaran-from-robertson-and-caine"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boats.com/reviews/leopard-45-new-sailing-catamaran-from-robertson-and-caine"
+    }
+  ],
+  "notes": "Displacement is light (MLC). Sail area is upwind (main + genoa). Three-cabin owner's version and four-cabin charter version.",
+  "reviews": [
+    {
+      "publication": "boats.com",
+      "title": "Leopard 45: New Sailing Catamaran from Robertson and Caine",
+      "date": "2016-11-16",
+      "url": "https://www.boats.com/reviews/leopard-45-new-sailing-catamaran-from-robertson-and-caine",
+      "summary": "Zuzana Prochazka walks through the new angular styling, the near all-round saloon glazing and the raised two-person helm, and suggests a Code 0 to help the full-roach rig downwind."
+    }
+  ],
+  "builder_key": "Leopard",
+  "layout": {
+    "cabins": "4 (charter version)",
+    "heads": "4, each en suite",
+    "berths": "Up to 10 guests including a single berth in the port forepeak and a convertible saloon",
+    "helm": "raised helm",
+    "versions": [
+      "Charter (Moorings 4500): 4 cabins, 4 heads"
+    ],
+    "layout_url": "https://www.moorings.com/yachts/sail-fleet/catamarans/4500-4-cabin",
+    "layout_url_label": "The Moorings 4500 page, deck plan",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.moorings.com/yachts/sail-fleet/catamarans/4500-4-cabin"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.moorings.com/yachts/sail-fleet/catamarans/4500-4-cabin"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.moorings.com/yachts/sail-fleet/catamarans/4500-4-cabin"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.moorings.com/yachts/sail-fleet/catamarans/4500-4-cabin"
+      },
+      {
+        "field": "layout_url",
+        "url": "https://www.moorings.com/yachts/sail-fleet/catamarans/4500-4-cabin"
+      }
+    ],
+    "notes": "The Moorings 4500 is the charter version of the Leopard 45 built by Robertson and Caine; the page itself does not name the Leopard. Its deck plan is an image (4500_deck_plan.jpg) that could not be viewed in text, so check the drawing before linking. Owner's versions not covered. Leopard no longer lists the 45 on its site."
+  },
+  "brand": "content/brands/leopard.json",
+  "commons_category": "Category:Leopard 45",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Leopard_45,_Cape_Town_(P1050772).jpg/960px-Leopard_45,_Cape_Town_(P1050772).jpg",
+      "commons_file": "Leopard 45, Cape Town (P1050772).jpg",
+      "width": 3000,
+      "height": 4000,
+      "credit": "Matti Blume",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Leopard_45,_Cape_Town_(P1050772).jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "name": "Team Philips",
+  "builder": "Goss Challenge",
+  "builder_country": "United Kingdom",
+  "designer": "Adrian Thomson and Paragon Mann",
+  "type": "racing",
+  "first_year": 2000,
+  "last_year": 2000,
+  "hulls_built": "1",
+  "loa_m": 36.58,
+  "beam_m": 21.34,
+  "cabins": "none (racing)",
+  "history": "Team Philips was a 120 ft wave-piercing catamaran built in Devon for Pete Goss to race in The Race, the largest ocean racer of its day. It had unstayed twin masts side by side and long unsupported bows, and the first 40 ft of the port hull broke off in trials in March 2000. After further repairs it was abandoned in a mid-Atlantic storm in December 2000 and broke up days later.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/Team_Philips"
+    },
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Team_Philips"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Team_Philips"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Team_Philips"
+    },
+    {
+      "field": "type",
+      "url": "https://en.wikipedia.org/wiki/Team_Philips"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Team_Philips"
+    },
+    {
+      "field": "last_year",
+      "url": "https://en.wikipedia.org/wiki/Team_Philips"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/Team_Philips"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Team_Philips"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Team_Philips"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Team_Philips"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Team_Philips"
+    }
+  ],
+  "notes": "Converted from 120 ft LOA and 70 ft overall width. Designer name as spelled by Wikipedia (often written Adrian Thompson elsewhere). Built in Totnes; builder listed as Goss Challenge, Dartmouth.",
+  "reviews": [],
+  "builder_key": "Goss Challenge",
+  "brand": "content/brands/goss-challenge.json"
+}

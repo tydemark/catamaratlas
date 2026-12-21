@@ -1,0 +1,86 @@
+{
+  "name": "Bali 4.4",
+  "builder": "Bali Catamarans (Catana Group)",
+  "builder_country": "France",
+  "type": "cruising",
+  "first_year": 2022,
+  "loa_m": 13.48,
+  "beam_m": 7.4,
+  "draft_m": 1.26,
+  "displacement_kg": 14000.0,
+  "sail_area_m2": 116.0,
+  "cabins": "3-4",
+  "history": "The Bali 4.4 is a thorough rework of the 4.5, the boat that launched the brand in 2014, and it also absorbed the role of the 4.3. It adds a forward door from the saloon to a foredeck lounge, a flybridge helm with lines led to the skipper, and the folding glazed aft wall that defines the range. Owner versions give one hull to a large suite; the charter layout mirrors four cabins and four heads.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://itboat.com/en/model/15392-bali-4-4-5Sbzz/for-sale"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://itboat.com/en/model/15392-bali-4-4-5Sbzz/for-sale"
+    },
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/en/model/15392-bali-4-4-5Sbzz/for-sale"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://itboat.com/en/model/15392-bali-4-4-5Sbzz/for-sale"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://itboat.com/en/model/15392-bali-4-4-5Sbzz/for-sale"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://itboat.com/en/model/15392-bali-4-4-5Sbzz/for-sale"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://itboat.com/en/model/15392-bali-4-4-5Sbzz/for-sale"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://itboat.com/en/model/15392-bali-4-4-5Sbzz/for-sale"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yacht.de/en/yachts/catamarans/new-boats-new-bali-4-4-maximum-space-utilisation-on-two-hulls/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yacht.de/en/yachts/catamarans/new-boats-new-bali-4-4-maximum-space-utilisation-on-two-hulls/"
+    }
+  ],
+  "notes": "displacement_kg is itboat's full-load figure (14 t), not light displacement. sail_area_m2 is mainsail 74 m2 plus self-tacking jib 42 m2. YACHT (April 2021) said hull 1 was due to launch in autumn 2021; itboat lists production from 2022.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Bali 4.4: Hedonism ensured",
+      "date": "2022-03-21",
+      "url": "https://www.multihulls-world.com/review/catamaran/bali-44-hedonism-ensured",
+      "summary": "A test in fog and frost that frames the 4.4 as the replacement for the 4.5 and 4.3, with a forward door, flybridge and aft platform borrowed from the larger 4.6."
+    }
+  ],
+  "builder_key": "Bali",
+  "layout": {
+    "cabins": "3 to 4",
+    "helm": "lowered helm on the flybridge",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://catamaranguru.com/new-yachts/bali-yachts/bali-4-4/"
+      },
+      {
+        "field": "helm",
+        "url": "https://catamaranguru.com/new-yachts/bali-yachts/bali-4-4/"
+      }
+    ],
+    "notes": "Dealer model page with cabin deck, nacelle and flybridge floor plan tabs.",
+    "layout_url": "https://catamaranguru.com/new-yachts/bali-yachts/bali-4-4/",
+    "layout_url_label": "Bali 4.4 floor plans on CatamaranGuru (dealer)"
+  },
+  "brand": "content/brands/bali.json"
+}

@@ -1,0 +1,97 @@
+{
+  "name": "Aquila 36 Sport",
+  "builder": "Aquila (built by Sino Eagle Group)",
+  "builder_country": "China",
+  "type": "power",
+  "loa_m": 10.96,
+  "beam_m": 4.45,
+  "draft_m": 0.6,
+  "displacement_kg": 7100.0,
+  "cabins": "2",
+  "history": "The Aquila range grew out of a MarineMax commission to Chinese builder Sino Eagle Group, first to supply power catamarans for its British Virgin Islands charter fleet and then for private owners. The 36 followed the larger 44 and 48 and was the first Aquila designed from the outset for outboard power. A Hydro Glide foil option, developed with input from Morrelli and Melvin, was later offered to lift part of the hull clear at speed.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.tradeaboat.com.au/news-reviews/13705-power-catamaran-review-aquila-36-sport"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.yachtingmagazine.com/aquila-36-reviewed"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.yachtingmagazine.com/aquila-36-reviewed"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.tradeaboat.com.au/news-reviews/13705-power-catamaran-review-aquila-36-sport"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.tradeaboat.com.au/news-reviews/13705-power-catamaran-review-aquila-36-sport"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.tradeaboat.com.au/news-reviews/13705-power-catamaran-review-aquila-36-sport"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.tradeaboat.com.au/news-reviews/13705-power-catamaran-review-aquila-36-sport"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yachtingmagazine.com/aquila-36-reviewed"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtingmagazine.com/aquila-36-reviewed"
+    }
+  ],
+  "notes": "TradeABoat lists draft as '0.6m (2in)'; 0.6 m used. Displacement 7,100 kg as quoted by TradeABoat (loading condition not stated). Outboard options: twin 250, 300 or 350 hp Mercury Verado (Yachting). Yachting's 2018 review predates the Sport name; launch year not stated on pages read.",
+  "reviews": [
+    {
+      "publication": "Yachting",
+      "title": "Aquila 36 Reviewed",
+      "date": "2018-08-15",
+      "url": "https://www.yachtingmagazine.com/aquila-36-reviewed",
+      "summary": "Chris Caswell describes an outboard powercat with a stateroom and en suite head in each hull that reaches close to 35 knots on twin 350s."
+    },
+    {
+      "publication": "TradeABoat",
+      "title": "Power Catamaran Review: Aquila 36 Sport",
+      "url": "https://www.tradeaboat.com.au/news-reviews/13705-power-catamaran-review-aquila-36-sport",
+      "summary": "Tests the Sport version on twin Mercury 300s and explains the optional Hydro Glide foil developed with Morrelli and Melvin."
+    }
+  ],
+  "builder_key": "Aquila",
+  "layout": {
+    "cabins": "2 double cabins, one in each hull",
+    "heads": "2 en suite",
+    "berths": "2 doubles",
+    "versions": [
+      "Single layout: 2 cabins, 2 heads"
+    ],
+    "layout_url": "https://www.yachtbuyer.com/en-us/aquila/new/36-sport",
+    "layout_url_label": "YachtBuyer deck plans",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yachtbuyer.com/en-us/aquila/new/36-sport"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.yachtbuyer.com/en-us/aquila/new/36-sport"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.yachtbuyer.com/en-us/aquila/new/36-sport"
+      },
+      {
+        "field": "layout_url",
+        "url": "https://www.yachtbuyer.com/en-us/aquila/new/36-sport"
+      }
+    ],
+    "notes": "Galley and helm position not stated on the page read; YachtBuyer shows main and lower deck drawings."
+  },
+  "brand": "content/brands/aquila.json"
+}

@@ -1,0 +1,68 @@
+{
+  "name": "Hawaiʻiloa",
+  "builder": "Polynesian Voyaging Society (master carver Wright Bowman Jr.)",
+  "builder_country": "United States",
+  "designer": "Rudy Choy, Barry Choy and Dick Rhodes (hulls)",
+  "type": "voyaging canoe",
+  "first_year": 1993,
+  "loa_m": 17.37,
+  "beam_m": 5.79,
+  "history": "Hawaiʻiloa was built between 1991 and 1994 from two Sitka spruce logs given by Sealaska Corporation, with no metal parts and about three miles of lashing. It was launched in 1993, modified and relaunched a year later, and sailed to Tahiti, Raʻiatea and the Marquesas in 1995 alongside Hōkūleʻa and Makaliʻi. Later that year it was shipped to Seattle and sailed north to Alaska, visiting about twenty native villages.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/Hawaiiloa"
+    },
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Hawaiiloa"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Hawaiiloa"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Hawaiiloa"
+    },
+    {
+      "field": "type",
+      "url": "https://en.wikipedia.org/wiki/Hawaiiloa"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Hawaiiloa"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Hawaiiloa"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Hawaiiloa"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Hawaiiloa"
+    }
+  ],
+  "notes": "Converted from 57 ft length and 19 ft beam. Each of its two sails is given as 240 to 420 sq ft, so sail area is left null. Project direction by Nainoa Thompson, Wally Froiseth and Wright Bowman Jr.",
+  "reviews": [],
+  "builder_key": "Polynesian Voyaging Society",
+  "brand": "content/brands/polynesian-voyaging-society.json",
+  "commons_category": "Category:Hawaiʻiloa",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Polynesian_canoe_replica_1.jpg/960px-Polynesian_canoe_replica_1.jpg",
+      "commons_file": "Polynesian canoe replica 1.jpg",
+      "width": 1473,
+      "height": 982,
+      "credit": "Stan Shebs",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Polynesian_canoe_replica_1.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

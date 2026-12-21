@@ -1,0 +1,97 @@
+{
+  "name": "Aquila 42 Yacht",
+  "builder": "Aquila Boats",
+  "designer": "VPLP Design (naval architect Mathias Maurios)",
+  "type": "power",
+  "loa_m": 12.65,
+  "beam_m": 6.4,
+  "draft_m": 1.09,
+  "displacement_kg": 19003.25,
+  "cabins": "2 to 4",
+  "history": "The 42 Yacht is the smallest model in Aquila's flybridge Yacht series and the brand's first collaboration with French design office VPLP, which drew a completely new hull. It was unveiled just ahead of the Miami International Boat Show and tested by Multihulls World off Clearwater, Florida. A semi-foiling version was planned from the outset.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://powerandmotoryacht.com/?p=3857"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/review/motor/aquila-42-yacht-a-seductive-powercat-by-vplp"
+    },
+    {
+      "field": "designer",
+      "url": "https://powerandmotoryacht.com/?p=3857"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://powerandmotoryacht.com/?p=3857"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://powerandmotoryacht.com/?p=3857"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://powerandmotoryacht.com/?p=3857"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://powerandmotoryacht.com/?p=3857"
+    },
+    {
+      "field": "cabins",
+      "url": "https://powerandmotoryacht.com/?p=3857"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/review/motor/aquila-42-yacht-a-seductive-powercat-by-vplp"
+    }
+  ],
+  "notes": "Converted from 41 ft 6 in, 21 ft, 3 ft 7 in and 41,895 lb (Power & Motoryacht). Interior configurable from 2 to 4 cabins with 2 or 3 heads. Hull number one was built without the optional lower helm. Multihulls World calls Aquila a Sino-American yard; country left null. A separate 42 Coupe model also exists.",
+  "reviews": [
+    {
+      "publication": "Power & Motoryacht",
+      "title": "New Boat: Aquila 42",
+      "date": "2023-03-01",
+      "url": "https://powerandmotoryacht.com/?p=3857",
+      "summary": "Shane Scott finds a purpose-built offshore cruiser that feels roomier than its beam suggests, with a semi-foiling version to follow."
+    },
+    {
+      "publication": "Multihulls World",
+      "title": "Aquila 42 Yacht, a seductive powercat by VPLP",
+      "date": "2023-03-30",
+      "url": "https://www.multihulls-world.com/review/motor/aquila-42-yacht-a-seductive-powercat-by-vplp",
+      "summary": "Sea trial off Clearwater of the smallest Yacht series model and its all-new VPLP hull."
+    }
+  ],
+  "layout": {
+    "cabins": "2 to 4 configurable",
+    "heads": "2 or 3, with separate showers",
+    "helm": "flybridge, optional lower helm",
+    "versions": [
+      "2 cabins",
+      "3 cabins",
+      "4 cabins"
+    ],
+    "layout_url": "https://www.yachtbuyer.com/en-gb/aquila/new/aquila-42",
+    "layout_url_label": "YachtBuyer Aquila 42 Yacht page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://powerandmotoryacht.com/?p=3857"
+      },
+      {
+        "field": "heads",
+        "url": "https://powerandmotoryacht.com/?p=3857"
+      },
+      {
+        "field": "helm",
+        "url": "https://powerandmotoryacht.com/?p=3857"
+      }
+    ],
+    "notes": "No page showing the 42 Yacht plan was opened.",
+    "layout_note": "Deck plans with standard and optional layouts"
+  },
+  "builder_key": "Aquila",
+  "brand": "content/brands/aquila.json"
+}

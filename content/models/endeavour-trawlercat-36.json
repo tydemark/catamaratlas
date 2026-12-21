@@ -1,0 +1,52 @@
+{
+  "name": "Endeavour TrawlerCat 36",
+  "builder": "Endeavour Catamaran",
+  "builder_country": "United States",
+  "type": "power",
+  "first_year": 1998,
+  "last_year": 2005,
+  "loa_m": 10.97,
+  "beam_m": 4.57,
+  "draft_m": 0.86,
+  "displacement_kg": 7257.0,
+  "cabins": "3",
+  "history": "The TrawlerCat 36 is a displacement power catamaran built from 1998 to 2005, offered as a lower-cost alternative to other catamarans of its size. It has three staterooms and twin diesels that cruise at around 11 knots.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://goodoldboat.com/saildata/boat/endeavourcat/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/endeavour/trawlercat-36-1998-2005"
+    },
+    {
+      "field": "last_year",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/endeavour/trawlercat-36-1998-2005"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/endeavour/trawlercat-36-1998-2005"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/endeavour/trawlercat-36-1998-2005"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/endeavour/trawlercat-36-1998-2005"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/endeavour/trawlercat-36-1998-2005"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/endeavour/trawlercat-36-1998-2005"
+    }
+  ],
+  "notes": "Weight is the listed 16,000 lb.",
+  "reviews": [],
+  "brand": "content/brands/endeavour-catamaran.json",
+  "builder_key": "Endeavour Catamaran"
+}

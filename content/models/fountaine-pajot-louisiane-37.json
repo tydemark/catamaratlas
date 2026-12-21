@@ -1,0 +1,65 @@
+{
+  "name": "Fountaine Pajot Louisiane 37",
+  "builder": "Fountaine Pajot",
+  "builder_country": "France",
+  "designer": "Joubert-Nivelt",
+  "type": "cruising",
+  "first_year": 1983,
+  "last_year": 1988,
+  "hulls_built": "80",
+  "loa_m": 11.31,
+  "beam_m": 6.0,
+  "displacement_kg": 3999.78,
+  "sail_area_m2": 55.37,
+  "history": "The Louisiane 37 was the first series-production cruising catamaran from Fountaine Pajot, launched in 1983 after the La Rochelle yard had made its name building racing dinghies and offshore monohulls. About 80 were built before production ended in 1988, and the model set the course for the yard's later catamaran range.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://sailboatlab.com/data_sheet/4351/0"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailboatlab.com/data_sheet/4351/0"
+    },
+    {
+      "field": "designer",
+      "url": "https://sailboatlab.com/data_sheet/4351/0"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatlab.com/data_sheet/4351/0"
+    },
+    {
+      "field": "last_year",
+      "url": "https://sailboatlab.com/data_sheet/4351/0"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://sailboatlab.com/data_sheet/4351/0"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatlab.com/data_sheet/4351/0"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailboatlab.com/data_sheet/4351/0"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailboatlab.com/data_sheet/4351/0"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailboatlab.com/data_sheet/4351/0"
+    },
+    {
+      "field": "history",
+      "url": "https://sailboatdata.com/builder/fountaine-pajot/"
+    }
+  ],
+  "notes": "Designer conflict: sailboatlab.com credits Joubert-Nivelt, while Multihulls World's spec sheet (https://www.multihulls-world.com/technical-specifications/fountaine-pajot/louisiane-37) names Fortabat Yacht Design. Multihulls World also gives 4,360 kg displacement and 77 m2 sail area (41 m2 main plus 36 m2 jib) against sailboatlab's 8,818 lb and 596 sq ft total. Draft omitted because sailboatlab lists two inconsistent figures (1.33 ft and 5.33 ft). Converted from feet, lb and sq ft.",
+  "reviews": [],
+  "builder_key": "Fountaine Pajot",
+  "brand": "content/brands/fountaine-pajot.json"
+}

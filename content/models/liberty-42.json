@@ -1,0 +1,30 @@
+{
+  "name": "Liberty 42",
+  "builder": "Liberty Yachts",
+  "builder_country": "Netherlands",
+  "type": "cruising",
+  "loa_m": 12.8,
+  "history": "The Liberty 42 is an aluminium sailing catamaran from Liberty Yachts in the Netherlands. It is built to be shipped in containers, so an owner can have it delivered to a cruising ground rather than sail it there.",
+  "sources": [
+    {
+      "field": "loa_m",
+      "url": "https://www.katamarans.com/aluminium-sailing-yachts-explorer-catamarans/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.katamarans.com/aluminium-sailing-yachts-explorer-catamarans/"
+    },
+    {
+      "field": "type",
+      "url": "https://www.katamarans.com/aluminium-sailing-yachts-explorer-catamarans/"
+    },
+    {
+      "field": "name",
+      "url": "https://www.youtube.com/watch?v=L7LZgeE4kf8"
+    }
+  ],
+  "notes": "Length is the builder's nominal 42 ft. Detailed specifications are still to be confirmed against the builder's own pages.",
+  "reviews": [],
+  "brand": "content/brands/liberty-yachts.json",
+  "builder_key": "Liberty Yachts"
+}

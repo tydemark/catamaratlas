@@ -1,0 +1,56 @@
+{
+  "name": "Maverick 440",
+  "builder": "Maverick Yachts",
+  "builder_country": "South Africa",
+  "designer": "Phil Southwell",
+  "type": "performance cruising",
+  "loa_m": 13.3,
+  "beam_m": 7.45,
+  "displacement_kg": 9930.0,
+  "sail_area_m2": 111.0,
+  "history": "The Maverick 440 is a Phil Southwell design from Maverick Yachts in South Africa. It is offered with twin 40 hp diesels or an electric option of two 15 kW motors with two 18 kW DC generators, and carries 1,000 litres of water and 800 litres of fuel.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/technical-specifications/maverick-yachts/maverick-440"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/technical-specifications/maverick-yachts/maverick-440"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/maverick-yachts/maverick-440"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/maverick-yachts/maverick-440"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/maverick-yachts/maverick-440"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/maverick-yachts/maverick-440"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/maverick-yachts/maverick-440"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/technical-specifications/maverick-yachts/maverick-440"
+    }
+  ],
+  "notes": "Sail area is mainsail 68 m2 plus genoa 43 m2; gennaker and spinnaker are 90 m2 each. Berths listed as 6 + 2. Type 'performance cruising' is our classification, not the source's. Draft and years not found.",
+  "reviews": [],
+  "layout": {
+    "versions": [],
+    "sources": [],
+    "layout_url": "https://www.catamaransite.com/brand/maverick-440/",
+    "layout_url_label": "CatamaranSite Maverick 440 page"
+  },
+  "builder_key": "Maverick Yachts",
+  "brand": "content/brands/maverick-yachts.json"
+}

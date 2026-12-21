@@ -1,0 +1,86 @@
+{
+  "name": "Silent 80",
+  "builder": "Silent Yachts",
+  "builder_country": "Italy",
+  "designer": "Marco Casali",
+  "type": "power",
+  "first_year": 2018,
+  "loa_m": 24.38,
+  "beam_m": 10.93,
+  "draft_m": 1.6,
+  "displacement_kg": 80000.0,
+  "cabins": "4 to 6 plus crew",
+  "history": "The Silent 80 was announced in 2018 as the brand's largest series model, with a 22.4 kWp solar roof feeding twin 200 kW motors and diesel range extenders. A new-generation flybridge version premiered in 2025, with open and closed three-deck versions following.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://silent-yachts.com/yacht/80-series-2/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.yachtbuyer.com/en-us/silent-yachts/heritage"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://silent-yachts.com/yacht/80-series-2/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://silent-yachts.com/yacht/80-series-2/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://silent-yachts.com/yacht/80-series-2/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://silent-yachts.com/yacht/80-series-2/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://silent-yachts.com/yacht/80-series-2/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtingmagazine.com/yachts/silent-yachts-launches-sy80-flagship/"
+    }
+  ],
+  "notes": "Displacement is light. Yachting gives draft as 3.9 ft (1.19 m) and battery as 522 or 696 kWh; the builder page gives 1.6 m and 354 kWh (708 kWh optional). first_year is the announcement year from YachtBuyer.",
+  "reviews": [
+    {
+      "publication": "Yachting",
+      "title": "Silent Yachts Launches SY80 Flagship",
+      "date": "2025-07-09",
+      "url": "https://www.yachtingmagazine.com/yachts/silent-yachts-launches-sy80-flagship/",
+      "summary": "Sam White reports the launch of the first new-generation SY80, a two-deck version built in Fano with two more three-deck hulls already sold."
+    }
+  ],
+  "layout": {
+    "cabins": "4 to 6 plus crew",
+    "helm": "dedicated helm station on the flybridge (2-Deck)",
+    "versions": [
+      "2-Deck (flybridge)",
+      "3-Deck Open",
+      "3-Deck Closed"
+    ],
+    "layout_url": "https://silent-yachts.com/yacht/80-series",
+    "layout_url_label": "Silent 80 Series plans on silent-yachts.com",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://silent-yachts.com/yacht/80-series-2/"
+      },
+      {
+        "field": "helm",
+        "url": "https://silent-yachts.com/yacht/80-series-2/"
+      },
+      {
+        "field": "versions",
+        "url": "https://silent-yachts.com/yacht/80-series-2/"
+      }
+    ],
+    "notes": "3-Deck Closed top level can be an owner's suite or an indoor lounge."
+  },
+  "brand": "content/brands/silent-yachts.json",
+  "builder_key": "Silent Yachts"
+}

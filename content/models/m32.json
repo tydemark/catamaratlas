@@ -1,0 +1,122 @@
+{
+  "name": "M32",
+  "builder": "Aston Harald Composite AB (originally Marstrom Composite AB)",
+  "builder_country": "Sweden",
+  "designer": "Göran Marström and Kåre Ljung",
+  "type": "racing",
+  "first_year": 2010,
+  "loa_m": 9.68,
+  "beam_m": 5.54,
+  "displacement_kg": 510.0,
+  "sail_area_m2": 52.0,
+  "cabins": "none",
+  "history": "Göran Marström and Kåre Ljung designed the carbon M32, first called the Marstrom 32, and Aston Harald bought the design and production rights in 2013. Built to be shipped two to a container, it races as a strict one-design fleet in Europe and North America and on the World Match Racing Tour. It can fly a hull in about 4 knots of wind and top 28 knots.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/M32_(catamaran)"
+    },
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/M32_(catamaran)"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/M32_(catamaran)"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/M32_(catamaran)"
+    },
+    {
+      "field": "type",
+      "url": "https://en.wikipedia.org/wiki/M32_(catamaran)"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/M32_(catamaran)"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/M32_(catamaran)"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/M32_(catamaran)"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/M32_(catamaran)"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/M32_(catamaran)"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/M32_(catamaran)"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/M32_(catamaran)"
+    }
+  ],
+  "notes": "Beam 8.35 m including racks. Sail area is the mainsail (no jib); gennaker adds 61 m2. Wikipedia gives first build as 2010; Sail and Yachting World give 2011.",
+  "reviews": [
+    {
+      "publication": "Sail",
+      "title": "Racing The M32 Class",
+      "date": "2021-05-03",
+      "url": "https://sailmagazine.com/racing/racing-the-m32-class/",
+      "summary": "On the class's tenth birthday, a look at how the containerised one-design bridges amateur and professional racing."
+    },
+    {
+      "publication": "Yachting World",
+      "title": "Coolest Yachts: The M32 Catamaran",
+      "date": "2025-05-01",
+      "url": "https://www.yachtingworld.com/yachts-and-gear/coolest-yachts-the-m32-catamaran-157685",
+      "summary": "Match racer Ian Williams picks the M32 for its light, simple build, quick rigging and speeds near 28 knots."
+    }
+  ],
+  "builder_key": "Aston Harald (Marström)",
+  "brand": "content/brands/aston-harald-marstrom.json",
+  "commons_category": "Category:M32",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/M32_Cup_Gothenburg_Day_4_(14081960897).jpg/960px-M32_Cup_Gothenburg_Day_4_(14081960897).jpg",
+      "commons_file": "M32 Cup Gothenburg Day 4 (14081960897).jpg",
+      "width": 3264,
+      "height": 2448,
+      "credit": "bnhsu",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:M32_Cup_Gothenburg_Day_4_(14081960897).jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/M32_Cup_Gothenburg_Day_4_(14265196291).jpg/960px-M32_Cup_Gothenburg_Day_4_(14265196291).jpg",
+      "commons_file": "M32 Cup Gothenburg Day 4 (14265196291).jpg",
+      "width": 1920,
+      "height": 1080,
+      "credit": "bnhsu",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:M32_Cup_Gothenburg_Day_4_(14265196291).jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/M32_Cup_Gothenburg_Day_4_(14268509855).jpg/960px-M32_Cup_Gothenburg_Day_4_(14268509855).jpg",
+      "commons_file": "M32 Cup Gothenburg Day 4 (14268509855).jpg",
+      "width": 3264,
+      "height": 2448,
+      "credit": "bnhsu",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:M32_Cup_Gothenburg_Day_4_(14268509855).jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

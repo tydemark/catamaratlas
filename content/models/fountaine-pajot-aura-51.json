@@ -1,0 +1,115 @@
+{
+  "name": "Fountaine Pajot Aura 51",
+  "builder": "Fountaine Pajot",
+  "builder_country": "France",
+  "designer": "Berret-Racoupeau Yacht Design",
+  "type": "cruising",
+  "first_year": 2021,
+  "loa_m": 15.54,
+  "beam_m": 8.08,
+  "draft_m": 1.32,
+  "displacement_kg": 18100.15,
+  "sail_area_m2": 154.03,
+  "cabins": "4-6",
+  "history": "The Aura 51 replaced the Saba 50, of which about 300 were sold, and took more than 150 orders before the first boats were delivered. It comes as a four-cabin Maestro owner's version or with up to six en suite cabins, and an all-electric version has been offered. It won Cruising World's 2024 award for best cruising catamaran over 50 feet.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://sailmagazine.com/boats/boat-review-fountaine-pajot-aura-51/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailmagazine.com/boats/boat-review-fountaine-pajot-aura-51/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailmagazine.com/boats/boat-review-fountaine-pajot-aura-51/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailmagazine.com/boats/boat-review-fountaine-pajot-aura-51/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailmagazine.com/boats/boat-review-fountaine-pajot-aura-51/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailmagazine.com/boats/boat-review-fountaine-pajot-aura-51/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://sailmagazine.com/boats/boat-review-fountaine-pajot-aura-51/"
+    },
+    {
+      "field": "builder",
+      "url": "https://sailmagazine.com/boats/boat-review-fountaine-pajot-aura-51/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailmagazine.com/boats/boat-review-fountaine-pajot-aura-51/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/builder/fountaine-pajot/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.cruisingworld.com/sailboats/review-fountaine-pajot-aura-51/"
+    }
+  ],
+  "notes": "Displacement is light. Sail area is main (1,023 sq ft) plus genoa (635 sq ft). First year from sailboatdata.com's builder list. Converted from feet, lb and sq ft.",
+  "reviews": [
+    {
+      "publication": "SAIL",
+      "title": "Boat Review: Fountaine-Pajot Aura 51",
+      "date": "2022-11-30",
+      "url": "https://sailmagazine.com/boats/boat-review-fountaine-pajot-aura-51/",
+      "summary": "Sam Fortescue praises a well-conceived boat with huge living volume and a high standard of finish."
+    },
+    {
+      "publication": "Cruising World",
+      "title": "Sailboat Review: Fountaine Pajot Aura 51",
+      "date": "2024-08-06",
+      "url": "https://www.cruisingworld.com/sailboats/review-fountaine-pajot-aura-51/",
+      "summary": "Herb McCormick sees a near-luxury catamaran built to be lived aboard and suited to real cruising."
+    }
+  ],
+  "builder_key": "Fountaine Pajot",
+  "layout": {
+    "cabins": "4, 5 or 6",
+    "helm": "centralised forward helm on the flybridge version",
+    "versions": [
+      "Double Maestro: 2 owner's suites and 2 bathrooms, or 2 double cabins and 2 bathrooms",
+      "Full Maestro",
+      "Maestro: 5 cabins",
+      "6 cabins"
+    ],
+    "layout_url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-fp51/",
+    "layout_url_label": "Fountaine Pajot's FP51 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-fp51/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-fp51/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-fp51/"
+      },
+      {
+        "field": "layout_url",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-fp51/"
+      },
+      {
+        "field": "notes",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/fp51-the-evolution-of-a-standard-setting-model-in-the-new-generation-of-fountaine-pajot-catamarans/"
+      }
+    ],
+    "notes": "Fountaine Pajot's news piece of 30 January 2026 presents the FP51 as an evolution of the Aura 51 (launched 2022 per that piece), with a redesigned helm console and a hardtop over the helm; the six-cabin version is popular with charter fleets. Facts and plans here come from the current FP51 page, which shows main deck and lounge deck plans for each version, so they describe the updated boat."
+  },
+  "brand": "content/brands/fountaine-pajot.json"
+}

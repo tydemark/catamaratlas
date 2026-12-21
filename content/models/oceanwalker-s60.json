@@ -1,0 +1,77 @@
+{
+  "name": "Oceanwalker S60",
+  "builder": "Revolution Marine Group (Oceanwalker)",
+  "builder_country": "China",
+  "type": "power",
+  "beam_m": 8.38,
+  "draft_m": 0.91,
+  "cabins": "3 or 4, all en suite, plus crew quarters",
+  "history": "The S60 is a 60-foot flybridge power catamaran aimed at long-range cruising, charter and liveaboard use, driven by twin 440 hp Volvo Penta D6 diesels on V-drives. Yachting magazine found it practical and well built, with strong space and range.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.yachtbuyer.com/en-us/news/introducing-oceanwalker-s60e-revolution-marine-unveils-solar-electric-60-foot-catamaran"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yachtingmagazine.com/yachts/oceanwalker-s60-reviewed/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.yachtingmagazine.com/yachts/oceanwalker-s60-reviewed/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yachtingmagazine.com/yachts/oceanwalker-s60-reviewed/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtingmagazine.com/yachts/oceanwalker-s60-reviewed/"
+    }
+  ],
+  "notes": "Beam 27 ft 6 in and draft 3 ft converted. LOA not stated on the review page; the name and the S60e page indicate 60 ft. Future boats may take 600 hp Cummins engines.",
+  "reviews": [
+    {
+      "publication": "Yachting",
+      "title": "Oceanwalker S60 Reviewed",
+      "date": "2026-05-15",
+      "url": "https://www.yachtingmagazine.com/yachts/oceanwalker-s60-reviewed/",
+      "summary": "Sam White rates it a practical, well-built powercat with generous space, comfort and range for long cruising or charter."
+    }
+  ],
+  "layout": {
+    "cabins": "3 or 4 staterooms, each with an en suite head",
+    "heads": "one per stateroom plus a cockpit day head",
+    "galley": "up",
+    "helm": "lower helm for three plus a flybridge helm",
+    "versions": [
+      "3 staterooms",
+      "4 staterooms"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yachtingmagazine.com/yachts/oceanwalker-s60-reviewed/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.yachtingmagazine.com/yachts/oceanwalker-s60-reviewed/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.yachtingmagazine.com/yachts/oceanwalker-s60-reviewed/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.yachtingmagazine.com/yachts/oceanwalker-s60-reviewed/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.yachtingmagazine.com/yachts/oceanwalker-s60-reviewed/"
+      }
+    ],
+    "notes": "Galley sits aft on the main deck, one level below the flybridge. Crew quarters reached from the cockpit."
+  },
+  "brand": "content/brands/oceanwalker-yachts.json",
+  "builder_key": "Oceanwalker Yachts"
+}

@@ -1,0 +1,71 @@
+{
+  "name": "Nautitech 41 Type S",
+  "builder": "Nautitech Catamarans",
+  "builder_country": "France",
+  "designer": "Marc Lombard Yacht Design Group",
+  "type": "performance cruising",
+  "loa_m": 12.6,
+  "beam_m": 7.3,
+  "draft_m": 1.44,
+  "displacement_kg": 9600.0,
+  "sail_area_m2": 119.5,
+  "history": "The 41 Type S replaces the 40 Open, launched in 2013, as the entry point to the Nautitech range, and was tested by the press weeks after its launch in Rochefort in 2026. It keeps twin helms well aft with lines led to the starboard helm, and a Boost your Sail package adds laminate sails and a gennaker kit.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.yacht.de/en/yachts/catamarans/nautitech-41-type-s-a-performance-cruiser-on-two-skids-put-to-the-test/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.yacht.de/en/yachts/catamarans/nautitech-41-type-s-a-performance-cruiser-on-two-skids-put-to-the-test/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yacht.de/en/yachts/catamarans/nautitech-41-type-s-a-performance-cruiser-on-two-skids-put-to-the-test/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yacht.de/en/yachts/catamarans/nautitech-41-type-s-a-performance-cruiser-on-two-skids-put-to-the-test/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.yacht.de/en/yachts/catamarans/nautitech-41-type-s-a-performance-cruiser-on-two-skids-put-to-the-test/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.yacht.de/en/yachts/catamarans/nautitech-41-type-s-a-performance-cruiser-on-two-skids-put-to-the-test/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.yacht.de/en/yachts/catamarans/nautitech-41-type-s-a-performance-cruiser-on-two-skids-put-to-the-test/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/review/catamaran/nautitech-41-type-s-as-in-s-for-simplicity"
+    }
+  ],
+  "notes": "Displacement is the 9.6 t weight given by YACHT. Sail area is mainsail 72.5 m2 plus furling genoa 47 m2; gennaker 116 m2 extra. Launch year not stated outright; Multihulls World's test (July 2026) came a few weeks after launch.",
+  "reviews": [
+    {
+      "publication": "YACHT (yacht.de)",
+      "title": "Nautitech 41 Type S: A performance cruiser on two skids put to the test",
+      "date": "2026-09-11",
+      "url": "https://www.yacht.de/en/yachts/catamarans/nautitech-41-type-s-a-performance-cruiser-on-two-skids-put-to-the-test/",
+      "summary": "Michael Good found it quick and precise with strong upwind speed and a light helm, but noted the steering lacks real redundancy."
+    }
+  ],
+  "layout": {
+    "helm": "twin helms set well aft, lines led to the starboard helm",
+    "versions": [],
+    "layout_url": "https://www.catamaransite.com/brand/nautitech-41-type-s/",
+    "layout_url_label": "CatamaranSite Nautitech 41 Type S page",
+    "sources": [
+      {
+        "field": "helm",
+        "url": "https://www.yacht.de/en/yachts/catamarans/nautitech-41-type-s-a-performance-cruiser-on-two-skids-put-to-the-test/"
+      }
+    ]
+  },
+  "brand": "content/brands/nautitech.json",
+  "builder_key": "Nautitech"
+}

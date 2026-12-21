@@ -1,0 +1,108 @@
+{
+  "name": "Leopard 50",
+  "builder": "Robertson and Caine",
+  "builder_country": "South Africa",
+  "designer": "Simonis Voogd Design",
+  "type": "cruising",
+  "first_year": 2018,
+  "loa_m": 15.4,
+  "beam_m": 8.04,
+  "draft_m": 1.6,
+  "displacement_kg": 20600.0,
+  "sail_area_m2": 154.2,
+  "cabins": "4-5",
+  "history": "The Leopard 50 replaced the Leopard 48 and made its debut at the Miami International Boat Show in early 2018. Alex Simonis and Simonis Voogd carried forward the concept Morrelli and Melvin first set out in the Leopard 44, with a master suite filling most of the starboard hull. The Moorings sells the charter version as the Moorings 5000.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://sailboatdata.com/sailboat/leopard-50/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailboatdata.com/builder/robertson-caine/"
+    },
+    {
+      "field": "designer",
+      "url": "https://sailboatdata.com/sailboat/leopard-50/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.cruisingworld.com/leopard-50-catamaran-review/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatdata.com/sailboat/leopard-50/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailboatdata.com/sailboat/leopard-50/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailboatdata.com/sailboat/leopard-50/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailboatdata.com/sailboat/leopard-50/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailboatdata.com/sailboat/leopard-50/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.cruisingworld.com/leopard-50-catamaran-review/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.cruisingworld.com/leopard-50-catamaran-review/"
+    }
+  ],
+  "notes": "First year is the Miami show debut per Cruising World; sailboatdata.com gives first built 2019 and boat-specs.com lists the Leopard 50 L at 2019. Sail area is standard upwind (main 90.3 m2 plus genoa 63.9 m2); square-top main option is 95.5 m2.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Leopard 50 Catamaran Review",
+      "date": "2018-08-01",
+      "url": "https://www.cruisingworld.com/leopard-50-catamaran-review/",
+      "summary": "Mark Pillsbury praises the open plan and space for private cruising or charter, seeing about 9 knots on a beam reach in 15 knots of wind."
+    }
+  ],
+  "builder_key": "Leopard",
+  "layout": {
+    "cabins": "4 guest cabins plus separate crew cabin (crewed charter version)",
+    "heads": "4 toilets and 4 showers",
+    "berths": "6 guests; saloon table drops to a double",
+    "galley": "up",
+    "helm": "raised helm",
+    "versions": [
+      "Crewed charter (Moorings 5000): 4 cabins, 4 heads, crew cabin"
+    ],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-50-l",
+    "layout_url_label": "Boat-Specs Leopard 50 L page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.moorings.com/yachts/crewed-fleet/catamarans/5000-4-cabin-crewed"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.moorings.com/yachts/crewed-fleet/catamarans/5000-4-cabin-crewed"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.moorings.com/yachts/crewed-fleet/catamarans/5000-4-cabin-crewed"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.moorings.com/yachts/crewed-fleet/catamarans/5000-4-cabin-crewed"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.moorings.com/yachts/crewed-fleet/catamarans/5000-4-cabin-crewed"
+      }
+    ],
+    "notes": "Forward-facing galley in the saloon plus an aft galley in the cockpit. The Moorings page shows no floor plan; its linked spec PDF may. The page names Robertson and Caine as builder but not the Leopard 50 directly; LOA 50 ft 6 in matches."
+  },
+  "brand": "content/brands/leopard.json"
+}

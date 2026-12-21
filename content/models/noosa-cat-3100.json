@@ -1,0 +1,32 @@
+{
+  "name": "Noosa Cat 3100",
+  "builder": "Noosa Cat",
+  "builder_country": "Australia",
+  "type": "power",
+  "loa_m": 9.3,
+  "beam_m": 2.85,
+  "displacement_kg": 3200.0,
+  "history": "The 3100 is a mid-size Noosa Cat power catamaran, offered with a standard cabin. Noosa Cat builds its range in its own factory in Noosaville, Queensland.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://pdf.nauticexpo.com/pdf/noosa-cat-australia/noosa-cat-australia-p-l/21311-24261.html"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://pdf.nauticexpo.com/pdf/noosa-cat-australia/noosa-cat-australia-p-l/21311-24261.html"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://pdf.nauticexpo.com/pdf/noosa-cat-australia/noosa-cat-australia-p-l/21311-24261.html"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://pdf.nauticexpo.com/pdf/noosa-cat-australia/noosa-cat-australia-p-l/21311-24261.html"
+    }
+  ],
+  "notes": "Figures are for the 3100 Standard Cabin; weight is dry weight.",
+  "reviews": [],
+  "brand": "content/brands/noosa-cat.json",
+  "builder_key": "Noosa Cat"
+}

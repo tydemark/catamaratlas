@@ -1,0 +1,67 @@
+{
+  "name": "Gunboat 62",
+  "builder": "Gunboat",
+  "builder_country": "South Africa",
+  "designer": "Morrelli & Melvin",
+  "type": "performance cruising",
+  "hulls_built": "at least 4",
+  "loa_m": 18.9,
+  "beam_m": 8.53,
+  "draft_m": 2.59,
+  "displacement_kg": 11793.4,
+  "history": "The 62 was the first Gunboat, conceived by Peter Johnstone after his monohull proved uncomfortable in heavy weather and drawn by Morrelli & Melvin. His own boat Tribe was the prototype, built in South Africa by Harvey Yachts and Acheson Rossa Custom Yachts. The first three boats were E-glass with carbon structure; the fourth was all carbon with a taller rig.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.sailingworld.com/?p=71987"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/reviews/catamaran/gunboat-62-successful-synthesis-of-cruiser-and-racer-in-a-bluewater-catamaran"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/reviews/catamaran/gunboat-62-successful-synthesis-of-cruiser-and-racer-in-a-bluewater-catamaran"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.sailingworld.com/?p=71987"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://www.sailingworld.com/?p=71987"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.sailingworld.com/?p=71987"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.sailingworld.com/?p=71987"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.sailingworld.com/?p=71987"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.sailingworld.com/?p=71987"
+    },
+    {
+      "field": "history",
+      "url": "https://www.sailingworld.com/?p=71987"
+    }
+  ],
+  "notes": "Converted from Sailing World imperial figures: LOA 62 ft, beam 28 ft, draft 8 ft 6 in boards down (2 ft boards up), displacement 26,000 lb. Sailing World lists mainsail 377.2 sq ft and jib 170.5 sq ft, which look too small for a 62 ft catamaran, so sail area is left null. Hull count is from 2005 (Sailing World describes a fourth boat; Multihulls World notes three 62s built after Tribe). Builder country here is the build location.",
+  "reviews": [
+    {
+      "publication": "Sailing World",
+      "title": "Gunboat 62 review",
+      "date": "2005-06-07",
+      "url": "https://www.sailingworld.com/?p=71987",
+      "summary": "Tony Bessinger rates Tribe one of the most capable performance cruisers afloat after 18 knots and a calm interior in 40-knot gusts."
+    }
+  ],
+  "builder_key": "Gunboat",
+  "brand": "content/brands/gunboat.json"
+}

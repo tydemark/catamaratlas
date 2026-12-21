@@ -1,0 +1,106 @@
+{
+  "name": "Lagoon 55",
+  "builder": "Lagoon Catamaran",
+  "builder_country": "France",
+  "designer": "Van Peteghem/Lauriot-Prevost (VPLP); exterior Patrick le Quément, interior Nauta Design",
+  "type": "cruising",
+  "first_year": 2021,
+  "loa_m": 16.56,
+  "beam_m": 9.0,
+  "draft_m": 1.55,
+  "displacement_kg": 27700.0,
+  "sail_area_m2": 181.0,
+  "cabins": "4-6",
+  "history": "The current Lagoon 55 arrived in 2021 as a large cruiser aimed at both private owners and charter, with an en suite head in every cabin. It reuses the name of Lagoon's very first production catamaran, a 1987 design of which about 20 were built. In its launch year it collected a British Yachting Award and an Oceanway China Yacht Award.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_55"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_55"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_55"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_55"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_55"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_55"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_55"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_55"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_55"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_55"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_55"
+    }
+  ],
+  "notes": "This is the 2021 model, not the 1987 Lagoon 55. Wikipedia says it was still in production in 2023, so last_year is left null. sail_area_m2 is the upwind total.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "The Lagoon 55: Built for the Long Haul",
+      "date": "2022-09-06",
+      "url": "https://www.cruisingworld.com/sailboats/lagoon-55-sailboat-review/",
+      "summary": "Mark Pillsbury rates the 55 as a striking, comfortable passagemaker that works equally well for private owners and for charter."
+    }
+  ],
+  "builder_key": "Lagoon",
+  "layout": {
+    "cabins": "4 to 6",
+    "berths": "8 to 16",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://catamarans-lagoon.com/boats/lagoon-55"
+      },
+      {
+        "field": "berths",
+        "url": "https://catamarans-lagoon.com/boats/lagoon-55"
+      }
+    ],
+    "notes": "Builder page Versions section shows lower deck, main deck and flybridge layouts, including the 6-cabin Millenium version.",
+    "layout_url": "https://catamarans-lagoon.com/boats/lagoon-55",
+    "layout_url_label": "Lagoon 55 versions on catamarans-lagoon.com"
+  },
+  "brand": "content/brands/lagoon.json",
+  "commons_category": "Category:Lagoon 55",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Bordeaux_-_33100_-_2026.07.04_-_Lagoon_55_%C2%A9_Anthony_Levrot.jpg/960px-Bordeaux_-_33100_-_2026.07.04_-_Lagoon_55_%C2%A9_Anthony_Levrot.jpg",
+      "commons_file": "Bordeaux - 33100 - 2026.07.04 - Lagoon 55 © Anthony Levrot.jpg",
+      "width": 6000,
+      "height": 4000,
+      "credit": "Anthony Levrot",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bordeaux_-_33100_-_2026.07.04_-_Lagoon_55_©_Anthony_Levrot.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

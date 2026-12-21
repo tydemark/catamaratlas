@@ -1,0 +1,55 @@
+{
+  "name": "Woods Eclipse",
+  "builder": "Woods Designs (prototype); amateur builders from plans",
+  "builder_country": "United Kingdom",
+  "designer": "Richard Woods",
+  "type": "performance cruising",
+  "loa_m": 9.9,
+  "beam_m": 5.9,
+  "draft_m": 1.7,
+  "displacement_kg": 2750.0,
+  "sail_area_m2": 57.0,
+  "history": "Richard Woods built the Eclipse prototype for his own use, and it won the 2002 Round the Island race before leaving the UK late that year. It went on to sail more than 15,000 miles to the Caribbean and North America, with a reported top speed of 21 knots. Plans are sold for amateur building, including a hard-chine plywood version.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://sailingcatamarans.com/index.php/designs-2/5-catamarans-over-40ft/184-eclipse"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailingcatamarans.com/index.php/designs-2/5-catamarans-over-40ft/184-eclipse"
+    },
+    {
+      "field": "designer",
+      "url": "https://sailingcatamarans.com/index.php/designs-2/5-catamarans-over-40ft/184-eclipse"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailingcatamarans.com/index.php/designs-2/5-catamarans-over-40ft/184-eclipse"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailingcatamarans.com/index.php/designs-2/5-catamarans-over-40ft/184-eclipse"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailingcatamarans.com/index.php/designs-2/5-catamarans-over-40ft/184-eclipse"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailingcatamarans.com/index.php/designs-2/5-catamarans-over-40ft/184-eclipse"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailingcatamarans.com/index.php/designs-2/5-catamarans-over-40ft/184-eclipse"
+    },
+    {
+      "field": "history",
+      "url": "https://sailingcatamarans.com/index.php/designs-2/5-catamarans-over-40ft/184-eclipse"
+    }
+  ],
+  "notes": "Displacement is empty (2.75 t); loaded 3.7 t. Draft is daggerboards down (0.5 m up); a fixed-keel version draws 0.9 m. LWL 9.45 m. Woods Designs is based in Torpoint, Cornwall.",
+  "reviews": [],
+  "builder_key": "Woods Designs",
+  "brand": "content/brands/woods-designs.json"
+}

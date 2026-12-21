@@ -1,0 +1,37 @@
+{
+  "name": "Twin Vee 240 GFX",
+  "builder": "Twin Vee",
+  "builder_country": "United States",
+  "type": "power",
+  "first_year": 2020,
+  "loa_m": 7.32,
+  "beam_m": 2.64,
+  "draft_m": 0.41,
+  "history": "The 240 GFX is the smallest of the current Twin Vee centre-console catamarans, in production from 2020. Dual-console versions of the same hull are also offered.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://itboat.com/en/model/14070-twin-vee-powercats-240-center-console-gfx-API14/for-sale"
+    },
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/en/model/14070-twin-vee-powercats-240-center-console-gfx-API14/for-sale"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://itboat.com/en/model/14070-twin-vee-powercats-240-center-console-gfx-API14/for-sale"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://itboat.com/en/model/14070-twin-vee-powercats-240-center-console-gfx-API14/for-sale"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://itboat.com/en/model/14070-twin-vee-powercats-240-center-console-gfx-API14/for-sale"
+    }
+  ],
+  "notes": "Centre-console version; 240 Dual Console GFX and SE-X variants exist.",
+  "reviews": [],
+  "brand": "content/brands/twin-vee.json",
+  "builder_key": "Twin Vee"
+}

@@ -1,0 +1,68 @@
+{
+  "name": "Stars & Stripes (1988 catamaran)",
+  "builder": "Robert Delong Boatworks (hulls) and Scaled Composites (wing)",
+  "builder_country": "United States",
+  "designer": "Gino Morelli, Britton Chance Jr., Dave Hubbard and Duncan MacLane",
+  "type": "racing",
+  "first_year": 1988,
+  "last_year": 1988,
+  "loa_m": 18.26,
+  "beam_m": 8.88,
+  "sail_area_m2": 167.0,
+  "cabins": "none",
+  "history": "The San Diego Yacht Club built this 60 ft wing-masted catamaran to defend against Michael Fay's 135 ft monohull KZ1, a Deed of Gift challenge. Dennis Conner won the September 1988 match 2-0 by more than 18 and 21 minutes. A New York court first gave the Cup to New Zealand, but the appeals courts restored San Diego's win in 1989 and 1990.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/Stars_%26_Stripes_88"
+    },
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Stars_%26_Stripes_88"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Stars_%26_Stripes_88"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Stars_%26_Stripes_88"
+    },
+    {
+      "field": "type",
+      "url": "https://en.wikipedia.org/wiki/Stars_%26_Stripes_88"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Stars_%26_Stripes_88"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Stars_%26_Stripes_88"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Stars_%26_Stripes_88"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Stars_%26_Stripes_88"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Stars_%26_Stripes_88"
+    },
+    {
+      "field": "history",
+      "url": "https://www.americascup.com/history/67_A-DEED-OF-GIFT-CHALLENGE"
+    },
+    {
+      "field": "last_year",
+      "url": "https://www.americascup.com/history/67_A-DEED-OF-GIFT-CHALLENGE"
+    }
+  ],
+  "notes": "Metric figures as given by Wikipedia (59.9 ft LOA, 29.1 ft beam, 1,800 sq ft sail). Last year is its America's Cup match year. Wikipedia lists LWL as 16.37 m.",
+  "reviews": [],
+  "builder_key": "Robert Delong Boatworks (hulls) and Scaled Composites (wing)",
+  "brand": "content/brands/robert-delong-boatworks-hulls-and-scaled-composites-wing.json"
+}

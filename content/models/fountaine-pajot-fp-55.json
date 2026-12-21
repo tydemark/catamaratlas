@@ -1,0 +1,93 @@
+{
+  "name": "Fountaine Pajot FP 55",
+  "builder": "Fountaine Pajot",
+  "builder_country": "France",
+  "designer": "Berret-Racoupeau",
+  "type": "cruising",
+  "first_year": 2026,
+  "loa_m": 17.35,
+  "beam_m": 8.8,
+  "draft_m": 1.85,
+  "displacement_kg": 27700.0,
+  "sail_area_m2": 176.0,
+  "cabins": "4-6 plus 2 crew cabins",
+  "history": "The FP 55 arrived in 2026 as the new flagship of Fountaine Pajot's sailing catamaran range, sitting between the FP 51 and the FPY 59S. It is the first flybridge model in that range, with every manoeuvre led to a central helm on the flybridge.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://cyprus-mail.com/2026/08/28/new-releases-from-fountaine-pajot-fp55-and-fp48-analysis-and-comparison"
+    },
+    {
+      "field": "first_year",
+      "url": "https://cyprus-mail.com/2026/08/28/new-releases-from-fountaine-pajot-fp55-and-fp48-analysis-and-comparison"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-fp55/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-fp55/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-fp55/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://cyprus-mail.com/2026/08/28/new-releases-from-fountaine-pajot-fp55-and-fp48-analysis-and-comparison"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-fp55/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-fp55/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-fp55/"
+    }
+  ],
+  "notes": "Length is the builder's hull length; Cyprus Mail (sponsored content) gives 16.98 m. Sail area is upwind (110 m2 main plus 66 m2 genoa); gennaker 146 m2. Displacement from Cyprus Mail; builder's field is blank. First year is the Open Days 2026 debut. Builder page is inconsistent on whether the forepeak crew cabins are standard or optional.",
+  "reviews": [],
+  "layout": {
+    "cabins": "4 to 6, plus 2 forepeak crew cabins",
+    "heads": "One per cabin",
+    "berths": "8 to 12",
+    "helm": "central flybridge helm",
+    "versions": [
+      "Maestro: owner's suite plus 4 double cabins, 5 bathrooms",
+      "Double Maestro: 2 owner's suites plus 2 guest cabins, 4 bathrooms",
+      "Charter: 6 double cabins, 6 bathrooms"
+    ],
+    "layout_url": "https://www.catamarans-fountaine-pajot.com/catamarans-a-voile/catamaran-fp55/",
+    "layout_url_label": "FP55 versions on catamarans-fountaine-pajot.com",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-fp55/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-fp55/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-fp55/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.catamarans-fountaine-pajot.com/en/sailing-catamarans/catamaran-fp55/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.catamarans-fountaine-pajot.com/catamarans-a-voile/catamaran-fp55/"
+      }
+    ],
+    "notes": "Builder page carries images named for each version but they were not confirmed as plans."
+  },
+  "builder_key": "Fountaine Pajot",
+  "brand": "content/brands/fountaine-pajot.json"
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Sailcraft Comanche 32",
+  "builder": "Iroquois Catamarans",
+  "builder_country": "United Kingdom",
+  "designer": "Rod Macalpine-Downie",
+  "type": "classic cruising",
+  "first_year": 1978,
+  "last_year": 1982,
+  "loa_m": 9.75,
+  "beam_m": 4.22,
+  "draft_m": 0.97,
+  "displacement_kg": 3750.0,
+  "history": "The Comanche 32 was built by Sailcraft in England from 1978 to 1982 as a bigger sister to the Iroquois. It is a pocket cruising catamaran with buoyancy chambers at each corner, made in small numbers.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.catamaransite.com/brand/sailcraft-32-comanche/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.catamaransite.com/brand/sailcraft-32-comanche/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.catamaransite.com/brand/sailcraft-32-comanche/"
+    },
+    {
+      "field": "last_year",
+      "url": "https://www.catamaransite.com/brand/sailcraft-32-comanche/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.catamaransite.com/brand/sailcraft-32-comanche/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.catamaransite.com/brand/sailcraft-32-comanche/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.catamaransite.com/brand/sailcraft-32-comanche/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.catamaransite.com/brand/sailcraft-32-comanche/"
+    }
+  ],
+  "reviews": [],
+  "brand": "content/brands/iroquois-catamarans.json",
+  "builder_key": "Iroquois Catamarans"
+}

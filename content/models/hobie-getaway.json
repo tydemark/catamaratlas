@@ -1,0 +1,120 @@
+{
+  "name": "Hobie Getaway",
+  "builder": "Hobie Cat",
+  "builder_country": "United States",
+  "designer": "Hobie Cat",
+  "type": "beach",
+  "first_year": 2001,
+  "loa_m": 5.05,
+  "beam_m": 2.34,
+  "draft_m": 0.21,
+  "displacement_kg": 176.9,
+  "sail_area_m2": 16.72,
+  "cabins": "none",
+  "history": "Hobie Cat launched the Getaway in 2001 as a rotomoulded polyethylene family cat that can carry around 1,000 lb of people. A mast-top float comes standard to stop it turning turtle, with wing seats and a trapeze as options. Sailing World named it a 2002 Boat of the Year in the recreational racer category.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Getaway"
+    },
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Getaway"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Getaway"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Getaway"
+    },
+    {
+      "field": "type",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Getaway"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Getaway"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Getaway"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Getaway"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Getaway"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Getaway"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Getaway"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Getaway"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Getaway"
+    }
+  ],
+  "notes": "LOA is the original 16.58 ft; Wikipedia says a 2017 redesign took it to 17.00 ft (5.18 m). Draft is the spec figure, rudders down. Still in production as of 2021 per Wikipedia.",
+  "reviews": [
+    {
+      "publication": "Sailing World",
+      "title": "Hobie Getaway: 2002 BOTY Recreational Racer",
+      "date": "2001-10-25",
+      "url": "https://www.sailingworld.com/sailboats/hobie-getaway-2002-boty-recreational-racer/",
+      "summary": "Judges found the roto-moulded Getaway fast, easy and stable in waves, at a base price of $5,595."
+    }
+  ],
+  "builder_key": "Hobie Cat",
+  "brand": "content/brands/hobie-cat.json",
+  "commons_category": "Category:Hobie Getaway",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Calpe03.jpg/960px-Calpe03.jpg",
+      "commons_file": "Calpe03.jpg",
+      "width": 1200,
+      "height": 1600,
+      "credit": "William Helsen from Antwerp, Belgium",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Calpe03.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Hobie_Getaway_1054.jpg",
+      "commons_file": "Hobie Getaway 1054.jpg",
+      "width": 906,
+      "height": 1209,
+      "credit": "Ahunt",
+      "licence": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hobie_Getaway_1054.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Hobie_Getaway_1052.jpg/960px-Hobie_Getaway_1052.jpg",
+      "commons_file": "Hobie Getaway 1052.jpg",
+      "width": 1200,
+      "height": 1600,
+      "credit": "Ahunt",
+      "licence": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hobie_Getaway_1052.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

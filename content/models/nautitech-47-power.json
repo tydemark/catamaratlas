@@ -1,0 +1,82 @@
+{
+  "name": "Nautitech 47 Power",
+  "builder": "Nautitech Catamarans",
+  "builder_country": "France",
+  "designer": "Marc Lombard",
+  "type": "power",
+  "first_year": 2018,
+  "loa_m": 14.23,
+  "beam_m": 7.54,
+  "displacement_kg": 15000.0,
+  "cabins": "3-4",
+  "history": "The Nautitech 47 Power was first released in January 2018 as the yard's power catamaran, drawn by its in-house architect Marc Lombard. Its interior and cockpit were later restyled, and it is offered with twin 225 or 300 hp engines.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/technical-specifications/nautitech-catamarans/nautitech-47-power"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/nautitech-catamarans/nautitech-47-power"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.multihulls-world.com/review/motor/nautitech-47-power-remarkable-seakeeping"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/nautitech-catamarans/nautitech-47-power"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/nautitech-catamarans/nautitech-47-power"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/nautitech-catamarans/nautitech-47-power"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.multihulls-world.com/technical-specifications/nautitech-catamarans/nautitech-47-power"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/review/motor/nautitech-47-power-remarkable-seakeeping"
+    }
+  ],
+  "notes": "Draft not listed on the spec sheet opened. Tanks: water 2 x 300 L, fuel 2 x 550 L.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Nautitech 47 Power: Remarkable Seakeeping",
+      "date": "2020-06-16",
+      "url": "https://www.multihulls-world.com/review/motor/nautitech-47-power-remarkable-seakeeping",
+      "summary": "Multihulls World's test of the restyled powercat highlights its seakeeping; the full test is for subscribers."
+    }
+  ],
+  "layout": {
+    "cabins": "4",
+    "heads": "4",
+    "berths": "8",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.theglobesailor.com/nautitech-47-power-specifications-sm5196.html"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.theglobesailor.com/nautitech-47-power-specifications-sm5196.html"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.theglobesailor.com/nautitech-47-power-specifications-sm5196.html"
+      }
+    ],
+    "notes": "Charter site model page with a layout drawing; figures are for the 4-cabin charter version.",
+    "layout_url": "https://www.theglobesailor.com/nautitech-47-power-specifications-sm5196.html",
+    "layout_url_label": "Nautitech 47 Power specs and layout on The Globe Sailor"
+  },
+  "brand": "content/brands/nautitech.json",
+  "builder_key": "Nautitech"
+}

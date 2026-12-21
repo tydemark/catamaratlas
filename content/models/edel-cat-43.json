@@ -1,0 +1,52 @@
+{
+  "name": "Edel Cat 43",
+  "builder": "Edel",
+  "builder_country": "France",
+  "designer": "Maurice Edel",
+  "type": "cruising",
+  "first_year": 1992,
+  "loa_m": 13.0,
+  "beam_m": 7.5,
+  "draft_m": 1.2,
+  "displacement_kg": 7000.0,
+  "sail_area_m2": 108.0,
+  "history": "The Edel Cat 43 is a larger cruising catamaran designed by Maurice Edel and first built in 1992. It has a shoal draft of about 1.2 m for a boat of its size.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://sailboatlab.com/data_sheet/2203/0"
+    },
+    {
+      "field": "designer",
+      "url": "https://sailboatlab.com/data_sheet/2203/0"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatlab.com/data_sheet/2203/0"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatlab.com/data_sheet/2203/0"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailboatlab.com/data_sheet/2203/0"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailboatlab.com/data_sheet/2203/0"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailboatlab.com/data_sheet/2203/0"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailboatlab.com/data_sheet/2203/0"
+    }
+  ],
+  "notes": "LOA 42.65 ft, beam 24.61 ft, draft 3.94 ft as listed.",
+  "reviews": [],
+  "brand": "content/brands/edel.json",
+  "builder_key": "Edel"
+}

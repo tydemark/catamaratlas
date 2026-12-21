@@ -1,0 +1,43 @@
+{
+  "name": "Glacier Bay 2640 Renegade",
+  "builder": "Glacier Bay",
+  "builder_country": "United States",
+  "type": "power",
+  "first_year": 2001,
+  "last_year": 2008,
+  "loa_m": 7.95,
+  "beam_m": 2.67,
+  "draft_m": 0.46,
+  "displacement_kg": 2087.0,
+  "history": "The 2640 Renegade is a dual-console power catamaran that Glacier Bay built from 2001 to 2008. It pairs a fishing cockpit aft with a lounge on the bridge deck, and an SX version had a more cruising-oriented layout.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/2640-renegade-2001-08"
+    },
+    {
+      "field": "last_year",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/2640-renegade-2001-08"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/2640-renegade-2001-08"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/2640-renegade-2001-08"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/2640-renegade-2001-08"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/2640-renegade-2001-08"
+    }
+  ],
+  "notes": "Weight is the listed dry weight of 4,600 lb. Country follows the existing brand record on the site; not stated on the source page.",
+  "reviews": [],
+  "brand": "content/brands/glacier-bay.json",
+  "builder_key": "Glacier Bay"
+}

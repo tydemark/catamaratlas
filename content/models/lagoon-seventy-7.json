@@ -1,0 +1,98 @@
+{
+  "name": "Lagoon Seventy 7",
+  "builder": "Lagoon",
+  "builder_country": "France",
+  "designer": "Van Peteghem/Lauriot-Prevost (VPLP); exterior by Patrick le Quement; interior by Nauta Design",
+  "type": "cruising",
+  "first_year": 2017,
+  "loa_m": 23.84,
+  "beam_m": 11.0,
+  "draft_m": 1.91,
+  "displacement_kg": 63348.0,
+  "sail_area_m2": 335.0,
+  "cabins": "4 to 6",
+  "history": "Unveiled at Dusseldorf in 2017, the Seventy 7 is the largest yacht Lagoon has built, a vacuum-infused flagship usually run by professional crew. Its port hull can be fitted as a cinema, playroom, massage room or conference room, and the owner's suite has a fold-down terrace.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_77"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_77"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_77"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_77"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_77"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_77"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_77"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_77"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_77"
+    }
+  ],
+  "notes": "Also called the Lagoon 77. Sail area is the upwind total. Displacement 63,348 kg per Wikipedia; Trade-a-Boat quotes 56.8 tonnes (likely light ship). The fold-down terrace and Dusseldorf debut come from the boats.com review.",
+  "reviews": [
+    {
+      "publication": "boats.com",
+      "title": "Lagoon SEVENTY 7 Review",
+      "date": "2017-04-17",
+      "url": "https://www.boats.com/reviews/lagoon-seventy-7-review/",
+      "summary": "Zuzana Prochazka found hull one a lavish, eye-catching flagship with a standout owner's stateroom, though she flagged a slippery cabin sole and a price of about 4.6 million US dollars."
+    },
+    {
+      "publication": "Trade-a-Boat",
+      "title": "Review: Lagoon Seventy-7",
+      "url": "https://www.tradeaboat.com.au/news-reviews/8005-review-lagoon-seventy-7",
+      "summary": "Kevin Green found superyacht comfort and a capable sail plan, with its sheer size making tight harbours a challenge."
+    }
+  ],
+  "builder_key": "Lagoon",
+  "layout": {
+    "cabins": "4 to 6",
+    "heads": "4 to 6",
+    "berths": "8 to 12",
+    "helm": "twin helm wheels",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-seventy-7"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-seventy-7"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-seventy-7"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-seventy-7"
+      }
+    ],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-seventy-7",
+    "layout_url_label": "Boat-Specs Lagoon Seventy 7 page"
+  },
+  "brand": "content/brands/lagoon.json"
+}

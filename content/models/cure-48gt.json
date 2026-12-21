@@ -1,0 +1,41 @@
+{
+  "name": "Cure 48GT",
+  "builder": "Cure Marine (McConaghy Group)",
+  "builder_country": "Australia",
+  "designer": "Bury Design, developed with McConaghy",
+  "type": "performance cruising",
+  "loa_m": 14.95,
+  "beam_m": 8.1,
+  "displacement_kg": 10500.0,
+  "history": "The 48 was announced in October 2025 as a smaller sister to the Cure 55, aimed at short-handed sailing and living off grid. It was the first model developed under the McConaghy joint venture, with carbon boards, rudders, mast and crossbeam as standard.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://curemarine.com.au/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.sailsmagazine.com.au/cure-new-models/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://curemarine.com.au/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://curemarine.com.au/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/cure-marine/cure-48"
+    },
+    {
+      "field": "history",
+      "url": "https://www.sailsmagazine.com.au/cure-new-models/"
+    }
+  ],
+  "notes": "Builder site lists LOA 14.95 m; Multihulls World lists 15.24 m and beam 8.36 m. Sails Magazine describes an epoxy E-glass hull with carbon reinforcement while the builder site calls the range full carbon. Displacement from Multihulls World, not labelled light or loaded.",
+  "reviews": [],
+  "brand": "content/brands/cure.json",
+  "builder_key": "Cure"
+}

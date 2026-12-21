@@ -1,0 +1,45 @@
+{
+  "name": "Voyage 500",
+  "builder": "Voyage Yachts",
+  "builder_country": "South Africa",
+  "designer": "Alexander Simonis",
+  "type": "cruising",
+  "loa_m": 15.2,
+  "beam_m": 8.3,
+  "displacement_kg": 10300.0,
+  "history": "The Simonis designed Voyage 500 was an earlier flagship, a 15 m charter and bluewater cat with ten berths and twin 40 hp engines. Many served in charter fleets before moving to private owners.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/voyage-yachts/voyage-500"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/voyage-yachts/voyage-500"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/voyage-yachts/voyage-500"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/voyage-yachts/voyage-500"
+    }
+  ],
+  "notes": "Designer listed as A Simonis. Displacement basis not stated. Mainsail alone is 125 m2; total sail area not given. Years of build not confirmed on a page opened.",
+  "reviews": [],
+  "layout": {
+    "berths": "10",
+    "versions": [],
+    "layout_url": "https://www.catamaransite.com/brand/voyage-500/",
+    "layout_url_label": "CatamaranSite Voyage 500 page",
+    "sources": [
+      {
+        "field": "berths",
+        "url": "https://www.multihulls-world.com/technical-specifications/voyage-yachts/voyage-500"
+      }
+    ]
+  },
+  "brand": "content/brands/voyage-yachts.json",
+  "builder_key": "Voyage Yachts"
+}

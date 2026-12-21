@@ -1,0 +1,68 @@
+{
+  "name": "GranOcean W-60",
+  "builder": "GranOcean",
+  "builder_country": "China",
+  "designer": "Howard Apollonio (naval architecture), Gurit SP (engineering), Vripack (interior)",
+  "type": "power",
+  "loa_m": 17.9,
+  "beam_m": 8.7,
+  "draft_m": 1.22,
+  "cabins": "3-4 plus 2 crew (layout dependent)",
+  "history": "The W-60 is the smallest of GranOcean's semi-custom W-Series power catamarans, offered with an open or enclosed flybridge. Buyers choose from owner-suite or four-cabin plans, and the galley can sit up or down, forward or aft.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://granocean.com/w-60/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://granocean.com/w-60/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://granocean.com/w-60/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://granocean.com/w-60/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://granocean.com/w-60/"
+    },
+    {
+      "field": "history",
+      "url": "https://granocean.com/w-60/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boote-magazin.de/en/boats/catamarans/from-china-to-cannes-granocean-unveils-22-metre-catamaran/"
+    }
+  ],
+  "notes": "Builder page gives draft as '4.00 feet / 120 meters' (a typo); 1.22 m is converted from 4.00 ft. A W-60 EVO is being offered for 2028 build slots.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3 (owner suite) or 4 plus 2 crew",
+    "helm": "flybridge (open or enclosed)",
+    "versions": [
+      "Open Flybridge, owner suite",
+      "Open Flybridge, 4 cabins and 2 crew",
+      "Enclosed Flybridge, owner suite"
+    ],
+    "layout_url": "https://granocean.com/w-60/",
+    "layout_url_label": "GranOcean W-60 layouts (builder site)",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://granocean.com/w-60/"
+      },
+      {
+        "field": "versions",
+        "url": "https://granocean.com/w-60/"
+      }
+    ],
+    "notes": "Galley position is customisable (up or down, forward or aft)."
+  },
+  "brand": "content/brands/granocean.json",
+  "builder_key": "GranOcean"
+}

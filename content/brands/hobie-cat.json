@@ -1,0 +1,56 @@
+{
+  "name": "Hobie Cat",
+  "listed": false,
+  "country": "United States; France",
+  "sources": [],
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Base_Nautique_Ile_Grande.JPG/960px-Base_Nautique_Ile_Grande.JPG",
+      "commons_file": "Base Nautique Ile Grande.JPG",
+      "width": 1600,
+      "height": 1202,
+      "credit": "OT Pleumeur Bodou at French Wikivoyage",
+      "licence": "Public domain",
+      "licence_url": "",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Base_Nautique_Ile_Grande.JPG",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Diapos_079.jpg/960px-Diapos_079.jpg",
+      "commons_file": "Diapos 079.jpg",
+      "width": 2362,
+      "height": 3543,
+      "credit": "Enrique Amigo",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Diapos_079.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Catamarans,_Ch%C3%A2t%C3%A9_L%C3%AEzab%C3%A9,_J%C3%A8rri.jpg/960px-Catamarans,_Ch%C3%A2t%C3%A9_L%C3%AEzab%C3%A9,_J%C3%A8rri.jpg",
+      "commons_file": "Catamarans, Châté Lîzabé, Jèrri.jpg",
+      "width": 1442,
+      "height": 574,
+      "credit": "Man vyi",
+      "licence": "Public domain",
+      "licence_url": "",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Catamarans,_Châté_Lîzabé,_Jèrri.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/L'_avant-port_de_La_Rochelle_(8).jpg/960px-L'_avant-port_de_La_Rochelle_(8).jpg",
+      "commons_file": "L' avant-port de La Rochelle (8).jpg",
+      "width": 5319,
+      "height": 3532,
+      "credit": "Jean-Pierre Bazard",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:L'_avant-port_de_La_Rochelle_(8).jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

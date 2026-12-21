@@ -1,0 +1,41 @@
+{
+  "name": "Grainger Raku 44",
+  "builder": "Grainger Designs",
+  "builder_country": "Australia",
+  "designer": "Tony Grainger",
+  "type": "performance cruising",
+  "loa_m": 13.5,
+  "beam_m": 7.16,
+  "displacement_kg": 6260.0,
+  "history": "The Raku 44 sits in the middle of Grainger's Raku series of performance cruising catamarans, offered as plans for kit or custom construction. Grainger refreshed the Raku range around 2018 with new arrangement, build and equipment options.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.graingerdesigns.net/raku-catamarans/raku-44/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.graingerdesigns.net/"
+    },
+    {
+      "field": "type",
+      "url": "https://www.graingerdesigns.net/raku-catamarans/raku-44/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.graingerdesigns.net/raku-catamarans/raku-44/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.graingerdesigns.net/raku-catamarans/raku-44/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.graingerdesigns.net/raku-catamarans/raku-44/"
+    }
+  ],
+  "notes": "Displacement is the design waterline figure (6,260 kg); maximum displacement is listed as 10,611 kg and typical launch weight as 6,177 kg. The spec table on the official page was hard to read, so draft (hull about 0.60 m, daggerboards down about 2.20 m, fixed keel option about 1.15 m) and sail areas (main about 69.25 m2, self-tacking jib about 30.41 m2) are left out of the fields pending a check. Range refresh noted by Multihulls World (2018).",
+  "reviews": [],
+  "brand": "content/brands/grainger-designs.json",
+  "builder_key": "Grainger Designs"
+}

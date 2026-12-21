@@ -1,0 +1,84 @@
+{
+  "name": "Kinetic K6",
+  "builder": "Kinetic Catamarans",
+  "builder_country": "South Africa",
+  "designer": "Simonis Voogd",
+  "type": "performance cruising",
+  "loa_m": 19.1,
+  "beam_m": 9.2,
+  "draft_m": 3.5,
+  "displacement_kg": 22000.0,
+  "history": "The K6 is Kinetic's next-generation all-carbon cruiser, offered on 63 and 67 foot hulls and carrying over the daggerboards and forward cockpit of the KC62 and KC54. It adds hybrid electric drive as standard and a three-helm arrangement for short-handed sailing.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/kinetic-k6-available-with-63-foot-or-67-foot-hulls"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/kinetic-k6-available-with-63-foot-or-67-foot-hulls"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.katamarans.com/kinetic-k6/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/kinetic-k6-available-with-63-foot-or-67-foot-hulls"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/kinetic-k6-available-with-63-foot-or-67-foot-hulls"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/kinetic-k6-available-with-63-foot-or-67-foot-hulls"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/kinetic-k6-available-with-63-foot-or-67-foot-hulls"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/kinetic-k6-available-with-63-foot-or-67-foot-hulls"
+    },
+    {
+      "field": "history",
+      "url": "https://www.katamarans.com/kinetic-k6/"
+    }
+  ],
+  "notes": "LOA is the 63 ft version (62 ft 8 in); the 67 ft version is 20.3 m. Draft is boards down; 1.6 m boards up. Mainsail 142 to 162 m2 depending on version; no total given. Pre-production in 2026.",
+  "reviews": [
+    {
+      "publication": "Katamarans",
+      "title": "Kinetic K6 Review: The New All-Carbon Performance Catamaran from Knysna",
+      "url": "https://www.katamarans.com/kinetic-k6/",
+      "summary": "Previews the two-length carbon K6, noting its hybrid drive and three helms while flagging that performance is untested before launch."
+    }
+  ],
+  "layout": {
+    "berths": "Owner's suite can take a full hull; aft cabins have direct aft access",
+    "helm": "inside forward plus two raised exterior helms",
+    "versions": [
+      "K6-64",
+      "K6-68"
+    ],
+    "sources": [
+      {
+        "field": "berths",
+        "url": "https://www.katamarans.com/kinetic-k6/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.katamarans.com/kinetic-k6/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.kineticcatamarans.com/"
+      }
+    ],
+    "notes": "Kinetic quotes six saloon layouts and ten hull layouts."
+  },
+  "brand": "content/brands/kinetic.json",
+  "builder_key": "Kinetic"
+}

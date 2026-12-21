@@ -1,0 +1,70 @@
+{
+  "name": "Prout Event 34",
+  "builder": "Prout",
+  "builder_country": "United Kingdom",
+  "designer": "Prout",
+  "type": "classic cruising",
+  "loa_m": 10.36,
+  "beam_m": 4.78,
+  "draft_m": 0.83,
+  "displacement_kg": 3999.78,
+  "sail_area_m2": 51.93,
+  "history": "The Event 34 is one of the smaller cruising catamarans in the Prout range and a direct ancestor of the later Escale 39. It is a fibreglass masthead sloop on twin keels with a single 20 hp engine. Examples have crossed oceans, including the Pacific Puddle Jump.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.keelindex.com/boat/event-34-prout"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://uk.boats.com/reviews/prout-45-ocean-ranger-review/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.keelindex.com/boat/event-34-prout"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.keelindex.com/boat/event-34-prout"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.keelindex.com/boat/event-34-prout"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.keelindex.com/boat/event-34-prout"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.keelindex.com/boat/event-34-prout"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.keelindex.com/boat/event-34-prout"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boats.com/reviews/prout-escale-39-cruising-catamaran/"
+    }
+  ],
+  "notes": "keelindex.com gives 1993 as first built, but the 2004 boats.com Escale 39 review (model introduced 1991) names the Event 34 as an earlier design, so first_year is left null. LWL 30.25 ft. Multihulls World's 'Prout 34' sheet is a different, modern boat.",
+  "reviews": [],
+  "builder_key": "Prout",
+  "layout": {
+    "versions": [
+      "Family",
+      "Open Plan"
+    ],
+    "layout_url": "https://www.catamaransite.com/brand/prout-34-event/",
+    "layout_url_label": "CatamaranSite Prout 34 Event page",
+    "sources": [
+      {
+        "field": "versions",
+        "url": "https://katamarans.com/product-tag/prout"
+      }
+    ],
+    "notes": "Only the two version names were found; no public plan drawing located."
+  },
+  "brand": "content/brands/prout.json"
+}

@@ -1,0 +1,93 @@
+{
+  "name": "Bali 4.1",
+  "builder": "Bali Catamarans (Catana Group)",
+  "builder_country": "France",
+  "designer": "Xavier Faÿ",
+  "type": "cruising",
+  "first_year": 2018,
+  "loa_m": 12.69,
+  "beam_m": 6.72,
+  "draft_m": 1.12,
+  "displacement_kg": 8600.0,
+  "sail_area_m2": 81.0,
+  "cabins": "3-4",
+  "history": "Drawn by Xavier Faÿ and built by the Catana Group from 2018, the Bali 4.1 is the brand's entry-size sailing catamaran in the 41-foot class. It is offered with three or four cabins and up to four heads, covering both owner and charter use.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://boat-specs.com/sailing/sailboats/catana/bali-4-1"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://boat-specs.com/sailing/sailboats/catana/bali-4-1"
+    },
+    {
+      "field": "designer",
+      "url": "https://boat-specs.com/sailing/sailboats/catana/bali-4-1"
+    },
+    {
+      "field": "first_year",
+      "url": "https://boat-specs.com/sailing/sailboats/catana/bali-4-1"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://boat-specs.com/sailing/sailboats/catana/bali-4-1"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://boat-specs.com/sailing/sailboats/catana/bali-4-1"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://boat-specs.com/sailing/sailboats/catana/bali-4-1"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://boat-specs.com/sailing/sailboats/catana/bali-4-1"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://boat-specs.com/sailing/sailboats/catana/bali-4-1"
+    },
+    {
+      "field": "cabins",
+      "url": "https://boat-specs.com/sailing/sailboats/catana/bali-4-1"
+    },
+    {
+      "field": "history",
+      "url": "https://boat-specs.com/sailing/sailboats/catana/bali-4-1"
+    }
+  ],
+  "notes": "loa_m is hull length (no separate LOA given). displacement_kg is light displacement. sail_area_m2 is the upwind total (mainsail 48 m2 plus Solent jib 33 m2). Beam is printed ambiguously on the source (22 ft 6 in / 6.72 m); the metric figure is used.",
+  "reviews": [],
+  "builder_key": "Bali",
+  "layout": {
+    "cabins": "3 to 4",
+    "heads": "2 to 4",
+    "berths": "6 to 8",
+    "helm": "single wheel",
+    "versions": [],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-1",
+    "layout_url_label": "Boat-Specs Bali 4.1 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-1"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-1"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-1"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/bali-4-1"
+      }
+    ],
+    "notes": "Aft and forward cockpits. Six layout drawings in the Boat-Specs gallery."
+  },
+  "brand": "content/brands/bali.json"
+}

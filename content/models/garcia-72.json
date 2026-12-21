@@ -1,0 +1,33 @@
+{
+  "name": "Garcia 72",
+  "builder": "Garcia Yachting",
+  "builder_country": "France",
+  "designer": "Berret-Racoupeau Yacht Design",
+  "type": "cruising",
+  "loa_m": 22.9,
+  "beam_m": 10.0,
+  "sail_area_m2": 260.0,
+  "history": "Garcia presented the 72 at the Cannes Yachting Festival in September 2026 as the first of a planned 62, 72 and 82 ft family of aluminium expedition catamarans. It was shown as a design project, with displacement, tankage and price still unpublished.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/garcia-yachts-a-new-range-of-exploration-catamarans"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/garcia-yachts-a-new-range-of-exploration-catamarans"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/garcia-yachts-a-new-range-of-exploration-catamarans"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/garcia-yachts-a-new-range-of-exploration-catamarans"
+    }
+  ],
+  "notes": "Concept stage as of September 2026, not yet built (bateaux.com, 11 Sep 2026). Sail area is mainsail 137 m2 plus solent 123 m2. Hull length 21.3 m.",
+  "reviews": [],
+  "brand": "content/brands/garcia-yachts.json",
+  "builder_key": "Garcia Yachts"
+}

@@ -1,0 +1,122 @@
+{
+  "name": "Fountaine Pajot Salina 48",
+  "builder": "Fountaine Pajot",
+  "builder_country": "France",
+  "designer": "Berret Racoupeau Yachts Design",
+  "type": "cruising",
+  "first_year": 2007,
+  "loa_m": 14.3,
+  "beam_m": 7.7,
+  "draft_m": 1.1,
+  "displacement_kg": 10500.0,
+  "sail_area_m2": 130.0,
+  "cabins": "3-4",
+  "history": "Launched in 2007, the Salina 48 completed Fountaine Pajot's range of that period, sharing styling and build methods with the Orana 44 and turning the saloon athwartships to use the full beam. A Salina 48 Evolution version followed, and the model is now discontinued.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/salina-48"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/salina-48"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/salina-48"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/salina-48"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/salina-48"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/salina-48"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/salina-48"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/salina-48"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/salina-48"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/salina-48"
+    },
+    {
+      "field": "history",
+      "url": "https://www.cruisingworld.com/sailboats/fountaine-pajot-salina-48-mini-review/"
+    }
+  ],
+  "notes": "loa_m is hull length. Displacement is light. Sail area is upwind main (76 m2) plus genoa (54 m2). Wikipedia and sailboatdata.com's builder list give 2010, which may reflect a later version; Cruising World previewed the boat in 2007. The Evolution version is listed on itboat.com (https://itboat.com/shipyards/82-fountaine-pajot).",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Fountaine Pajot Salina 48",
+      "date": "2007-09-12",
+      "url": "https://www.cruisingworld.com/sailboats/fountaine-pajot-salina-48-mini-review/",
+      "summary": "Jeremy McGeary's new-boat preview describes three- and four-cabin layouts and a saloon turned crosswise to exploit the beam."
+    }
+  ],
+  "builder_key": "Fountaine Pajot",
+  "layout": {
+    "cabins": "3 or 4",
+    "heads": "2 to 4",
+    "berths": "6 to 8",
+    "helm": "elevated helm with flybridge-like view",
+    "versions": [
+      "3 cabins",
+      "4 cabins"
+    ],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/salina-48",
+    "layout_url_label": "Boat-Specs Fountaine Pajot Salina 48 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.cruisingworld.com/sailboats/fountaine-pajot-salina-48-mini-review/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.cruisingworld.com/sailboats/fountaine-pajot-salina-48-mini-review/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.cruisingworld.com/sailboats/fountaine-pajot-salina-48-mini-review/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/salina-48"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/salina-48"
+      }
+    ],
+    "notes": "From a short Cruising World preview (Jeremy McGeary, 12 September 2007), which shows no plan. The saloon is turned 90 degrees to use the full beam."
+  },
+  "brand": "content/brands/fountaine-pajot.json",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Catamaran_mod%C3%A8le_Salina_48_(1).JPG/960px-Catamaran_mod%C3%A8le_Salina_48_(1).JPG",
+      "commons_file": "Catamaran modèle Salina 48 (1).JPG",
+      "width": 3168,
+      "height": 4752,
+      "credit": "Jean-Pierre Bazard",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Catamaran_modèle_Salina_48_(1).JPG",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

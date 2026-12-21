@@ -1,0 +1,76 @@
+{
+  "name": "Catalac 11M",
+  "builder": "Catalac",
+  "builder_country": "United Kingdom",
+  "designer": "Tom Lack",
+  "type": "classic cruising",
+  "loa_m": 10.9,
+  "beam_m": 4.7,
+  "draft_m": 0.84,
+  "displacement_kg": 5896.7,
+  "history": "The 11M, also called the Catalac 36, sat between the 10M and the flagship 12M. Like the rest of the range it has an unbroken sheerline, berths on the bridgedeck forward of the saloon and a protected wheel in the aft cockpit.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    }
+  ],
+  "notes": "LWL 28 ft 3 in. Mainsail area is garbled on Wikipedia; genoa 333 sq ft. Production numbers not published.",
+  "reviews": [],
+  "layout": {
+    "cabins": "Two main berths on the bridgedeck forward of the saloon, occasional singles in the hulls",
+    "heads": "1 head and shower",
+    "galley": "down",
+    "helm": "wheel in sheltered aft cockpit",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+      },
+      {
+        "field": "heads",
+        "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+      },
+      {
+        "field": "galley",
+        "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+      },
+      {
+        "field": "helm",
+        "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+      }
+    ],
+    "notes": "Range-wide description from Wikipedia."
+  },
+  "builder_key": "Catalac",
+  "brand": "content/brands/catalac.json"
+}

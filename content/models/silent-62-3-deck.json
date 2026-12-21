@@ -1,0 +1,76 @@
+{
+  "name": "Silent 62 3-Deck",
+  "builder": "Silent Yachts",
+  "builder_country": "Italy",
+  "type": "power",
+  "first_year": 2023,
+  "loa_m": 18.86,
+  "beam_m": 8.99,
+  "draft_m": 0.93,
+  "displacement_kg": 39000.0,
+  "cabins": "4",
+  "history": "The 62 3-Deck grew out of the Silent 60 and was the brand's first model with three deck levels, adding a fixed flybridge of about 50 m2 under a solar T-top. It keeps the 60's drivetrain, good for about 100 nautical miles on battery alone at reduced speed.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://www.yachtbuyer.com/en-us/silent-yachts/heritage"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/silent-62-3-deck-a-long-awaited-launch"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/silent-62-3-deck-a-long-awaited-launch"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/silent-62-3-deck-a-long-awaited-launch"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/silent-62-3-deck-a-long-awaited-launch"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/silent-62-3-deck-a-long-awaited-launch"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/silent-62-3-deck-a-long-awaited-launch"
+    }
+  ],
+  "notes": "Length is given as 'Length' (not stated as LOA). Displacement 39 t (86,000 lb). 286 kWh battery, 17 kWp solar, 2 x 340 kW motors. first_year is the YachtBuyer date for the 62 Closed; the Flybridge version dates from 2021 onward and the Open from 2024.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Silent 62 3-Deck: A long-awaited launch!",
+      "date": "2024-04-10",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/silent-62-3-deck-a-long-awaited-launch",
+      "summary": "Emmanuel van Deth covers the first launch of the triple-deck 62 and the brand's rescue by investor and owner Michael Said."
+    }
+  ],
+  "layout": {
+    "cabins": "4",
+    "versions": [
+      "Flybridge",
+      "3-Deck Open",
+      "3-Deck Closed"
+    ],
+    "layout_url": "https://silent-yachts.com/yacht/60-series-2/",
+    "layout_url_label": "Silent 60 Series plans (incl. 62 3-Deck) on silent-yachts.com",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.multihulls-world.com/news-catamaran-trimaran/silent-62-3-deck-a-long-awaited-launch"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.yachtbuyer.com/en-us/silent-yachts/heritage"
+      }
+    ],
+    "notes": "Top level can be converted into a closed saloon or an owner's suite."
+  },
+  "brand": "content/brands/silent-yachts.json",
+  "builder_key": "Silent Yachts"
+}

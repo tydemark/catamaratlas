@@ -1,0 +1,46 @@
+{
+  "name": "Schionning Arrow 1200",
+  "builder": "Amateur and professional builders from Schionning Designs kits",
+  "builder_country": "Australia",
+  "designer": "Jeff Schionning",
+  "type": "performance cruising",
+  "loa_m": 12.0,
+  "beam_m": 6.5,
+  "displacement_kg": 5000.0,
+  "sail_area_m2": 105.0,
+  "history": "Australian designer Jeff Schionning drew the Arrow 1200 as a small, light and affordable cruiser sold as plans with a pre-cut kit for amateurs and small yards. Hulls and furniture are built from Duflex or Duracore panels with epoxy, and the rig uses a self-tacking jib.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://interestingsailboats.blogspot.com/2014/03/schionning-cats-arrow-1200.html"
+    },
+    {
+      "field": "builder",
+      "url": "https://interestingsailboats.blogspot.com/2014/03/schionning-cats-arrow-1200.html"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://interestingsailboats.blogspot.com/2014/03/schionning-cats-arrow-1200.html"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://interestingsailboats.blogspot.com/2014/03/schionning-cats-arrow-1200.html"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://interestingsailboats.blogspot.com/2014/03/schionning-cats-arrow-1200.html"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://interestingsailboats.blogspot.com/2014/03/schionning-cats-arrow-1200.html"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://interestingsailboats.blogspot.com/2014/03/schionning-cats-arrow-1200.html"
+    }
+  ],
+  "notes": "Figures from a design blog; the blog spells the designer 'Jef'. Sail area is main plus self-tacking jib.",
+  "reviews": [],
+  "builder_key": "Schionning Designs",
+  "brand": "content/brands/schionning-designs.json"
+}

@@ -1,0 +1,82 @@
+{
+  "name": "HopYacht 30",
+  "builder": "HopYacht",
+  "builder_country": "South Africa",
+  "designer": "Du Toit Yacht Design",
+  "type": "cruising",
+  "first_year": 2022,
+  "loa_m": 9.35,
+  "beam_m": 3.44,
+  "draft_m": 0.7,
+  "sail_area_m2": 29.5,
+  "cabins": "1 (forward queen berth)",
+  "history": "The HopYacht 30 launched in 2022 as an entry-level cruising cat with no fossil fuel on board, using two 6 kW electric pods, solar charging and an induction cooktop. A single dhow-inspired genoa keeps sail handling to one winch and one furling line.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hopyacht-30-an-all-electric-catamaran-from-south-africa"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hopyacht-30-an-all-electric-catamaran-from-south-africa"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hopyacht-30-an-all-electric-catamaran-from-south-africa"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hopyacht-30-an-all-electric-catamaran-from-south-africa"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hopyacht-30-an-all-electric-catamaran-from-south-africa"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hopyacht-30-an-all-electric-catamaran-from-south-africa"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.cruisingworld.com/sailboats/meet-the-hopyacht-30/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.hopyacht.co.za/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.cruisingworld.com/sailboats/meet-the-hopyacht-30/"
+    }
+  ],
+  "notes": "first_year taken from Multihulls World's November 2022 article reporting the first boat launched.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Meet the HopYacht 30",
+      "date": "2024-05-30",
+      "url": "https://www.cruisingworld.com/sailboats/meet-the-hopyacht-30/",
+      "summary": "Cruising World presents the all-electric 30 as a noteworthy entry-level boat for a cruising couple, with up to eight hours of motoring at 4.2 knots."
+    }
+  ],
+  "layout": {
+    "cabins": "1",
+    "heads": "1",
+    "versions": [],
+    "layout_url": "https://www.catamaransite.com/brand/hopyacht-30/",
+    "layout_url_label": "CatamaranSite HopYacht 30 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.cruisingworld.com/sailboats/meet-the-hopyacht-30/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.cruisingworld.com/sailboats/meet-the-hopyacht-30/"
+      }
+    ],
+    "notes": "Forward cabin with a queen island berth; bathroom on the main deck."
+  },
+  "brand": "content/brands/hopyacht.json",
+  "builder_key": "HopYacht"
+}

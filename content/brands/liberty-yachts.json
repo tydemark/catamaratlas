@@ -1,0 +1,14 @@
+{
+  "name": "Liberty Yachts",
+  "listed": true,
+  "full_name": "Liberty Yachts",
+  "found": true,
+  "country": "Netherlands",
+  "status": "active",
+  "summary": "Liberty Yachts is a Dutch builder of aluminium sailing catamarans. Its first boat, the Liberty 42, is designed to be carried in shipping containers.",
+  "makes": "aluminium sailing catamarans",
+  "sources": [
+    "https://www.katamarans.com/aluminium-sailing-yachts-explorer-catamarans/",
+    "https://www.youtube.com/watch?v=L7LZgeE4kf8"
+  ]
+}

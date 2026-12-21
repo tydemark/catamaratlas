@@ -1,0 +1,132 @@
+{
+  "name": "Lagoon 380",
+  "builder": "Lagoon (Jeanneau's catamaran division, later CNB / Groupe Beneteau)",
+  "builder_country": "France",
+  "designer": "Van Peteghem/Lauriot-Prevost (VPLP)",
+  "type": "cruising",
+  "first_year": 1999,
+  "last_year": 2019,
+  "hulls_built": "about 1,000",
+  "loa_m": 11.55,
+  "beam_m": 6.53,
+  "draft_m": 1.15,
+  "displacement_kg": 7260.0,
+  "sail_area_m2": 82.0,
+  "cabins": "3-4",
+  "history": "Launched in 1999 as a compact cruiser that also suited the charter fleets, the 380 went on to sell around a thousand boats over twenty years. An S2 update in 2003 brought a bigger shower, more stowage, a reworked galley and a double helm seat. It was long described as the world's best-selling catamaran until the Lagoon 42 arrived, and production stopped in 2019.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_380"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_380"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_380"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_380"
+    },
+    {
+      "field": "last_year",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_380"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_380"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_380"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_380"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_380"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_380"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_380"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_380"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_380"
+    }
+  ],
+  "notes": "sail_area_m2 is the upwind total (main + jib).",
+  "reviews": [
+    {
+      "publication": "Practical Sailor",
+      "title": "Lagoon 380 Used Boat Review",
+      "date": "2025-05-07",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/multihulls/lagoon-380-used-boat-review/",
+      "summary": "Marc Robic finds the 380 tough, roomy and easy for a small crew to handle, with sailing performance that is only middling by catamaran standards."
+    }
+  ],
+  "builder_key": "Lagoon",
+  "layout": {
+    "cabins": "3 to 4",
+    "heads": "2",
+    "berths": "6 to 8",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-380"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-380"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-380"
+      }
+    ],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-380",
+    "layout_url_label": "Boat-Specs Lagoon 380 page"
+  },
+  "brand": "content/brands/lagoon.json",
+  "commons_category": "Category:Lagoon 380",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Lagoon_380,_Corvo,_Acores.jpeg/960px-Lagoon_380,_Corvo,_Acores.jpeg",
+      "commons_file": "Lagoon 380, Corvo, Acores.jpeg",
+      "width": 1643,
+      "height": 2262,
+      "credit": "Luissilveira",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lagoon_380,_Corvo,_Acores.jpeg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Chegada_%C3%A0_Ilha_do_Corvo_A%C3%A7ores,_iate_no_Porto_da_Casa,_Vila_Nova_do_Corvo_1,_Arquivo_de_Villa_Maria,_ilha_Terceira,_A%C3%A7ores.JPG/960px-Chegada_%C3%A0_Ilha_do_Corvo_A%C3%A7ores,_iate_no_Porto_da_Casa,_Vila_Nova_do_Corvo_1,_Arquivo_de_Villa_Maria,_ilha_Terceira,_A%C3%A7ores.JPG",
+      "commons_file": "Chegada à Ilha do Corvo Açores, iate no Porto da Casa, Vila Nova do Corvo 1, Arquivo de Villa Maria, ilha Terceira, Açores.JPG",
+      "width": 3872,
+      "height": 2592,
+      "credit": "Luissilveira",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chegada_à_Ilha_do_Corvo_Açores,_iate_no_Porto_da_Casa,_Vila_Nova_do_Corvo_1,_Arquivo_de_Villa_Maria,_ilha_Terceira,_Açores.JPG",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "name": "Hobie 18",
+  "builder": "Hobie Cat",
+  "builder_country": "United States",
+  "designer": "Hobie Alter and Phil Edwards",
+  "type": "beach",
+  "first_year": 1976,
+  "loa_m": 5.49,
+  "beam_m": 2.44,
+  "draft_m": 0.76,
+  "displacement_kg": 181.44,
+  "sail_area_m2": 22.3,
+  "cabins": "none",
+  "history": "Hobie Alter and Phil Edwards designed the Hobie 18 as a two-person one-design racer, first built in 1976. A Magnum version added hiking wing racks that stretch the beam to 12 ft for more trapeze leverage. Ted Turner raced one in 1980 and wondered aloud why such boats had not existed when he was growing up.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/Hobie_18"
+    },
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Hobie_18"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Hobie_18"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Hobie_18"
+    },
+    {
+      "field": "type",
+      "url": "https://en.wikipedia.org/wiki/Hobie_18"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Hobie_18"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Hobie_18"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Hobie_18"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Hobie_18"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Hobie_18"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Hobie_18"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Hobie_18"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Hobie_18"
+    }
+  ],
+  "notes": "Draft is with daggerboards down (7 in with boards up). Now out of production; end year not stated.",
+  "reviews": [],
+  "builder_key": "Hobie Cat",
+  "brand": "content/brands/hobie-cat.json",
+  "commons_category": "Category:Hobie 18",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Hobie_18_Kiel2007.jpg/960px-Hobie_18_Kiel2007.jpg",
+      "commons_file": "Hobie 18 Kiel2007.jpg",
+      "width": 1200,
+      "height": 1454,
+      "credit": "VollwertBIT",
+      "licence": "CC BY-SA 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hobie_18_Kiel2007.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Hobie_18_catamaran_sailboat_7995.jpg/960px-Hobie_18_catamaran_sailboat_7995.jpg",
+      "commons_file": "Hobie 18 catamaran sailboat 7995.jpg",
+      "width": 1042,
+      "height": 1387,
+      "credit": "Ahunt",
+      "licence": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hobie_18_catamaran_sailboat_7995.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Hobie_18_catamaran_sailboat_4985.jpg/960px-Hobie_18_catamaran_sailboat_4985.jpg",
+      "commons_file": "Hobie 18 catamaran sailboat 4985.jpg",
+      "width": 1468,
+      "height": 2092,
+      "credit": "Ahunt",
+      "licence": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hobie_18_catamaran_sailboat_4985.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

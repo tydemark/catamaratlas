@@ -1,0 +1,49 @@
+{
+  "name": "Lightwave 45",
+  "builder": "Lightwave Yachts",
+  "builder_country": "Australia",
+  "type": "cruising",
+  "loa_m": 14.0,
+  "beam_m": 7.3,
+  "draft_m": 1.2,
+  "displacement_kg": 8000.0,
+  "history": "The 45 is the flagship of Lightwave Yachts, the Australian builder founded by Roger Overell. For the company's 25th anniversary in 2020 Overell announced a 2021 update with inverted bows, a reworked coachroof with larger windows and a revised interior on the same platform.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/technical-specifications/lightwave-yachts/lightwave-45"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/lightwave-45-the-same-but-better"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/lightwave-yachts/lightwave-45"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/lightwave-yachts/lightwave-45"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/lightwave-yachts/lightwave-45"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/lightwave-45-the-same-but-better"
+    }
+  ],
+  "notes": "Draft is 4 ft (1.2 m) on skegs. Used listings also show Grande and daggerboard versions with galley up.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Lightwave 45: the same but better",
+      "date": "2020-10-01",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/lightwave-45-the-same-but-better",
+      "summary": "Emmanuel van Deth outlines the 2021 redesign of Lightwave's flagship."
+    }
+  ],
+  "builder_key": "Lightwave Yachts",
+  "brand": "content/brands/lightwave-yachts.json"
+}

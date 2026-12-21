@@ -1,0 +1,63 @@
+{
+  "name": "Nacra 5.0",
+  "builder": "Nacra",
+  "designer": "Roy Seaman",
+  "type": "beach",
+  "first_year": 1985,
+  "loa_m": 5.0,
+  "cabins": "none",
+  "history": "The Nacra 5.0 was a 16 ft two-person boat from Roy Seaman with no daggerboards and a boomless main, built for easy launching off the beach. It is no longer produced.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/Nacra_Sailing"
+    },
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Nacra_Sailing"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Nacra_Sailing"
+    },
+    {
+      "field": "type",
+      "url": "https://en.wikipedia.org/wiki/Nacra_Sailing"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Nacra_Sailing"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Nacra_Sailing"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Nacra_Sailing"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Nacra_Sailing"
+    }
+  ],
+  "notes": "Only the Nacra Sailing article covers this model. Length converted from 16.4 ft.",
+  "reviews": [],
+  "builder_key": "Nacra Sailing",
+  "brand": "content/brands/nacra-sailing.json",
+  "commons_category": "Category:Nacra 5.0",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/NACRA_5.0_2142_Jadebusen.jpg/960px-NACRA_5.0_2142_Jadebusen.jpg",
+      "commons_file": "NACRA 5.0 2142 Jadebusen.jpg",
+      "width": 3988,
+      "height": 2599,
+      "credit": "Jacek Rużyczka",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:NACRA_5.0_2142_Jadebusen.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

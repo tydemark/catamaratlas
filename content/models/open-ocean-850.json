@@ -1,0 +1,37 @@
+{
+  "name": "Open Ocean 850",
+  "builder": "Two Oceans Marine",
+  "builder_country": "South Africa",
+  "designer": "Du Toit Yacht Design",
+  "type": "cruising",
+  "loa_m": 25.0,
+  "beam_m": 11.0,
+  "displacement_kg": 34500.0,
+  "history": "The Open Ocean 850 is a 25 m luxury expedition sailing catamaran built by Two Oceans Marine in Cape Town to a Du Toit design. It is a luxury expedition yacht with an 11 m beam.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/technical-specifications/two-oceans-marine-/open-ocean-850-luxury-expedition-catamaran"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/two-oceans-marine-/open-ocean-850-luxury-expedition-catamaran"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/two-oceans-marine-/open-ocean-850-luxury-expedition-catamaran"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/two-oceans-marine-/open-ocean-850-luxury-expedition-catamaran"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/two-oceans-marine-/open-ocean-850-luxury-expedition-catamaran"
+    }
+  ],
+  "notes": "Listed as Open Ocean 850 Luxury Expedition Catamaran.",
+  "reviews": [],
+  "brand": "content/brands/two-oceans-marine.json",
+  "builder_key": "Two Oceans Marine"
+}

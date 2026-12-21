@@ -1,0 +1,82 @@
+{
+  "name": "Gunboat 60",
+  "builder": "Gunboat",
+  "builder_country": "United States",
+  "designer": "Nigel Irens",
+  "type": "performance cruising",
+  "first_year": 2013,
+  "last_year": 2015,
+  "loa_m": 18.29,
+  "beam_m": 8.59,
+  "draft_m": 2.79,
+  "displacement_kg": 16200.05,
+  "sail_area_m2": 247.03,
+  "cabins": "4 plus crew quarters",
+  "history": "The Gunboat 60 moved the brand from Morrelli & Melvin to Nigel Irens designs and was built under licence in Xiamen, China. It debuted at the Annapolis sailboat show around 2013 and offered optional electric drive alongside twin diesels. Sail's reviewer called it possibly the best Gunboat yet.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://sailmagazine.com/boats/gunboat-60/"
+    },
+    {
+      "field": "builder",
+      "url": "https://sailmagazine.com/boats/gunboat-60/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://itboat.com/models/4540-60"
+    },
+    {
+      "field": "designer",
+      "url": "https://sailmagazine.com/boats/gunboat-60/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/models/4540-60"
+    },
+    {
+      "field": "last_year",
+      "url": "https://itboat.com/models/4540-60"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailmagazine.com/boats/gunboat-60/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailmagazine.com/boats/gunboat-60/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailmagazine.com/boats/gunboat-60/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailmagazine.com/boats/gunboat-60/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailmagazine.com/boats/gunboat-60/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://sailmagazine.com/boats/gunboat-60/"
+    },
+    {
+      "field": "history",
+      "url": "https://sailmagazine.com/boats/gunboat-60/"
+    }
+  ],
+  "notes": "Converted from Sail imperial figures: LOA 60 ft, beam 28 ft 2 in, draft 9 ft 2 in boards down (2 ft 7 in boards up), light-ship displacement 35,715 lb, sail area 2,659 sq ft. itboat gives beam 6.52 m, which conflicts with Sail. Built in Xiamen, China, for US-based Gunboat International.",
+  "reviews": [
+    {
+      "publication": "Sail",
+      "title": "Gunboat 60",
+      "date": "2014-07-10",
+      "url": "https://sailmagazine.com/boats/gunboat-60/",
+      "summary": "Charles J. Doane finds it more stylish than earlier Gunboats and at least their match under sail."
+    }
+  ],
+  "builder_key": "Gunboat",
+  "brand": "content/brands/gunboat.json"
+}

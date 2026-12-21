@@ -1,0 +1,96 @@
+{
+  "name": "Leopard 48",
+  "builder": "Robertson and Caine",
+  "builder_country": "South Africa",
+  "designer": "Simonis Voogd Design",
+  "type": "cruising",
+  "last_year": 2018,
+  "loa_m": 14.75,
+  "beam_m": 7.64,
+  "draft_m": 1.47,
+  "displacement_kg": 17000.0,
+  "sail_area_m2": 144.37,
+  "cabins": "3-4",
+  "history": "The Leopard 48 replaced the earlier Leopard 46 and closely followed the look of the Leopard 44 introduced a year before. Boats.com called it the first Leopard in many years not drawn by Gino Morrelli, with Alex Simonis as naval architect and a second cockpit forward. Built for owners and for The Moorings as the Moorings 4800, it was later replaced by the Leopard 50.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://sailboatdata.com/sailboat/leopard-48/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailboatdata.com/builder/robertson-caine/"
+    },
+    {
+      "field": "designer",
+      "url": "https://sailboatdata.com/sailboat/leopard-48/"
+    },
+    {
+      "field": "last_year",
+      "url": "https://sailboatdata.com/sailboat/leopard-48/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatdata.com/sailboat/leopard-48/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailboatdata.com/sailboat/leopard-48/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailboatdata.com/sailboat/leopard-48/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailboatdata.com/sailboat/leopard-48/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailboatdata.com/sailboat/leopard-48/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boats.com/reviews/leopard-48-two-cockpits-are-better-than-one/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boats.com/reviews/leopard-48-two-cockpits-are-better-than-one/"
+    }
+  ],
+  "notes": "First year conflict: sailboatdata.com says 2010, but boats.com called the boat new in January 2013 and said the Leopard 44 came the year before (sailboatdata.com dates the 44 to 2011), so first_year is left null. Designer: sailboatdata.com lists Simonis Voogd; boats.com credits Gino Morrelli with Alex Simonis as naval architect. Sail area is main 90.8 m2 plus genoa 53.7 m2. The forward cockpit detail comes from the boats.com review title and text. Replacement by the Leopard 50 is from the sailboatdata.com Leopard 50 page.",
+  "reviews": [
+    {
+      "publication": "boats.com",
+      "title": "Leopard 48: Two Cockpits Are Better Than One",
+      "date": "2013-01-14",
+      "url": "https://www.boats.com/reviews/leopard-48-two-cockpits-are-better-than-one/",
+      "summary": "Zuzana Prochazka rates it a practical, well-finished twin-cockpit cat for both private owners and charter fleets, logging 10 to 12 knots on a beam reach in 15 knots of breeze."
+    }
+  ],
+  "builder_key": "Leopard",
+  "layout": {
+    "cabins": "4",
+    "heads": "3",
+    "berths": "8 to 10",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.theglobesailor.com/leopard-48-specifications-sm3297.html"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.theglobesailor.com/leopard-48-specifications-sm3297.html"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.theglobesailor.com/leopard-48-specifications-sm3297.html"
+      }
+    ],
+    "layout_url": "https://www.theglobesailor.com/leopard-48-specifications-sm3297.html",
+    "layout_url_label": "GlobeSailor Leopard 48 page",
+    "layout_note": "Charter specification page"
+  },
+  "brand": "content/brands/leopard.json"
+}

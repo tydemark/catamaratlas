@@ -1,0 +1,47 @@
+{
+  "name": "Swisscat S2C 55",
+  "builder": "Swisscat Yachts",
+  "builder_country": "Switzerland",
+  "designer": "Sébastien Schmidt",
+  "type": "performance cruising",
+  "hulls_built": "3",
+  "loa_m": 17.0,
+  "beam_m": 7.65,
+  "displacement_kg": 16450.0,
+  "sail_area_m2": 165.0,
+  "history": "The S2C 55 was one of the first Swisscat models, with three hulls built before the S48 arrived. Early boats were built by a subcontracting yard in Turkey before production moved to Balaruc-les-Bains.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/swisscat-yachts-sa/swiss-s2c-55"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://boatindustry.com/news/23349/swisscat-a-construction-in-the-image-of-swiss-watchmaking"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/swisscat-yachts-sa/swiss-s2c-55"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/swisscat-yachts-sa/swiss-s2c-55"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/swisscat-yachts-sa/swiss-s2c-55"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/swisscat-yachts-sa/swiss-s2c-55"
+    },
+    {
+      "field": "history",
+      "url": "https://boatindustry.com/news/23349/swisscat-a-construction-in-the-image-of-swiss-watchmaking"
+    }
+  ],
+  "notes": "Sail area is mainsail 90 m2 plus genoa 75 m2 (jib 31 m2, gennaker 95 m2). Mast height 24 m.",
+  "reviews": [],
+  "brand": "content/brands/swisscat.json",
+  "builder_key": "Swisscat"
+}

@@ -1,0 +1,54 @@
+{
+  "name": "Catana 471",
+  "builder": "Catana",
+  "builder_country": "France",
+  "designer": "Christophe Barreau",
+  "type": "performance cruising",
+  "loa_m": 14.3,
+  "beam_m": 7.7,
+  "displacement_kg": 10000.0,
+  "history": "The 471 is one of the earlier Catana performance cruisers, drawn by Christophe Barreau with a 14.3 m hull and a 10 t displacement. Catana lists it among past models alongside the 40, 42, 44, 581, 59, 63 and 70.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/catana-sa/catana-471"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/catana-sa/catana-471"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/catana-sa/catana-471"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/catana-sa/catana-471"
+    },
+    {
+      "field": "history",
+      "url": "https://skippers.ch/en/news/sailing-ocean/catana-group-40-years-of-catamaran-passion-109422/"
+    }
+  ],
+  "notes": "Mainsail alone 88 m2; total sail area not given. Production years not confirmed on a page opened.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3 to 6",
+    "heads": "2 to 4",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.catamaransite.com/brand/catana-471/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.catamaransite.com/brand/catana-471/"
+      }
+    ],
+    "layout_url": "https://www.catamaransite.com/brand/catana-471/",
+    "layout_url_label": "CatamaranSite Catana 471 page"
+  },
+  "brand": "content/brands/catana.json",
+  "builder_key": "Catana"
+}

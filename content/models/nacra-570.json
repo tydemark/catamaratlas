@@ -1,0 +1,83 @@
+{
+  "name": "Nacra 570",
+  "builder": "Nacra",
+  "builder_country": "United States",
+  "designer": "Performance Catamarans",
+  "type": "beach",
+  "first_year": 1998,
+  "loa_m": 5.67,
+  "beam_m": 2.5,
+  "displacement_kg": 165.0,
+  "sail_area_m2": 21.0,
+  "cabins": "none",
+  "history": "The Nacra 570 is a recreational and club catamaran with no daggerboards, skegs on each hull and a boomless main with jib. It has twin trapezes and is sold in School, Fun and Sport versions, and a MK2 version followed in 2023.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.boat-specs.com/nacra/nacra-570-sport"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.boat-specs.com/nacra/nacra-570-sport"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boat-specs.com/nacra/nacra-570-sport"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boat-specs.com/nacra/nacra-570-sport"
+    },
+    {
+      "field": "type",
+      "url": "https://www.boat-specs.com/nacra/nacra-570-sport"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Nacra_Sailing"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boat-specs.com/nacra/nacra-570-sport"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boat-specs.com/nacra/nacra-570-sport"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boat-specs.com/nacra/nacra-570-sport"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boat-specs.com/nacra/nacra-570-sport"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boat-specs.com/nacra/nacra-570-sport"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boat-specs.com/nacra/nacra-570-sport"
+    }
+  ],
+  "notes": "Spec page showed the 570 School figures: hull length 18 ft 7 in, beam 8 ft 2 in, light weight 364 lb, upwind sail area 226 sq ft (main 16.4 m2 plus jib 4.6 m2). The spec page lists the builder as US based; Nacra Sailing is now a Dutch company (Wikipedia).",
+  "reviews": [],
+  "builder_key": "Nacra Sailing",
+  "brand": "content/brands/nacra-sailing.json",
+  "commons_category": "Category:Nacra 570",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/NACRA_570_catamaran_sailboat_9773.jpg/960px-NACRA_570_catamaran_sailboat_9773.jpg",
+      "commons_file": "NACRA 570 catamaran sailboat 9773.jpg",
+      "width": 1486,
+      "height": 2227,
+      "credit": "Ahunt",
+      "licence": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:NACRA_570_catamaran_sailboat_9773.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

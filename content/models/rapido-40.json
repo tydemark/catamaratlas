@@ -1,0 +1,38 @@
+{
+  "name": "Rapido 40",
+  "builder": "Rapido Trimarans",
+  "builder_country": "Vietnam",
+  "designer": "Morrelli & Melvin",
+  "type": "trimaran",
+  "loa_m": 12.0,
+  "beam_m": 8.8,
+  "displacement_kg": 4800.0,
+  "sail_area_m2": 97.0,
+  "history": "The Rapido 40 is the entry model of the range, a carbon trimaran offered as a performance cruiser and as a lighter Racer version. Its folding-free wide platform aims to give offshore speed with cruising comfort for two to four people.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://multihulls-world.com/technical-specifications/rapido-trimarans/rapido-40"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://multihulls-world.com/technical-specifications/rapido-trimarans/rapido-40"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://multihulls-world.com/technical-specifications/rapido-trimarans/rapido-40"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://multihulls-world.com/technical-specifications/rapido-trimarans/rapido-40"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://multihulls-world.com/technical-specifications/rapido-trimarans/rapido-40"
+    }
+  ],
+  "notes": "Sail area is mainsail 65 m2 plus jib 32 m2. Racer and Performance Cruiser versions are listed on the builder's site.",
+  "reviews": [],
+  "brand": "content/brands/rapido.json",
+  "builder_key": "Rapido"
+}

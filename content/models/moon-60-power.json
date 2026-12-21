@@ -1,0 +1,82 @@
+{
+  "name": "Moon 60 Power",
+  "builder": "Moon Yacht",
+  "builder_country": "Poland",
+  "type": "power",
+  "first_year": 2023,
+  "loa_m": 18.32,
+  "beam_m": 9.64,
+  "draft_m": 1.64,
+  "displacement_kg": 50000.0,
+  "cabins": "4 plus a crew cabin",
+  "history": "The Moon 60 Power is the yard's first power catamaran, a sister to the Moon 60 sailing model, with the first hull offered for delivery in early 2023. It made its UK debut in London that year through distributor S6 Marine and runs on twin 715 hp Cummins diesels.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.sail-world.com/news/260184/London-debut-of-new-Moon-60-Power-Catamaran"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.sail-world.com/news/260184/London-debut-of-new-Moon-60-Power-Catamaran"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.mby.com/video/moon-power-60-review-adventure-catamaran-127392"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.mby.com/video/moon-power-60-review-adventure-catamaran-127392"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.mby.com/video/moon-power-60-review-adventure-catamaran-127392"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.mby.com/video/moon-power-60-review-adventure-catamaran-127392"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.sail-world.com/news/260184/London-debut-of-new-Moon-60-Power-Catamaran"
+    },
+    {
+      "field": "history",
+      "url": "https://www.mby.com/video/moon-power-60-review-adventure-catamaran-127392"
+    }
+  ],
+  "notes": "Displacement 50 t per Motor Boat & Yachting; Sail-World gives 42 with no unit. Sail-World gives draft 1.65 m.",
+  "reviews": [
+    {
+      "publication": "Motor Boat & Yachting",
+      "title": "Moon Power 60 review: Is this £3.7m adventure cat the next big thing?",
+      "date": "2023-07-13",
+      "url": "https://www.mby.com/video/moon-power-60-review-adventure-catamaran-127392",
+      "summary": "Alex Smith tours the yard's first powercat and singles out its bow deck as a highlight."
+    }
+  ],
+  "layout": {
+    "cabins": "4: master, VIP and two guest cabins, plus a crew cabin in one hull",
+    "heads": "4",
+    "berths": "8 plus 2 crew",
+    "versions": [],
+    "layout_url": "https://yachtway.com/models/moon-yacht-60-power/",
+    "layout_url_label": "YachtWay Moon 60 Power model page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.sail-world.com/news/260184/London-debut-of-new-Moon-60-Power-Catamaran"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtway.com/models/moon-yacht-60-power/"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/models/moon-yacht-60-power/"
+      }
+    ],
+    "notes": "Model page shows the 4-cabin layout."
+  },
+  "brand": "content/brands/moon-yachts.json",
+  "builder_key": "Moon Yachts"
+}

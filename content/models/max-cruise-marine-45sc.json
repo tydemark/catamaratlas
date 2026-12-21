@@ -1,0 +1,69 @@
+{
+  "name": "Max Cruise Marine 45SC",
+  "builder": "Max Cruise Marine",
+  "builder_country": "Vietnam",
+  "designer": "Terry Dewhurst",
+  "type": "performance cruising",
+  "loa_m": 13.8,
+  "beam_m": 7.3,
+  "draft_m": 1.14,
+  "displacement_kg": 7700.0,
+  "sail_area_m2": 103.0,
+  "history": "The 45SC grew out of the 44SC, itself a development of the yard's first boat, the 42SC of 2020, lengthened to carry more load. It is aimed at couples and small families who want speed, with a 12.2:1 hull length-to-beam ratio.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.katamarans.com/max-cruise-marine-catamarans/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.katamarans.com/max-cruise-marine-45sc/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.katamarans.com/max-cruise-marine-45sc/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.katamarans.com/max-cruise-marine-45sc/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.katamarans.com/max-cruise-marine-45sc/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.katamarans.com/max-cruise-marine-45sc/"
+    }
+  ],
+  "notes": "Draft 1.14 m with mini keels, up to 1.77 m. Displacement is light (9.3 t maximum). Sail area is mainsail 66 m2 plus genoa 37 m2. Designer credited from the brand page, which names the founder as the company's designer.",
+  "reviews": [],
+  "layout": {
+    "galley": "up",
+    "helm": "Raised mid-helm, or twin aft helms",
+    "versions": [
+      "Owner",
+      "Mid-helm",
+      "Twin aft helms",
+      "Daggerboards",
+      "Mini keels"
+    ],
+    "sources": [
+      {
+        "field": "galley",
+        "url": "https://www.katamarans.com/max-cruise-marine-45sc/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.katamarans.com/max-cruise-marine-45sc/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.katamarans.com/max-cruise-marine-45sc/"
+      }
+    ],
+    "notes": "The forward guest hull can be a queen cabin, an office, or both."
+  },
+  "brand": "content/brands/max-cruise-marine.json",
+  "builder_key": "Max Cruise Marine"
+}

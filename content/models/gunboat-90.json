@@ -1,0 +1,82 @@
+{
+  "name": "Gunboat 90",
+  "builder": "Gunboat",
+  "builder_country": "South Africa (built in Cape Town)",
+  "designer": "Morrelli & Melvin",
+  "type": "performance cruising",
+  "first_year": 2010,
+  "last_year": 2010,
+  "hulls_built": "1",
+  "loa_m": 29.6,
+  "beam_m": 12.5,
+  "draft_m": 1.58,
+  "displacement_kg": 27000.0,
+  "sail_area_m2": 312.0,
+  "cabins": "4 guest plus crew quarters",
+  "history": "The Gunboat 90 was a one-off superyacht catamaran built in Cape Town in 2010 to a Morrelli & Melvin design. She sleeps eight guests in four cabins plus four crew, and lifting rudders and daggerboards keep her draft shallow.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.northropandjohnson.com/news/brokerage-new-build/tiger-lily-too-gunboat-90-catamaran-for-sale"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.northropandjohnson.com/news/brokerage-new-build/tiger-lily-too-gunboat-90-catamaran-for-sale"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://www.northropandjohnson.com/news/brokerage-new-build/tiger-lily-too-gunboat-90-catamaran-for-sale"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.northropandjohnson.com/news/brokerage-new-build/tiger-lily-too-gunboat-90-catamaran-for-sale"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.northropandjohnson.com/news/brokerage-new-build/tiger-lily-too-gunboat-90-catamaran-for-sale"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.northropandjohnson.com/news/brokerage-new-build/tiger-lily-too-gunboat-90-catamaran-for-sale"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/gunboat/gunboat-90"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/gunboat/gunboat-90"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/gunboat/gunboat-90"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/gunboat/gunboat-90"
+    },
+    {
+      "field": "history",
+      "url": "https://www.northropandjohnson.com/news/brokerage-new-build/tiger-lily-too-gunboat-90-catamaran-for-sale"
+    }
+  ],
+  "notes": "Draft 1.58 m converted from 5.2 ft (boards and rudders up). Sail area is mainsail 187 m2 plus genoa 125 m2. The broker calls her (as Tiger Lily Too) the only Gunboat 90 built; she has also been listed under the name Hanuman, which may be an earlier name (not confirmed).",
+  "reviews": [],
+  "layout": {
+    "cabins": "4 guest",
+    "berths": "8 guests plus 4 crew",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.northropandjohnson.com/news/brokerage-new-build/tiger-lily-too-gunboat-90-catamaran-for-sale"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.multihulls-world.com/technical-specifications/gunboat/gunboat-90"
+      }
+    ]
+  },
+  "brand": "content/brands/gunboat.json",
+  "builder_key": "Gunboat"
+}

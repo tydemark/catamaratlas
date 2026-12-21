@@ -1,0 +1,67 @@
+{
+  "name": "Lerouge Vik 105",
+  "designer": "Erik Lerouge",
+  "type": "cruising",
+  "loa_m": 10.49,
+  "beam_m": 6.31,
+  "displacement_kg": 1900.0,
+  "sail_area_m2": 68.0,
+  "history": "The Vik 105 is one of Lerouge's small Vik catamarans drawn for sandwich or wood-epoxy home building. It keeps the saloon and galley in the starboard hull and puts a double berth in the bridgedeck wing.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://elyd.toile-libre.org/cat_11.htm"
+    },
+    {
+      "field": "designer",
+      "url": "https://elyd.toile-libre.org/cat_11.htm"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://elyd.toile-libre.org/cat_11.htm"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://elyd.toile-libre.org/cat_11.htm"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://elyd.toile-libre.org/cat_11.htm"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://elyd.toile-libre.org/cat_11.htm"
+    },
+    {
+      "field": "history",
+      "url": "https://elyd.toile-libre.org/cat_11.htm"
+    }
+  ],
+  "notes": "Light displacement (2,900 kg loaded). Sail area is mainsail 41 m2 plus jib 27 m2. Keels 0.82 m; daggerboards 0.38 to 1.92 m. Plans for amateur or yard building.",
+  "reviews": [],
+  "layout": {
+    "berths": "Double berth in the bridgedeck wing",
+    "galley": "down",
+    "versions": [
+      "keels",
+      "daggerboards"
+    ],
+    "sources": [
+      {
+        "field": "berths",
+        "url": "https://elyd.toile-libre.org/cat_11.htm"
+      },
+      {
+        "field": "galley",
+        "url": "https://elyd.toile-libre.org/cat_11.htm"
+      },
+      {
+        "field": "versions",
+        "url": "https://elyd.toile-libre.org/cat_11.htm"
+      }
+    ],
+    "notes": "Saloon and galley in the starboard hull."
+  },
+  "brand": "content/brands/erik-lerouge.json",
+  "builder_key": "Erik Lerouge"
+}

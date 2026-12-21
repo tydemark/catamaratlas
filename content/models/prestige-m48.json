@@ -1,0 +1,96 @@
+{
+  "name": "Prestige M48",
+  "builder": "Prestige Yachts (Groupe Beneteau)",
+  "builder_country": "France",
+  "designer": "Camillo Garroni",
+  "type": "power",
+  "first_year": 2022,
+  "loa_m": 14.78,
+  "beam_m": 5.97,
+  "draft_m": 1.09,
+  "cabins": "3 or 4",
+  "history": "The M48 is Prestige's first power catamaran and the first of its M-Line, built at Les Herbiers in France. Italian designer Camillo Garroni was briefed to create a villa on the sea, with a full-beam master stateroom on a twin-hull platform. It premiered at the Cannes Yachting Festival in 2022 on twin 320 hp Volvo Penta D4 diesels.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://passagemaker.com/cruiser-reviews/new-boat-prestige-m48/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://passagemaker.com/cruiser-reviews/new-boat-prestige-m48/"
+    },
+    {
+      "field": "designer",
+      "url": "https://passagemaker.com/cruiser-reviews/new-boat-prestige-m48/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://passagemaker.com/cruiser-reviews/new-boat-prestige-m48/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yachtingmagazine.com/?p=72182"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://passagemaker.com/cruiser-reviews/new-boat-prestige-m48/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.yachtingmagazine.com/?p=72182"
+    },
+    {
+      "field": "cabins",
+      "url": "https://passagemaker.com/cruiser-reviews/new-boat-prestige-m48/"
+    },
+    {
+      "field": "history",
+      "url": "https://passagemaker.com/cruiser-reviews/new-boat-prestige-m48/"
+    }
+  ],
+  "notes": "first_year: PassageMaker (August 2022) describes the Cannes world premiere ahead of a Fort Lauderdale debut that autumn. Beam 19 ft 7 in from PassageMaker; Yachting says '19-plus-foot'. Three cabins standard, four-cabin option.",
+  "reviews": [
+    {
+      "publication": "PassageMaker",
+      "title": "New Boat: Prestige M48",
+      "date": "2022-08-25",
+      "url": "https://passagemaker.com/cruiser-reviews/new-boat-prestige-m48/",
+      "summary": "Jeff Moser introduces Prestige's move into multihulls and Garroni's villa-on-the-sea brief."
+    },
+    {
+      "publication": "Yachting",
+      "title": "Prestige Yachts M48 Reviewed",
+      "date": "2026-01-30",
+      "url": "https://www.yachtingmagazine.com/?p=72182",
+      "summary": "Sam White reviews the three-cabin layout as the first of three Prestige power catamarans."
+    }
+  ],
+  "builder_key": "Prestige",
+  "layout": {
+    "cabins": "3 standard with full-beam master; 4-cabin option",
+    "heads": "3 plus crew head",
+    "berths": "7 plus 1 crew",
+    "versions": [
+      "3 cabins (standard)",
+      "4 cabins (option)"
+    ],
+    "layout_url": "https://yachtway.com/models/prestige-m48/",
+    "layout_url_label": "YachtWay Prestige M48 model page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yachtingmagazine.com/?p=72182"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtway.com/models/prestige-m48/"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/models/prestige-m48/"
+      }
+    ],
+    "notes": "From the existing record; no layout page could be opened this round."
+  },
+  "brand": "content/brands/prestige.json"
+}

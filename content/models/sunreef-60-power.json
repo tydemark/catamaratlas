@@ -1,0 +1,100 @@
+{
+  "name": "Sunreef 60 Power",
+  "builder": "Sunreef Yachts",
+  "designer": "Sunreef Yachts",
+  "type": "power",
+  "first_year": 2012,
+  "loa_m": 18.29,
+  "beam_m": 8.46,
+  "draft_m": 1.91,
+  "cabins": "4 (first generation); 4 to 6 (current)",
+  "history": "The first 60 Sunreef Power launched in mid-2012, offering most of the larger 70's features on a narrower beam better suited to tight marinas. Early boats dropped the interior helm in favour of a semi-open saloon with lounge and bar, and later hulls brought new contemporary interior options. Sunreef has since offered a second generation with a much wider beam, Volvo Penta or Cummins diesels and layouts of up to six cabins.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.yachtbuyer.com/en-us/sunreef-yachts/new/60-sunreef-power"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.yachtbuyer.com/en-us/sunreef-yachts/new/60-sunreef-power"
+    },
+    {
+      "field": "first_year",
+      "url": "https://southernboating.com/boats/power-cats/sunreef-60-power-catamaran/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://southernboating.com/boats/power-cats/sunreef-60-power-catamaran/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://southernboating.com/boats/power-cats/sunreef-60-power-catamaran/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://southernboating.com/boats/power-cats/sunreef-60-power-catamaran/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://southernboating.com/boats/power-cats/sunreef-60-power-catamaran/"
+    },
+    {
+      "field": "history",
+      "url": "https://southernboating.com/boats/power-cats/sunreef-60-power-catamaran/"
+    }
+  ],
+  "notes": "Dimensions are Southern Boating's first-generation figures, converted from 60 ft, 27 ft 9 in and 6 ft 3 in. YachtBuyer's current listing gives LOA 60 ft and beam 35 ft 1 in (10.69 m), 4 to 6 cabins and engines from twin 296 hp to twin 705 hp; YachtBuyer dates the first generation 2012 to 2019. Displacement not listed.",
+  "reviews": [
+    {
+      "publication": "Southern Boating",
+      "title": "Sunreef 60 Power Catamaran",
+      "date": "2014-06-01",
+      "url": "https://southernboating.com/boats/power-cats/sunreef-60-power-catamaran/",
+      "summary": "Profiles the fifth hull, judging it to deliver most of the 70's features on a beam that suits tight marinas."
+    }
+  ],
+  "layout": {
+    "cabins": "Current: 4 standard (master plus 3 doubles, all en suite), 5 or 6 optional; up to 2 crew cabins",
+    "heads": "4 guest heads standard, 6 optional; up to 2 crew heads",
+    "berths": "4 doubles",
+    "galley": "down",
+    "versions": [
+      "Standard: 4 cabins, galley down",
+      "Option: galley up",
+      "Option: 5 cabins, galley down or up",
+      "Option: 6 cabins",
+      "Flybridge: standard or with optional jacuzzi"
+    ],
+    "layout_url": "https://www.yachtbuyer.com/en-us/sunreef-yachts/new/60-sunreef-power",
+    "layout_url_label": "YachtBuyer deck plans",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yachtbuyer.com/en-us/sunreef-yachts/new/60-sunreef-power"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.yachtbuyer.com/en-us/sunreef-yachts/new/60-sunreef-power"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.yachtbuyer.com/en-us/sunreef-yachts/new/60-sunreef-power"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.yachtbuyer.com/en-us/sunreef-yachts/new/60-sunreef-power"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.yachtbuyer.com/en-us/sunreef-yachts/new/60-sunreef-power"
+      },
+      {
+        "field": "layout_url",
+        "url": "https://www.yachtbuyer.com/en-us/sunreef-yachts/new/60-sunreef-power"
+      }
+    ],
+    "notes": "Layout facts are for the current generation. First-generation hull five (Southern Boating) had the galley down aft in the port hull and crew quarters in the starboard forepeak."
+  },
+  "builder_key": "Sunreef",
+  "brand": "content/brands/sunreef.json"
+}

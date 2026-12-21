@@ -1,0 +1,110 @@
+{
+  "name": "Leen 56",
+  "builder": "Leen Trimarans",
+  "builder_country": "France",
+  "designer": "Bernard Nivelt and Pierre Frutschi",
+  "type": "trimaran",
+  "first_year": 2021,
+  "loa_m": 17.1,
+  "beam_m": 8.25,
+  "draft_m": 1.18,
+  "displacement_kg": 18000.0,
+  "cabins": "3 to 6",
+  "history": "Hull 1 of the Leen 56 was launched at La Rochelle in March 2021, the first boat of the new power trimaran brand. It runs on a single Cummins diesel in the main hull with electric pods in each float for manoeuvring and silent running.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/leen-56-hull-1-splashed-at-la-rochelle"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/leen-56-hull-1-splashed-at-la-rochelle"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/leen-56-hull-1-splashed-at-la-rochelle"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/leen-56-hull-1-splashed-at-la-rochelle"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/leen-56-hull-1-splashed-at-la-rochelle"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/leen-56-hull-1-splashed-at-la-rochelle"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/leen-56-hull-1-splashed-at-la-rochelle"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/leen-56-hull-1-splashed-at-la-rochelle"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/leen-56-hull-1-splashed-at-la-rochelle"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/leen-56-hull-1-splashed-at-la-rochelle"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtworld.com/research/leen-56-power-trimaran-boat-review-a-bluewater-cruiser"
+    }
+  ],
+  "notes": "Light displacement. YachtWorld gives draft as 4 ft 5 in (1.35 m) and light displacement 44,000 lb. Power trimaran.",
+  "reviews": [
+    {
+      "publication": "YachtWorld",
+      "title": "LEEN 56 Power Trimaran Boat Review: A Bluewater Cruiser",
+      "date": "2021-10-21",
+      "url": "https://www.yachtworld.com/research/leen-56-power-trimaran-boat-review-a-bluewater-cruiser",
+      "summary": "Zuzana Prochazka finds the concept hard to beat for range, stability and space on a 56 foot hull."
+    }
+  ],
+  "layout": {
+    "cabins": "4 standard, up to 6",
+    "heads": "one per cabin",
+    "berths": "Master and VIP cabins, a double in the port float, and an over-and-under cabin aft",
+    "galley": "up",
+    "helm": "main deck to starboard plus flybridge",
+    "versions": [
+      "4-cabin with garage",
+      "up to 6-cabin"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yachtworld.com/research/leen-56-power-trimaran-boat-review-a-bluewater-cruiser"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.yachtworld.com/research/leen-56-power-trimaran-boat-review-a-bluewater-cruiser"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.yachtworld.com/research/leen-56-power-trimaran-boat-review-a-bluewater-cruiser"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.yachtworld.com/research/leen-56-power-trimaran-boat-review-a-bluewater-cruiser"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.yachtworld.com/research/leen-56-power-trimaran-boat-review-a-bluewater-cruiser"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.yachtworld.com/research/leen-56-power-trimaran-boat-review-a-bluewater-cruiser"
+      }
+    ],
+    "notes": "U-shaped galley on the main deck ahead of the dinette."
+  },
+  "brand": "content/brands/leen.json",
+  "builder_key": "Leen"
+}

@@ -1,0 +1,74 @@
+{
+  "name": "SilverCat 46LUX",
+  "builder": "SilverCat",
+  "builder_country": "United Arab Emirates",
+  "type": "power",
+  "first_year": 2022,
+  "loa_m": 14.3,
+  "beam_m": 4.2,
+  "draft_m": 1.0,
+  "displacement_kg": 16000.0,
+  "cabins": "2",
+  "history": "The 46LUX was the largest first-generation SilverCat, a cruising power catamaran with two guest cabins and an enclosed saloon. It is offered with inboard or outboard power of up to 800 hp per side.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/models/17458-silvercat-boats-46lux"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://itboat.com/models/17458-silvercat-boats-46lux"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://itboat.com/models/17458-silvercat-boats-46lux"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://itboat.com/models/17458-silvercat-boats-46lux"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://itboat.com/models/17458-silvercat-boats-46lux"
+    },
+    {
+      "field": "cabins",
+      "url": "https://itboat.com/models/17458-silvercat-boats-46lux"
+    },
+    {
+      "field": "history",
+      "url": "https://itboat.com/models/17458-silvercat-boats-46lux"
+    }
+  ],
+  "notes": "Displacement at half load; draft is maximum. Fuel 2,271 L.",
+  "reviews": [],
+  "layout": {
+    "cabins": "2 guest cabins",
+    "heads": "2 (one private head per cabin; itboat header lists 3)",
+    "berths": "4, plus 2 on a pull-out saloon bed",
+    "versions": [
+      "Inboard",
+      "Outboard"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://itboat.com/models/17458-silvercat-boats-46lux"
+      },
+      {
+        "field": "heads",
+        "url": "https://itboat.com/models/17458-silvercat-boats-46lux"
+      },
+      {
+        "field": "berths",
+        "url": "https://itboat.com/models/17458-silvercat-boats-46lux"
+      },
+      {
+        "field": "versions",
+        "url": "https://itboat.com/models/17458-silvercat-boats-46lux"
+      }
+    ]
+  },
+  "brand": "content/brands/silvercat-boats.json",
+  "builder_key": "Silvercat Boats"
+}

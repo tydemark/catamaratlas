@@ -1,0 +1,58 @@
+{
+  "name": "Prindle 18",
+  "builder": "Prindle",
+  "builder_country": "United States",
+  "designer": "Geoffrey Prindle",
+  "type": "beach",
+  "first_year": 1977,
+  "last_year": 1983,
+  "hulls_built": "2,300",
+  "loa_m": 5.49,
+  "beam_m": 2.41,
+  "displacement_kg": 152.0,
+  "sail_area_m2": 20.3,
+  "history": "Geoffrey Prindle, a surfboard maker who had raced Hobie 14s, designed the Prindle 18 as a racing beach catamaran. It went into production in 1977 and about 2,300 were built before the straighter-hulled 18-2 replaced it in 1983.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Prindle_18"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Prindle_18"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Prindle_18"
+    },
+    {
+      "field": "last_year",
+      "url": "https://en.wikipedia.org/wiki/Prindle_18"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/Prindle_18"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Prindle_18"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Prindle_18"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Prindle_18"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Prindle_18"
+    }
+  ],
+  "notes": "last_year is when the 18-2 replaced it in the line.",
+  "reviews": [],
+  "brand": "content/brands/prindle.json",
+  "builder_key": "Prindle",
+  "commons_category": "Category:Prindle 18"
+}

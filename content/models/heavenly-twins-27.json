@@ -1,0 +1,60 @@
+{
+  "name": "Heavenly Twins 27",
+  "builder": "Heavenly Cruising Yachts Ltd",
+  "builder_country": "United Kingdom",
+  "designer": "Pat Patterson",
+  "type": "classic cruising",
+  "first_year": 1989,
+  "loa_m": 8.2,
+  "beam_m": 4.2,
+  "displacement_kg": 2850.0,
+  "sail_area_m2": 35.0,
+  "cabins": "3 (large aft double)",
+  "history": "The 27 is a stretched Heavenly Twins 26, lengthened in 1989 to give a large aft double cabin reached through a stoop-through. It keeps Pat Patterson's centre cockpit and twin small engines. The Heavenly Twins line is one of the best-known small British cruising catamarans.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/technical-specifications/heavently-cruising-yachts-ltd/heavenly-twins-27"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/technical-specifications/heavently-cruising-yachts-ltd/heavenly-twins-27"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/heavently-cruising-yachts-ltd/heavenly-twins-27"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.catamaransite.com/brand/heavenly-twins-26/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/heavently-cruising-yachts-ltd/heavenly-twins-27"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/heavently-cruising-yachts-ltd/heavenly-twins-27"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/heavently-cruising-yachts-ltd/heavenly-twins-27"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/heavently-cruising-yachts-ltd/heavenly-twins-27"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.catamaransite.com/brand/heavenly-twins-26/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.catamaransite.com/brand/heavenly-twins-26/"
+    }
+  ],
+  "notes": "Sail area is mainsail 13 + genoa 22 m2 (spinnaker 51 m2). Builder name from the Multihulls World brand section. Engines 2 x 9 hp.",
+  "reviews": [],
+  "builder_key": "Heavenly Cruising Yachts Ltd",
+  "brand": "content/brands/heavenly-cruising-yachts-ltd.json"
+}

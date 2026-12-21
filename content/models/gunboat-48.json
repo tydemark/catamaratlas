@@ -1,0 +1,94 @@
+{
+  "name": "Gunboat 48",
+  "builder": "Gunboat",
+  "builder_country": "United States",
+  "designer": "Morrelli & Melvin",
+  "type": "performance cruising",
+  "first_year": 2004,
+  "last_year": 2009,
+  "hulls_built": "6",
+  "loa_m": 14.73,
+  "beam_m": 7.39,
+  "draft_m": 2.26,
+  "displacement_kg": 9117.21,
+  "sail_area_m2": 102.75,
+  "cabins": "3",
+  "history": "Morrelli & Melvin drew the 48 as a smaller, owner-driven follow-up to Peter Johnstone's Gunboat 62 Tribe. Only six were built between 2004 and 2009, during the years Gunboat produced its boats in South Africa. One became widely known as Vela, the boat surfer John John Florence used for a travel video series.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.cruisingworld.com/sailboats/gunboat-48-both-guns-blazing/"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.cruisingworld.com/sailboats/gunboat-48-both-guns-blazing/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailmagazine.com/boats/boat-review-gunboat-55-2/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.yachtingworld.com/multihull/best-bluewater-multihulls-gunboat-48-135193"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.yachtingworld.com/multihull/best-bluewater-multihulls-gunboat-48-135193"
+    },
+    {
+      "field": "last_year",
+      "url": "https://www.yachtingworld.com/multihull/best-bluewater-multihulls-gunboat-48-135193"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://www.yachtingworld.com/multihull/best-bluewater-multihulls-gunboat-48-135193"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.cruisingworld.com/sailboats/gunboat-48-both-guns-blazing/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.cruisingworld.com/sailboats/gunboat-48-both-guns-blazing/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.cruisingworld.com/sailboats/gunboat-48-both-guns-blazing/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.cruisingworld.com/sailboats/gunboat-48-both-guns-blazing/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.cruisingworld.com/sailboats/gunboat-48-both-guns-blazing/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.cruisingworld.com/sailboats/gunboat-48-both-guns-blazing/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtingworld.com/multihull/best-bluewater-multihulls-gunboat-48-135193"
+    }
+  ],
+  "notes": "Converted from Cruising World imperial figures: LOA 48 ft 4 in, beam 24 ft 3 in, draft 7 ft 5 in boards down (1 ft 1 in boards up), displacement 20,100 lb, sail area 1,106 sq ft. Gunboat was a US company (Wanchese, North Carolina, per Sail) but built its first boats in South Africa (Yachting World). Cabins are two queen staterooms plus a single cabin.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Gunboat 48: Both Guns Blazing",
+      "date": "2007-01-05",
+      "url": "https://www.cruisingworld.com/sailboats/gunboat-48-both-guns-blazing/",
+      "summary": "Herb McCormick calls the 48 a hot-rod cruiser with exceptional build quality and a well-planned deck layout."
+    },
+    {
+      "publication": "Yachting World",
+      "title": "Best bluewater multihulls: Gunboat 48",
+      "date": "2021-11-18",
+      "url": "https://www.yachtingworld.com/multihull/best-bluewater-multihulls-gunboat-48-135193",
+      "summary": "Picks the 48 as a rare, sought-after fast cruiser capable of 300 to 400 mile days."
+    }
+  ],
+  "builder_key": "Gunboat",
+  "brand": "content/brands/gunboat.json"
+}

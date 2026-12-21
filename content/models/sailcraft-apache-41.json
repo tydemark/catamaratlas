@@ -1,0 +1,27 @@
+{
+  "name": "Sailcraft Apache 41",
+  "builder": "Iroquois Catamarans",
+  "builder_country": "United Kingdom",
+  "designer": "Rod Macalpine-Downie",
+  "type": "classic cruising",
+  "loa_m": 12.5,
+  "history": "The Apache is a 41 foot cruiser, the largest of the three Macalpine-Downie catamarans that Sailcraft built alongside the Iroquois and Comanche.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Rod_Macalpine-Downie"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Rod_Macalpine-Downie"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Rod_Macalpine-Downie"
+    }
+  ],
+  "notes": "Only length is confirmed.",
+  "reviews": [],
+  "brand": "content/brands/iroquois-catamarans.json",
+  "builder_key": "Iroquois Catamarans"
+}

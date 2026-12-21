@@ -1,0 +1,63 @@
+{
+  "name": "Prindle 19",
+  "builder": "Performance Catamarans Inc. (Surfglas/Prindle)",
+  "designer": "Richard Loutek",
+  "type": "beach",
+  "first_year": 1985,
+  "loa_m": 5.86,
+  "beam_m": 2.59,
+  "draft_m": 0.63,
+  "displacement_kg": 174.63,
+  "cabins": "none",
+  "history": "Performance Catamarans launched the Prindle 19 in 1985 as a high-performance racer to take on the Tornado and Nacra. Its symmetrical daggerboard hulls broke from the asymmetric hulls then common on beach cats. Hulls were vacuum-bagged over foam core.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-19/"
+    },
+    {
+      "field": "builder",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-19/"
+    },
+    {
+      "field": "designer",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-19/"
+    },
+    {
+      "field": "type",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-19/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-19/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-19/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-19/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-19/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-19/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-19/"
+    },
+    {
+      "field": "history",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-19/"
+    }
+  ],
+  "notes": "Designer per goodoldboat (Richard Loutek), which also ties the boat to Geoffrey Prindle's range; not confirmed by a second source. Draft with boards down. Sail area left null: source only gives computed values.",
+  "reviews": [],
+  "builder_key": "Prindle",
+  "brand": "content/brands/prindle.json"
+}

@@ -1,0 +1,76 @@
+{
+  "name": "Outremer 48",
+  "builder": "Outremer Yachting",
+  "designer": "VPLP Design",
+  "type": "performance cruising",
+  "beam_m": 7.55,
+  "draft_m": 1.25,
+  "displacement_kg": 10500.0,
+  "sail_area_m2": 121.0,
+  "cabins": "3-4",
+  "history": "The Outremer 48 is a VPLP design with styling input from Patrick Le Quément and interiors by Darnet Design. Its wheel pivots into four positions, and a double-facing helm seat lets two people share a watch. Outremer quotes ten possible interior layouts across three- and four-cabin versions, with a forward port cabin that can serve as a double, an office, a workshop or a dressing room.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://catamaran-outremer.com/en/outremer-48/"
+    },
+    {
+      "field": "designer",
+      "url": "https://catamaran-outremer.com/en/outremer-48/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://catamaran-outremer.com/en/outremer-48/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://catamaran-outremer.com/en/outremer-48/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://catamaran-outremer.com/en/outremer-48/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://catamaran-outremer.com/en/outremer-48/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://catamaran-outremer.com/en/outremer-48/"
+    },
+    {
+      "field": "history",
+      "url": "https://catamaran-outremer.com/en/outremer-48/"
+    }
+  ],
+  "notes": "Outremer's page gives no LOA, only a waterline length of 14.63 m and 'just under 15 meters' overall. Draft 1.25 m boards up, 2.25 m boards down. Displacement given as 10.5 / 14.5 t; the lower figure is recorded as light. Sail area is mainsail 86 m2 plus Solent jib 35 m2 (upwind 121 m2). Launch year not confirmed on a page opened. Builder country not stated on the page.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3 or 4",
+    "helm": "single pivoting wheel with double helm seat",
+    "versions": [
+      "3 cabins",
+      "4 cabins",
+      "Ten layouts in all; forward port cabin has five configurations"
+    ],
+    "layout_url": "https://catamaran-outremer.com/en/outremer-48/",
+    "layout_url_label": "Outremer's Outremer 48 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://catamaran-outremer.com/en/outremer-48/"
+      },
+      {
+        "field": "helm",
+        "url": "https://catamaran-outremer.com/en/outremer-48/"
+      },
+      {
+        "field": "versions",
+        "url": "https://catamaran-outremer.com/en/outremer-48/"
+      }
+    ],
+    "notes": "Layout tabs labelled 3 cabines, 4 cabines and deck view. Head count not stated."
+  },
+  "builder_key": "Outremer",
+  "brand": "content/brands/outremer.json"
+}

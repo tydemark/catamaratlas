@@ -1,0 +1,59 @@
+{
+  "name": "Freydis 46",
+  "builder": "Soubise Plaisance",
+  "builder_country": "France",
+  "designer": "Erik Lerouge",
+  "type": "cruising",
+  "beam_m": 7.77,
+  "draft_m": 1.07,
+  "cabins": "3",
+  "history": "The Freydis 46 is a semi-custom bluewater catamaran built in Airex foam sandwich with Kevlar-reinforced hull bottoms and crash boxes in both bows. A hull from 2004 is on the brokerage market, laid out as an owner's version.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihullcompany.com/boat/soubise-plaisance-freydis-46-10089562/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihullcompany.com/boat/soubise-plaisance-freydis-46-10089562/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihullcompany.com/boat/soubise-plaisance-freydis-46-10089562/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.multihullcompany.com/boat/soubise-plaisance-freydis-46-10089562/"
+    }
+  ],
+  "notes": "Beam converted from 25 ft 6 in, draft from 3 ft 6 in (brokerage listing for a 2004 hull). The listing gives LOA as both 47 ft and 49 ft, so LOA is left null. A Multihulls World sheet for an unnumbered 'Freydis' by Lerouge gives 13.95 m LOA, 7.62 m beam and 8.5 t, probably this hull family (the Freydis 2000).",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Freydis 2000: A boat with character",
+      "date": "2020-07-01",
+      "url": "https://www.multihulls-world.com/review/catamaran/freydis-2000-a-boat-with-character",
+      "summary": "Archive review of the Soubise yard's redesigned flagship, which kept and refined the existing boat rather than starting a new design."
+    }
+  ],
+  "layout": {
+    "cabins": "3",
+    "heads": "2",
+    "versions": [
+      "Owner (3 doubles)"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.multihullcompany.com/boat/soubise-plaisance-freydis-46-10089562/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.multihullcompany.com/boat/soubise-plaisance-freydis-46-10089562/"
+      }
+    ],
+    "notes": "Owner's hull has the aft double and a large forward head with separate shower; guest hull has two doubles and a shared head."
+  },
+  "brand": "content/brands/freydis.json",
+  "builder_key": "Freydis"
+}

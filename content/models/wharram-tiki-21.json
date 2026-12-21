@@ -1,0 +1,65 @@
+{
+  "name": "Wharram Tiki 21",
+  "builder": "Home built from plans",
+  "builder_country": "United Kingdom",
+  "designer": "James Wharram Designs",
+  "type": "cruising",
+  "first_year": 1981,
+  "hulls_built": "nearly 1,000 plans sold (to 2015)",
+  "loa_m": 6.4,
+  "beam_m": 3.66,
+  "draft_m": 0.36,
+  "displacement_kg": 358.34,
+  "sail_area_m2": 19.32,
+  "history": "Designed in 1981 as a trailerable coastal cruiser, the Tiki 21 won first prize in Cruising World's Trailable Gunkholer design competition in 1982. Rory McDougall sailed his home-built Cooking Fat around the world between 1991 and 1997, the smallest catamaran known to have circumnavigated. It is built in plywood, glass and epoxy by stitch and glue in about 400 hours.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.wharram.com/tiki21.html"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/James_Wharram"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.wharram.com/tiki21.html"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.wharram.com/tiki21.html"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://www.wharram.com/tiki21.html"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.wharram.com/tiki21.html"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.wharram.com/tiki21.html"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.wharram.com/tiki21.html"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.wharram.com/tiki21.html"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.wharram.com/tiki21.html"
+    },
+    {
+      "field": "history",
+      "url": "https://www.wharram.com/tiki21.html"
+    }
+  ],
+  "notes": "Displacement is the 790 lb empty weight; load capacity adds 1,000 lb. Converted from imperial; Wharram's own metric figures are 0.35 m draft, 360 kg and 19.25 m2.",
+  "reviews": [],
+  "builder_key": "Wharram",
+  "brand": "content/brands/wharram.json"
+}

@@ -1,0 +1,108 @@
+{
+  "name": "Lagoon 39",
+  "builder": "Lagoon",
+  "builder_country": "France",
+  "designer": "Van Peteghem/Lauriot-Prevost (VPLP); interior by Nauta Design",
+  "type": "cruising",
+  "first_year": 2013,
+  "last_year": 2017,
+  "loa_m": 11.7,
+  "beam_m": 6.79,
+  "draft_m": 1.27,
+  "displacement_kg": 11672.0,
+  "sail_area_m2": 75.99,
+  "cabins": "2, 3 or 4",
+  "history": "The 39 paired a VPLP hull with a Nauta Design interior featuring mirrored owner's suites in each hull. Hulls are fibreglass sandwich, solid below the waterline and balsa-cored above. It was built from 2013 to 2017 and replaced by the Lagoon 40.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_39"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_39"
+    },
+    {
+      "field": "last_year",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_39"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_39"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_39"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_39"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_39"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_39"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_39"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_39"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_39"
+    }
+  ],
+  "notes": "Sail area is the upwind total of 818 sq ft converted to 75.99 m2. Number built not stated.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Lagoon 39",
+      "date": "2013-08-30",
+      "url": "https://www.cruisingworld.com/sailboats/lagoon-39-little-big-boat",
+      "summary": "Herb McCormick praised the 39 for a smooth, dry ride, good sailing manners and clever use of space for its length."
+    },
+    {
+      "publication": "boats.com",
+      "title": "Lagoon 39: Versatile and Multifaceted",
+      "date": "2013-01-09",
+      "url": "https://www.boats.com/reviews/lagoon-39-versatile-and-multifaceted/",
+      "summary": "The test singles out the adaptable rig and interior as what sets the 39 apart from other cruising cats."
+    }
+  ],
+  "builder_key": "Lagoon",
+  "layout": {
+    "cabins": "2 to 4",
+    "heads": "2 to 4",
+    "berths": "4 to 12",
+    "helm": "single helm wheel",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-39"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-39"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-39"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-39"
+      }
+    ],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-39",
+    "layout_url_label": "Boat-Specs Lagoon 39 page"
+  },
+  "brand": "content/brands/lagoon.json"
+}

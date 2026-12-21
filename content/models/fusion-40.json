@@ -1,0 +1,91 @@
+{
+  "name": "Fusion 40",
+  "builder": "Fusion Catamarans",
+  "builder_country": "Australia",
+  "designer": "Gary Lidgard",
+  "type": "performance cruising",
+  "loa_m": 12.2,
+  "beam_m": 7.2,
+  "displacement_kg": 7000.0,
+  "cabins": "2-4",
+  "history": "The Fusion 40 was drawn by Gary Lidgard, a New Zealand designer based in Australia, and was conceived from the outset as a kitset project. The kit grew to include a full set of internal bulkheads and computer-cut moulds, so charter operators and private owners could finish boats themselves or have them built professionally. New Zealand boats were built under Fusion Catamarans (NZ) Ltd.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.tradeaboat.co.nz/reviews/0904/fusion-40-catamaran"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://multihulls-world.com/technical-specifications/fusion-catamarans/fusion-40"
+    },
+    {
+      "field": "designer",
+      "url": "https://multihulls-world.com/technical-specifications/fusion-catamarans/fusion-40"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://multihulls-world.com/technical-specifications/fusion-catamarans/fusion-40"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://multihulls-world.com/technical-specifications/fusion-catamarans/fusion-40"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://multihulls-world.com/technical-specifications/fusion-catamarans/fusion-40"
+    },
+    {
+      "field": "cabins",
+      "url": "https://multihulls-world.com/technical-specifications/fusion-catamarans/fusion-40"
+    },
+    {
+      "field": "history",
+      "url": "https://www.tradeaboat.co.nz/reviews/0904/fusion-40-catamaran"
+    }
+  ],
+  "notes": "Trade-a-Boat NZ gives LOA 12 m and displacement 5,750 kg; Multihulls World gives 12.20 m and 7,000 kg (load state not stated for either). Multihulls World lists main 64 m2, jib 24 m2, genoa 60 m2 and spinnaker 82 m2 without saying which headsail is standard, so sail_area_m2 is null. Cabins: Multihulls World lists 2, 3 or 4 doubles. A Fusion 40 Powercat also exists.",
+  "reviews": [
+    {
+      "publication": "Trade-a-Boat NZ",
+      "title": "Fusion 40 Catamaran",
+      "url": "https://www.tradeaboat.co.nz/reviews/0904/fusion-40-catamaran",
+      "summary": "Steve Raea finds a stylish, easy-to-handle performance cruiser with good liveaboard comfort and strong value for its size."
+    }
+  ],
+  "builder_key": "Fusion Cats",
+  "layout": {
+    "cabins": "Master and guest cabins forward, each with ensuite",
+    "heads": "3 (2 ensuites plus a day head aft to port)",
+    "galley": "up",
+    "helm": "twin helm stations",
+    "versions": [
+      "Hull and deck kitset",
+      "Motor-away",
+      "Sail-away"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.tradeaboat.co.nz/reviews/0904/fusion-40-catamaran"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.tradeaboat.co.nz/reviews/0904/fusion-40-catamaran"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.tradeaboat.co.nz/reviews/0904/fusion-40-catamaran"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.tradeaboat.co.nz/reviews/0904/fusion-40-catamaran"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.tradeaboat.co.nz/reviews/0904/fusion-40-catamaran"
+      }
+    ],
+    "notes": "Galley in the saloon to starboard, nav station inside the port companionway (Trade-A-Boat NZ, Steve Raea). Layout options vary."
+  },
+  "brand": "content/brands/fusion-cats.json"
+}

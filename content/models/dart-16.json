@@ -1,0 +1,67 @@
+{
+  "name": "Dart 16",
+  "type": "beach",
+  "first_year": 1997,
+  "loa_m": 4.8,
+  "beam_m": 2.3,
+  "displacement_kg": 125.0,
+  "sail_area_m2": 13.1,
+  "cabins": "none",
+  "history": "The Dart 16 is a one-design two-person beach cat introduced in 1997, built with tough rotomoulded Tecrothene hulls. It has no boom, daggerboards or spreaders, and its kick-up rudders work much like a Hobie 16's. It sails off a Portsmouth Yardstick of 863, and a gennaker is optional.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/Dart_16"
+    },
+    {
+      "field": "type",
+      "url": "https://en.wikipedia.org/wiki/Dart_16"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Dart_16"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Dart_16"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Dart_16"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Dart_16"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Dart_16"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Dart_16"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Dart_16"
+    }
+  ],
+  "notes": "Weight is hull weight. Sail area is main 10.40 m2 plus jib 2.70 m2; spinnaker 11.53 m2. Builder and designer not named on the page.",
+  "reviews": [],
+  "builder_key": "Class rule or one-off build",
+  "brand": "content/brands/class-rule-or-one-off-build.json",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Zaton_Holiday_Resort_2022_P07_Dart_16_catamaran.jpg/960px-Zaton_Holiday_Resort_2022_P07_Dart_16_catamaran.jpg",
+      "commons_file": "Zaton Holiday Resort 2022 P07 Dart 16 catamaran.jpg",
+      "width": 3888,
+      "height": 5184,
+      "credit": "Fallaner",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zaton_Holiday_Resort_2022_P07_Dart_16_catamaran.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

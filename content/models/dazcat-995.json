@@ -1,0 +1,38 @@
+{
+  "name": "Dazcat 995",
+  "builder": "Dazcat",
+  "builder_country": "United Kingdom",
+  "designer": "Darren Newton",
+  "type": "performance cruising",
+  "loa_m": 10.0,
+  "beam_m": 6.1,
+  "displacement_kg": 2600.0,
+  "sail_area_m2": 68.0,
+  "history": "The Dazcat 995 is a 10 m fast cruising catamaran drawn by Darren Newton and built by Multimarine in Cornwall. It also appears as the Dazcat 10m.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/multimarine-composites/dazcat-995"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/multimarine-composites/dazcat-995"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/multimarine-composites/dazcat-995"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/multimarine-composites/dazcat-995"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/multimarine-composites/dazcat-995"
+    }
+  ],
+  "notes": "Sail area is main 46 m2 plus jib 22 m2; gennaker 45 m2 and spinnaker 60 m2 listed separately. Berths 4 to 6. Country follows the existing brand record on the site; not stated on the source page.",
+  "reviews": [],
+  "brand": "content/brands/dazcat.json",
+  "builder_key": "Dazcat"
+}

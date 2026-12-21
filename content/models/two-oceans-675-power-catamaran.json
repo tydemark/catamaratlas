@@ -1,0 +1,47 @@
+{
+  "name": "Two Oceans 675 Power Catamaran",
+  "builder": "Two Oceans Marine",
+  "builder_country": "South Africa",
+  "designer": "Du Toit Yacht Design",
+  "type": "power",
+  "loa_m": 20.52,
+  "beam_m": 9.68,
+  "draft_m": 1.14,
+  "displacement_kg": 39916.0,
+  "cabins": "4 plus crew",
+  "history": "The 675 is a 20.5 m long-range power catamaran built by Two Oceans Marine in Cape Town. It has four guest staterooms and a crew cabin, and a shallow draft for its size.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.hmy.com/two-oceans/675-power-catamaran"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.hmy.com/two-oceans/675-power-catamaran"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.hmy.com/two-oceans/675-power-catamaran"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.hmy.com/two-oceans/675-power-catamaran"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.hmy.com/two-oceans/675-power-catamaran"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.hmy.com/two-oceans/675-power-catamaran"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.hmy.com/two-oceans/675-power-catamaran"
+    }
+  ],
+  "notes": "Length listed as 67 ft 4 in. Weight is the listed gross weight of 88,000 lb.",
+  "reviews": [],
+  "brand": "content/brands/two-oceans-marine.json",
+  "builder_key": "Two Oceans Marine"
+}

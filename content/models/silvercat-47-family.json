@@ -1,0 +1,55 @@
+{
+  "name": "SilverCat 47 Family",
+  "builder": "SilverCat",
+  "builder_country": "United Arab Emirates",
+  "designer": "SilverCat in-house design team",
+  "type": "power",
+  "first_year": 2026,
+  "loa_m": 14.32,
+  "beam_m": 4.92,
+  "draft_m": 0.57,
+  "cabins": "2",
+  "history": "The 47 Family opened SilverCat's second-generation range in 2026, with a wider beam than earlier models and a foam core made partly from recycled PET. It carries outboards of up to 1,600 hp combined and is rated B-Offshore.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.boote-magazin.de/en/boats/catamarans/silvercat-47-family-the-new-generation-of-high-performance-catamarans/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://boattest.com/article/gulf-craft-launches-second-generation-silvercat-power-catamaran-range"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boote-magazin.de/en/boats/catamarans/silvercat-47-family-the-new-generation-of-high-performance-catamarans/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boote-magazin.de/en/boats/catamarans/silvercat-47-family-the-new-generation-of-high-performance-catamarans/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boote-magazin.de/en/boats/catamarans/silvercat-47-family-the-new-generation-of-high-performance-catamarans/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boote-magazin.de/en/boats/catamarans/silvercat-47-family-the-new-generation-of-high-performance-catamarans/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boote-magazin.de/en/boats/catamarans/silvercat-47-family-the-new-generation-of-high-performance-catamarans/"
+    }
+  ],
+  "notes": "first_year is the announcement date (August 2026).",
+  "reviews": [
+    {
+      "publication": "Boote",
+      "title": "SilverCat 47 Family: The new generation of high-performance catamarans",
+      "date": "2026-08-18",
+      "url": "https://www.boote-magazin.de/en/boats/catamarans/silvercat-47-family-the-new-generation-of-high-performance-catamarans/",
+      "summary": "Martin Hager presents the launch of the 47 as a fresh start for SilverCat, noting its wider beam, roomy cockpit and recycled core materials."
+    }
+  ],
+  "brand": "content/brands/silvercat-boats.json",
+  "builder_key": "Silvercat Boats"
+}

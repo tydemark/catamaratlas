@@ -1,0 +1,72 @@
+{
+  "name": "Island Spirit 401",
+  "builder": "Fortuna Catamarans",
+  "builder_country": "South Africa",
+  "designer": "Phil Southwell",
+  "type": "cruising",
+  "first_year": 2004,
+  "last_year": 2006,
+  "loa_m": 11.95,
+  "beam_m": 6.8,
+  "draft_m": 1.07,
+  "displacement_kg": 12700.59,
+  "history": "The Island Spirit 401 is a Phil Southwell design built by Fortuna Catamarans in South Africa. The Island Spirit brand entered the US and Caribbean charter market in 1998, and the 401 was a 2003 Boat of the Year nominee and a Sail magazine Top Ten pick.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.catamaransite.com/brand/fortuna-401-island-spirit/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.catamaransite.com/brand/fortuna-401-island-spirit/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.catamaransite.com/brand/fortuna-401-island-spirit/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.catamaransite.com/brand/fortuna-401-island-spirit/"
+    },
+    {
+      "field": "last_year",
+      "url": "https://www.catamaransite.com/brand/fortuna-401-island-spirit/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.catamaransite.com/brand/fortuna-401-island-spirit/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.catamaransite.com/brand/fortuna-401-island-spirit/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.catamaransite.com/brand/fortuna-401-island-spirit/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.catamaransite.com/brand/fortuna-401-island-spirit/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.catamaransite.com/brand/fortuna-401-island-spirit/"
+    }
+  ],
+  "notes": "Catamaransite's own figures conflict: LOA 40 ft against 11.95 m, beam 23 ft against 6.80 m. Its metric values are used. Draft converted from 3 ft 6 in; displacement converted from 28,000 lb, which looks like a loaded weight. Build years 2004 to 2006 per the page, yet it also says the 401 was a 2003 Boat of the Year nominee, so production likely began earlier. Also sold as the Fortuna 401.",
+  "reviews": [],
+  "layout": {
+    "versions": [],
+    "layout_url": "https://www.catamaransite.com/brand/fortuna-401-island-spirit/",
+    "layout_url_label": "Catamaransite Island Spirit 401 page (four layout drawings)",
+    "sources": [
+      {
+        "field": "layout_url",
+        "url": "https://www.catamaransite.com/brand/fortuna-401-island-spirit/"
+      }
+    ],
+    "notes": "The page carries four layout drawings but no text giving cabin or head counts."
+  },
+  "builder_key": "Fortuna Catamarans",
+  "brand": "content/brands/fortuna-catamarans.json"
+}

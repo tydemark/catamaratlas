@@ -1,0 +1,37 @@
+{
+  "name": "Lightwave 46",
+  "builder": "Lightwave Yachts",
+  "builder_country": "Australia",
+  "type": "performance cruising",
+  "loa_m": 14.0,
+  "beam_m": 7.3,
+  "displacement_kg": 7500.0,
+  "sail_area_m2": 105.0,
+  "history": "The Lightwave 46 is a 14 m performance cruising catamaran from Lightwave Yachts in Australia, larger than the earlier Lightwave 38 and 45. It keeps the builder's emphasis on a light build of about 7.5 tonnes.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://old.itboat.com/en/models/17753-lightwave-yachts-55"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/lightwave-yachts/lightwave-46"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/lightwave-yachts/lightwave-46"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/lightwave-yachts/lightwave-46"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/lightwave-yachts/lightwave-46"
+    }
+  ],
+  "notes": "Sail area is main 75 m2 plus jib 30 m2; a 41.5 m2 genoa is also listed.",
+  "reviews": [],
+  "brand": "content/brands/lightwave-yachts.json",
+  "builder_key": "Lightwave Yachts"
+}

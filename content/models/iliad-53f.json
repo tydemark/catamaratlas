@@ -1,0 +1,78 @@
+{
+  "name": "Iliad 53F",
+  "builder": "Iliad Catamarans",
+  "builder_country": "Australia",
+  "type": "power",
+  "loa_m": 16.35,
+  "beam_m": 7.6,
+  "draft_m": 1.24,
+  "displacement_kg": 24000.0,
+  "cabins": "3",
+  "history": "The 53 is the smallest Iliad, offered as the flybridge 53F, the low-profile 53S sedan for bridge-limited waters, and the 53E hybrid. It cruises at 6 to 8 knots with a range of about 2,500 nm, or tops out near 24 knots with the larger engines.",
+  "sources": [
+    {
+      "field": "loa_m",
+      "url": "https://multihulls-world.com/technical-specifications/iliad-catamarans/iliad-53f"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://multihulls-world.com/technical-specifications/iliad-catamarans/iliad-53f"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.yachtingmagazine.com/yachts/iliad-catamarans-53f-reviewed/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://multihulls-world.com/technical-specifications/iliad-catamarans/iliad-53f"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yachtingmagazine.com/yachts/iliad-catamarans-53f-reviewed/"
+    }
+  ],
+  "notes": "Draft converted from 4 ft 1 in. Yachting magazine gives beam as 25 ft (7.62 m). Cabin count is the reviewed hull's three-stateroom layout; others are possible. Engines twin 440 hp standard, twin 550 hp Cummins on the test boat.",
+  "reviews": [
+    {
+      "publication": "Yachting",
+      "title": "Unveiling the Iliad Catamarans 53F",
+      "date": "2024-10-25",
+      "url": "https://www.yachtingmagazine.com/yachts/iliad-catamarans-53f-reviewed/",
+      "summary": "Marilyn Demartini rates the 53F a customisable, well-equipped midsize power cat with real long-range ability and a dry ride."
+    }
+  ],
+  "layout": {
+    "cabins": "3",
+    "heads": "3",
+    "berths": "7",
+    "helm": "Flybridge (53F) or enclosed sedan (53S)",
+    "versions": [
+      "53F flybridge",
+      "53S sedan",
+      "53E hybrid"
+    ],
+    "layout_url": "https://yachtway.com/brands/iliad-yachts-for-sale/53f/",
+    "layout_url_label": "YachtWay Iliad 53F page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yachtingmagazine.com/yachts/iliad-catamarans-53f-reviewed/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.yachtingmagazine.com/yachts/iliad-catamarans-53f-reviewed/"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtway.com/brands/iliad-yachts-for-sale/53f/"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/brands/iliad-yachts-for-sale/53f/"
+      }
+    ],
+    "notes": "Reviewed hull has the owner's en suite stateroom in the starboard hull and two guest staterooms to port, plus a U-shaped cooking station on the aft deck."
+  },
+  "brand": "content/brands/iliad-catamarans.json",
+  "builder_key": "Iliad Catamarans"
+}

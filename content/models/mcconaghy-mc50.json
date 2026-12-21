@@ -1,0 +1,77 @@
+{
+  "name": "McConaghy MC50",
+  "builder": "McConaghy Boats",
+  "designer": "Jason Ker (Ker Yacht Design)",
+  "type": "performance cruising",
+  "loa_m": 15.3,
+  "beam_m": 8.0,
+  "draft_m": 3.75,
+  "sail_area_m2": 150.0,
+  "cabins": "up to 4",
+  "history": "The MC50 opened McConaghy's line of luxury performance catamarans, which later grew to 60, 77 and 90-foot models. Jason Ker designed it with a flybridge, retracting centreboards, a square-top main and about 60% carbon construction. On early tests it sailed at or above true wind speed in light air despite a full cruising interior.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.boatsonline.com.au/boat-research/mcconaghy/50/2020/70266"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.boatsonline.com.au/boat-research/mcconaghy/50/2020/70266"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boatsonline.com.au/boat-research/mcconaghy/50/2020/70266"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boatsonline.com.au/boat-research/mcconaghy/50/2020/70266"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boatsonline.com.au/boat-research/mcconaghy/50/2020/70266"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boatsonline.com.au/boat-research/mcconaghy/50/2020/70266"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boatsonline.com.au/boat-research/mcconaghy/50/2020/70266"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boatsonline.com.au/boat-research/mcconaghy/50/2020/70266"
+    },
+    {
+      "field": "history",
+      "url": "https://windcheckmagazine.com/article/first-sail-test-review-mcconaghy-mc50-the-first-of-a-new-line-of-luxury-performance-cats-that-can-sail-as-fast-as-the-wind"
+    }
+  ],
+  "notes": "Draft is boards down (1.35 m boards up). Sail area is upwind. Windcheck gives about 15 t fully loaded; no light displacement found. Builder country left null: Windcheck lists bases in New Zealand, Australia and Hong Kong.",
+  "reviews": [
+    {
+      "publication": "WindCheck",
+      "title": "First Sail Test Review: McConaghy MC50",
+      "url": "https://windcheckmagazine.com/article/first-sail-test-review-mcconaghy-mc50-the-first-of-a-new-line-of-luxury-performance-cats-that-can-sail-as-fast-as-the-wind",
+      "summary": "A first-sail report by the founder of a US McConaghy dealer, finding hull one quick in light air for a flybridge cruiser."
+    }
+  ],
+  "builder_key": "McConaghy",
+  "layout": {
+    "galley": "up",
+    "helm": "twin helms on the flybridge",
+    "versions": [],
+    "sources": [
+      {
+        "field": "galley",
+        "url": "https://www.katamarans.com/mcconaghy-mc50/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.katamarans.com/mcconaghy-mc50/"
+      }
+    ],
+    "notes": "Island galley on the main deck in the saloon. Cabin and head counts not stated on the page opened."
+  },
+  "brand": "content/brands/mcconaghy.json"
+}

@@ -1,0 +1,80 @@
+{
+  "name": "C-Cat 38",
+  "builder": "Comar Yachts (C-Catamarans)",
+  "builder_country": "Italy",
+  "designer": "Marc Lombard with the Comar Yachts technical team",
+  "type": "performance cruising",
+  "loa_m": 11.73,
+  "beam_m": 5.84,
+  "draft_m": 0.98,
+  "cabins": "2 or 4",
+  "history": "The C-Cat 38 is a stretched and updated C-Cat 37, 73 cm longer and with larger mainsail and Code 0 areas. It sailed in the 2024 ARC and was named Multihull of the Year in 2025.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.comaryachts.it/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.comaryachts.it/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.nauticexpo.com/prod/comar-yachts/product-20137-613441.html"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.nauticexpo.com/prod/comar-yachts/product-20137-613441.html"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.nauticexpo.com/prod/comar-yachts/product-20137-613441.html"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.nauticexpo.com/prod/comar-yachts/product-20137-613441.html"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.nauticexpo.com/prod/comar-yachts/product-20137-613441.html"
+    },
+    {
+      "field": "history",
+      "url": "https://www.nauticexpo.com/prod/comar-yachts/product-20137-613441.html"
+    }
+  ],
+  "notes": "Draft 0.98 m is boards up; 2.24 m boards down. Launch year not stated on pages read.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "C-Cat 38: lightweight and high performance",
+      "date": "2025-05-26",
+      "url": "https://www.multihulls-world.com/review/catamaran/c-cat-38-lightweight-and-high-performance",
+      "summary": "Multihulls World sails the boat off Miami with Comar's chief executive, who owns the test boat, and presents it as a light, quick cruiser."
+    }
+  ],
+  "layout": {
+    "cabins": "2 or 4",
+    "helm": "twin wheels",
+    "versions": [
+      "2-cabin",
+      "4-cabin"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.nauticexpo.com/prod/comar-yachts/product-20137-613441.html"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.nauticexpo.com/prod/comar-yachts/product-20137-613441.html"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.nauticexpo.com/prod/comar-yachts/product-20137-613441.html"
+      }
+    ]
+  },
+  "brand": "content/brands/c-catamarans.json",
+  "builder_key": "C-Catamarans"
+}

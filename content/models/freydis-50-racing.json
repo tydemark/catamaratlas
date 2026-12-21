@@ -1,0 +1,33 @@
+{
+  "name": "Freydis 50 Racing",
+  "builder": "Tournier Marine",
+  "builder_country": "France",
+  "designer": "Erik Lerouge",
+  "type": "performance cruising",
+  "loa_m": 15.24,
+  "beam_m": 7.8,
+  "displacement_kg": 6500.0,
+  "history": "The Freydis 50 is the lighter, cruiser-racer sister of the 49, with a carbon mast and daggerboards. It shares the 49's beam but sheds about a tonne for faster passages.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://shipyards.marinelink.com/yard/tournier-marine"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://nauticexpo.com/prod/tournier-marine/product-24503-375828.html"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://nauticexpo.com/prod/tournier-marine/product-24503-375828.html"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://nauticexpo.com/prod/tournier-marine/product-24503-375828.html"
+    }
+  ],
+  "notes": "Builder listing gives draft as 0.50 m boards up and 2.55 m boards down. The 6.5 t figure is listed as weight, not stated displacement.",
+  "reviews": [],
+  "brand": "content/brands/freydis.json",
+  "builder_key": "Freydis"
+}

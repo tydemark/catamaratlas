@@ -1,0 +1,87 @@
+{
+  "name": "Neel 48",
+  "builder": "Neel-Trimarans",
+  "builder_country": "France",
+  "designer": "Marc Lombard Yacht Design",
+  "type": "trimaran",
+  "loa_m": 14.75,
+  "beam_m": 8.65,
+  "draft_m": 1.75,
+  "displacement_kg": 11500.0,
+  "sail_area_m2": 134.8,
+  "cabins": "owner's cabin plus 1 or 2 guest cabins",
+  "history": "The Neel 48 replaces the Neel 47 with a reworked, more accessible design, fixed centreboards, a new traveller and a flybridge lounge. Its owner's cabin sits on the saloon level, with one or two guest cabins in the starboard float.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.yacht.de/en/yachts/cruising-yachts/neel-48-setting-sail-on-three-hulls/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yacht.de/en/yachts/cruising-yachts/neel-48-setting-sail-on-three-hulls/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yacht.de/en/yachts/cruising-yachts/neel-48-setting-sail-on-three-hulls/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.yacht.de/en/yachts/cruising-yachts/neel-48-setting-sail-on-three-hulls/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.yacht.de/en/yachts/cruising-yachts/neel-48-setting-sail-on-three-hulls/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.yacht.de/en/yachts/cruising-yachts/neel-48-setting-sail-on-three-hulls/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yacht.de/en/yachts/cruising-yachts/neel-48-setting-sail-on-three-hulls/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yacht.de/en/yachts/cruising-yachts/neel-48-setting-sail-on-three-hulls/"
+    }
+  ],
+  "notes": "Length is the 14.75 m hull length given by YACHT, not a stated LOA. Displacement is the 11.5 t weight. Draft 1.75 m standard or 1.55 m optional. Sail area is mainsail 76.2 m2 plus genoa 58.6 m2. Launch year unclear: YACHT (Oct 2026) names a Grand Pavois debut and brokers list 2026 and 2027 boats. Interior by Piaton Yacht Design.",
+  "reviews": [
+    {
+      "publication": "YACHT (yacht.de)",
+      "title": "Neel 48: Setting sail on three hulls",
+      "date": "2026-10-05",
+      "url": "https://www.yacht.de/en/yachts/cruising-yachts/neel-48-setting-sail-on-three-hulls/",
+      "summary": "Michael Good previews the Neel 48 as a more accessible successor to the 47, with a base price of 898,000 euros net."
+    }
+  ],
+  "layout": {
+    "cabins": "Owner's cabin on the saloon level, 1 or 2 guest cabins to starboard, 2 aft skipper cabins or stowage",
+    "heads": "Owner's en suite in the port float, plus a shared head forward in the two-cabin version",
+    "helm": "raised helm on one side with stairs to the roof lounge",
+    "versions": [
+      "One guest cabin",
+      "Two guest cabins"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yacht.de/en/yachts/cruising-yachts/neel-48-setting-sail-on-three-hulls/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.yacht.de/en/yachts/cruising-yachts/neel-48-setting-sail-on-three-hulls/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.yacht.de/en/yachts/cruising-yachts/neel-48-setting-sail-on-three-hulls/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.yacht.de/en/yachts/cruising-yachts/neel-48-setting-sail-on-three-hulls/"
+      }
+    ]
+  },
+  "brand": "content/brands/neel.json",
+  "builder_key": "Neel"
+}

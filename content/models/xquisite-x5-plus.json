@@ -1,0 +1,47 @@
+{
+  "name": "Xquisite X5 Plus",
+  "builder": "Xquisite Yachts",
+  "builder_country": "South Africa",
+  "type": "cruising",
+  "first_year": 2020,
+  "last_year": 2024,
+  "loa_m": 16.63,
+  "beam_m": 8.0,
+  "draft_m": 1.35,
+  "cabins": "3",
+  "history": "The X5 Plus is an updated and longer development of the Xquisite X5, listed in production from 2020 to 2024. It is a 16.6 m owner's cruising catamaran with three guest cabins.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/sixty-solar-sail-new-from-xquisite"
+    },
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/models/14078-x5-plus"
+    },
+    {
+      "field": "last_year",
+      "url": "https://itboat.com/models/14078-x5-plus"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://itboat.com/models/14078-x5-plus"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://itboat.com/models/14078-x5-plus"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://itboat.com/models/14078-x5-plus"
+    },
+    {
+      "field": "cabins",
+      "url": "https://itboat.com/models/14078-x5-plus"
+    }
+  ],
+  "notes": "Sails listed: main 105 m2, genoa 65 m2, jib 39 m2; no single total given.",
+  "reviews": [],
+  "brand": "content/brands/xquisite-yachts.json",
+  "builder_key": "Xquisite Yachts"
+}

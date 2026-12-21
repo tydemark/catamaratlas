@@ -1,0 +1,132 @@
+{
+  "name": "Seawind 1160",
+  "builder": "Seawind Catamarans",
+  "builder_country": "Australia",
+  "designer": "Richard Ward",
+  "type": "cruising",
+  "first_year": 2004,
+  "last_year": 2012,
+  "hulls_built": "120",
+  "loa_m": 11.6,
+  "beam_m": 6.5,
+  "draft_m": 1.1,
+  "displacement_kg": 7000.0,
+  "sail_area_m2": 74.97,
+  "cabins": "3-4",
+  "history": "Seawind grew out of Richard Ward's Maricat business in Wollongong and became Australia's largest catamaran builder on the strength of the Seawind 1000. The 1160 arrived in late 2004, blending the comfort of the larger 1200 with the 1000's single-level cockpit and saloon joined by folding tri-fold doors. It won Australia's 2005 Boat of the Year and Cruising World's 2007 Best Multihull Cruiser, and production moved to Vietnam in 2010.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/seawind-1160/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/seawind-1160/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/seawind-1160/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/seawind-1160/"
+    },
+    {
+      "field": "last_year",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/seawind-1160/"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/seawind-1160/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/seawind-1160/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/seawind-1160/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/seawind-1160/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/seawind-1160/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/seawind-1160/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.cruisingworld.com/sailboats/seawind-1160-award-winning-concept-and-execution/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/seawind-1160/"
+    }
+  ],
+  "notes": "Cruising World (2007) gives slightly different figures: beam 6.20 m, draft 1.05 m, displacement 6,000 kg, sail area 69.65 m2. Later Deluxe and Lite versions followed.",
+  "reviews": [
+    {
+      "publication": "Practical Sailor",
+      "title": "Seawind 1160 Used Boat Review",
+      "date": "2006-05-12 (updated 2025-06-25)",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/seawind-1160/",
+      "summary": "Rates the open, connected cockpit and saloon highly and finds the boat solidly built for comfort rather than speed, though the styling did not win the reviewer over."
+    },
+    {
+      "publication": "Cruising World",
+      "title": "Seawind 1160",
+      "date": "2007-08-13",
+      "url": "https://www.cruisingworld.com/sailboats/seawind-1160-award-winning-concept-and-execution/",
+      "summary": "Jeremy McGeary's Boat of the Year write-up credits a simple brief carried out with integrity, with the cat matching wind speed on a beam reach and out-pointing a 40-foot monohull."
+    }
+  ],
+  "builder_key": "Seawind",
+  "layout": {
+    "cabins": "Base layout, owner's version or 4-cabin version",
+    "heads": "1 (port, with stand-up shower); second head in 4-cabin layout; owner's version has large head aft with separate shower",
+    "berths": "Doubles at the ends of each hull in 4-cabin layout; athwartships queen forward in owner's version",
+    "galley": "down",
+    "helm": "outboard helm positions in the cockpit",
+    "versions": [
+      "Base layout",
+      "Owner's version",
+      "4-cabin layout"
+    ],
+    "layout_url": "https://www.theglobesailor.com/seawind-1160-specifications-sm1950.html",
+    "layout_url_label": "GlobeSailor Seawind 1160 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/seawind-1160/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/seawind-1160/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/seawind-1160/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/seawind-1160/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/seawind-1160/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/seawind-1160/"
+      }
+    ],
+    "notes": "Galley in the starboard hull. Practical Sailor gives no cabin count for the base layout.",
+    "layout_note": "Charter specification page"
+  },
+  "brand": "content/brands/seawind.json"
+}

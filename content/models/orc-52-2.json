@@ -1,0 +1,64 @@
+{
+  "name": "ORC 52.2",
+  "builder": "ORC (Ocean Rider Catamarans)",
+  "builder_country": "France",
+  "designer": "Barreau/Neuman (naval architecture), Franck Darnet (interior)",
+  "type": "performance cruising",
+  "first_year": 2024,
+  "loa_m": 17.08,
+  "beam_m": 8.2,
+  "draft_m": 1.4,
+  "displacement_kg": 9900.0,
+  "sail_area_m2": 147.0,
+  "history": "The ORC 52.2 is a reworked version of the ORC 50, of which 26 were built, and was presented in 2024 as the first boat to show the influence of the Grand Large Yachting group. Franck Darnet redrew the interior, and new openings in the forward bulkhead improve the view from the helm.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/orc522-the-stamp-of-the-grand-large-group"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.cruisingworld.com/sailboats/orc-52-2-cruising-catamaran/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/orc522-the-stamp-of-the-grand-large-group"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/orc522-the-stamp-of-the-grand-large-group"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/orc522-the-stamp-of-the-grand-large-group"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/orc522-the-stamp-of-the-grand-large-group"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/orc522-the-stamp-of-the-grand-large-group"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/orc522-the-stamp-of-the-grand-large-group"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/orc522-the-stamp-of-the-grand-large-group"
+    }
+  ],
+  "notes": "Draft 1.4 m boards up, 2.85 m boards down. Sail area is mainsail 88 m2 plus genoa 59 m2. First year is the 2024 announcement date.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "ORC Launches Updated 52.2 Cruising Catamaran",
+      "date": "2025-05-21",
+      "url": "https://www.cruisingworld.com/sailboats/orc-52-2-cruising-catamaran/",
+      "summary": "Reports the launch of the updated 52 with a new Darnet interior and owner access to Grand Large Yachting's training and support services."
+    }
+  ],
+  "brand": "content/brands/orc.json",
+  "builder_key": "ORC"
+}

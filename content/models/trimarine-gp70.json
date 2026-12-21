@@ -1,0 +1,85 @@
+{
+  "name": "Trimarine GP70",
+  "builder": "Trimarine",
+  "builder_country": "Portugal",
+  "designer": "VPLP (Patrick le Quément supervising); interior by Jean Yves Carteret",
+  "type": "performance cruising",
+  "first_year": 2023,
+  "loa_m": 21.0,
+  "beam_m": 9.75,
+  "draft_m": 1.6,
+  "displacement_kg": 17500.0,
+  "sail_area_m2": 221.0,
+  "cabins": "3 doubles plus crew cabin",
+  "history": "The GP70 was conceived as a small high-tech series for fast, self-sufficient ocean cruising and was taken on by Trimarine after another yard had first planned to build it. The first boat, Catch Me, was finished in July 2023, and her owner holds the moulds for a limited series.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.vplp.fr/en/?p=20885"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.vplp.fr/en/?p=20885"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/gp70-an-ambitious-vplp-design-soon-to-be-splashed"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/gp70-an-ambitious-vplp-design-soon-to-be-splashed"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/gp70-an-ambitious-vplp-design-soon-to-be-splashed"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/gp70-an-ambitious-vplp-design-soon-to-be-splashed"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/gp70-an-ambitious-vplp-design-soon-to-be-splashed"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/gp70-an-ambitious-vplp-design-soon-to-be-splashed"
+    },
+    {
+      "field": "history",
+      "url": "https://www.vplp.fr/en/?p=20885"
+    }
+  ],
+  "notes": "Displacement is light (23 t laden; VPLP gives a 22 t limit). Sail area is upwind; VPLP gives 219 m2. About 80% carbon sandwich, 2 x 80 kW Yanmar, no generator.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "GP70, an ambitious VPLP design soon to be splashed",
+      "date": "2023-02-14",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/gp70-an-ambitious-vplp-design-soon-to-be-splashed",
+      "summary": "Kim Wellington previews a carbon long-distance cruiser built near Lisbon, light at 17.5 t for its 21 m length."
+    }
+  ],
+  "layout": {
+    "cabins": "owner's hull: 1 double; other hull: 2 guest doubles and 1 crew cabin",
+    "berths": "up to 8 guests and 2 crew",
+    "helm": "twin tillers with bucket seats instead of wheels",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.multihulls-world.com/news-catamaran-trimaran/gp70-an-ambitious-vplp-design-soon-to-be-splashed"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.vplp.fr/en/?p=20885"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.vplp.fr/en/?p=20885"
+      }
+    ]
+  },
+  "brand": "content/brands/trimarine.json",
+  "builder_key": "Trimarine"
+}

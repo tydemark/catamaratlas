@@ -1,0 +1,43 @@
+{
+  "name": "Glacier Bay 3480 Ocean Runner",
+  "builder": "Glacier Bay",
+  "builder_country": "United States",
+  "type": "power",
+  "first_year": 2005,
+  "last_year": 2008,
+  "loa_m": 10.52,
+  "beam_m": 4.04,
+  "draft_m": 1.07,
+  "displacement_kg": 8800.0,
+  "history": "The 3480 Ocean Runner was the largest boat in the Glacier Bay power catamaran range, built from 2005 to 2008. It is an express cruiser with a semi-enclosed pilothouse and a stateroom in each hull. Buyers could choose inboard diesels or twin outboards.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/3480-ocean-runner-2005-08"
+    },
+    {
+      "field": "last_year",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/3480-ocean-runner-2005-08"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/3480-ocean-runner-2005-08"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/3480-ocean-runner-2005-08"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/3480-ocean-runner-2005-08"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/3480-ocean-runner-2005-08"
+    }
+  ],
+  "notes": "Weight is the listed 19,400 lb, not a measured displacement. Country follows the existing brand record on the site; not stated on the source page.",
+  "reviews": [],
+  "brand": "content/brands/glacier-bay.json",
+  "builder_key": "Glacier Bay"
+}

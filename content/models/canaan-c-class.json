@@ -1,0 +1,51 @@
+{
+  "name": "Canaan (C-Class)",
+  "builder_country": "Canada",
+  "designer": "Steve Killing",
+  "type": "racing",
+  "displacement_kg": 158.76,
+  "cabins": "none",
+  "history": "Canaan was the Canadian C-Class wing-sail catamaran of Fred Eaton and Magnus Clarke, designed by Steve Killing for the Little America's Cup after the team's earlier boat Alpha won in 2007. It had more bow volume and rocker than Alpha, rudders hung under the transoms and a taller three-element wing of about 43.5 ft.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://thedailysail.com/dinghy/10/56461/1/little-americas-cup-design-steve-killing-on-canaan"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://thedailysail.com/dinghy/10/56461/1/little-americas-cup-design-steve-killing-on-canaan"
+    },
+    {
+      "field": "designer",
+      "url": "https://thedailysail.com/dinghy/10/56461/1/little-americas-cup-design-steve-killing-on-canaan"
+    },
+    {
+      "field": "type",
+      "url": "https://thedailysail.com/dinghy/10/56461/1/little-americas-cup-design-steve-killing-on-canaan"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://thedailysail.com/dinghy/10/56461/1/little-americas-cup-design-steve-killing-on-canaan"
+    },
+    {
+      "field": "cabins",
+      "url": "https://thedailysail.com/dinghy/10/56461/1/little-americas-cup-design-steve-killing-on-canaan"
+    },
+    {
+      "field": "history",
+      "url": "https://thedailysail.com/dinghy/10/56461/1/little-americas-cup-design-steve-killing-on-canaan"
+    }
+  ],
+  "notes": "Weight is the designer's approximate total of wing plus hull (about 350 lb). C-Class rules cap beam at 14 ft and wing area at 300 sq ft. Builder and launch year not stated; the article dates from August 2010.",
+  "reviews": [
+    {
+      "publication": "The Daily Sail",
+      "title": "Father of Canaan",
+      "date": "2010-08-27",
+      "url": "https://thedailysail.com/dinghy/10/56461/1/little-americas-cup-design-steve-killing-on-canaan",
+      "summary": "James Boyd talks to designer Steve Killing about the hull, wing and rudder changes from Alpha to Canaan."
+    }
+  ],
+  "builder_key": "Class rule or one-off build",
+  "brand": "content/brands/class-rule-or-one-off-build.json"
+}

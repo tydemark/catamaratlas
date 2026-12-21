@@ -1,0 +1,91 @@
+{
+  "name": "Catana Ocean Class",
+  "builder": "Catana",
+  "builder_country": "France",
+  "designer": "Olivier Poncin with the Catana design office",
+  "type": "performance cruising",
+  "first_year": 2020,
+  "loa_m": 15.75,
+  "beam_m": 7.83,
+  "draft_m": 1.17,
+  "displacement_kg": 14700.0,
+  "sail_area_m2": 154.0,
+  "cabins": "3",
+  "history": "Announced in 2020 after two years of design work, the Ocean Class opened a new Catana range after a long period with the 53 as the only model. It keeps deep daggerboards but breaks with three decades of twin outboard helms, moving to a single combined steering and control station. It debuted at the Grand Pavois boat show in La Rochelle.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/technical-specifications/catana-sa/catana-ocean-class"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/technical-specifications/catana-sa/catana-ocean-class"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/catana-ocean-class-the-blue-water-cruiser"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/builder/catana-fra"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/catana-ocean-class-the-blue-water-cruiser"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/catana-sa/catana-ocean-class"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/catana-ocean-class-the-blue-water-cruiser"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/catana-sa/catana-ocean-class"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/catana-sa/catana-ocean-class"
+    },
+    {
+      "field": "cabins",
+      "url": "https://itboat.com/models/14691-ocean-class"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/review/catamaran/catana-ocean-class-new-catamaran-new-generation"
+    }
+  ],
+  "notes": "loa_m is overall; hull length 14.99 m (the 'Ocean Class 50' figure). draft_m is boards up; 2.49 m boards down. sail_area_m2 is mainsail 90 m2 plus genoa 64 m2. itboat lists production from 2021 and gives 15 t dry displacement; Multihulls World 14,700 kg. One review page describes a single starboard helm, the launch article a central helm station. Grand Pavois debut per itboat.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Catana Ocean Class: new catamaran, new generation",
+      "date": "2022-07-27",
+      "url": "https://www.multihulls-world.com/review/catamaran/catana-ocean-class-new-catamaran-new-generation",
+      "summary": "A sea trial off Canet-en-Roussillon in about 15 knots that presents the boat as the start of a new Catana range capable of 200 to 240 mile days."
+    }
+  ],
+  "builder_key": "Catana",
+  "layout": {
+    "cabins": "3 to 4",
+    "helm": "single bulkhead helm station on the starboard side",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://catamaranguru.com/yacht-sales/new-yachts/catana-catamarans-2/catana-ocean-class-catamaran"
+      },
+      {
+        "field": "helm",
+        "url": "https://catamaranguru.com/yacht-sales/new-yachts/catana-catamarans-2/catana-ocean-class-catamaran"
+      }
+    ],
+    "notes": "Dealer model page with cabin and saloon floor plan tabs; the raised lounge converts to a watch berth.",
+    "layout_url": "https://catamaranguru.com/yacht-sales/new-yachts/catana-catamarans-2/catana-ocean-class-catamaran",
+    "layout_url_label": "Catana Ocean Class floor plans on CatamaranGuru (dealer)"
+  },
+  "brand": "content/brands/catana.json"
+}

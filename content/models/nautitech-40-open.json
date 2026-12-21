@@ -1,0 +1,108 @@
+{
+  "name": "Nautitech 40 Open",
+  "builder": "Nautitech Catamarans (Bavaria Yachts)",
+  "builder_country": "France",
+  "designer": "Marc Lombard",
+  "type": "cruising",
+  "first_year": 2014,
+  "loa_m": 11.98,
+  "beam_m": 6.91,
+  "draft_m": 1.35,
+  "displacement_kg": 7800.0,
+  "sail_area_m2": 91.0,
+  "cabins": "3-4",
+  "history": "Launched in early 2014, the same year Bavaria bought Nautitech, the 40 Open introduced the yard's open layout, with the saloon running straight out through patio-style doors to the cockpit. It sold quickly and was restyled in 2017 with a new interior and profile, shown at Cannes that September. Production stayed at Rochefort on France's Atlantic coast.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/boat-test-nautitech-open-40-this-cat-will-make-you-purr"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/boat-test-nautitech-open-40-this-cat-will-make-you-purr"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/nautitech-catamarans/nautitech-40-open"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.multihulls-world.com/review/catamaran/nautitech-open-40-v-restyling-a-commercial-success"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/boat-test-nautitech-open-40-this-cat-will-make-you-purr"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/boat-test-nautitech-open-40-this-cat-will-make-you-purr"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/boat-test-nautitech-open-40-this-cat-will-make-you-purr"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/boat-test-nautitech-open-40-this-cat-will-make-you-purr"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/boat-test-nautitech-open-40-this-cat-will-make-you-purr"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/boat-test-nautitech-open-40-this-cat-will-make-you-purr"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/review/catamaran/nautitech-open-40-v-restyling-a-commercial-success"
+    }
+  ],
+  "notes": "sail_area_m2 is mainsail 63 m2 plus jib 28 m2. Displacement figures vary: Yachting World 7,800 kg (2015, original version), Multihulls World 8,500 kg, Sail 18,379 lb (8,336.57 kg) for the restyled boat. Bavaria acquisition in 2014 per Yachting World.",
+  "reviews": [
+    {
+      "publication": "Yachting World",
+      "title": "Nautitech Open 40 boat test: this cat will make you purr",
+      "date": "2015-10-14",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/boat-test-nautitech-open-40-this-cat-will-make-you-purr",
+      "summary": "Matthew Sheahan finds it fun and rewarding to sail and easy to handle short-handed, though short of upwind pace in a strong breeze."
+    },
+    {
+      "publication": "Sail",
+      "title": "Boat Review: Bavaria Nautitech 40 Open",
+      "date": "2019-02-01",
+      "url": "https://sailmagazine.com/boats/boat-review-bavaria-nautitech-40-open/",
+      "summary": "Tom Dove sees the restyled boat as a refined evolution with better comfort and visibility, and struggles to imagine a better design for its niche."
+    }
+  ],
+  "builder_key": "Nautitech",
+  "layout": {
+    "cabins": "3 to 4",
+    "heads": "2",
+    "berths": "6 to 8",
+    "helm": "double helm stations",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://multihullcompany.com/model/nautitech-40"
+      },
+      {
+        "field": "heads",
+        "url": "https://multihullcompany.com/model/nautitech-40"
+      },
+      {
+        "field": "berths",
+        "url": "https://multihullcompany.com/model/nautitech-40"
+      },
+      {
+        "field": "helm",
+        "url": "https://multihullcompany.com/model/nautitech-40"
+      }
+    ],
+    "notes": "Dealer model page with 3-cabin and 4-cabin layout drawings.",
+    "layout_url": "https://multihullcompany.com/model/nautitech-40",
+    "layout_url_label": "Nautitech 40 Open layouts on The Multihull Company"
+  },
+  "brand": "content/brands/nautitech.json"
+}

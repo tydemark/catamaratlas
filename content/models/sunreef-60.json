@@ -1,0 +1,122 @@
+{
+  "name": "Sunreef 60",
+  "builder": "Sunreef Yachts",
+  "builder_country": "Poland",
+  "type": "cruising",
+  "first_year": 2017,
+  "last_year": 2025,
+  "loa_m": 18.3,
+  "beam_m": 10.2,
+  "draft_m": 1.58,
+  "sail_area_m2": 180.0,
+  "cabins": "4",
+  "history": "The Sunreef 60 sits between the builder's 50 and 70 sailing catamarans and premiered alongside the Sunreef 80 at the Cannes Yachting Festival. It is a flybridge luxury cruiser that also works in charter, with around 225 m² of living space and a master cabin across one hull.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://itboat.com/en/models/7621-sunreef-60"
+    },
+    {
+      "field": "builder",
+      "url": "https://itboat.com/en/models/7621-sunreef-60"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://itboat.com/en/models/7621-sunreef-60"
+    },
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/en/models/7621-sunreef-60"
+    },
+    {
+      "field": "last_year",
+      "url": "https://itboat.com/en/models/7621-sunreef-60"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://itboat.com/en/models/7621-sunreef-60"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://itboat.com/en/models/7621-sunreef-60"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://itboat.com/en/models/7621-sunreef-60"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://itboat.com/en/models/7621-sunreef-60"
+    },
+    {
+      "field": "cabins",
+      "url": "https://itboat.com/en/models/7621-sunreef-60"
+    },
+    {
+      "field": "history",
+      "url": "https://www.luxuo.com/motoring/yachting/sunreef-60-yacht-style-review.html"
+    }
+  ],
+  "notes": "itboat lists production 2017 to 2025 and the model as discontinued. Sail area is main 95 m² plus genoa 85 m² (itboat); the Yacht Style review of hull five gives main 112 m² and genoa 90 m².",
+  "reviews": [
+    {
+      "publication": "Yacht Style (via LUXUO)",
+      "title": "Sunreef 60 Sailing Catamaran: Yacht Style Review",
+      "date": "2019-06-25",
+      "url": "https://www.luxuo.com/motoring/yachting/sunreef-60-yacht-style-review.html",
+      "summary": "A largely builder-sourced feature on hull five, Oca, praising its volume, indoor-outdoor flow and family-friendly interior."
+    }
+  ],
+  "builder_key": "Sunreef",
+  "layout": {
+    "cabins": "5 (including owner's master suite)",
+    "heads": "3",
+    "berths": "6",
+    "helm": "flybridge",
+    "versions": [
+      "Classic",
+      "Solar",
+      "Electric"
+    ],
+    "layout_url": "https://yachtway.com/models/sunreef-60/",
+    "layout_url_label": "YachtWay Sunreef 60 model page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://nauticexpo.com/prod/sunreef-yachts/product-21250-518314.html"
+      },
+      {
+        "field": "helm",
+        "url": "https://nauticexpo.com/prod/sunreef-yachts/product-21250-518314.html"
+      },
+      {
+        "field": "versions",
+        "url": "https://nauticexpo.com/prod/sunreef-yachts/product-21250-518314.html"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtway.com/models/sunreef-60/"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/models/sunreef-60/"
+      }
+    ],
+    "notes": "Main helm on a roughly 36 m2 flybridge; crew quarters and galley position not stated."
+  },
+  "brand": "content/brands/sunreef.json",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/SAILING_CATAMARAN_SUNREEF_60_LOFT.jpg",
+      "commons_file": "SAILING CATAMARAN SUNREEF 60 LOFT.jpg",
+      "width": 900,
+      "height": 600,
+      "credit": "Sunreef Yachts",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SAILING_CATAMARAN_SUNREEF_60_LOFT.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

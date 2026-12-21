@@ -1,0 +1,118 @@
+{
+  "name": "Fountaine Pajot Orana 44",
+  "builder": "Fountaine Pajot",
+  "builder_country": "France",
+  "designer": "Joubert-Nivelt",
+  "type": "cruising",
+  "first_year": 2007,
+  "last_year": 2012,
+  "loa_m": 13.1,
+  "beam_m": 7.35,
+  "draft_m": 1.1,
+  "displacement_kg": 9800.0,
+  "sail_area_m2": 109.9,
+  "cabins": "3-4",
+  "history": "The Orana 44 was a 2000s update of the Fountaine Pajot cruising formula, sold in a four-cabin charter version and a three-cabin version with a full owner's hull. SAIL judged it a comfortable, quick cruiser that refined the yard's earlier boats rather than breaking from them. It was replaced by the Helia 44.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://sailboatdata.com/sailboat/orana-44/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailboatdata.com/sailboat/orana-44/"
+    },
+    {
+      "field": "designer",
+      "url": "https://sailboatdata.com/sailboat/orana-44/"
+    },
+    {
+      "field": "last_year",
+      "url": "https://sailboatdata.com/sailboat/orana-44/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatdata.com/sailboat/orana-44/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailboatdata.com/sailboat/orana-44/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailboatdata.com/sailboat/orana-44/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailboatdata.com/sailboat/orana-44/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailboatdata.com/sailboat/orana-44/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Fountaine-Pajot"
+    },
+    {
+      "field": "cabins",
+      "url": "https://sailmagazine.com/boats/boat-review-orana-44/"
+    },
+    {
+      "field": "history",
+      "url": "https://sailboatdata.com/sailboat/orana-44/"
+    }
+  ],
+  "notes": "First year conflict: Wikipedia gives 2007 and SAIL reviewed it in January 2008, while sailboatdata.com gives 2009. SAIL lists 43 ft LOA, 24 ft 1 in beam, 3 ft 9 in draft and 17,637 lb displacement. Sail area is sailboatdata's reported figure.",
+  "reviews": [
+    {
+      "publication": "SAIL",
+      "title": "Boat Review: Orana 44",
+      "date": "2008-01-04",
+      "url": "https://sailmagazine.com/boats/boat-review-orana-44/",
+      "summary": "Tom Dove sailed the four-cabin version and found a comfortable, swift cruiser that marks an evolutionary step for the builder."
+    }
+  ],
+  "builder_key": "Fountaine Pajot",
+  "layout": {
+    "cabins": "3 or 4",
+    "heads": "3 or 4, each with separate shower",
+    "berths": "6 to 8",
+    "galley": "up",
+    "helm": "raised three-person helm reached by steps from the cockpit, under the hardtop",
+    "versions": [
+      "Quatuor: 4 double cabins, 4 bathrooms",
+      "Maestro: 3 double cabins, 3 bathrooms; owner's suite in the starboard hull with desk and laundry"
+    ],
+    "layout_url": "https://www.theglobesailor.com/orana-44-specifications-sm837.html",
+    "layout_url_label": "Fountaine Pajot Orana 44 specs and layout on The Globe Sailor",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/orana/20167-25047.html"
+      },
+      {
+        "field": "heads",
+        "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/orana/20167-25047.html"
+      },
+      {
+        "field": "galley",
+        "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/orana/20167-25047.html"
+      },
+      {
+        "field": "helm",
+        "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/orana/20167-25047.html"
+      },
+      {
+        "field": "versions",
+        "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/orana/20167-25047.html"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.theglobesailor.com/orana-44-specifications-sm837.html"
+      }
+    ],
+    "notes": "From the builder's Orana brochure as hosted on NauticExpo (text, no plan shown) and SAIL's review (Tom Dove, 4 January 2008, https://sailmagazine.com/boats/boat-review-orana-44/). Galley faces the cockpit through a large sliding door."
+  },
+  "brand": "content/brands/fountaine-pajot.json"
+}

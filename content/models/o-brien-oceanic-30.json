@@ -1,0 +1,65 @@
+{
+  "name": "O'Brien Oceanic 30",
+  "builder": "Bill O'Brien Catamarans",
+  "builder_country": "United Kingdom",
+  "designer": "Bill O'Brien",
+  "type": "classic cruising",
+  "first_year": 1967,
+  "hulls_built": "80",
+  "loa_m": 9.14,
+  "beam_m": 4.67,
+  "draft_m": 0.61,
+  "displacement_kg": 4318.2,
+  "sail_area_m2": 45.15,
+  "history": "The Oceanic 30 was Bill O'Brien's larger cruising catamaran, following his Bobcat into production in 1967. It is a wood and fibreglass boat with a staysail ketch rig and fixed keels drawing about two feet. Around 80 were built, and most survivors are in the UK, Ireland, northern Europe and the Mediterranean.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.keelindex.com/boat/oceanic-30"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.keelindex.com/boat/oceanic-30"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.keelindex.com/boat/oceanic-30"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.keelindex.com/boat/oceanic-30"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://www.keelindex.com/boat/oceanic-30"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.keelindex.com/boat/oceanic-30"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.keelindex.com/boat/oceanic-30"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.keelindex.com/boat/oceanic-30"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.keelindex.com/boat/oceanic-30"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.keelindex.com/boat/oceanic-30"
+    },
+    {
+      "field": "history",
+      "url": "https://www.keelindex.com/boat/oceanic-30"
+    }
+  ],
+  "notes": "Single source (keelindex.com), which spells the builder 'Bill O'Brian Catamarans'. LWL 29 ft. Bobcat date from Yachting Monthly.",
+  "reviews": [],
+  "builder_key": "O'Brien Boat Company",
+  "brand": "content/brands/o-brien-boat-company.json"
+}

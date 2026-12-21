@@ -1,0 +1,73 @@
+{
+  "name": "Viper F16",
+  "builder": "AHPC (Australian High Performance Catamarans)",
+  "builder_country": "Australia",
+  "designer": "Greg Goodall",
+  "type": "beach",
+  "first_year": 2007,
+  "hulls_built": "over 300 (Mk1, 2007 to 2017)",
+  "loa_m": 5.0,
+  "beam_m": 2.5,
+  "displacement_kg": 129.0,
+  "sail_area_m2": 18.7,
+  "cabins": "none",
+  "history": "Greg Goodall designed the Viper for his Australian yard AHPC as a one-design within the Formula 16 class, sailable single or double handed. It came second of seven boats in the 2012 ISAF trials for the 2016 Olympic mixed multihull, behind the Nacra 17. A Mk2 version followed in 2017.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/Viper_F16"
+    },
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Viper_F16"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Viper_F16"
+    },
+    {
+      "field": "type",
+      "url": "https://en.wikipedia.org/wiki/Viper_F16"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Viper_F16"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Viper_F16"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Viper_F16"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Viper_F16"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Viper_F16"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Viper_F16"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.catsailingnews.com/?p=4648"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Formula_16"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/Formula_16"
+    }
+  ],
+  "notes": "Sail area is main 15 m2 plus jib 3.7 m2; spinnaker 17.5 m2.",
+  "reviews": [],
+  "builder_key": "AHPC (Australian High Performance Catamarans)",
+  "brand": "content/brands/ahpc-australian-high-performance-catamarans.json"
+}

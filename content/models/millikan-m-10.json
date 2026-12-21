@@ -1,0 +1,65 @@
+{
+  "name": "Millikan M.10",
+  "builder": "Millikan Boats",
+  "builder_country": "France",
+  "type": "power",
+  "first_year": 2025,
+  "loa_m": 9.95,
+  "beam_m": 3.4,
+  "draft_m": 0.8,
+  "cabins": "2",
+  "history": "The M.10 was introduced in 2025 as the production development of the M.9 prototype, aimed at both pleasure and professional use. It runs two 20 kW electric motors from 41 kWh of LFP batteries, charged by about 6 kWp of solar panels on the roof and fold-out side wings.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.boatindustry.com/news/50086/millikan-boats-m-10-heir-to-a-proven-prototype-ready-for-coastal-cruising"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boatindustry.com/news/50086/millikan-boats-m-10-heir-to-a-proven-prototype-ready-for-coastal-cruising"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boatindustry.com/news/50086/millikan-boats-m-10-heir-to-a-proven-prototype-ready-for-coastal-cruising"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.nauticexpo.com/prod/millikan-boats/product-4596821-614051.html"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.nauticexpo.com/prod/millikan-boats/product-4596821-614051.html"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.nauticexpo.com/prod/millikan-boats/product-4596821-614051.html"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boatindustry.com/news/50086/millikan-boats-m-10-heir-to-a-proven-prototype-ready-for-coastal-cruising"
+    }
+  ],
+  "notes": "Boat Industry rounds the length to 10 m. Two double cabins plus a convertible saloon, up to seven aboard; NauticExpo gives an eight-person maximum.",
+  "reviews": [],
+  "layout": {
+    "cabins": "2",
+    "berths": "Up to 7",
+    "versions": [
+      "M.10 Plaisance",
+      "M.10 Pro"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boatindustry.com/news/50086/millikan-boats-m-10-heir-to-a-proven-prototype-ready-for-coastal-cruising"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boatindustry.com/news/50086/millikan-boats-m-10-heir-to-a-proven-prototype-ready-for-coastal-cruising"
+      }
+    ],
+    "notes": "Version names are from listing titles; the pages read do not describe how they differ."
+  },
+  "brand": "content/brands/millikan-boats.json",
+  "builder_key": "Millikan Boats"
+}

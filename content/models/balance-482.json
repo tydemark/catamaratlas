@@ -1,0 +1,86 @@
+{
+  "name": "Balance 482",
+  "builder": "Balance Catamarans (built in Cape Town)",
+  "builder_country": "South Africa",
+  "type": "performance cruising",
+  "first_year": 2021,
+  "loa_m": 14.71,
+  "draft_m": 1.19,
+  "displacement_kg": 11317.13,
+  "sail_area_m2": 133.04,
+  "history": "The Balance 482 is a newly tooled, lower-cost sister to the Balance 526, built in Cape Town in vinylester and foam core and priced about $400,000 below the larger boat. It made its debut at the 2021 United States Sailboat Show in Annapolis. It won Best Performance Catamaran in Cruising World's 2022 Boat of the Year contest.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.cruisingworld.com/sailboats/balance-482-sailboat-review/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.cruisingworld.com/sailboats/balance-482-sailboat-review/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.cruisingworld.com/sailboats/balance-482-sailboat-review/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.cruisingworld.com/sailboats/balance-482-sailboat-review/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.cruisingworld.com/sailboats/balance-482-sailboat-review/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.cruisingworld.com/sailboats/balance-482-sailboat-review/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.cruisingworld.com/sailboats/balance-482-sailboat-review/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.cruisingworld.com/sailboats/balance-482-sailboat-review/"
+    }
+  ],
+  "notes": "Converted from 48 ft 3 in, 3 ft 11 in draft (boards up, 7 ft 3 in or 2.21 m down), 24,950 lb and 1,432 sq ft. Beam left null because Cruising World's table prints 225 ft 11 in, a clear typo (probably 22 ft 11 in, 6.99 m). First year is the show debut. Designer not named; the article credits Anton du Toit on the related 526. The yard in Cape Town is run by Mark Delaney.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Finding Balance in High Performance",
+      "date": "2022-08-22",
+      "url": "https://www.cruisingworld.com/sailboats/balance-482-sailboat-review/",
+      "summary": "Tim Murphy explains how the 482 keeps the 526's performance traits at a lower price, and judges rated its sailing excellent."
+    }
+  ],
+  "layout": {
+    "cabins": "3",
+    "heads": "2",
+    "berths": "6",
+    "helm": "Versahelm articulating pedestal (upper or cockpit position)",
+    "versions": [],
+    "layout_url": "https://yachtway.com/models/balance-482/",
+    "layout_url_label": "YachtWay Balance 482 model page",
+    "sources": [
+      {
+        "field": "helm",
+        "url": "https://www.cruisingworld.com/sailboats/balance-482-sailboat-review/"
+      },
+      {
+        "field": "cabins",
+        "url": "https://yachtway.com/models/balance-482/"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtway.com/models/balance-482/"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/models/balance-482/"
+      }
+    ],
+    "notes": "Cruising World describes the Versahelm as a Balance line feature; confirm it is fitted on the 482."
+  },
+  "builder_key": "Balance",
+  "brand": "content/brands/balance.json"
+}

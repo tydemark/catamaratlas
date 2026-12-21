@@ -1,0 +1,90 @@
+{
+  "name": "Hobie Wildcat",
+  "builder": "Hobie Cat Europe",
+  "builder_country": "France",
+  "designer": "Martin Fischer",
+  "type": "beach",
+  "first_year": 2009,
+  "loa_m": 5.46,
+  "beam_m": 2.59,
+  "displacement_kg": 180.0,
+  "sail_area_m2": 21.15,
+  "cabins": "none",
+  "history": "Hobie Cat Europe developed the Wildcat, drawn by Martin Fischer, as a modern Formula 18 to replace the Tiger. It sails as a one-design within the F18 class with two crew on double trapezes. World Sailing recognised the Wildcat class in November 2010.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Wildcat"
+    },
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Wildcat"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Wildcat"
+    },
+    {
+      "field": "type",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Wildcat"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Wildcat"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Wildcat"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Wildcat"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Wildcat"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Wildcat"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Wildcat"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Wildcat"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Tiger"
+    }
+  ],
+  "notes": "Weight is hull weight. Sail area is upwind (main 17 m2 plus jib 4.15 m2); spinnaker 21 m2. Builder country taken from the Hobie Tiger page, which places Hobie Cat Europe in France.",
+  "reviews": [
+    {
+      "publication": "CatSailingNews",
+      "title": "New Hobie F18: Closer look at the Wildcat",
+      "url": "https://catsailingnews.com/?p=5226",
+      "summary": "An early look at the new Wildcat ahead of the 2009 F18 Worlds, noting its hull shape, rudder system and a public price of 19,700 euros."
+    }
+  ],
+  "builder_key": "Hobie Cat",
+  "brand": "content/brands/hobie-cat.json",
+  "commons_category": "Category:Hobie Wild Cat",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Un_catamaran_de_sport_F_18_%E2%80%98%E2%80%99Wild_Cat%E2%80%98%E2%80%99.JPG/960px-Un_catamaran_de_sport_F_18_%E2%80%98%E2%80%99Wild_Cat%E2%80%98%E2%80%99.JPG",
+      "commons_file": "Un catamaran de sport F 18 ‘’Wild Cat‘’.JPG",
+      "width": 2342,
+      "height": 3866,
+      "credit": "Jean-Pierre Bazard",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Un_catamaran_de_sport_F_18_‘’Wild_Cat‘’.JPG",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "name": "Alinghi 5",
+  "builder": "Alinghi-Décision",
+  "builder_country": "Switzerland",
+  "designer": "Rolf Vrolijk and the Alinghi design team led by Grant Simmer",
+  "type": "racing",
+  "first_year": 2009,
+  "last_year": 2010,
+  "hulls_built": "1",
+  "loa_m": 33.53,
+  "beam_m": 27.43,
+  "sail_area_m2": 929.03,
+  "cabins": "none",
+  "history": "Alinghi launched this giant catamaran in July 2009 to defend the 33rd America's Cup. In February 2010 it lost both races, and the Cup, to USA 17, taking start penalties in each, and most observers credited the challenger's rigid wing sail. As of 2018 it was stored at Marina Sur in Valencia.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/Alinghi_5"
+    },
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Alinghi_5"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Alinghi_5"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Alinghi_5"
+    },
+    {
+      "field": "type",
+      "url": "https://en.wikipedia.org/wiki/Alinghi_5"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Alinghi_5"
+    },
+    {
+      "field": "last_year",
+      "url": "https://en.wikipedia.org/wiki/Alinghi_5"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/Alinghi_5"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Alinghi_5"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Alinghi_5"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Alinghi_5"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Alinghi_5"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Alinghi_5"
+    }
+  ],
+  "notes": "Beam is tagged 'citation needed' on Wikipedia, and a satellite measurement suggested about 75 ft. Sail area is upwind, mainsail about 6,000 sq ft plus headsail about 4,000 sq ft; gennaker about 11,800 sq ft. Displacement given only as about 11 tons without mast, so left null. Last year is its final racing year.",
+  "reviews": [],
+  "builder_key": "Alinghi-Décision",
+  "brand": "content/brands/alinghi-decision.json",
+  "commons_category": "Category:Alinghi 5 (ship, 2009)",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Alinghi_2009.jpg/960px-Alinghi_2009.jpg",
+      "commons_file": "Alinghi 2009.jpg",
+      "width": 1558,
+      "height": 1252,
+      "credit": "Hmaag",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alinghi_2009.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

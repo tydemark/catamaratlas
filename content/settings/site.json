@@ -1,0 +1,24 @@
+{
+  "site_name": "Catamaratlas",
+  "hero_heading": "Every catamaran builder, and the boats they made",
+  "hero_text": "Specs, history and reviews for each model, with every fact linked to the page it came from.",
+  "footer": "Catamaratlas, December 2026. A prototype: data is still being checked. Photos carry each photographer's credit and licence. Specs and history are restated from the cited pages, and review summaries are our own words with links to the originals.",
+  "colours": {
+    "sea": "#0b4a5a",
+    "sea2": "#0e6478",
+    "accent": "#ff5a36",
+    "ink": "#10222b",
+    "background": "#ffffff"
+  },
+  "type": {
+    "heading_font": "Archivo",
+    "body_font": "Inter",
+    "base_size": 16
+  },
+  "layout": {
+    "spacing": "normal",
+    "radius": 16,
+    "card_shape": "4/5",
+    "columns_min": 250
+  }
+}

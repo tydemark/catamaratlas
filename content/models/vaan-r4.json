@@ -1,0 +1,95 @@
+{
+  "name": "Vaan R4",
+  "builder": "Vaan Yachts",
+  "builder_country": "Netherlands",
+  "designer": "Dykstra Naval Architects",
+  "type": "performance cruising",
+  "loa_m": 12.8,
+  "beam_m": 7.06,
+  "draft_m": 1.3,
+  "displacement_kg": 10900.0,
+  "sail_area_m2": 85.0,
+  "cabins": "3",
+  "history": "The R4 was Vaan's first catamaran, built from seawater-resistant 5083 aluminium with most of the metal recycled. YACHT's 2023 test praised its sailing, open interior and build quality, and noted a price well below that of the slightly longer Outremer 45.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.vaan.yachts/r4/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.yacht.de/en/catamarans-or-trimarans/test-vaan-r4-a-cruising-catamaran-that-soothes-the-environmental-conscience/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.yacht.de/en/catamarans-or-trimarans/test-vaan-r4-a-cruising-catamaran-that-soothes-the-environmental-conscience/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.vaan.yachts/r4/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.vaan.yachts/r4/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.vaan.yachts/r4/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.yacht.de/en/catamarans-or-trimarans/test-vaan-r4-a-cruising-catamaran-that-soothes-the-environmental-conscience/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.vaan.yachts/r4/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.vaan.yachts/r4/"
+    }
+  ],
+  "notes": "Builder gives 12.80 m (42 ft); YACHT gives 13.65 m overall and 12.80 m hull length, and beam 7.05 m. Draft 1.30 m with stub keels, 1.95 m with optional centreboards (YACHT gives 1.25 m). Sail area is mainsail 55 m2 plus self-tacking jib 30 m2. Displacement is the weight quoted by YACHT. YACHT lists Dykstra Naval Architects under construction rather than as designer.",
+  "reviews": [
+    {
+      "publication": "YACHT",
+      "title": "Test Vaan R4: a cruising catamaran that soothes the environmental conscience",
+      "date": "2023-04-06",
+      "url": "https://www.yacht.de/en/catamarans-or-trimarans/test-vaan-r4-a-cruising-catamaran-that-soothes-the-environmental-conscience/",
+      "summary": "A light-wind test that rated the R4 highly for handling, space and sustainability, with complaints limited to the side-deck access and the WC entrance."
+    }
+  ],
+  "layout": {
+    "cabins": "3",
+    "heads": "1 to 2",
+    "galley": "up",
+    "helm": "Wheel at the aft end of the cockpit",
+    "versions": [
+      "Owner's hull plus guest hull",
+      "Optional second bathroom in the guest hull"
+    ],
+    "layout_url": "https://www.vaan.yachts/r4/",
+    "layout_url_label": "Vaan R4 layout drawings on the builder's site",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.vaan.yachts/r4/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.vaan.yachts/r4/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.vaan.yachts/r4/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.yacht.de/en/catamarans-or-trimarans/test-vaan-r4-a-cruising-catamaran-that-soothes-the-environmental-conscience/"
+      }
+    ],
+    "notes": "Owner's double aft in one hull with its own bathroom; guest hull has twin berths that join as a double and a forward cabin with bunks or a trapeze berth. Galley is in the saloon with an indoor dining table."
+  },
+  "brand": "content/brands/vaan.json",
+  "builder_key": "Vaan"
+}

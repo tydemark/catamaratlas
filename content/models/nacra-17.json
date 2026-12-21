@@ -1,0 +1,90 @@
+{
+  "name": "Nacra 17",
+  "builder": "Nacra Sailing International",
+  "builder_country": "Netherlands",
+  "designer": "Morrelli & Melvin with Nacra Sailing",
+  "type": "racing",
+  "first_year": 2011,
+  "loa_m": 5.25,
+  "beam_m": 2.59,
+  "displacement_kg": 141.0,
+  "sail_area_m2": 20.1,
+  "history": "Designed in 2011 for Olympic sailing's first mixed-crew multihull event, the Nacra 17 was selected in May 2012 and raced at Rio 2016. After Rio the class converted it to a fully foiling boat, a change that took effect between hull numbers 338 and 339. Further rudder changes followed Tokyo 2020, and it is set to race again at Los Angeles 2028.",
+  "notes": "LOA is hull length (LOH). Sail area is upwind (class site); gennaker adds about 19 to 19.5 m². Production started 2012. Crew 2, mixed.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://nacra17.org/class-info/about-us/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://nacra17.org/class-info/about-us/"
+    },
+    {
+      "field": "designer",
+      "url": "https://nacra17.org/class-info/about-us/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Nacra_17"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Nacra_17"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Nacra_17"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Nacra_17"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://nacra17.org/class-info/about-us/"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Nacra_17"
+    }
+  ],
+  "reviews": [
+    {
+      "publication": "Scuttlebutt Sailing News",
+      "title": "Nacra 17: Onward to Paris 2024",
+      "date": "2022-03-08",
+      "url": "https://www.sailingscuttlebutt.com/2022/03/08/nacra-17-onward-to-paris-2024/",
+      "summary": "Explains the safer rudder elevator and rudder-angle adjustment fitted after foiling problems at Tokyo 2020."
+    }
+  ],
+  "builder_key": "Nacra Sailing",
+  "brand": "content/brands/nacra-sailing.json",
+  "commons_category": "Category:Nacra 17",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/Nacra_17_sailing.jpg",
+      "commons_file": "Nacra 17 sailing.jpg",
+      "width": 959,
+      "height": 694,
+      "credit": "Nacra 17 class",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nacra_17_sailing.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Billy_Besson_Marie_Riou_Nacra_17.jpg/960px-Billy_Besson_Marie_Riou_Nacra_17.jpg",
+      "commons_file": "Billy Besson Marie Riou Nacra 17.jpg",
+      "width": 1600,
+      "height": 999,
+      "credit": "THTACY",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Billy_Besson_Marie_Riou_Nacra_17.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

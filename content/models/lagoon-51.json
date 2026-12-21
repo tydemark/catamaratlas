@@ -1,0 +1,121 @@
+{
+  "name": "Lagoon 51",
+  "builder": "Lagoon",
+  "builder_country": "France",
+  "designer": "Van Peteghem/Lauriot-Prevost (VPLP); exterior by Patrick le Quement; interior by Nauta Design",
+  "type": "cruising",
+  "first_year": 2021,
+  "loa_m": 15.35,
+  "beam_m": 8.1,
+  "draft_m": 1.4,
+  "displacement_kg": 19914.0,
+  "sail_area_m2": 150.0,
+  "cabins": "4 or 6",
+  "history": "The 51 took over from the Lagoon 50 in 2021, sharing its waterline length and beam while adding overall length. Lagoon pitched it as more ecological, accessible and connected, with layouts of four or six cabins for private owners and charter fleets.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_51"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_51"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_51"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_51"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_51"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_51"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_51"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_51"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_51"
+    }
+  ],
+  "notes": "Shares LWL and beam with the Lagoon 50 per Wikipedia. Sail area is the upwind total. Layouts: 4 cabins with 3 or 4 heads, or 6 cabins with 4 heads, sleeping 8 to 12.",
+  "reviews": [
+    {
+      "publication": "Yachting World",
+      "title": "Lagoon 51 review: surprisingly fun to sail",
+      "date": "2023-05-26",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/lagoon-51-review",
+      "summary": "Rupert Holmes found the 51 more enjoyable under sail than its style suggests, while seeing it first as a comfortable platform for life afloat."
+    },
+    {
+      "publication": "Cruising World",
+      "title": "Sailboat Review: Lagoon 51",
+      "date": "2024-07-30",
+      "url": "https://www.cruisingworld.com/sailboats/boat-review-lagoon-51/",
+      "summary": "The review calls the 51 a well-balanced cat that suits private cruising and charter alike, with good performance and flexible layouts."
+    }
+  ],
+  "builder_key": "Lagoon",
+  "layout": {
+    "cabins": "4 to 6",
+    "heads": "3 to 4",
+    "berths": "8 to 14",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.catamarans-lagoon.com/boats/lagoon-51-iconic"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.catamarans-lagoon.com/boats/lagoon-51-iconic"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.catamarans-lagoon.com/boats/lagoon-51-iconic"
+      }
+    ],
+    "notes": "Builder now shows the Lagoon 51 in its updated Iconic form; Versions section has five layout images.",
+    "layout_url": "https://www.catamarans-lagoon.com/boats/lagoon-51-iconic",
+    "layout_url_label": "Lagoon 51 Iconic versions on catamarans-lagoon.com"
+  },
+  "brand": "content/brands/lagoon.json",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Bordeaux_-_33100_-_2026.07.04_-_Lagoon_51_Iconic_(vue_lat%C3%A9ral_gauche)_%C2%A9_Anthony_Levrot.jpg/960px-Bordeaux_-_33100_-_2026.07.04_-_Lagoon_51_Iconic_(vue_lat%C3%A9ral_gauche)_%C2%A9_Anthony_Levrot.jpg",
+      "commons_file": "Bordeaux - 33100 - 2026.07.04 - Lagoon 51 Iconic (vue latéral gauche) © Anthony Levrot.jpg",
+      "width": 6000,
+      "height": 4000,
+      "credit": "Anthony Levrot",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bordeaux_-_33100_-_2026.07.04_-_Lagoon_51_Iconic_(vue_latéral_gauche)_©_Anthony_Levrot.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Bordeaux_-_33100_-_2026.07.04_-_Lagoon_51_Iconic_%C2%A9_Anthony_Levrot.jpg/960px-Bordeaux_-_33100_-_2026.07.04_-_Lagoon_51_Iconic_%C2%A9_Anthony_Levrot.jpg",
+      "commons_file": "Bordeaux - 33100 - 2026.07.04 - Lagoon 51 Iconic © Anthony Levrot.jpg",
+      "width": 6000,
+      "height": 4000,
+      "credit": "Anthony Levrot",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bordeaux_-_33100_-_2026.07.04_-_Lagoon_51_Iconic_©_Anthony_Levrot.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

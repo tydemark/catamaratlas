@@ -1,0 +1,33 @@
+{
+  "name": "Oceanwalker Skywalker",
+  "builder": "Oceanwalker Yachts",
+  "builder_country": "China",
+  "type": "power",
+  "loa_m": 18.29,
+  "beam_m": 8.36,
+  "draft_m": 0.81,
+  "cabins": "3",
+  "history": "The Skywalker is a 60 foot fibreglass power catamaran sold under the Oceanwalker name, with three cabins and four heads. The listed boat has twin 600 hp Volvo Penta diesels.",
+  "sources": [
+    {
+      "field": "loa_m",
+      "url": "https://www.multihullcompany.com/boat/oceanwalker-skywalker-10046039/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihullcompany.com/boat/oceanwalker-skywalker-10046039/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihullcompany.com/boat/oceanwalker-skywalker-10046039/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.multihullcompany.com/boat/oceanwalker-skywalker-10046039/"
+    }
+  ],
+  "notes": "Figures from a 2026 boat listing that names no builder or designer. Country follows the existing brand record on the site; not stated on the source page.",
+  "reviews": [],
+  "brand": "content/brands/oceanwalker-yachts.json",
+  "builder_key": "Oceanwalker Yachts"
+}

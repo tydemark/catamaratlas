@@ -1,0 +1,32 @@
+{
+  "name": "Lasai 22 GL",
+  "builder": "Lasai",
+  "builder_country": "Spain",
+  "type": "power",
+  "loa_m": 6.8,
+  "beam_m": 2.22,
+  "displacement_kg": 980.0,
+  "history": "The 22 GL is a small solar-electric catamaran from Lasai in Spain, built for coastal day trips with up to six people. It runs on pod drives and batteries, with a range of more than 100 miles at 6 knots.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://itboat.com/en/model/lasai-22-gl-3yet0/for-sale"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://itboat.com/en/model/lasai-22-gl-3yet0/for-sale"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://itboat.com/en/model/lasai-22-gl-3yet0/for-sale"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://pdf.nauticexpo.com/pdf/lasai/lasai-2025/200878-135455.html"
+    }
+  ],
+  "notes": "Weight is the light weight without hard top, from 980 kg.",
+  "reviews": [],
+  "brand": "content/brands/lasai.json",
+  "builder_key": "Lasai"
+}

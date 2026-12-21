@@ -1,0 +1,105 @@
+{
+  "name": "Leopard 40",
+  "builder": "Robertson and Caine",
+  "builder_country": "South Africa",
+  "designer": "Simonis Voogd Design",
+  "type": "cruising",
+  "first_year": 2014,
+  "last_year": 2021,
+  "loa_m": 11.99,
+  "beam_m": 6.72,
+  "draft_m": 1.24,
+  "displacement_kg": 10530.0,
+  "sail_area_m2": 95.9,
+  "cabins": "3-4",
+  "history": "The Leopard 40 completed a five-to-six-year refresh of the whole Leopard range and introduced a forward door from the saloon to a lounging area at the bow, often called the forward cockpit. Owner versions give the starboard hull to a single suite, while charter boats carry four cabins and two heads. Leopard replaced it with the Leopard 42 in 2021.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-40"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-40"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-40"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-40"
+    },
+    {
+      "field": "last_year",
+      "url": "https://www.cruisingworld.com/story/sailboats/leopard-42-boat-review/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-40"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-40"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boats.com/reviews/leopard-40-spacious-sailing-catamaran-style/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-40"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-40"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boats.com/reviews/leopard-40-spacious-sailing-catamaran-style/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boats.com/reviews/leopard-40-spacious-sailing-catamaran-style/"
+    }
+  ],
+  "notes": "last_year is when Cruising World (July 2021) reported the Leopard 42 replacing the 40; the exact end of 40 production was not stated. Draft 4 ft 1 in converted. boats.com credits Gino Morrelli with the forward cockpit concept; boat-specs lists Simonis Voogd as designer.",
+  "reviews": [
+    {
+      "publication": "boats.com",
+      "title": "Leopard 40: Spacious Sailing, Catamaran Style",
+      "date": "2015-03-25",
+      "url": "https://www.boats.com/reviews/leopard-40-spacious-sailing-catamaran-style/",
+      "summary": "A test sail found about 8.3 knots close reaching in 16 knots of wind, with praise for the forward lounge and simple short-handed rig and a complaint about the undersized sheet bin."
+    }
+  ],
+  "builder_key": "Leopard",
+  "layout": {
+    "cabins": "3 to 4",
+    "heads": "2",
+    "berths": "6 to 10",
+    "helm": "single helm wheel",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-40"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-40"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-40"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-40"
+      }
+    ],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/robertson-and-caine/leopard-40",
+    "layout_url_label": "Boat-Specs Leopard 40 page"
+  },
+  "brand": "content/brands/leopard.json"
+}

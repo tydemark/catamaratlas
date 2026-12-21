@@ -1,0 +1,55 @@
+{
+  "name": "Slyder 54",
+  "builder": "Slyder Catamarans",
+  "builder_country": "Germany",
+  "designer": "Matthias Krenz",
+  "type": "performance cruising",
+  "loa_m": 16.5,
+  "beam_m": 8.2,
+  "draft_m": 1.4,
+  "displacement_kg": 16600.0,
+  "sail_area_m2": 172.0,
+  "history": "The 54 is a carbon/epoxy cruiser drawn by Matthias Krenz, with twin 30 kW electric motors fed by about 3.8 kWp of solar on the coachroof and bimini. It followed the brand's successful 49 and preceded the planned 80, 62 and 68.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/slyder-54-almost-4000-wp-of-solar-panels"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/slyder-54-almost-4000-wp-of-solar-panels"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/slyder-54-almost-4000-wp-of-solar-panels"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/slyder-54-almost-4000-wp-of-solar-panels"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/slyder-54-almost-4000-wp-of-solar-panels"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/slyder-54-almost-4000-wp-of-solar-panels"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/slyder-54-almost-4000-wp-of-solar-panels"
+    }
+  ],
+  "notes": "Draft 1.4 m boards up, 3.2 m boards down. Sail area is mainsail 104 m2 plus solent 68 m2. The builder site now lists a Slyder 55 (16.7 m per itboat), probably the same platform.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Slyder 54: almost 4000 Wp of solar panels",
+      "date": "2022-11-14",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/slyder-54-almost-4000-wp-of-solar-panels",
+      "summary": "Dick Sawyer outlines a carbon/epoxy electric-drive cruiser with a large solar array and a 50 kWh battery bank."
+    }
+  ],
+  "brand": "content/brands/slyder.json",
+  "builder_key": "Slyder"
+}

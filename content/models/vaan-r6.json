@@ -1,0 +1,64 @@
+{
+  "name": "Vaan R6",
+  "builder": "Vaan Yachts",
+  "builder_country": "Netherlands",
+  "type": "cruising",
+  "loa_m": 17.68,
+  "beam_m": 9.03,
+  "draft_m": 1.5,
+  "displacement_kg": 21500.0,
+  "cabins": "4 or 5",
+  "history": "The R6 extends Vaan's recycled-aluminium concept to 58 ft, with 5 to 8 mm plate, cork decks and recycled interior fabrics. It is electric only, with an optional diesel generator, and the first hull was scheduled to be afloat in 2025.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.yachtingworld.com/yachts-and-gear/vann-r6-first-look-new-rugged-and-capable-multihull-151148"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.yachtingworld.com/yachts-and-gear/vann-r6-first-look-new-rugged-and-capable-multihull-151148"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yachtingworld.com/yachts-and-gear/vann-r6-first-look-new-rugged-and-capable-multihull-151148"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yachtingworld.com/yachts-and-gear/vann-r6-first-look-new-rugged-and-capable-multihull-151148"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.yachtingworld.com/yachts-and-gear/vann-r6-first-look-new-rugged-and-capable-multihull-151148"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.yachtingworld.com/yachts-and-gear/vann-r6-first-look-new-rugged-and-capable-multihull-151148"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.vaan.yachts"
+    }
+  ],
+  "notes": "Displacement is lightship. Draft is approximate. An optional cabin for two crew is offered.",
+  "reviews": [],
+  "layout": {
+    "cabins": "4 or 5",
+    "versions": [
+      "Galley on the bridgedeck",
+      "Galley in the port hull"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.vaan.yachts"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.yachtingworld.com/yachts-and-gear/vann-r6-first-look-new-rugged-and-capable-multihull-151148"
+      }
+    ],
+    "notes": "Twin staircases lead from the bridgedeck into each hull."
+  },
+  "brand": "content/brands/vaan.json",
+  "builder_key": "Vaan"
+}

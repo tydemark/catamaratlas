@@ -1,0 +1,102 @@
+{
+  "name": "Atlantic 47 MastFoil",
+  "builder": "Alwoplast",
+  "builder_country": "Chile",
+  "designer": "Chris White",
+  "type": "performance cruising",
+  "first_year": 2013,
+  "hulls_built": "9 sailing by 2021",
+  "loa_m": 14.33,
+  "beam_m": 7.32,
+  "draft_m": 1.07,
+  "displacement_kg": 8164.66,
+  "sail_area_m2": 107.12,
+  "cabins": "4",
+  "history": "The A47 launched in 2013 with Chris White's MastFoil rig, a pair of rotating wing masts each flying a furling jib, in place of a conventional mainsail. By 2021 nine A47s and three of the larger A49 were sailing.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://cruisingworld.com/boat-review-atlantic-47-mastfoil"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://cruisingworld.com/boat-review-atlantic-47-mastfoil"
+    },
+    {
+      "field": "designer",
+      "url": "https://cruisingworld.com/boat-review-atlantic-47-mastfoil"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.yachtingworld.com/yachts-and-gear/best-bluewater-multihulls-atlantic-47-and-49-134670"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://www.yachtingworld.com/yachts-and-gear/best-bluewater-multihulls-atlantic-47-and-49-134670"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://cruisingworld.com/boat-review-atlantic-47-mastfoil"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://cruisingworld.com/boat-review-atlantic-47-mastfoil"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://cruisingworld.com/boat-review-atlantic-47-mastfoil"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://cruisingworld.com/boat-review-atlantic-47-mastfoil"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://cruisingworld.com/boat-review-atlantic-47-mastfoil"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.rightboat.com/boats-for-sale/alwoplast/atlantic-47/rb201879"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtingworld.com/yachts-and-gear/best-bluewater-multihulls-atlantic-47-and-49-134670"
+    }
+  ],
+  "notes": "Converted from 47 ft, 24 ft, 3 ft 6 in, 18,000 lb and 1,153 sq ft. A broker listing gives 24 ft 2 in beam and 20,000 lb cruising weight. Cabins from a listing: two midship queens, one aft guest cabin, one aft crew cabin.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Atlantic 47 MastFoil",
+      "date": "2015-01-05",
+      "url": "https://cruisingworld.com/boat-review-atlantic-47-mastfoil",
+      "summary": "Herb McCormick judges the MastFoil rig sound, efficient and versatile, though his test sail came in only about 5 knots of wind."
+    }
+  ],
+  "layout": {
+    "cabins": "4",
+    "heads": "2 plus 2 toilets aft",
+    "helm": "aft pilothouse and midship cockpit",
+    "versions": [],
+    "layout_url": "https://chriswhitedesigns.com/a47-mastfoil",
+    "layout_url_label": "Chris White Designs Atlantic 47 MastFoil page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.rightboat.com/boats-for-sale/alwoplast/atlantic-47/rb201879"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.rightboat.com/boats-for-sale/alwoplast/atlantic-47/rb201879"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.chriswhitedesigns.com/about-atlantic-cats"
+      }
+    ],
+    "notes": "From one broker listing; layouts vary between boats.",
+    "layout_note": "Designer page; layout study plan image"
+  },
+  "brand": "content/brands/atlantic-catamarans.json",
+  "builder_key": "Atlantic Catamarans"
+}

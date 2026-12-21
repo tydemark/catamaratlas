@@ -1,0 +1,83 @@
+{
+  "name": "Slyder 47",
+  "builder": "Slyder Catamarans",
+  "builder_country": "Germany",
+  "designer": "François Perus (naval architect), Christian Paulitsch (concept), Marco Veglia (interior)",
+  "type": "performance cruising",
+  "first_year": 2015,
+  "loa_m": 14.3,
+  "beam_m": 7.15,
+  "draft_m": 1.2,
+  "displacement_kg": 11400.0,
+  "sail_area_m2": 108.0,
+  "cabins": "3 or 4",
+  "history": "The 47 launched the Slyder brand at the 2015 Multihull Show in La Grande Motte, built in Italy in carbon-reinforced vinylester infusion. It was pitched as a fast cruiser with daggerboards and an owner's hull, priced at 660,000 euros.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.actunautique.com/2015/04/les-directs-du-salon-du-multicoque-le-slyder-47-seduit-sur-le-segment-des-catas-de-croisiere-hautes-performances.html"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.actunautique.com/2015/04/les-directs-du-salon-du-multicoque-le-slyder-47-seduit-sur-le-segment-des-catas-de-croisiere-hautes-performances.html"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.actunautique.com/2015/04/les-directs-du-salon-du-multicoque-le-slyder-47-seduit-sur-le-segment-des-catas-de-croisiere-hautes-performances.html"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.actunautique.com/2015/04/les-directs-du-salon-du-multicoque-le-slyder-47-seduit-sur-le-segment-des-catas-de-croisiere-hautes-performances.html"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.actunautique.com/2015/04/les-directs-du-salon-du-multicoque-le-slyder-47-seduit-sur-le-segment-des-catas-de-croisiere-hautes-performances.html"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.actunautique.com/2015/04/les-directs-du-salon-du-multicoque-le-slyder-47-seduit-sur-le-segment-des-catas-de-croisiere-hautes-performances.html"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.actunautique.com/2015/04/les-directs-du-salon-du-multicoque-le-slyder-47-seduit-sur-le-segment-des-catas-de-croisiere-hautes-performances.html"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.actunautique.com/2015/04/les-directs-du-salon-du-multicoque-le-slyder-47-seduit-sur-le-segment-des-catas-de-croisiere-hautes-performances.html"
+    },
+    {
+      "field": "history",
+      "url": "https://www.actunautique.com/2015/04/les-directs-du-salon-du-multicoque-le-slyder-47-seduit-sur-le-segment-des-catas-de-croisiere-hautes-performances.html"
+    }
+  ],
+  "notes": "Draft 1.20 m standard, 0.90 m shallow option, 2.30 m boards down. Displacement 11.4 t (light 8.2 t). Sail area is mainsail 70 m2 plus self-tacking jib 38 m2. Later listings show a Slyder 49 (14.95 m LOA, itboat) that appears to succeed it.",
+  "reviews": [
+    {
+      "publication": "ActuNautique",
+      "title": "Les directs du Salon du Multicoque: le Slyder 47 séduit sur le segment des catas de croisière hautes performances",
+      "date": "2015-04-16",
+      "url": "https://www.actunautique.com/2015/04/les-directs-du-salon-du-multicoque-le-slyder-47-seduit-sur-le-segment-des-catas-de-croisiere-hautes-performances.html",
+      "summary": "Show report praising the debut Slyder 47 as a well-built, fast cruising catamaran from a young German company."
+    }
+  ],
+  "layout": {
+    "cabins": "3 (owner's version) or 4",
+    "versions": [
+      "3-cabin owner's version",
+      "4-cabin version"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.actunautique.com/2015/04/les-directs-du-salon-du-multicoque-le-slyder-47-seduit-sur-le-segment-des-catas-de-croisiere-hautes-performances.html"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.actunautique.com/2015/04/les-directs-du-salon-du-multicoque-le-slyder-47-seduit-sur-le-segment-des-catas-de-croisiere-hautes-performances.html"
+      }
+    ],
+    "notes": "Owner's suite takes the whole starboard hull."
+  },
+  "brand": "content/brands/slyder.json",
+  "builder_key": "Slyder"
+}

@@ -1,0 +1,87 @@
+{
+  "name": "Royal Cape Majestic 530",
+  "builder": "Royal Cape Catamarans",
+  "builder_country": "South Africa",
+  "type": "cruising",
+  "loa_m": 16.23,
+  "beam_m": 8.6,
+  "draft_m": 1.4,
+  "displacement_kg": 20000.0,
+  "sail_area_m2": 158.0,
+  "cabins": "4-6",
+  "history": "Royal Cape Catamarans, a small Durban yard in business since 2004, bought the moulds of a Van de Stadt designed 45 footer and developed them into the Majestic 500. The Majestic 530 is a stretched successor, about three feet longer, and was shown at the Annapolis sailboat show in 2016. It is built to order with four, five or six cabins for owners or charter.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.cruisingworld.com/royal-cape-majestic-50/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.cruisingworld.com/royal-cape-majestic-50/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://itboat.com/models/13244-majestic-530"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://itboat.com/models/13244-majestic-530"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://itboat.com/models/13244-majestic-530"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://multihulls-world.com/technical-specifications/royal-cape-catamarans/royal-cape-majestic-530"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://itboat.com/models/13244-majestic-530"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.cruisingworld.com/royal-cape-majestic-50/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.cruisingworld.com/royal-cape-majestic-50/"
+    }
+  ],
+  "notes": "Sail area is main 91 m2 plus genoa 67 m2 (itboat.com); Multihulls World gives main 90 m2 and genoa 70 m2. Displacement load state not stated. Multihulls World names Fortabat Yacht Design as architect, but the same name appears on its Seawind 1000 page and is not corroborated, so designer is null. itboat.com gives production from 2018, while Cruising World describes the boat at Annapolis the autumn before its June 2017 article, so first_year is null. Annapolis year inferred from that article's date.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Royal Cape Majestic 530",
+      "date": "2017-06-14",
+      "url": "https://www.cruisingworld.com/royal-cape-majestic-50/",
+      "summary": "Mark Pillsbury finds a well-built, highly customisable cruiser for charter or owner use, though light air prevented a proper sailing assessment."
+    }
+  ],
+  "builder_key": "Royal Cape",
+  "layout": {
+    "cabins": "4",
+    "heads": "4",
+    "berths": "8 guests",
+    "versions": [],
+    "layout_url": "https://www.filovent.com/catamaran/majestic-530/136013.html",
+    "layout_url_label": "Filovent Royal Cape Majestic 530 charter listing",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://itboat.com/models/13244-majestic-530"
+      },
+      {
+        "field": "heads",
+        "url": "https://itboat.com/models/13244-majestic-530"
+      },
+      {
+        "field": "berths",
+        "url": "https://itboat.com/models/13244-majestic-530"
+      }
+    ],
+    "notes": "Atlas record lists 4-6 cabins; itboat shows one 4-cabin, 4-head configuration. No floorplan drawing found.",
+    "layout_note": "Single charter yacht listing (2012 boat) with its layout plan; 1 more crew cabin"
+  },
+  "brand": "content/brands/royal-cape.json"
+}

@@ -1,0 +1,95 @@
+{
+  "name": "Excess 11",
+  "builder": "Excess Catamarans (Groupe Beneteau)",
+  "builder_country": "France",
+  "designer": "VPLP",
+  "type": "cruising",
+  "first_year": 2020,
+  "loa_m": 11.33,
+  "beam_m": 6.59,
+  "draft_m": 1.15,
+  "displacement_kg": 9000.0,
+  "sail_area_m2": 77.0,
+  "cabins": "3-4",
+  "history": "The Excess 11 arrived in 2020 as the smallest boat in Groupe Beneteau's sport-leaning catamaran brand. Unlike the first Excess models, which used Lagoon hull tooling, it was built from entirely new moulds to a VPLP design, with interiors by Nauta Design. An optional Pulse Line package adds a taller mast and roughly ten percent more sail.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.clubmarine.com.au/explore-boating/articles/2023-07-beneteau-excess-11-boat-test.html"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://boat-specs.com/sailing/sailboats/excess-catamarans/excess-15"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/excess/excess-11"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.clubmarine.com.au/explore-boating/articles/2023-07-beneteau-excess-11-boat-test.html"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.clubmarine.com.au/explore-boating/articles/2023-07-beneteau-excess-11-boat-test.html"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.clubmarine.com.au/explore-boating/articles/2023-07-beneteau-excess-11-boat-test.html"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.clubmarine.com.au/explore-boating/articles/2023-07-beneteau-excess-11-boat-test.html"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.clubmarine.com.au/explore-boating/articles/2023-07-beneteau-excess-11-boat-test.html"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/excess/excess-11"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.clubmarine.com.au/explore-boating/articles/2023-07-beneteau-excess-11-boat-test.html"
+    },
+    {
+      "field": "history",
+      "url": "https://www.clubmarine.com.au/explore-boating/articles/2023-07-beneteau-excess-11-boat-test.html"
+    }
+  ],
+  "notes": "Multihulls World gives LOA 11.06 m (probably hull length) against Club Marine's 11.33 m. sail_area_m2 is mainsail 55 m2 plus jib 22 m2. Displacement not specified as light or loaded. builder_country from boat-specs, which lists Excess Catamarans as French.",
+  "reviews": [
+    {
+      "publication": "Club Marine",
+      "title": "Beneteau Excess 11 boat test",
+      "url": "https://www.clubmarine.com.au/explore-boating/articles/2023-07-beneteau-excess-11-boat-test.html",
+      "summary": "Kevin Green tests a three-cabin owner's version and rates it one of the smallest production cruising cats but strong on value."
+    }
+  ],
+  "builder_key": "Excess",
+  "layout": {
+    "cabins": "3 to 4",
+    "berths": "6 to 12",
+    "helm": "twin aft helm stations",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.excess-catamarans.com/our-catamarans/excess-11"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.excess-catamarans.com/our-catamarans/excess-11"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.excess-catamarans.com/our-catamarans/excess-11"
+      }
+    ],
+    "notes": "Builder page shows saloon and cockpit, 3-cabin, 4-cabin and roof layouts.",
+    "layout_url": "https://www.excess-catamarans.com/our-catamarans/excess-11",
+    "layout_url_label": "Excess 11 layouts on excess-catamarans.com"
+  },
+  "brand": "content/brands/excess.json"
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Safehaven Wildcat 60",
+  "builder": "Safehaven Marine",
+  "builder_country": "Ireland",
+  "type": "power",
+  "first_year": 2015,
+  "loa_m": 18.5,
+  "beam_m": 6.2,
+  "draft_m": 1.4,
+  "displacement_kg": 33000.0,
+  "history": "The first Wildcat 60 was launched on 20 December 2015 as an offshore research and hydrographic survey catamaran. It can stay at sea for seven days with twelve crew.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.safehavenmarine.com/single-post/2015/12/27/Safehaven-Marine-launch-a-Wildcat-60-Catamaran"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.safehavenmarine.com/single-post/2015/12/27/Safehaven-Marine-launch-a-Wildcat-60-Catamaran"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.safehavenmarine.com/single-post/2015/12/27/Safehaven-Marine-launch-a-Wildcat-60-Catamaran"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.safehavenmarine.com/single-post/2015/12/27/Safehaven-Marine-launch-a-Wildcat-60-Catamaran"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.safehavenmarine.com/single-post/2015/12/27/Safehaven-Marine-launch-a-Wildcat-60-Catamaran"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.safehavenmarine.com/single-post/2015/12/27/Safehaven-Marine-launch-a-Wildcat-60-Catamaran"
+    }
+  ],
+  "notes": "Displacement 33,000 kg lightship, 37,000 kg loaded. LOA includes the aft dive platforms.",
+  "reviews": [],
+  "brand": "content/brands/safehaven-marine.json",
+  "builder_key": "Safehaven Marine"
+}

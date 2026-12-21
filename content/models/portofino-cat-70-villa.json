@@ -1,0 +1,64 @@
+{
+  "name": "Portofino Cat 70 Villa",
+  "builder": "Portofino Marine Services",
+  "builder_country": "United Arab Emirates",
+  "type": "cruising",
+  "first_year": 2025,
+  "loa_m": 21.2,
+  "beam_m": 10.2,
+  "draft_m": 1.15,
+  "displacement_kg": 36000.0,
+  "sail_area_m2": 165.0,
+  "cabins": "3",
+  "history": "The Villa is the flagship of the range, an aluminium expedition sailing catamaran of about 70 ft with three guest cabins and space for four crew. The builder quotes lead times of at least two years.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/models/17764-portofino-marine-services-cat-70-villa"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://itboat.com/models/17764-portofino-marine-services-cat-70-villa"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://itboat.com/models/17764-portofino-marine-services-cat-70-villa"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://itboat.com/models/17764-portofino-marine-services-cat-70-villa"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://itboat.com/models/17764-portofino-marine-services-cat-70-villa"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://itboat.com/models/17764-portofino-marine-services-cat-70-villa"
+    },
+    {
+      "field": "cabins",
+      "url": "https://itboat.com/models/17764-portofino-marine-services-cat-70-villa"
+    }
+  ],
+  "notes": "Sail area is mainsail 140 m2 plus jib 25 m2. A press feature calls this model the Cat 67 Villa. Displacement is dry.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3",
+    "heads": "3",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://itboat.com/models/17764-portofino-marine-services-cat-70-villa"
+      },
+      {
+        "field": "heads",
+        "url": "https://itboat.com/models/17764-portofino-marine-services-cat-70-villa"
+      }
+    ],
+    "notes": "Crew of 4 plus 6 guests."
+  },
+  "brand": "content/brands/portofino-marine-services.json",
+  "builder_key": "Portofino Marine Services"
+}

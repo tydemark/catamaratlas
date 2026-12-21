@@ -1,0 +1,89 @@
+{
+  "name": "Seawind 1000",
+  "builder": "Seawind Catamarans",
+  "builder_country": "Australia",
+  "type": "cruising",
+  "hulls_built": "At least 100 by 2002",
+  "loa_m": 10.0,
+  "beam_m": 5.9,
+  "displacement_kg": 4000.0,
+  "sail_area_m2": 61.0,
+  "history": "The Seawind 1000 is a 33 foot cruising catamaran from Seawind's Sydney yard, which celebrated the 100th hull in 2002. Its open, integrated cockpit and saloon carried through to later models such as the 1160. The design was later developed into the 1000 XL and 1000 XL2.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/review/catamaran/seawind-1000-modestly-sized-cruising-cat-with-a-big-boat-feel"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1000"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://www.multihulls-world.com/review/catamaran/seawind-1000-modestly-sized-cruising-cat-with-a-big-boat-feel"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1000"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1000"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1000"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1000"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/review/catamaran/seawind-1000-modestly-sized-cruising-cat-with-a-big-boat-feel"
+    }
+  ],
+  "notes": "Sail area is main 45 m2 plus jib 16 m2. Multihulls World lists 4 doubles under berths; cabin count not stated. Multihulls World names Fortabat Yacht Design as architect, which is not corroborated; Practical Sailor says Seawind grew from Richard Ward's multihull company but does not credit the 1000's design, so designer is null. The 1000 XL and XL2 exist as separate Multihulls World spec pages; the open cockpit point comes from Practical Sailor's Seawind 1160 review.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Seawind 1000: modestly sized cruising cat with a big boat feel",
+      "date": "2016-12-16",
+      "url": "https://www.multihulls-world.com/review/catamaran/seawind-1000-modestly-sized-cruising-cat-with-a-big-boat-feel",
+      "summary": "A small, easy-to-maintain cruiser that balances simplicity and comfort well enough for both liveaboard life and sailing."
+    }
+  ],
+  "builder_key": "Seawind",
+  "layout": {
+    "cabins": "3",
+    "galley": "down",
+    "versions": [
+      "Seawind 1000 (1994)",
+      "1050 Resort (1998)",
+      "1000 XL (2007)",
+      "1000 XL2 (2012)"
+    ],
+    "layout_url": "https://www.catamaransite.com/reference/seawind-1000-catamaran/",
+    "layout_url_label": "CatamaranSite's Seawind 1000 review (layout image)",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.catamaransite.com/reference/seawind-1000-catamaran/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.catamaransite.com/reference/seawind-1000-catamaran/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.catamaransite.com/reference/seawind-1000-catamaran/"
+      },
+      {
+        "field": "layout_url",
+        "url": "https://www.catamaransite.com/reference/seawind-1000-catamaran/"
+      }
+    ],
+    "notes": "Image captioned 'Seawind 1000 Layout' on CatamaranSite; contents not verified. Heads not stated."
+  },
+  "brand": "content/brands/seawind.json"
+}

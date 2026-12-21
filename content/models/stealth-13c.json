@@ -1,0 +1,49 @@
+{
+  "name": "Stealth 13C",
+  "builder": "Asia Catamarans",
+  "builder_country": "Thailand",
+  "type": "performance cruising",
+  "loa_m": 13.0,
+  "beam_m": 6.7,
+  "draft_m": 1.91,
+  "cabins": "3 doubles plus 1 single",
+  "history": "The 13C is a 13 m cruising version of the Stealth line built in Phuket. An example built in 2016 has three double berths and a single, with eight berths in total.",
+  "sources": [
+    {
+      "field": "loa_m",
+      "url": "https://www.boatingnz.co.nz/?p=161084"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boatingnz.co.nz/?p=161084"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boatingnz.co.nz/?p=161084"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boatingnz.co.nz/?p=161084"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boatingnz.co.nz/?p=161084"
+    }
+  ],
+  "notes": "Figures from a 2016 boat's sale listing. Draft likely boards down.",
+  "reviews": [],
+  "layout": {
+    "cabins": "4",
+    "berths": "8",
+    "versions": [],
+    "sources": [
+      {
+        "field": "berths",
+        "url": "https://www.boatingnz.co.nz/?p=161084"
+      }
+    ],
+    "notes": "Three doubles and a forward single in the port hull, per one listing."
+  },
+  "brand": "content/brands/asia-catamarans.json",
+  "builder_key": "Asia Catamarans"
+}

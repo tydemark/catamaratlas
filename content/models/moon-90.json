@@ -1,0 +1,57 @@
+{
+  "name": "Moon 90",
+  "builder": "Moon Yacht",
+  "builder_country": "Poland",
+  "type": "cruising",
+  "first_year": 2025,
+  "loa_m": 27.4,
+  "beam_m": 13.3,
+  "draft_m": 2.9,
+  "cabins": "6 guest cabins",
+  "history": "The Moon 90 is a 27-metre sloop-rigged sailing catamaran introduced in 2025 as the yard's larger flagship class. It sleeps 12 guests in six cabins.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://old.itboat.com/models/17561-moon-yacht-90"
+    },
+    {
+      "field": "first_year",
+      "url": "https://old.itboat.com/models/17561-moon-yacht-90"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://old.itboat.com/models/17561-moon-yacht-90"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://old.itboat.com/models/17561-moon-yacht-90"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://old.itboat.com/models/17561-moon-yacht-90"
+    },
+    {
+      "field": "cabins",
+      "url": "https://old.itboat.com/models/17561-moon-yacht-90"
+    }
+  ],
+  "notes": "Fixed keels per itboat. Displacement and sail area not listed.",
+  "reviews": [],
+  "layout": {
+    "cabins": "6 guest cabins",
+    "berths": "12 guest berths",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://old.itboat.com/models/17561-moon-yacht-90"
+      },
+      {
+        "field": "berths",
+        "url": "https://old.itboat.com/models/17561-moon-yacht-90"
+      }
+    ]
+  },
+  "brand": "content/brands/moon-yachts.json",
+  "builder_key": "Moon Yachts"
+}

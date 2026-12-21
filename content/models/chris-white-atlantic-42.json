@@ -1,0 +1,61 @@
+{
+  "name": "Chris White Atlantic 42",
+  "designer": "Chris White",
+  "type": "performance cruising",
+  "hulls_built": "about 17",
+  "loa_m": 12.8,
+  "beam_m": 7.11,
+  "draft_m": 2.13,
+  "displacement_kg": 6577.09,
+  "sail_area_m2": 91.97,
+  "history": "The Atlantic 42 is the smallest of Chris White's Atlantic cruising catamarans, a line first advertised in 1985. Its signature is a pilothouse with a raised, waist-high working cockpit forward of it, reached through a full-size door. About 17 were built and the design remains available for custom construction.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://chriswhitedesigns.com/a42"
+    },
+    {
+      "field": "designer",
+      "url": "https://chriswhitedesigns.com/a42"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://chriswhitedesigns.com/a42"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://chriswhitedesigns.com/a42"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://chriswhitedesigns.com/a42"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://chriswhitedesigns.com/a42"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://chriswhitedesigns.com/a42"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://chriswhitedesigns.com/a42"
+    },
+    {
+      "field": "history",
+      "url": "https://chriswhitedesigns.com/a42"
+    }
+  ],
+  "notes": "Converted from designer imperial figures: LOA 42 ft, beam 23 ft 4 in, draft 7 ft boards down (2 ft 8 in boards up), displacement 14,500 lb, sail area main 620 plus jib 370 sq ft. Builder and years not stated on the designer's page. The 1985 date for the Atlantic line is from Wikipedia and the designer's site.",
+  "reviews": [],
+  "builder_key": "Atlantic Catamarans",
+  "layout": {
+    "versions": [],
+    "sources": [],
+    "layout_url": "https://chriswhitedesigns.com/a42",
+    "layout_url_label": "Chris White Designs Atlantic 42 page",
+    "layout_note": "Designer page; interior drawing image"
+  },
+  "brand": "content/brands/atlantic-catamarans.json"
+}

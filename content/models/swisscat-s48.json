@@ -1,0 +1,55 @@
+{
+  "name": "Swisscat S48",
+  "builder": "Swisscat Yachts",
+  "builder_country": "Switzerland",
+  "designer": "Sébastien Schmidt",
+  "type": "performance cruising",
+  "first_year": 2016,
+  "loa_m": 15.0,
+  "beam_m": 7.56,
+  "displacement_kg": 10500.0,
+  "sail_area_m2": 121.0,
+  "history": "The S48 evolved from the S2C 45 and was the first model built at the Balaruc-les-Bains yard, shown at Cannes in September 2016. It uses epoxy-glass foam sandwich with carbon reinforcement and a cutter rig aimed at short-handed bluewater crews.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/swisscat-yachts-sa/swiss-s-48"
+    },
+    {
+      "field": "first_year",
+      "url": "https://boatindustry.com/news/23349/swisscat-a-construction-in-the-image-of-swiss-watchmaking"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/swisscat-yachts-sa/swiss-s-48"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/swisscat-yachts-sa/swiss-s-48"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/swisscat-yachts-sa/swiss-s-48"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/swisscat-yachts-sa/swiss-s-48"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/review/catamaran/swiss-cat-s48-a-bespoke-epoxy-catamaran"
+    }
+  ],
+  "notes": "Sail area is mainsail 69 m2 plus genoa 52 m2 (jib 25 m2, gennaker 103 m2). first_year is the planned Cannes 2016 debut.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Swiss Cat S48, a bespoke epoxy catamaran",
+      "date": "2017-07-19",
+      "url": "https://www.multihulls-world.com/review/catamaran/swiss-cat-s48-a-bespoke-epoxy-catamaran",
+      "summary": "Two-day test that rates the build quality as outstanding and finds the boat lively and fast in light airs."
+    }
+  ],
+  "brand": "content/brands/swisscat.json",
+  "builder_key": "Swisscat"
+}

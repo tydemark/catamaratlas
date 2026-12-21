@@ -1,0 +1,63 @@
+{
+  "name": "Adventure Yachts AY60",
+  "builder": "Adventure Yachts",
+  "builder_country": "Thailand",
+  "type": "power",
+  "loa_m": 18.4,
+  "beam_m": 8.47,
+  "displacement_kg": 18500.0,
+  "cabins": "4 plus 2 crew",
+  "history": "The AY60 is a long-range power catamaran built by Thai craftsmen, offered with diesel outboards or hybrid drive and a quoted range of 3,000 nautical miles at 8 knots. It was presented to the European market at La Grande Motte in early 2026 in Sport and Flybridge versions.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/ay60-making-its-world-premiere-at-la-grande-motte"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/ay60-making-its-world-premiere-at-la-grande-motte"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/ay60-making-its-world-premiere-at-la-grande-motte"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/ay60-making-its-world-premiere-at-la-grande-motte"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/ay60-making-its-world-premiere-at-la-grande-motte"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/ay60-making-its-world-premiere-at-la-grande-motte"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/ay60-making-its-world-premiere-at-la-grande-motte"
+    }
+  ],
+  "notes": "Displacement given as 18.5 t (40,800 lb). Speeds quoted: 22 knots maximum, 16 knots cruising.",
+  "reviews": [],
+  "layout": {
+    "cabins": "4",
+    "versions": [
+      "AY60 Sport",
+      "AY60 Flybridge"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.multihulls-world.com/news-catamaran-trimaran/ay60-making-its-world-premiere-at-la-grande-motte"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.multihulls-world.com/news-catamaran-trimaran/ay60-making-its-world-premiere-at-la-grande-motte"
+      }
+    ],
+    "notes": "Four guest cabins plus two crew cabins."
+  },
+  "brand": "content/brands/adventure-yachts.json",
+  "builder_key": "Adventure Yachts"
+}

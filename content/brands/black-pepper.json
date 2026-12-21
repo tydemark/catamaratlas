@@ -1,0 +1,15 @@
+{
+  "name": "Black Pepper",
+  "listed": true,
+  "full_name": "Black Pepper Yachts",
+  "found": true,
+  "country": "France",
+  "status": "active",
+  "website": "https://www.blackpepper.fr/en/homepage/",
+  "summary": "Black Pepper Yachts is a Nantes builder of carbon performance yachts that added large catamarans to its Code range of monohulls. Its Code C.69 and Code C.100 are full-carbon bluewater cruisers drawn by F. Pérus and R. Scolari with Yacht Design Collective.",
+  "makes": "carbon performance sailing catamarans and monohulls",
+  "sources": [
+    "https://www.blackpepper.fr/en/homepage/",
+    "https://www.blackpepper.fr/wp-content/uploads/2026/04/BPY-Catamarans-range-0426_BD.pdf"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "name": "Nacra 15",
+  "builder": "Nacra Sailing",
+  "designer": "Morrelli & Melvin with Nacra Sailing",
+  "type": "beach",
+  "first_year": 2015,
+  "loa_m": 4.7,
+  "beam_m": 2.35,
+  "displacement_kg": 140.0,
+  "sail_area_m2": 16.9,
+  "cabins": "none",
+  "history": "Nacra Sailing and Morrelli & Melvin created the Nacra 15 as a scaled-down sibling of the Olympic Nacra 17. World Sailing picked it for the Youth Worlds after trials against the Nacra 16, and it became the mixed multihull at the Youth Olympic Games. The British RYA adopted it as its youth multihull in 2016, replacing the Spitfire.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/Nacra_15"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Nacra_15"
+    },
+    {
+      "field": "type",
+      "url": "https://en.wikipedia.org/wiki/Nacra_15"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Nacra_15"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Nacra_15"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Nacra_15"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Nacra_15"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Nacra_15"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Nacra_15"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Nacra_15"
+    },
+    {
+      "field": "builder",
+      "url": "https://sailingworld.com/sailboats/best-multihull"
+    }
+  ],
+  "notes": "Length is hull length (LOH). Weight is hull weight. Sail area is main 13.6 m2 plus jib 3.3 m2; spinnaker 16.5 m2. Sailing World reports vinylester-infused hulls built in Thailand.",
+  "reviews": [
+    {
+      "publication": "Sailing World",
+      "title": "Best Multihull: Nacra 15",
+      "date": "2015-12-21",
+      "url": "https://sailingworld.com/sailboats/best-multihull",
+      "summary": "Boat of the Year judges found the prototype powerful and forgiving in light air and a sound first high-performance cat for teenage sailors."
+    }
+  ],
+  "builder_key": "Nacra Sailing",
+  "brand": "content/brands/nacra-sailing.json"
+}

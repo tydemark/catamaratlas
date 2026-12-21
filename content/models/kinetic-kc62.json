@@ -1,0 +1,98 @@
+{
+  "name": "Kinetic KC62",
+  "builder": "Kinetic Catamarans",
+  "builder_country": "South Africa",
+  "designer": "Simonis Voogd",
+  "type": "performance cruising",
+  "first_year": 2019,
+  "loa_m": 18.9,
+  "beam_m": 8.8,
+  "draft_m": 3.1,
+  "cabins": "3",
+  "history": "The KC62 was Kinetic's first model, shown at the Annapolis boat show in 2019 as an all-carbon cruiser with daggerboards and a forward inside helm. Boating New Zealand rated it four stars and called it a stunning performance cruiser.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.boatingnz.co.nz/boat-reviews/kinetic-62/"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.boatingnz.co.nz/boat-reviews/kinetic-62/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boatingnz.co.nz/boat-reviews/kinetic-62/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boatingnz.co.nz/boat-reviews/kinetic-62/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boatingnz.co.nz/boat-reviews/kinetic-62/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boatingnz.co.nz/boat-reviews/kinetic-62/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boatingnz.co.nz/boat-reviews/kinetic-62/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boatingnz.co.nz/boat-reviews/kinetic-62/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boatingnz.co.nz/boat-reviews/kinetic-62/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/kinetic-catamarans-a-shipyard-where-carbon-is-king"
+    }
+  ],
+  "notes": "Draft is boards down; itboat gives 1.4 m (boards up). Displacement left blank: Boating NZ prints 10,350 kg, itboat 22 t full load. Boating NZ gives sail area as 143 without units; itboat lists main 110 m2 and jib 67 m2. itboat marks the model discontinued.",
+  "reviews": [
+    {
+      "publication": "Boating New Zealand",
+      "title": "Kinetic 62",
+      "date": "2020-05-05",
+      "url": "https://www.boatingnz.co.nz/boat-reviews/kinetic-62/",
+      "summary": "John Eichelsheim gives it four stars as a fast, finely finished cruiser with an inside helm and twin aft tillers."
+    }
+  ],
+  "layout": {
+    "cabins": "3",
+    "heads": "2",
+    "berths": "Owner's suite in the port hull, two guest cabins in the starboard hull",
+    "galley": "up",
+    "helm": "inside forward of the saloon, with twin tillers aft",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boatingnz.co.nz/boat-reviews/kinetic-62/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boatingnz.co.nz/boat-reviews/kinetic-62/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boatingnz.co.nz/boat-reviews/kinetic-62/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.boatingnz.co.nz/boat-reviews/kinetic-62/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boatingnz.co.nz/boat-reviews/kinetic-62/"
+      }
+    ],
+    "notes": "U-shaped galley to starboard at the aft end of the saloon."
+  },
+  "brand": "content/brands/kinetic.json",
+  "builder_key": "Kinetic"
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Crowther 42",
+  "builder": "Various builders, from Crowther Design plans",
+  "builder_country": "Australia",
+  "designer": "Crowther Design (Lock Crowther design office)",
+  "type": "performance cruising",
+  "first_year": 2000,
+  "loa_m": 12.8,
+  "beam_m": 7.01,
+  "draft_m": 0.97,
+  "displacement_kg": 5171.86,
+  "sail_area_m2": 108.88,
+  "history": "The Crowther 42 is a later cruising catamaran from the Crowther design office, listed as design number 226. It carries a fractional rig with centreboards and a very high sail area for its weight.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://murrayyachtsales.com/designs-by-lock-crowther/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.listingsport.com/fr/sailboats/crowther/42"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.listingsport.com/fr/sailboats/crowther/42"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.listingsport.com/fr/sailboats/crowther/42"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://murrayyachtsales.com/designs-by-lock-crowther/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.listingsport.com/fr/sailboats/crowther/42"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.listingsport.com/fr/sailboats/crowther/42"
+    },
+    {
+      "field": "history",
+      "url": "https://murrayyachtsales.com/designs-by-lock-crowther/"
+    }
+  ],
+  "notes": "Listed with first year 2000, after Lock Crowther's death in 1993, so it is a Crowther Design office design. Listings Port shows 'Cat Factory' beside the name without saying it built the boat. Displacement 11,402 lb (Murray Yacht Sales gives 11,500 lb) and sail area 1,172 sq ft converted; draft 3 ft 2 in converted from Murray Yacht Sales.",
+  "reviews": [],
+  "brand": "content/brands/crowther-design.json",
+  "builder_key": "Crowther Design"
+}

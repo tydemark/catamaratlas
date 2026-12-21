@@ -1,0 +1,68 @@
+{
+  "name": "Nacra 5.8",
+  "builder": "Nacra",
+  "builder_country": "United States",
+  "designer": "Roy Seaman",
+  "type": "beach",
+  "first_year": 1982,
+  "loa_m": 5.79,
+  "beam_m": 2.44,
+  "draft_m": 0.97,
+  "displacement_kg": 176.9,
+  "cabins": "none",
+  "history": "Roy Seaman drew the Nacra 5.8 as a larger, more powerful two-person boat to follow the Nacra 5.2. It has twin daggerboards, a rotating mast, a fully battened main and trapezes for both crew. Nacra describes it as still in production with a large one-design fleet.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://goodoldboat.com/saildata/boat/nacra-58/"
+    },
+    {
+      "field": "builder",
+      "url": "https://goodoldboat.com/saildata/boat/nacra-58/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://goodoldboat.com/saildata/boat/nacra-58/"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Nacra_Sailing"
+    },
+    {
+      "field": "type",
+      "url": "https://goodoldboat.com/saildata/boat/nacra-58/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Nacra_Sailing"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://goodoldboat.com/saildata/boat/nacra-58/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://goodoldboat.com/saildata/boat/nacra-58/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://goodoldboat.com/saildata/boat/nacra-58/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://goodoldboat.com/saildata/boat/nacra-58/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://goodoldboat.com/saildata/boat/nacra-58/"
+    },
+    {
+      "field": "history",
+      "url": "https://goodoldboat.com/saildata/boat/nacra-58/"
+    }
+  ],
+  "notes": "Converted from 19 ft LOA, 8 ft beam, 3.18 ft max draft (0.42 ft boards up) and 390 lb. Sail area left null because the data page computed only the mainsail (112.96 sq ft) from rig dimensions. The data page estimates 1,000 to 2,000 hulls built but says sources vary.",
+  "reviews": [],
+  "builder_key": "Nacra Sailing",
+  "brand": "content/brands/nacra-sailing.json"
+}

@@ -1,0 +1,104 @@
+{
+  "name": "Lagoon 43",
+  "builder": "Lagoon",
+  "builder_country": "France",
+  "designer": "VPLP Design (naval architecture); Patrick Le Quément (exterior); Nauta Design (interior)",
+  "type": "cruising",
+  "first_year": 2024,
+  "loa_m": 12.84,
+  "beam_m": 7.69,
+  "draft_m": 1.27,
+  "displacement_kg": 13900.0,
+  "sail_area_m2": 105.0,
+  "cabins": "3 or 4",
+  "history": "Lagoon unveiled the 43 at the Cannes Yachting Festival in September 2024 as the successor to the Lagoon 40 and the Lagoon 42, of which more than 1,000 were built. The hulls carry much more volume than the 42, giving larger cabins, side access and a semi-flybridge lounge beside the raised helm. Optional skipper cabins in the bows let a four-cabin boat sleep 13.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.catamarans-lagoon.com/boats/lagoon-43"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.catamarans-lagoon.com/boats/lagoon-43"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.catamarans-lagoon.com/boats/lagoon-43"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.catamarans-lagoon.com/boats/lagoon-43"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.catamarans-lagoon.com/boats/lagoon-43"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.catamarans-lagoon.com/boats/lagoon-43"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.catamarans-lagoon.com/boats/lagoon-43"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/lagoon-43-to-be-discovered-at-cannes"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/lagoon-43-to-be-discovered-at-cannes"
+    }
+  ],
+  "notes": "loa_m is hull length; Lagoon gives 13.85 m overall with all options. Displacement is light displacement (EEC). Yachting World notes the Lagoon 42 remained in build in a single four-cabin specification after the 43 arrived.",
+  "reviews": [
+    {
+      "publication": "Yachting World",
+      "title": "Lagoon 43 review: Will this voluminous new cat be the world's most popular multihull?",
+      "date": "2025-05-21",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/lagoon-43-review-will-this-voluminous-new-cat-be-the-worlds-most-popular-multihull",
+      "summary": "Calls it a well-executed refinement of the 42 with far more living space that sails well in a breeze, at some cost to performance."
+    }
+  ],
+  "layout": {
+    "cabins": "3 (owner's) or 4 (charter), plus optional bow skipper cabins and Pullman berths",
+    "heads": "Typically one per hull with separate shower; Lagoon also lists a 4-cabin, 4-head lower deck",
+    "berths": "6 to 13",
+    "helm": "raised helm",
+    "versions": [
+      "Owner's: 3 cabins",
+      "Owner's: 3 cabins with aft master berth",
+      "Owner's: 3 cabins plus Pullman berths",
+      "Charter: 4 cabins",
+      "Charter: 4 cabins plus Pullman berth",
+      "Exterior saloon for 6 or 12"
+    ],
+    "layout_url": "https://www.catamarans-lagoon.com/boats/lagoon-43",
+    "layout_url_label": "Lagoon's Lagoon 43 page (Versions)",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yachtingworld.com/reviews/boat-tests/lagoon-43-review-will-this-voluminous-new-cat-be-the-worlds-most-popular-multihull"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.yachtingworld.com/reviews/boat-tests/lagoon-43-review-will-this-voluminous-new-cat-be-the-worlds-most-popular-multihull"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.catamarans-lagoon.com/boats/lagoon-43"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.yachtingworld.com/reviews/boat-tests/lagoon-43-review-will-this-voluminous-new-cat-be-the-worlds-most-popular-multihull"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.catamarans-lagoon.com/boats/lagoon-43"
+      }
+    ],
+    "notes": "Four-head version inferred from the builder's layout file name (lowerDeck-4c4t); confirm on the plan."
+  },
+  "builder_key": "Lagoon",
+  "brand": "content/brands/lagoon.json"
+}

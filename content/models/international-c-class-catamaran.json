@@ -1,0 +1,83 @@
+{
+  "name": "International C-Class catamaran",
+  "builder": "Various (custom builds)",
+  "type": "racing",
+  "loa_m": 7.62,
+  "beam_m": 4.27,
+  "sail_area_m2": 27.87,
+  "cabins": "none",
+  "history": "The C-Class was one of four IYRU catamaran classes set up in the 1960s, built to 25 ft long, 14 ft wide and 300 sq ft of sail. Teams moved to rigid carbon wingsails that let the boats sail well beyond wind speed. Its match races for the International Catamaran Challenge Trophy and later the C-Class championship became known as the Little America's Cup.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/International_C-class_catamaran"
+    },
+    {
+      "field": "type",
+      "url": "https://en.wikipedia.org/wiki/International_C-class_catamaran"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/International_C-class_catamaran"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/International_C-class_catamaran"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/International_C-class_catamaran"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/International_C-class_catamaran"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/International_C-class_catamaran"
+    },
+    {
+      "field": "builder",
+      "url": "https://sailmagazine.com/multihulls/the-winged-world-of-c-cats/"
+    }
+  ],
+  "notes": "Development class, not a single model. Crew of two on trapezes. Sail magazine (2004) quotes about 385 lb for Cogito's hulls, rig and foils.",
+  "reviews": [
+    {
+      "publication": "Sail",
+      "title": "The Winged World of C Cats",
+      "date": "2004-09-28",
+      "url": "https://sailmagazine.com/multihulls/the-winged-world-of-c-cats/",
+      "summary": "A look at the 2004 championship and how C-Class wings on 40 ft masts let the boats reach about 24 knots, with defender Cogito as the benchmark."
+    }
+  ],
+  "builder_key": "Various (custom builds)",
+  "brand": "content/brands/various-custom-builds.json",
+  "commons_category": "Category:Class C",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Miss_Nylex_catamaran.jpg/960px-Miss_Nylex_catamaran.jpg",
+      "commons_file": "Miss Nylex catamaran.jpg",
+      "width": 2511,
+      "height": 3360,
+      "credit": "Chris Wilson",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Miss_Nylex_catamaran.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/Win(d)g_Power_(3437729804).jpg",
+      "commons_file": "Win(d)g Power (3437729804).jpg",
+      "width": 934,
+      "height": 1254,
+      "credit": "Ben Salter from Wales",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Win(d)g_Power_(3437729804).jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

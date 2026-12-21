@@ -1,0 +1,56 @@
+{
+  "name": "Odisea 48 (ODC 48)",
+  "builder": "Wama Yachts with Odisea Catamarans",
+  "builder_country": "Tunisia",
+  "type": "cruising",
+  "first_year": 2026,
+  "loa_m": 14.6,
+  "beam_m": 7.6,
+  "draft_m": 0.57,
+  "displacement_kg": 11600.0,
+  "cabins": "3 or 4",
+  "history": "The Odisea 48 is an aluminium daggerboard cruising cat built by Wama Yachts in a joint venture with Odisea Catamarans, with no flybridge and a generous rig. It was announced at the start of 2026, with 55 and 64 foot sisters to follow.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-48-wama-yachts-is-setting-sail"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-48-wama-yachts-is-setting-sail"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-48-wama-yachts-is-setting-sail"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-48-wama-yachts-is-setting-sail"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-48-wama-yachts-is-setting-sail"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-48-wama-yachts-is-setting-sail"
+    }
+  ],
+  "notes": "Draft 0.57 m boards up, 1.80 m boards down. first_year is the announcement (article dated 1 January 2026).",
+  "reviews": [],
+  "layout": {
+    "cabins": "3 or 4",
+    "versions": [
+      "3 cabin",
+      "4 cabin"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-48-wama-yachts-is-setting-sail"
+      }
+    ]
+  },
+  "brand": "content/brands/wama-yachts.json",
+  "builder_key": "Wama Yachts"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Dazcat 1895",
+  "builder": "Dazcat",
+  "builder_country": "United Kingdom",
+  "designer": "Dazcat Catamarans",
+  "type": "performance cruising",
+  "loa_m": 18.95,
+  "beam_m": 8.5,
+  "displacement_kg": 12000.0,
+  "sail_area_m2": 220.0,
+  "history": "The Dazcat 1895 is a 19 m fast cruising catamaran design from Dazcat, listed at about 12 tonnes with twin 50 or 75 hp engines.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/dazcat/dazcat-1895"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/dazcat/dazcat-1895"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/dazcat/dazcat-1895"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/dazcat/dazcat-1895"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/dazcat/dazcat-1895"
+    }
+  ],
+  "notes": "Sail area is main 150 m2 plus genoa 70 m2; spinnaker 350 m2 listed separately. Country follows the existing brand record on the site; not stated on the source page.",
+  "reviews": [],
+  "brand": "content/brands/dazcat.json",
+  "builder_key": "Dazcat"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Lagoon",
+  "listed": true,
+  "full_name": "Lagoon",
+  "found": true,
+  "country": "France",
+  "founded": 1984,
+  "status": "active",
+  "website": "https://www.catamarans-lagoon.com/",
+  "summary": "Lagoon began in 1984 as Jeanneau's multihull division and is now part of Groupe Beneteau, building in Bordeaux. It is the world's largest catamaran builder, with more than 7,000 boats from 38 foot cruisers to 80 foot sailing and power flagships.",
+  "makes": "sailing and power catamarans",
+  "sources": [
+    "https://www.catamarans-lagoon.com/",
+    "https://en.wikipedia.org/wiki/Lagoon_Catamaran"
+  ],
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Port_des_Minimes_%40_La_Rochelle_(8382534440).jpg/960px-Port_des_Minimes_%40_La_Rochelle_(8382534440).jpg",
+      "commons_file": "Port des Minimes @ La Rochelle (8382534440).jpg",
+      "width": 2736,
+      "height": 3648,
+      "credit": "Guilhem Vellut from Annecy, France",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Port_des_Minimes_@_La_Rochelle_(8382534440).jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Wave 58",
+  "builder": "Wave Catamarans",
+  "builder_country": "Poland",
+  "type": "cruising",
+  "loa_m": 17.6,
+  "beam_m": 9.2,
+  "draft_m": 1.3,
+  "history": "The 58 was the first production model after the founders' original 12 m charter cat, with the owner's suite filling one hull. itBoat now lists it as discontinued, with the Wave 60 taking its place.",
+  "sources": [
+    {
+      "field": "loa_m",
+      "url": "https://itboat.com/models/2107-58"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://itboat.com/models/2107-58"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://itboat.com/models/2107-58"
+    }
+  ],
+  "notes": "Draft is maximum. itBoat's production dates read 2025 only and are unreliable.",
+  "reviews": [],
+  "brand": "content/brands/wave-catamarans.json",
+  "builder_key": "Wave Catamarans"
+}

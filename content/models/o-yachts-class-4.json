@@ -1,0 +1,72 @@
+{
+  "name": "O Yachts Class 4",
+  "builder": "O Yachts",
+  "builder_country": "Latvia",
+  "designer": "Denn Clifford (design), Erik Lerouge (naval architect)",
+  "type": "performance cruising",
+  "first_year": 2014,
+  "loa_m": 13.99,
+  "beam_m": 7.6,
+  "draft_m": 1.09,
+  "displacement_kg": 7990.0,
+  "sail_area_m2": 124.0,
+  "cabins": "3 or 4",
+  "history": "The Class 4 was the first boat under the O Yachts name, launched in 2014 as a 46 ft performance cruiser built in composite on female moulds. It is offered in several trim levels and with three or four cabins.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.o-yachts.com/uk-class-4/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.multihulls-world.com/review/catamaran/class-6-cata-or-trimaran"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/o-yachts-/o-yachts-class-4-premium"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/o-yachts-/o-yachts-class-4-premium"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.o-yachts.com/uk-class-4/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/o-yachts-/o-yachts-class-4-premium"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/o-yachts-/o-yachts-class-4-premium"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.o-yachts.com/uk-class-4/"
+    }
+  ],
+  "notes": "Figures are for the Class 4 Premium. Sail area is mainsail 80 m2 plus jib 44 m2. Draft is 43 in from the builder's page. The builder gives light displacement of 7.2 t and 9.4 t maximum.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3 or 4",
+    "versions": [
+      "3 cabins with central head",
+      "3 cabins with forward head",
+      "4 cabins"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.o-yachts.com/uk-class-4/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.o-yachts.com/uk-class-4/"
+      }
+    ],
+    "notes": "Saloon with raised sofa area, large chart table and galley opening to a deep cockpit that seats about 10."
+  },
+  "brand": "content/brands/o-yachts.json",
+  "builder_key": "O-Yachts"
+}

@@ -1,0 +1,107 @@
+{
+  "name": "Catana 47",
+  "builder": "Catana",
+  "builder_country": "France",
+  "designer": "Christophe Barreau",
+  "type": "performance cruising",
+  "first_year": 2010,
+  "loa_m": 15.54,
+  "beam_m": 7.64,
+  "draft_m": 2.5,
+  "displacement_kg": 10900.0,
+  "sail_area_m2": 139.0,
+  "cabins": "3-4",
+  "history": "The Catana 47 followed the Catana 471 and made its US debut at the Miami boat show in 2012. Its carbon-infused construction cut more than 3,000 lb compared with its predecessor, and deep retractable daggerboards help it point well upwind. It trades some interior volume for speed and offshore ability.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-47"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-47"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-47"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-47"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-47"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-47"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-47"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-47"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-47"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-47"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boats.com/reviews/catana-47-catamaran-speed-yacht-level-luxury/"
+    }
+  ],
+  "notes": "loa_m is boat-specs' overall length (hull length 14.03 m). draft_m is boards down. last_year null per boat-specs ('still in production'); check, as the Catana range has since changed. The 3,000 lb weight saving in the history comes from Cruising World.",
+  "reviews": [
+    {
+      "publication": "boats.com",
+      "title": "Catana 47 Catamaran Review",
+      "url": "https://www.boats.com/reviews/catana-47-catamaran-speed-yacht-level-luxury/",
+      "summary": "Zuzana Prochazka sees a fast, light bluewater cruiser that gives up a little interior room in exchange for speed and seaworthiness."
+    },
+    {
+      "publication": "Cruising World",
+      "title": "Catana 47",
+      "date": "2012-09-07",
+      "url": "https://www.cruisingworld.com/sailboats/catana-47/",
+      "summary": "A short new-boat showcase piece highlighting the carbon-infused build that makes the 47 far lighter than the model before it."
+    }
+  ],
+  "builder_key": "Catana",
+  "layout": {
+    "cabins": "3 to 4",
+    "heads": "3 to 4",
+    "berths": "6 to 10",
+    "helm": "twin wheels",
+    "versions": [],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-47",
+    "layout_url_label": "Boat-Specs Catana 47 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-47"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-47"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-47"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-47"
+      }
+    ],
+    "notes": "Open aft cockpit. Two layout drawings from Catana's documentation in the Boat-Specs gallery."
+  },
+  "brand": "content/brands/catana.json"
+}

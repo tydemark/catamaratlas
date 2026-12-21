@@ -1,0 +1,107 @@
+{
+  "name": "Outremer 45",
+  "builder": "Outremer Yachting",
+  "builder_country": "France",
+  "designer": "Christophe Barreau and Frédéric Neuman",
+  "type": "performance cruising",
+  "first_year": 2015,
+  "hulls_built": "more than 100",
+  "loa_m": 14.62,
+  "beam_m": 7.1,
+  "draft_m": 2.15,
+  "displacement_kg": 8700.0,
+  "sail_area_m2": 104.0,
+  "cabins": "3 or 4",
+  "history": "The Outremer 45 is the smallest model in the Outremer range and has been refined almost every year since launch, gaining hull extensions in 2017, a weight saving of close to 500 kg in 2018 and digital switching in 2020. More than 100 hulls have been launched, and it is the base for the sportier 4X. Reviewers rate it as a performance cruiser a couple can sail short-handed across oceans.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.boat-specs.com/outremer-yachting/outremer-45"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.boat-specs.com/outremer-yachting/outremer-45"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boat-specs.com/outremer-yachting/outremer-45"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boat-specs.com/outremer-yachting/outremer-45"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boat-specs.com/outremer-yachting/outremer-45"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://www.boatingnz.co.nz/2025/08/the-outremer-45/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boat-specs.com/outremer-yachting/outremer-45"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boat-specs.com/outremer-yachting/outremer-45"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boat-specs.com/outremer-yachting/outremer-45"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boat-specs.com/outremer-yachting/outremer-45"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boat-specs.com/outremer-yachting/outremer-45"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boat-specs.com/outremer-yachting/outremer-45"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boatingnz.co.nz/2025/08/the-outremer-45/"
+    }
+  ],
+  "notes": "LOA 14.62 m is overall length with the 2017 hull extensions; hull length is 13.77 m. Draft is with boards down (0.9 m boards up). Displacement is light (MLC); maximum is 11,100 kg. Sail area is upwind (main 67 m² plus genoa 37 m²). boat-specs.com gives first hull 2015; Boating NZ gives a 2014 launch. Hull count is from Boating NZ, August 2025.",
+  "reviews": [
+    {
+      "publication": "Boating NZ",
+      "title": "The Outremer 45",
+      "date": "2025-08-03",
+      "url": "https://www.boatingnz.co.nz/2025/08/the-outremer-45/",
+      "summary": "Revisits the 45 a decade on and finds it still a proven offshore cruiser that balances speed, control and simplicity for couples and solo sailors."
+    }
+  ],
+  "builder_key": "Outremer",
+  "layout": {
+    "cabins": "3 or 4",
+    "helm": "tiller steering",
+    "versions": [
+      "Owner's: 3 cabins",
+      "4 cabins"
+    ],
+    "layout_url": "https://catamaran-outremer.com/en/catamarans/outremer-45/",
+    "layout_url_label": "Outremer's Outremer 45 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://catamaran-outremer.com/en/catamarans/outremer-45/"
+      },
+      {
+        "field": "helm",
+        "url": "https://catamaran-outremer.com/en/catamarans/outremer-45/"
+      },
+      {
+        "field": "versions",
+        "url": "https://catamaran-outremer.com/en/catamarans/outremer-45/"
+      }
+    ],
+    "notes": "Plan files are named Zoning-Version-proprietaire (owner's, 3 cabins) and Zoning-Version-4-cabines, plus a deck view. Outremer's text says the helm station is at the centre of the boat and steered by tiller; whether this means one or two tiller stations is not clear from the page. Head count not stated."
+  },
+  "brand": "content/brands/outremer.json"
+}

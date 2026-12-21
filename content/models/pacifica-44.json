@@ -1,0 +1,72 @@
+{
+  "name": "Pacifica 44",
+  "builder": "Pacifica Yachts",
+  "builder_country": "Thailand",
+  "designer": "Paul Bury (Bury Design)",
+  "type": "power",
+  "loa_m": 13.2,
+  "beam_m": 6.6,
+  "draft_m": 0.8,
+  "displacement_kg": 11800.0,
+  "cabins": "2",
+  "history": "The Pacifica 44 is the launch model of the Pacifica brand, built by AsOne Yachts in Thailand in Flybridge, Sedan and Resort or charter versions. Large tanks and twin 180 hp diesels give a quoted range of about 4,400 nautical miles at 9 knots.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.sail-world.com/news/283936/Point-of-difference-Pacifica-44"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/pacifica-yachts/pacifica-44"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/pacifica-yachts/pacifica-44"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/pacifica-44-a-long-distance-powercat"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/pacifica-yachts/pacifica-44"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.sail-world.com/news/283936/Point-of-difference-Pacifica-44"
+    }
+  ],
+  "notes": "Hull 1 was in build in February 2026 with launch scheduled for 2026, so first_year is left null. Figures are for the Flybridge version.",
+  "reviews": [
+    {
+      "publication": "Powerboat.World (Sail-World)",
+      "title": "Point of difference - Pacifica 44",
+      "date": "2025-02-27",
+      "url": "https://www.sail-world.com/news/283936/Point-of-difference-Pacifica-44",
+      "summary": "A preview arguing that the efficient hulls, big fuel and power reserves and adaptable layout suit extended cruising."
+    }
+  ],
+  "layout": {
+    "cabins": "2",
+    "heads": "2",
+    "berths": "2 queen",
+    "versions": [
+      "Flybridge",
+      "Sedan",
+      "Resort/charter"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.sail-world.com/news/283936/Point-of-difference-Pacifica-44"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.sail-world.com/news/283936/Point-of-difference-Pacifica-44"
+      }
+    ],
+    "notes": "One queen cabin and one combined head and wet room per hull, mirrored; head count inferred from the mirrored layout."
+  },
+  "brand": "content/brands/pacifica.json",
+  "builder_key": "Pacifica"
+}

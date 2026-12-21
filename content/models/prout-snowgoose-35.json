@@ -1,0 +1,91 @@
+{
+  "name": "Prout Snowgoose 35",
+  "builder": "G. Prout & Sons",
+  "builder_country": "United Kingdom",
+  "designer": "Prout (in-house)",
+  "type": "classic cruising",
+  "first_year": 1970,
+  "last_year": 1977,
+  "loa_m": 10.72,
+  "beam_m": 4.57,
+  "draft_m": 0.84,
+  "displacement_kg": 3628.74,
+  "sail_area_m2": 53.7,
+  "cabins": "Sleeps up to 6 (queen berth forward, two aft singles)",
+  "history": "The Snowgoose 35 was the first production Snowgoose, at first sold as the 34 and built under licence by Thames Marine until 1976 before Prout took over production. It is a slender-hulled cutter with an open forward trampoline rather than a solid foredeck. The Snowgoose 37 replaced it in 1978.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/G._Prout_%26_Sons"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailboatlab.com/data_sheet/6742/0"
+    },
+    {
+      "field": "designer",
+      "url": "https://sailboatlab.com/data_sheet/6742/0"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/G._Prout_%26_Sons"
+    },
+    {
+      "field": "last_year",
+      "url": "https://katamarans.com/product-tag/prout"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatlab.com/data_sheet/6742/0"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailboatlab.com/data_sheet/6742/0"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailboatlab.com/data_sheet/6742/0"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailboatlab.com/data_sheet/6742/0"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailboatlab.com/data_sheet/6742/0"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.catamaransite.com/brand/prout-35-snowgoose/"
+    },
+    {
+      "field": "history",
+      "url": "https://katamarans.com/product-tag/prout"
+    }
+  ],
+  "notes": "Start year differs by source: Wikipedia and sailboatlab 1970, katamarans.com 1969, catamaransite 1972 (to 1978). LOA 35.17 ft, beam 15 ft, draft 2.75 ft, displacement 8,000 lb, sail area 578 sq ft (100%), all from sailboatlab and converted. Catamaransite's narrative also quotes a 16.5 ft beam and about 13,000 lb, which conflict with its own table. Good Old Boat's Snowgoose 35 sheet repeats the Prout 38's figures (34.5 ft LWL, 17.42 ft beam, 14,330 lb) and was not used. No Prout model called a '36' was found; boats described as a Prout 36 are most likely this model (35 ft 2 in) or a Snowgoose 37.",
+  "reviews": [],
+  "layout": {
+    "cabins": "Forward double plus aft berths in the hulls (no formal cabin count published)",
+    "heads": "Separate heads (number not stated)",
+    "berths": "Up to 6: queen forward, two aft singles, saloon",
+    "versions": [
+      "No factory versions recorded; many owner refits"
+    ],
+    "layout_url": "https://www.catamaransite.com/brand/prout-35-snowgoose/",
+    "layout_url_label": "Catamaransite Snowgoose 35 page (layout sketch)",
+    "sources": [
+      {
+        "field": "berths",
+        "url": "https://www.catamaransite.com/brand/prout-35-snowgoose/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.catamaransite.com/brand/prout-35-snowgoose/"
+      }
+    ],
+    "notes": "The layout image on catamaransite is an owner's sketch, not a factory plan."
+  },
+  "builder_key": "Prout",
+  "brand": "content/brands/prout.json"
+}

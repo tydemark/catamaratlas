@@ -1,0 +1,52 @@
+{
+  "name": "St Francis 48",
+  "builder": "St Francis Marine",
+  "builder_country": "South Africa",
+  "designer": "Angelo Lavranos",
+  "type": "cruising",
+  "first_year": 2001,
+  "loa_m": 14.45,
+  "beam_m": 8.0,
+  "draft_m": 1.25,
+  "displacement_kg": 11000.07,
+  "sail_area_m2": 133.0,
+  "history": "The 48 was a Lavranos design that slotted between the St Francis 44 and the later 50 in the yard's 2000s range. Like its sisters it was built in small numbers for offshore cruising.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.keelindex.com/boat/st-francis-48"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.keelindex.com/boat/st-francis-48"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.keelindex.com/boat/st-francis-48"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.keelindex.com/boat/st-francis-48"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.keelindex.com/boat/st-francis-48"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.keelindex.com/boat/st-francis-48"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.keelindex.com/boat/st-francis-48"
+    },
+    {
+      "field": "history",
+      "url": "https://sailboatdata.com/builder/st-francis-marine/"
+    }
+  ],
+  "notes": "Converted from 47.41 ft, 26.25 ft, 4.1 ft, 24,251 lb and 1,431.6 sq ft (KeelIndex). Production end date not found.",
+  "reviews": [],
+  "brand": "content/brands/st-francis-marine.json",
+  "builder_key": "St Francis Marine"
+}

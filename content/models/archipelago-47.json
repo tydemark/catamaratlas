@@ -1,0 +1,60 @@
+{
+  "name": "Archipelago 47",
+  "builder": "Archipelago Yachts",
+  "builder_country": "United Kingdom",
+  "designer": "Stephen Weatherley",
+  "type": "power",
+  "first_year": 2022,
+  "loa_m": 14.45,
+  "beam_m": 6.48,
+  "draft_m": 0.99,
+  "displacement_kg": 17000.0,
+  "cabins": "up to 4",
+  "history": "The A47 was the first Archipelago, splashed at the 2022 Southampton International Boat Show as a workboat-tough aluminium cruiser with yacht comfort. It was designed to be wheelchair accessible and runs on twin Iveco diesels, with electric, hybrid and methanol options offered.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://passagemaker.com/cruiser-reviews/archipelago-47/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://passagemaker.com/cruiser-reviews/archipelago-47/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/archipelago-yachts/archipelago-47"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/archipelago-yachts/archipelago-47"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://passagemaker.com/cruiser-reviews/archipelago-47/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/archipelago-yachts/archipelago-47"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.mby.com/?p=136333"
+    },
+    {
+      "field": "history",
+      "url": "https://passagemaker.com/cruiser-reviews/archipelago-47/"
+    }
+  ],
+  "notes": "Passagemaker gives 47 ft LOA, 21 ft beam and 37,500 lb displacement, close to the Multihulls World figures used here.",
+  "reviews": [
+    {
+      "publication": "Passagemaker",
+      "title": "Archipelago 47",
+      "date": "2023-03-13",
+      "url": "https://passagemaker.com/cruiser-reviews/archipelago-47/",
+      "summary": "Shane Scott presents the A47 as a commercial-grade aluminium cat with luxury comfort, noting its wheelchair-friendly layout."
+    }
+  ],
+  "brand": "content/brands/archipelago-yachts.json",
+  "builder_key": "Archipelago Yachts"
+}

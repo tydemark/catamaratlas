@@ -1,0 +1,83 @@
+{
+  "name": "Leopard 47",
+  "builder": "Robertson and Caine",
+  "builder_country": "South Africa",
+  "designer": "Morrelli and Melvin",
+  "type": "cruising",
+  "first_year": 2002,
+  "loa_m": 14.27,
+  "beam_m": 7.39,
+  "draft_m": 1.32,
+  "displacement_kg": 10170.0,
+  "sail_area_m2": 123.93,
+  "history": "The Leopard 47 was a Morrelli and Melvin design that entered production with Robertson and Caine in 2002. Alongside owner boats it was sold into charter as the Moorings 4700.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://sailboatdata.com/sailboat/leopard-47/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailboatdata.com/builder/robertson-caine/"
+    },
+    {
+      "field": "designer",
+      "url": "https://sailboatdata.com/sailboat/leopard-47/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/sailboat/leopard-47/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatdata.com/sailboat/leopard-47/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailboatdata.com/sailboat/leopard-47/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailboatdata.com/sailboat/leopard-47/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailboatdata.com/sailboat/leopard-47/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailboatdata.com/sailboat/leopard-47/"
+    },
+    {
+      "field": "history",
+      "url": "https://sailboatdata.com/sailboat/leopard-47/"
+    }
+  ],
+  "notes": "Sail area as reported by sailboatdata.com. Last year of build not listed.",
+  "reviews": [],
+  "builder_key": "Leopard",
+  "layout": {
+    "cabins": "4",
+    "heads": "4",
+    "berths": "8 to 12",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.theglobesailor.com/leopard-47-specifications-sm1418.html"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.theglobesailor.com/leopard-47-specifications-sm1418.html"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.theglobesailor.com/leopard-47-specifications-sm1418.html"
+      }
+    ],
+    "layout_url": "https://www.theglobesailor.com/leopard-47-specifications-sm1418.html",
+    "layout_url_label": "GlobeSailor Leopard 47 page",
+    "layout_note": "Charter specification page"
+  },
+  "brand": "content/brands/leopard.json"
+}

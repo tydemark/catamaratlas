@@ -1,0 +1,93 @@
+{
+  "name": "Lagoon 420",
+  "builder": "Lagoon",
+  "builder_country": "France",
+  "designer": "Van Peteghem/Lauriot-Prevost (VPLP)",
+  "type": "cruising",
+  "first_year": 2006,
+  "hulls_built": "270",
+  "loa_m": 12.6,
+  "beam_m": 7.49,
+  "draft_m": 1.27,
+  "displacement_kg": 7276.0,
+  "sail_area_m2": 75.16,
+  "cabins": "3 or 4",
+  "history": "Unveiled at the 2006 Annapolis show, the 420 was the first production sailboat with a hybrid diesel-electric drive: a generator charged battery banks feeding an electric motor in each hull, and the propellers could regenerate power under sail. Boats fitted with conventional twin diesels were sold as the Lagoon 421. The Lagoon 42 replaced it in 2016.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_420"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_420"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_420"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_420"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_420"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_420"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_420"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_420"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_420"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_420"
+    }
+  ],
+  "notes": "Wikipedia gives no final build year; the Lagoon 42 replaced it in 2016. Sail area 809 sq ft converted to 75.16 m2. Three-cabin owner's version or four-cabin charter version sleeping eight.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Lagoon 420",
+      "date": "2007-06-22",
+      "url": "https://www.cruisingworld.com/sailboats/lagoon-420-first-production-hybrid/",
+      "summary": "Jeremy McGeary saw the hybrid 420 as an early glimpse of electric cruising with familiar Lagoon comfort, noting that its large propellers cost some speed under sail."
+    }
+  ],
+  "builder_key": "Lagoon",
+  "layout": {
+    "cabins": "4",
+    "heads": "4",
+    "berths": "6 to 10",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.theglobesailor.com/lagoon-420-specifications-sm1199.html"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.theglobesailor.com/lagoon-420-specifications-sm1199.html"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.theglobesailor.com/lagoon-420-specifications-sm1199.html"
+      }
+    ],
+    "notes": "Charter site model page with a Layout of the boat section (two drawings); figures are for the 4-cabin charter version.",
+    "layout_url": "https://www.theglobesailor.com/lagoon-420-specifications-sm1199.html",
+    "layout_url_label": "Lagoon 420 specs and layout on The Globe Sailor"
+  },
+  "brand": "content/brands/lagoon.json"
+}

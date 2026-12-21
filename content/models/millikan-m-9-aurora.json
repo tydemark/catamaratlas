@@ -1,0 +1,49 @@
+{
+  "name": "Millikan M.9 Aurora",
+  "builder": "Millikan Boats",
+  "builder_country": "France",
+  "designer": "Bruno Causse (initial concept)",
+  "type": "power",
+  "first_year": 2024,
+  "hulls_built": "1 (prototype)",
+  "loa_m": 9.5,
+  "history": "The M.9 Aurora was Millikan's first electro-solar catamaran, built in Caen and made the run from Port Camargue to Cannes in summer 2024 without fuel. Testing over more than 500 nautical miles shaped the structure and energy system of the M.10.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.boatindustry.com/news/50086/millikan-boats-m-10-heir-to-a-proven-prototype-ready-for-coastal-cruising"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boatindustry.com/news/50086/millikan-boats-m-10-heir-to-a-proven-prototype-ready-for-coastal-cruising"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/review/motor/m9-m10-s-prototype-a-100-electric-powercat"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boatindustry.com/news/50086/millikan-boats-m-10-heir-to-a-proven-prototype-ready-for-coastal-cruising"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://www.boatindustry.com/news/50086/millikan-boats-m-10-heir-to-a-proven-prototype-ready-for-coastal-cruising"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://marineindustrynews.co.uk/tag/millikan-boats/"
+    }
+  ],
+  "notes": "Length is approximate (about 9.5 m). Fold-out wings carry about 5 kWp of solar panels. Six berths and two electric motors are mentioned in a news teaser.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "M.9 (M.10's prototype): a 100% electric powercat",
+      "date": "2025-07-03",
+      "url": "https://www.multihulls-world.com/review/motor/m9-m10-s-prototype-a-100-electric-powercat",
+      "summary": "Looks at the generator-free prototype that proved the solar-only concept before the M.10."
+    }
+  ],
+  "brand": "content/brands/millikan-boats.json",
+  "builder_key": "Millikan Boats"
+}

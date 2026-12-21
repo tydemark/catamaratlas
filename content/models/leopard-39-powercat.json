@@ -1,0 +1,111 @@
+{
+  "name": "Leopard 39 Powercat",
+  "builder": "Leopard Catamarans",
+  "builder_country": "South Africa",
+  "designer": "Simonis Voogd",
+  "type": "power",
+  "first_year": 2012,
+  "last_year": 2014,
+  "loa_m": 11.79,
+  "beam_m": 6.06,
+  "draft_m": 1.0,
+  "cabins": "3 or 4",
+  "history": "The 39 PC was Leopard's first production powercat, built from 2012 to 2014 and sold in charter as the Moorings 393 PC. Its flybridge helm and three-cabin owner's layout set the template for the later 43, 51 and 40 PC.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://itboat.com/models/2374-leopard-39-pc"
+    },
+    {
+      "field": "builder",
+      "url": "https://passagemaker.com/cruiser-reviews/leopard-39-power-cat-2/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://itboat.com/models/2374-leopard-39-pc"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.mby.com/powercats/a-z-of-powercats-leopard-136325"
+    },
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/models/2374-leopard-39-pc"
+    },
+    {
+      "field": "last_year",
+      "url": "https://itboat.com/models/2374-leopard-39-pc"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://itboat.com/models/2374-leopard-39-pc"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://itboat.com/models/2374-leopard-39-pc"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://itboat.com/models/2374-leopard-39-pc"
+    },
+    {
+      "field": "cabins",
+      "url": "https://passagemaker.com/cruiser-reviews/leopard-39-power-cat-2/"
+    },
+    {
+      "field": "history",
+      "url": "https://passagemaker.com/cruiser-reviews/leopard-39-power-cat-2/"
+    }
+  ],
+  "notes": "Designer credited from MBY's A to Z, which attributes all Leopard powercats to Simonis Voogd. Passagemaker gives LOA as 38 ft 7 in.",
+  "reviews": [
+    {
+      "publication": "Passagemaker",
+      "title": "Leopard 39 Power Cat",
+      "url": "https://passagemaker.com/cruiser-reviews/leopard-39-power-cat-2/",
+      "summary": "The reviewer liked the efficient twin diesels and owner's layout enough to put it on their own short list."
+    }
+  ],
+  "layout": {
+    "cabins": "3 or 4",
+    "heads": "2 in owner's version",
+    "berths": "Owner's stateroom in the starboard hull, two guest cabins to port",
+    "galley": "up",
+    "helm": "flybridge, no lower helm",
+    "versions": [
+      "3-cabin owner",
+      "4-cabin charter"
+    ],
+    "layout_url": "https://www.catamaransite.com/brand/leopard-39-pc/",
+    "layout_url_label": "CatamaranSite Leopard 39 PC page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://passagemaker.com/cruiser-reviews/leopard-39-power-cat-2/"
+      },
+      {
+        "field": "heads",
+        "url": "https://passagemaker.com/cruiser-reviews/leopard-39-power-cat-2/"
+      },
+      {
+        "field": "berths",
+        "url": "https://passagemaker.com/cruiser-reviews/leopard-39-power-cat-2/"
+      },
+      {
+        "field": "galley",
+        "url": "https://passagemaker.com/cruiser-reviews/leopard-39-power-cat-2/"
+      },
+      {
+        "field": "helm",
+        "url": "https://passagemaker.com/cruiser-reviews/leopard-39-power-cat-2/"
+      },
+      {
+        "field": "versions",
+        "url": "https://passagemaker.com/cruiser-reviews/leopard-39-power-cat-2/"
+      }
+    ],
+    "notes": "U-shaped galley aft in the saloon."
+  },
+  "brand": "content/brands/leopard.json",
+  "builder_key": "Leopard"
+}

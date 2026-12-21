@@ -1,0 +1,74 @@
+{
+  "name": "Gemini Legacy 35",
+  "builder": "Gemini Catamarans (Performance Cruising)",
+  "builder_country": "United States",
+  "designer": "Tony Smith, revised with the Marlow-Hunter team",
+  "type": "cruising",
+  "loa_m": 10.77,
+  "beam_m": 4.27,
+  "draft_m": 0.86,
+  "displacement_kg": 4445.21,
+  "sail_area_m2": 60.94,
+  "cabins": "2 or 3 (layout options)",
+  "history": "The Legacy 35 is a thorough rework of Tony Smith's Gemini 105M, of which Performance Cruising built more than 1,100 in Annapolis. Developed with help from the Marlow-Hunter team, it is about two feet longer than the 105M and swaps centreboards for fixed keels drawing under three feet. The owner's cabin sits in the port hull with a raised athwartships queen berth.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/technical-specifications/gemini-catamarans/gemini-legacy-35"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boats.com/reviews/gemini-legacy-35-sailing-catamaran-reborn/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boats.com/reviews/gemini-legacy-35-sailing-catamaran-reborn/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boats.com/reviews/gemini-legacy-35-sailing-catamaran-reborn/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boats.com/reviews/gemini-legacy-35-sailing-catamaran-reborn/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boats.com/reviews/gemini-legacy-35-sailing-catamaran-reborn/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boats.com/reviews/gemini-legacy-35-sailing-catamaran-reborn/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boats.com/reviews/gemini-legacy-35-sailing-catamaran-reborn/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boats.com/reviews/gemini-legacy-35-sailing-catamaran-reborn/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boats.com/reviews/gemini-legacy-35-sailing-catamaran-reborn/"
+    }
+  ],
+  "notes": "Multihulls World gives 10.77 m LOA, 4.26 m beam and 9,788 lb. Launch year not stated in the sources opened.",
+  "reviews": [
+    {
+      "publication": "boats.com",
+      "title": "Gemini Legacy 35: Sailing Catamaran, Reborn",
+      "date": "2013-08-21",
+      "url": "https://www.boats.com/reviews/gemini-legacy-35-sailing-catamaran-reborn/",
+      "summary": "Finds the redesign substantial in looks and function and the base price of just over $200,000 good value for a small cruising catamaran."
+    }
+  ],
+  "builder_key": "Gemini",
+  "layout": {
+    "versions": [],
+    "sources": [],
+    "layout_url": "https://www.catamaransite.com/brand/gemini-legacy-35/",
+    "layout_url_label": "CatamaranSite Gemini Legacy 35 page"
+  },
+  "brand": "content/brands/gemini.json"
+}

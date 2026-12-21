@@ -1,0 +1,41 @@
+{
+  "name": "Heysea V 60",
+  "builder": "Heysea Yachts",
+  "builder_country": "China",
+  "type": "power",
+  "loa_m": 17.48,
+  "beam_m": 8.8,
+  "draft_m": 1.05,
+  "displacement_kg": 38960.0,
+  "history": "The V 60 is a displacement-speed power catamaran from Heysea's Vista range, cruising at 7 knots on twin 110 hp Yanmars. Buyers can choose diesel, hybrid or full-electric propulsion.",
+  "sources": [
+    {
+      "field": "loa_m",
+      "url": "https://www.heyseacatamaran.com/power-catamaran/60ft-power-catamaran"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.heyseacatamaran.com/power-catamaran/60ft-power-catamaran"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.heyseacatamaran.com/power-catamaran/60ft-power-catamaran"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.heyseacatamaran.com/power-catamaran/60ft-power-catamaran"
+    },
+    {
+      "field": "history",
+      "url": "https://www.heyseacatamaran.com/power-catamaran/60ft-power-catamaran"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://multihulls-world.com/news-catamaran-trimaran/seaview-56-tranquil-cruising"
+    }
+  ],
+  "notes": "Displacement is half load (42.11 t full load). Draft is at full load.",
+  "reviews": [],
+  "brand": "content/brands/heysea.json",
+  "builder_key": "Heysea"
+}

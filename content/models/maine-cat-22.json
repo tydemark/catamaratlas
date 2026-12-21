@@ -1,0 +1,51 @@
+{
+  "name": "Maine Cat 22",
+  "builder": "Maine Cat",
+  "builder_country": "United States",
+  "designer": "D. Newick and M. Raymond",
+  "type": "cruising",
+  "first_year": 1994,
+  "loa_m": 6.71,
+  "beam_m": 3.96,
+  "draft_m": 0.86,
+  "displacement_kg": 794.0,
+  "sail_area_m2": 24.8,
+  "history": "The Maine Cat 22 is a small cruising catamaran designed by D. Newick and M. Raymond and first built in 1994. It has a 13 foot beam on a 22 foot hull.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.keelindex.com/boat/maine-cat-22"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.keelindex.com/boat/maine-cat-22"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.keelindex.com/boat/maine-cat-22"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.keelindex.com/boat/maine-cat-22"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.keelindex.com/boat/maine-cat-22"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.keelindex.com/boat/maine-cat-22"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.keelindex.com/boat/maine-cat-22"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.keelindex.com/boat/maine-cat-22"
+    }
+  ],
+  "reviews": [],
+  "brand": "content/brands/maine-cat.json",
+  "builder_key": "Maine Cat"
+}

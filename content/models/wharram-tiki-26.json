@@ -1,0 +1,74 @@
+{
+  "name": "Wharram Tiki 26",
+  "builder": "Home built from plans",
+  "builder_country": "United Kingdom",
+  "designer": "James Wharram Designs",
+  "type": "cruising",
+  "loa_m": 7.92,
+  "beam_m": 4.6,
+  "draft_m": 0.41,
+  "displacement_kg": 703.07,
+  "sail_area_m2": 26.48,
+  "cabins": "2 berths in hulls (deck tent adds a double)",
+  "history": "Wharram drew the Tiki 26 soon after the Tiki 21 in response to demand for a more capable coastal cruiser. It is built in ply, glass and epoxy by stitch and glue, with an estimated 700 hours of work. Home-built examples have made a number of ocean crossings.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.wharram.com/shop/building-plans/tiki26/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/James_Wharram"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.wharram.com/shop/building-plans/tiki26/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.wharram.com/shop/building-plans/tiki26/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.wharram.com/shop/building-plans/tiki26/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.wharram.com/shop/building-plans/tiki26/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.wharram.com/shop/building-plans/tiki26/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.wharram.com/shop/building-plans/tiki26/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.wharram.com/shop/building-plans/tiki26/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.wharram.com/shop/building-plans/tiki26/"
+    }
+  ],
+  "notes": "Displacement is the 1,550 lb empty weight; load capacity 1,700 lb. LWL 22 ft 6 in. Converted from imperial; Wharram's metric figures are 0.40 m draft, 700 kg and 26.5 m2.",
+  "reviews": [],
+  "builder_key": "Wharram",
+  "brand": "content/brands/wharram.json",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Tiki_26,_Eigenbau-Katamaran,_James_Wharram_Design.jpg/960px-Tiki_26,_Eigenbau-Katamaran,_James_Wharram_Design.jpg",
+      "commons_file": "Tiki 26, Eigenbau-Katamaran, James Wharram Design.jpg",
+      "width": 1072,
+      "height": 804,
+      "credit": "Originalausgabe",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tiki_26,_Eigenbau-Katamaran,_James_Wharram_Design.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

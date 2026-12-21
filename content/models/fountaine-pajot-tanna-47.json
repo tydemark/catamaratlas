@@ -1,0 +1,113 @@
+{
+  "name": "Fountaine Pajot Tanna 47",
+  "builder": "Fountaine Pajot",
+  "builder_country": "France",
+  "designer": "Berret-Racoupeau Yacht Design",
+  "type": "cruising",
+  "first_year": 2021,
+  "loa_m": 13.94,
+  "beam_m": 7.7,
+  "draft_m": 1.19,
+  "displacement_kg": 13335.62,
+  "sail_area_m2": 129.0,
+  "cabins": "3-5",
+  "history": "The Tanna 47 replaced the Saona 47, which had run to 150 hulls, and reached the US market in 2023. It comes as a five-cabin Quintet for charter and larger families or a three-cabin Maestro owner's version, and Cruising World's Herb McCormick called it probably his favourite in the range.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.cruisingworld.com/sailboats/fountaine-pajot-tanna-47-review/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.cruisingworld.com/sailboats/fountaine-pajot-tanna-47-review/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.cruisingworld.com/sailboats/fountaine-pajot-tanna-47-review/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.cruisingworld.com/sailboats/fountaine-pajot-tanna-47-review/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.cruisingworld.com/sailboats/fountaine-pajot-tanna-47-review/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.cruisingworld.com/sailboats/fountaine-pajot-tanna-47-review/"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.cruisingworld.com/sailboats/fountaine-pajot-tanna-47-review/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailboatdata.com/builder/fountaine-pajot/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/builder/fountaine-pajot/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://multihulls-world.com/technical-specifications/fountaine-pajot/tanna-47"
+    },
+    {
+      "field": "history",
+      "url": "https://www.cruisingworld.com/sailboats/fountaine-pajot-tanna-47-review/"
+    }
+  ],
+  "notes": "Wikipedia gives 2022 as launch year. Sail area is Multihulls World's mainsail (77 m2) plus genoa (52 m2); Cruising World's 829 sq ft matches the mainsail alone. Multihulls World's displacement figure is an obvious error. Converted from feet and lb.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Sailboat Review: Island Bound on the Fountaine Pajot Tanna 47",
+      "date": "2023-09-26",
+      "url": "https://www.cruisingworld.com/sailboats/fountaine-pajot-tanna-47-review/",
+      "summary": "Herb McCormick rates it probably the best of the Fountaine Pajot line and capable of real passagemaking."
+    }
+  ],
+  "builder_key": "Fountaine Pajot",
+  "layout": {
+    "cabins": "3 or 5",
+    "heads": "3 or 5",
+    "berths": "6",
+    "galley": "up",
+    "helm": "raised helm to starboard with its own bimini",
+    "versions": [
+      "Maestro: owner's stateroom with desk and en suite head in the port hull, 2 en suite double cabins to starboard",
+      "Quintet: 5 double cabins, 5 heads"
+    ],
+    "layout_url": "https://yachtway.com/models/fountaine-pajot-tanna-47/",
+    "layout_url_label": "YachtWay Fountaine Pajot Tanna 47 model page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.cruisingworld.com/sailboats/fountaine-pajot-tanna-47-review/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.cruisingworld.com/sailboats/fountaine-pajot-tanna-47-review/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.cruisingworld.com/sailboats/fountaine-pajot-tanna-47-review/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.cruisingworld.com/sailboats/fountaine-pajot-tanna-47-review/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.cruisingworld.com/sailboats/fountaine-pajot-tanna-47-review/"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/models/fountaine-pajot-tanna-47/"
+      }
+    ],
+    "notes": "From Cruising World's review (Herb McCormick, 26 September 2023), which shows no plan. U-shaped galley in the saloon to port by the cockpit doors. Succeeded by the FP48 in 2026."
+  },
+  "brand": "content/brands/fountaine-pajot.json"
+}

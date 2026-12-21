@@ -1,0 +1,56 @@
+{
+  "name": "Tricat 8.50",
+  "builder": "Tricat",
+  "builder_country": "France",
+  "designer": "BE Tricat with Jack Michal",
+  "type": "trimaran",
+  "first_year": 2024,
+  "loa_m": 8.5,
+  "beam_m": 6.5,
+  "draft_m": 0.45,
+  "displacement_kg": 1950.0,
+  "sail_area_m2": 52.0,
+  "history": "Announced in 2024 to replace the Tricat 25, the 8.50 is a larger folding trimaran with daggerboards in the floats, leaving the main hull clear. Double chines give about 1.82 m of headroom over a fixed galley and enclosed head.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/tricat-850-the-multihull-for-everyone-or-almost"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.bateaux.com/article/43219/tricat-des-trimarans-de-croisiere-malins-fabriques-en-bretagne"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/tricat-850-the-multihull-for-everyone-or-almost"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/tricat-850-the-multihull-for-everyone-or-almost"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/tricat-850-the-multihull-for-everyone-or-almost"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/tricat-850-the-multihull-for-everyone-or-almost"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/tricat-850-the-multihull-for-everyone-or-almost"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/tricat-850-the-multihull-for-everyone-or-almost"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/tricat-850-the-multihull-for-everyone-or-almost"
+    }
+  ],
+  "notes": "Folded beam 2.95 m. Draft 0.45 m or 1.50 m depending on board position. Displacement is light. Sail area is mainsail 34 m2 plus genoa 18 m2. Multihulls World gives a folded length of 9.95 m.",
+  "reviews": [],
+  "brand": "content/brands/tricat.json",
+  "builder_key": "Tricat"
+}

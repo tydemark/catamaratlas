@@ -1,0 +1,108 @@
+{
+  "name": "Outremer 51",
+  "builder": "Outremer Yachting",
+  "builder_country": "France",
+  "designer": "Christophe Barreau and Frédéric Neuman (Barreau-Neuman)",
+  "type": "performance cruising",
+  "first_year": 2013,
+  "loa_m": 15.65,
+  "beam_m": 7.45,
+  "draft_m": 0.95,
+  "displacement_kg": 11000.0,
+  "sail_area_m2": 129.0,
+  "cabins": "3-4",
+  "history": "Outremer launched the 51 in 2013 as a faster, roomier and more modern successor to its 49-footer, of which 20 had been built. The Barreau-Neuman design is meant to be sailed by a couple on long ocean passages, and daggerboards let it draw under a metre with the boards raised.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-51"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-51"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-51"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-51"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-51"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-51"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-51"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-51"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-51"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-51"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boats.com/reviews/outremer-51-a-sailing-catamaran-speed-distance"
+    }
+  ],
+  "notes": "loa_m is boat-specs' hull length (no separate LOA given; SAIL gives 50 ft 1 in). draft_m is boards up; boards down is 2.35 m. displacement_kg is light. sail_area_m2 is main + Solent.",
+  "reviews": [
+    {
+      "publication": "SAIL",
+      "title": "Sailing a New Outremer 51 Performance Catamaran",
+      "date": "2015-07-10",
+      "url": "https://sailmagazine.com/multihulls/new-boats-outremer-51/",
+      "summary": "Peter Nielsen finds the 51 quick, fun and easy for two people to sail, praising its steering, deck layout and energy systems."
+    },
+    {
+      "publication": "boats.com",
+      "title": "Outremer 51: A Sailing Catamaran for Speed and Distance",
+      "date": "2015-12-24",
+      "url": "https://www.boats.com/reviews/outremer-51-a-sailing-catamaran-speed-distance",
+      "summary": "Zuzana Prochazka describes a faster, more spacious and more modern take on Outremer's previous 49-footer, set up for a cruising couple."
+    }
+  ],
+  "builder_key": "Outremer",
+  "layout": {
+    "cabins": "3 to 4",
+    "heads": "3",
+    "berths": "6 to 11",
+    "helm": "twin tillers",
+    "versions": [],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-51",
+    "layout_url_label": "Boat-Specs Outremer 51 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-51"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-51"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-51"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-51"
+      }
+    ],
+    "notes": "Closed aft cockpit. Outremer's own 51 page (previous fleet) shows no plan; three layout drawings are in the Boat-Specs gallery."
+  },
+  "brand": "content/brands/outremer.json"
+}

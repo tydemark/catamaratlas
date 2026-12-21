@@ -1,0 +1,70 @@
+{
+  "name": "YOT 53",
+  "builder": "YOT Power Catamarans (Catana Group)",
+  "builder_country": "France",
+  "type": "power",
+  "loa_m": 15.78,
+  "beam_m": 7.7,
+  "cabins": "3 or 4",
+  "history": "Announced in 2025, the YOT 53 is the first Catana Group power catamaran with inboard diesels, offered with twin Yanmar engines of 440 or 550 hp on shafts. It has a flybridge that doubles as a roof terrace and a saloon wall that opens fully, with the first hull due for delivery in 2026.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.boote-magazin.de/en/boats/catamarans/yot-53-first-catana-power-cat-with-inboard-engines/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boote-magazin.de/en/boats/catamarans/yot-53-first-catana-power-cat-with-inboard-engines/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boote-magazin.de/en/boats/catamarans/yot-53-first-catana-power-cat-with-inboard-engines/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boote-magazin.de/en/boats/catamarans/yot-53-first-catana-power-cat-with-inboard-engines/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boote-magazin.de/en/boats/catamarans/yot-53-first-catana-power-cat-with-inboard-engines/"
+    }
+  ],
+  "notes": "Beam 9.95 m with the drop sides folded out.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3 or 4",
+    "heads": "3",
+    "berths": "6 to 8",
+    "galley": "up",
+    "helm": "Flybridge helm plus a lower saloon helm",
+    "versions": [
+      "3-cabin owner layout",
+      "4-cabin"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boote-magazin.de/en/boats/catamarans/yot-53-first-catana-power-cat-with-inboard-engines/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boote-magazin.de/en/boats/catamarans/yot-53-first-catana-power-cat-with-inboard-engines/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boote-magazin.de/en/boats/catamarans/yot-53-first-catana-power-cat-with-inboard-engines/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.boote-magazin.de/en/boats/catamarans/yot-53-first-catana-power-cat-with-inboard-engines/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boote-magazin.de/en/boats/catamarans/yot-53-first-catana-power-cat-with-inboard-engines/"
+      }
+    ],
+    "notes": "U-shaped galley at the front of the saloon; owner's suite, VIP and guest cabin each with a bathroom."
+  },
+  "brand": "content/brands/yot.json",
+  "builder_key": "YOT"
+}

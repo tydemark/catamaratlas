@@ -1,0 +1,61 @@
+{
+  "name": "Vandal 50 Explorer",
+  "builder": "Vandal Marine",
+  "builder_country": "Netherlands",
+  "designer": "Espen Øino",
+  "type": "power",
+  "first_year": 2024,
+  "loa_m": 15.17,
+  "draft_m": 0.8,
+  "displacement_kg": 15280.0,
+  "history": "The 50 Explorer stretched the Explorer concept to just over 15 m, with twin 600 hp Mercury V12 outboards for a 28 knot cruise and 45 knot top speed. Its interior is arranged for six people, and it carries 2,000 litres of fuel for a range of about 300 nautical miles.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/vandal-50-explorer-all-weather-adventurer-made-in-the-netherlands"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.yachtsandyachting.com/news/287192/Vandal-Marine-unveils-the-Vandal-60"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/vandal-50-explorer-all-weather-adventurer-made-in-the-netherlands"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/vandal-50-explorer-all-weather-adventurer-made-in-the-netherlands"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/vandal-50-explorer-all-weather-adventurer-made-in-the-netherlands"
+    }
+  ],
+  "notes": "Launch year 2024 per the Vandal 60 announcement. Beam not given on pages opened.",
+  "reviews": [],
+  "layout": {
+    "cabins": "2",
+    "heads": "2",
+    "berths": "3",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://yachtway.com/models/vandal-marine-50/"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtway.com/models/vandal-marine-50/"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/models/vandal-marine-50/"
+      }
+    ],
+    "notes": "Model page shows the 2-cabin, 2-head layout; it names the boat Vandal Marine 50 rather than 50 Explorer.",
+    "layout_url": "https://yachtway.com/models/vandal-marine-50/",
+    "layout_url_label": "YachtWay Vandal Marine 50 model page"
+  },
+  "brand": "content/brands/vandal-yachts.json",
+  "builder_key": "Vandal Yachts"
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Topcat K4",
+  "builder": "Topcat",
+  "builder_country": "Germany",
+  "type": "beach",
+  "first_year": 2005,
+  "loa_m": 4.5,
+  "beam_m": 2.21,
+  "displacement_kg": 115.0,
+  "sail_area_m2": 13.5,
+  "history": "The K4 is a 4.5 m Topcat built since 2005, the smallest of the K series. It is also listed as the Topcat 4.5.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Topcat"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Topcat"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Topcat"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Topcat"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Topcat"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Topcat"
+    }
+  ],
+  "notes": "Sail area is main 11.0 m2 plus jib 2.5 m2; gennaker 12.0 m2 extra. Weight is hull weight.",
+  "reviews": [],
+  "brand": "content/brands/topcat.json",
+  "builder_key": "Topcat"
+}

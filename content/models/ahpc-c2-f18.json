@@ -1,0 +1,47 @@
+{
+  "name": "AHPC C2 F18",
+  "builder": "AHPC (Australian High Performance Catamarans)",
+  "builder_country": "Australia",
+  "designer": "Greg Goodall",
+  "type": "beach",
+  "first_year": 2009,
+  "loa_m": 5.5,
+  "beam_m": 2.6,
+  "displacement_kg": 180.0,
+  "sail_area_m2": 21.1,
+  "history": "The C2 is a Greg Goodall design built by AHPC from 2009 to race in the Formula 18 class. It has a rotating mast and fibreglass hulls.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://sailboatdata.com/sailboat/c2-f18/"
+    },
+    {
+      "field": "designer",
+      "url": "https://sailboatdata.com/sailboat/c2-f18/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/sailboat/c2-f18/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatdata.com/sailboat/c2-f18/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailboatdata.com/sailboat/c2-f18/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailboatdata.com/sailboat/c2-f18/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailboatdata.com/sailboat/c2-f18/"
+    }
+  ],
+  "notes": "Spinnaker 21 m2 extra.",
+  "reviews": [],
+  "brand": "content/brands/ahpc-australian-high-performance-catamarans.json",
+  "builder_key": "AHPC (Australian High Performance Catamarans)"
+}

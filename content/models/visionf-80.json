@@ -1,0 +1,90 @@
+{
+  "name": "VisionF 80",
+  "builder": "VisionF Yachts",
+  "builder_country": "Turkey",
+  "designer": "VisionF Yachts",
+  "type": "power",
+  "first_year": 2020,
+  "last_year": 2023,
+  "hulls_built": "4",
+  "loa_m": 23.8,
+  "beam_m": 9.56,
+  "draft_m": 0.8,
+  "displacement_kg": 60000.0,
+  "cabins": "4",
+  "history": "The VisionF 80 was the young Turkish brand's breakthrough, an aluminium flybridge cat with four en suite cabins for eight guests. Four were built between 2020 and 2023 before the 80 NG replaced it.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.yachtbuyer.com/en/visionf/new/visionf-80"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.yachtbuyer.com/en/visionf/new/visionf-80"
+    },
+    {
+      "field": "last_year",
+      "url": "https://www.yachtbuyer.com/en/visionf/new/visionf-80"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://www.yachtbuyer.com/en/visionf/new/visionf-80"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yachtbuyer.com/en/visionf/new/visionf-80"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yachtbuyer.com/en/visionf/new/visionf-80"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.yachtbuyer.com/en/visionf/new/visionf-80"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.yachtbuyer.com/en/visionf/new/visionf-80"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yachtbuyer.com/en/visionf/new/visionf-80"
+    }
+  ],
+  "notes": "Draft and displacement are full load. The manufacturer description on the same page gives 23.9 m length and 9.7 m beam.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "VisionF 80",
+      "date": "2021-10-27",
+      "url": "https://www.multihulls-world.com/review/motor/visionf-80-what-if-luxury-became-more-justifiable",
+      "summary": "A test of the stylish, eco-minded 80 foot Turkish powercat with a large flybridge (full text for subscribers)."
+    }
+  ],
+  "layout": {
+    "cabins": "4",
+    "heads": "4",
+    "berths": "8",
+    "versions": [],
+    "layout_url": "https://www.yachtbuyer.com/en-us/visionf/new/visionf-80-ng",
+    "layout_url_label": "YachtBuyer VisionF 80 NG page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yachtbuyer.com/en/visionf/new/visionf-80"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.yachtbuyer.com/en/visionf/new/visionf-80"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.yachtbuyer.com/en/visionf/new/visionf-80"
+      }
+    ],
+    "notes": "One master, two double and one twin cabin, all en suite.",
+    "layout_note": "Page is for the VisionF 80 NG, which may be a later version than the 2020 boat"
+  },
+  "brand": "content/brands/visionf-yachts.json",
+  "builder_key": "VisionF Yachts"
+}

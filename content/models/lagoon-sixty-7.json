@@ -1,0 +1,94 @@
+{
+  "name": "Lagoon Sixty 7",
+  "builder": "Lagoon",
+  "builder_country": "France",
+  "designer": "VPLP (naval architecture); Patrick Le Quément (exterior); Nauta Design (interior)",
+  "type": "power",
+  "loa_m": 20.0,
+  "beam_m": 10.0,
+  "draft_m": 1.5,
+  "displacement_kg": 43000.0,
+  "cabins": "4 to 6",
+  "history": "The Sixty 7 is the motor sister of the Sixty 5 and took over from the Lagoon 630 Motor Yacht, unveiled at the Cannes Yachting Festival. It runs on twin diesels of 340 hp as standard or 440 hp as an option, with steering stations in the saloon and on the flybridge. Yachting magazine judged it a rare mix of looks, house-like volume and range for a cruising family.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.yachtingmagazine.com/story/yachts/reviewed-lagoon-sixty-7-powercat/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.catamarans-lagoon.com/boats/sixty-7"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.catamarans-lagoon.com/boats/sixty-7"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.catamarans-lagoon.com/boats/sixty-7"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.catamarans-lagoon.com/boats/sixty-7"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.catamarans-lagoon.com/boats/sixty-7"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtingmagazine.com/story/yachts/reviewed-lagoon-sixty-7-powercat/"
+    }
+  ],
+  "notes": "loa_m is hull length; Lagoon gives 20.15 m overall with all options. Displacement is light displacement (EEC). Launch year not stated on the pages opened: Multihulls World says it was unveiled at Cannes in September, and Yachting reviewed it in August 2020.",
+  "reviews": [
+    {
+      "publication": "Yachting",
+      "title": "Reviewed: Lagoon Sixty 7 Powercat",
+      "date": "2020-08-10",
+      "url": "https://www.yachtingmagazine.com/story/yachts/reviewed-lagoon-sixty-7-powercat/",
+      "summary": "Finds a powercat that combines visual appeal, house-like volume and range for a large cruising family."
+    }
+  ],
+  "layout": {
+    "cabins": "4 to 6, one usually set aside for crew",
+    "heads": "Not stated; master has separate shower and toilet compartments",
+    "berths": "8 to 16",
+    "helm": "saloon lower helm plus flybridge",
+    "versions": [
+      "Lateral galley (down): 4 cabins",
+      "Lateral galley (down): 5 cabins",
+      "Central galley (up): standard",
+      "Central galley (up): 5 cabins",
+      "Central galley (up): 6 cabins",
+      "Flybridge: standard, sunbathing or loose furniture"
+    ],
+    "layout_url": "https://www.catamarans-lagoon.com/boats/sixty-7",
+    "layout_url_label": "Lagoon's Sixty 7 page (Versions)",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yachtingmagazine.com/story/yachts/reviewed-lagoon-sixty-7-powercat/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.yachtingmagazine.com/story/yachts/reviewed-lagoon-sixty-7-powercat/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.catamarans-lagoon.com/boats/sixty-7"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.yachtingmagazine.com/story/yachts/reviewed-lagoon-sixty-7-powercat/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.catamarans-lagoon.com/boats/sixty-7"
+      }
+    ],
+    "notes": "First four boats were sold galley down in the port hull; galley up on the main deck is an option."
+  },
+  "builder_key": "Lagoon",
+  "brand": "content/brands/lagoon.json"
+}

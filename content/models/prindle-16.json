@@ -1,0 +1,83 @@
+{
+  "name": "Prindle 16",
+  "builder": "Performance Catamarans Inc. (Surfglas/Prindle)",
+  "designer": "Geoffrey Prindle",
+  "type": "beach",
+  "first_year": 1971,
+  "hulls_built": "about 9,000",
+  "loa_m": 4.88,
+  "beam_m": 2.41,
+  "draft_m": 0.56,
+  "displacement_kg": 136.08,
+  "cabins": "none",
+  "history": "Geoffrey Prindle designed the 16 as a development of his simpler Prindle 15, and production started in 1971. With around 9,000 hulls built, it ranks among the most successful small catamarans. It has daggerboards and a fractional sloop rig on a rotating mast.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-16/"
+    },
+    {
+      "field": "builder",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-16/"
+    },
+    {
+      "field": "designer",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-16/"
+    },
+    {
+      "field": "type",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-16/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-16/"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-16/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-16/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-16/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-16/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-16/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-16/"
+    },
+    {
+      "field": "history",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-16/"
+    }
+  ],
+  "notes": "Draft is with boards down (0.75 ft up). Sail area left null: the source only gives main and jib areas computed from rig dimensions, which look low.",
+  "reviews": [],
+  "builder_key": "Prindle",
+  "brand": "content/brands/prindle.json",
+  "commons_category": "Category:Prindle 16",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Katamaran_Prindle_16_am_Strand_von_der_Ostsee_Insel_Poel.jpg/960px-Katamaran_Prindle_16_am_Strand_von_der_Ostsee_Insel_Poel.jpg",
+      "commons_file": "Katamaran Prindle 16 am Strand von der Ostsee Insel Poel.jpg",
+      "width": 1536,
+      "height": 2048,
+      "credit": "Www.mitsegeln-wismar.de",
+      "licence": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Katamaran_Prindle_16_am_Strand_von_der_Ostsee_Insel_Poel.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

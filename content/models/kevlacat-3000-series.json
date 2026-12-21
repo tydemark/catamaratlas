@@ -1,0 +1,73 @@
+{
+  "name": "Kevlacat 3000 Series",
+  "builder": "Kevlacat Power Boats Australia",
+  "builder_country": "Australia",
+  "type": "power",
+  "loa_m": 9.0,
+  "beam_m": 2.8,
+  "draft_m": 0.6,
+  "displacement_kg": 4000.0,
+  "cabins": "1",
+  "history": "Kevlacat had been building power catamarans in Queensland for about two decades by the mid-2000s, with a factory at Kawana on the Sunshine Coast and a range from 5.2 m to 9.8 m. Its boats use Kevlar composite twin hulls tied together by hull-to-hull bulkheads. The 3000 Series is an 8 m hull offered with outboard, petrol or diesel sterndrive and shaft drive options.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.sail-world.com/-45435/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://yachtandboat.com.au/?p=489"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://yachtandboat.com.au/?p=489"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://yachtandboat.com.au/?p=489"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://yachtandboat.com.au/?p=489"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://yachtandboat.com.au/?p=489"
+    },
+    {
+      "field": "cabins",
+      "url": "https://yachtandboat.com.au/?p=489"
+    },
+    {
+      "field": "history",
+      "url": "https://www.sail-world.com/-45435/"
+    }
+  ],
+  "notes": "Yacht and Boat lists LOA 9 m for what it calls an 8 m hull (overall length includes fittings). Displacement 4,000 kg as listed; condition not stated. Tested boat had twin 212 hp Steyr turbo diesels on MerCruiser Bravo II sterndrives. Cabin bunk suits a couple.",
+  "reviews": [
+    {
+      "publication": "Yacht and Boat (Trade-a-Boat archive)",
+      "title": "Kevlacat 3000 Series Review",
+      "url": "https://yachtandboat.com.au/?p=489",
+      "summary": "Warren Steptoe tests a 3000 Series fitted with twin 212 hp Steyr turbo diesels on sterndrives, in the December 2005 issue."
+    }
+  ],
+  "builder_key": "Kevlacat",
+  "layout": {
+    "cabins": "1 forward cabin",
+    "berths": "Bunk suited to a couple",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://yachtandboat.com.au/?p=489"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtandboat.com.au/?p=489"
+      }
+    ],
+    "notes": "From the existing record. No layout drawing page opened this round."
+  },
+  "brand": "content/brands/kevlacat.json"
+}

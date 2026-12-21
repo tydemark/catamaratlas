@@ -1,0 +1,49 @@
+{
+  "name": "HammerCat 45",
+  "builder": "Hammer Yachts",
+  "builder_country": "South Africa",
+  "designer": "Antoine Dutoit and Robert Quinn",
+  "type": "power",
+  "loa_m": 13.7,
+  "beam_m": 4.2,
+  "cabins": "1 (queen berth in console)",
+  "history": "The HammerCat 45 is the largest model, a 55-knot open cat that can also serve as a superyacht tender. A console cabin holds a queen berth and a head with shower, and the boat is rated for 16 people.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.hammeryachts.com/HammerCat-45"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.hammeryachts.com/HammerCat-45"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.hammeryachts.com/HammerCat-45"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.hammeryachts.com/HammerCat-45"
+    },
+    {
+      "field": "history",
+      "url": "https://www.superyachttimes.com/tenders/hammercat-45"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/review/motor/hammercat-30-not-just-for-fishing"
+    }
+  ],
+  "notes": "Builder gives hull length 13.7 m and dry weight 7 tons. The 3 m figure quoted as draught by SuperYacht Times is the air draft on the builder page.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "HammerCat 45: An almost unlimited program...",
+      "date": "2020-05-07",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hammercat-45-an-almost-unlimited-program",
+      "summary": "Emmanuel van Deth introduces the 45 as a four-outboard, 55-knot cat with a 2,200 litre fuel capacity for long runs."
+    }
+  ],
+  "brand": "content/brands/hammer-yachts.json",
+  "builder_key": "Hammer Yachts"
+}

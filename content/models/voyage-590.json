@@ -1,0 +1,82 @@
+{
+  "name": "Voyage 590",
+  "builder": "Voyage Yachts",
+  "builder_country": "South Africa",
+  "type": "cruising",
+  "first_year": 2020,
+  "loa_m": 17.7,
+  "beam_m": 8.66,
+  "draft_m": 1.59,
+  "displacement_kg": 25000.0,
+  "sail_area_m2": 202.5,
+  "cabins": "6",
+  "history": "Launched in 2020, the 590 is Voyage's flagship, offered in three layouts for 12 to 14 people with optional hybrid drive. It won Cruising World's 2022 Best Charter Boat award.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/voyage-590-blue-water-and-full-comfort-made-in-south-africa"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/voyage-590-blue-water-and-full-comfort-made-in-south-africa"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/voyage-590-blue-water-and-full-comfort-made-in-south-africa"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/voyage-590-blue-water-and-full-comfort-made-in-south-africa"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/voyage-590-blue-water-and-full-comfort-made-in-south-africa"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/voyage-590-blue-water-and-full-comfort-made-in-south-africa"
+    },
+    {
+      "field": "cabins",
+      "url": "https://itboat.com/models/16088-voyage-yachts-590"
+    }
+  ],
+  "notes": "itBoat lists displacement as half load and gives 2021 as the start of production.",
+  "reviews": [],
+  "layout": {
+    "cabins": "6",
+    "heads": "6",
+    "berths": "12",
+    "helm": "flybridge helm station on the starboard side",
+    "versions": [
+      "three layouts for 12 to 14 people"
+    ],
+    "layout_url": "https://www.multihullcompany.com/model/voyage-590",
+    "layout_url_label": "Voyage 590 layouts on The Multihull Company",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://itboat.com/models/16088-voyage-yachts-590"
+      },
+      {
+        "field": "heads",
+        "url": "https://itboat.com/models/16088-voyage-yachts-590"
+      },
+      {
+        "field": "berths",
+        "url": "https://itboat.com/models/16088-voyage-yachts-590"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.multihulls-world.com/news-catamaran-trimaran/voyage-590-blue-water-and-full-comfort-made-in-south-africa"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.multihullcompany.com/model/voyage-590"
+      }
+    ],
+    "notes": "Berths figure is itBoat's guest capacity."
+  },
+  "brand": "content/brands/voyage-yachts.json",
+  "builder_key": "Voyage Yachts"
+}

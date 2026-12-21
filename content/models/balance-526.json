@@ -1,0 +1,121 @@
+{
+  "name": "Balance 526",
+  "builder": "Balance Catamarans",
+  "builder_country": "South Africa",
+  "designer": "Anton du Toit, with Phil Berman",
+  "type": "performance cruising",
+  "first_year": 2016,
+  "loa_m": 16.0,
+  "beam_m": 8.28,
+  "draft_m": 2.21,
+  "displacement_kg": 9511.83,
+  "sail_area_m2": 157.1,
+  "cabins": "3",
+  "history": "The 526 was Balance Catamarans' second model, conceived by multihull broker Phil Berman as a high-performance cruiser a couple can sail, and drawn by Anton du Toit. It is built by Nexus Yachts in South Africa in epoxy and foam sandwich with carbon reinforcement, and is known for its articulating helm pedestal. Hull one launched in Cape Town in 2016.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://sailmagazine.com/boats/boat-review-balance-526/"
+    },
+    {
+      "field": "builder",
+      "url": "https://sailmagazine.com/boats/boat-review-balance-526/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailmagazine.com/boats/boat-review-balance-526/"
+    },
+    {
+      "field": "designer",
+      "url": "https://sailmagazine.com/boats/boat-review-balance-526/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.cruisingworld.com/balance-526-0/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailmagazine.com/boats/boat-review-balance-526/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailmagazine.com/boats/boat-review-balance-526/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailmagazine.com/boats/boat-review-balance-526/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailmagazine.com/boats/boat-review-balance-526/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailmagazine.com/boats/boat-review-balance-526/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://sailmagazine.com/boats/boat-review-balance-526/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.cruisingworld.com/balance-526-0/"
+    }
+  ],
+  "notes": "Converted from Sail imperial figures: LOA 52 ft 6 in, beam 27 ft 2 in, draft 7 ft 3 in boards down (1 ft 9 in boards up), light-ship displacement 20,970 lb, sail area 1,691 sq ft (100% foretriangle). First year inferred from Cruising World sailing hull one shortly after launch, published May 2016. Cabin count inferred from the layout described by Sail.",
+  "reviews": [
+    {
+      "publication": "Sail",
+      "title": "Boat Review: Balance 526",
+      "date": "2016-11-22",
+      "url": "https://sailmagazine.com/boats/boat-review-balance-526/",
+      "summary": "Peter Nielsen calls it a highly desirable express cruiser, peaking at 15 knots in 15 to 16 knots of wind."
+    },
+    {
+      "publication": "Cruising World",
+      "title": "Balance 526",
+      "date": "2016-05-30",
+      "url": "https://www.cruisingworld.com/balance-526-0/",
+      "summary": "Tim Murphy sails hull one in Cape Town and sees it as a likely benchmark for couples' performance cats."
+    }
+  ],
+  "builder_key": "Balance",
+  "layout": {
+    "cabins": "3 (as tested)",
+    "heads": "2 described: owner's head aft in starboard hull, shared head between the two port cabins",
+    "berths": "Queen in owner's cabin, double aft to port, guest cabin forward to port; saloon settee as passage berth",
+    "galley": "up",
+    "helm": "Versahelm: pivoting pedestal steers from the upper station or the protected cockpit",
+    "versions": [
+      "Owner's (as tested): 3 cabins, finished to each owner's spec"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://sailmagazine.com/boats/boat-review-balance-526/"
+      },
+      {
+        "field": "heads",
+        "url": "https://sailmagazine.com/boats/boat-review-balance-526/"
+      },
+      {
+        "field": "berths",
+        "url": "https://sailmagazine.com/boats/boat-review-balance-526/"
+      },
+      {
+        "field": "galley",
+        "url": "https://sailmagazine.com/boats/boat-review-balance-526/"
+      },
+      {
+        "field": "helm",
+        "url": "https://sailmagazine.com/boats/boat-review-balance-526/"
+      },
+      {
+        "field": "versions",
+        "url": "https://sailmagazine.com/boats/boat-review-balance-526/"
+      }
+    ],
+    "notes": "Sail magazine review, November 2016. U-shaped galley to port in the saloon with a sliding window to the cockpit. Each boat is semi-custom, so cabin and head counts vary. No floorplan drawing on the page; a Balance 526 brochure PDF on katamarans.com turned up in search but was not opened."
+  },
+  "brand": "content/brands/balance.json"
+}

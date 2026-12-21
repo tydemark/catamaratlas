@@ -1,0 +1,81 @@
+{
+  "name": "Prestige M7",
+  "builder": "Prestige Yachts",
+  "builder_country": "France",
+  "designer": "Garroni Design and Marc Lombard Yacht Design",
+  "type": "power",
+  "loa_m": 17.93,
+  "beam_m": 7.54,
+  "draft_m": 1.55,
+  "displacement_kg": 39498.82,
+  "cabins": "5 plus crew",
+  "history": "The M7 widened the M-Line between the M48 and the M8, offering the interior volume of a much longer monohull motor yacht on a 59 ft catamaran. The builder now lists it among its past models.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.prestige-yachts.com/en-us/past-models/123-m7"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.prestige-yachts.com/en-us/past-models/123-m7"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.prestige-yachts.com/en-us/past-models/123-m7"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.prestige-yachts.com/en-us/past-models/123-m7"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.prestige-yachts.com/en-us/past-models/123-m7"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.mby.com/reviews/powercats/prestige-m7-review-the-powercat-that-offers-75ft-of-monohull-space"
+    }
+  ],
+  "notes": "Displacement is light (87,080 lb); full load is 113,443 lb. Cabins counted from MBY's description: owner's, VIP, two doubles and a twin, plus a crew cabin. Listed as a past model; end year not given.",
+  "reviews": [
+    {
+      "publication": "Motor Boat & Yachting",
+      "title": "Prestige M7 review: The powercat that offers 75ft of monohull space",
+      "date": "2025-10-16",
+      "url": "https://www.mby.com/reviews/powercats/prestige-m7-review-the-powercat-that-offers-75ft-of-monohull-space",
+      "summary": "Finds it a roomy, well-finished alternative to a 70 to 75 ft motor yacht, with day heads and main deck visibility as the compromises."
+    }
+  ],
+  "layout": {
+    "cabins": "5 plus 1 or 2 crew",
+    "galley": "up",
+    "helm": "twin helms on the flybridge, optional main deck helm to starboard, cockpit station to port",
+    "versions": [
+      "standard",
+      "optional second crew cabin"
+    ],
+    "layout_url": "https://www.prestige-yachts.com/en-us/past-models/123-m7",
+    "layout_url_label": "Prestige M7 past-model page with nine layout images",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.mby.com/reviews/powercats/prestige-m7-review-the-powercat-that-offers-75ft-of-monohull-space"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.mby.com/reviews/powercats/prestige-m7-review-the-powercat-that-offers-75ft-of-monohull-space"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.mby.com/reviews/powercats/prestige-m7-review-the-powercat-that-offers-75ft-of-monohull-space"
+      },
+      {
+        "field": "layout_url",
+        "url": "https://www.prestige-yachts.com/en-us/past-models/123-m7"
+      }
+    ],
+    "notes": "C-shaped galley to port in the saloon."
+  },
+  "brand": "content/brands/prestige.json",
+  "builder_key": "Prestige"
+}

@@ -1,0 +1,108 @@
+{
+  "name": "Leopard 53 Powercat",
+  "builder": "Robertson & Caine",
+  "builder_country": "South Africa",
+  "designer": "Alex Simonis (lead designer)",
+  "type": "power",
+  "first_year": 2020,
+  "loa_m": 16.18,
+  "beam_m": 7.67,
+  "draft_m": 0.97,
+  "displacement_kg": 18629.04,
+  "cabins": "4",
+  "history": "Leopard's flagship power catamaran replaced the Leopard 51 PC as an all-new design, built by Robertson & Caine in Cape Town with hulls shaped specifically for motoring. It made its world debut at the 2020 Miami Boat Show, with six boats already sold. Twin 370 hp Yanmars give it the range for longer passages, and it is offered for private owners and charter fleets.",
+  "notes": "Three- or four-stateroom layouts; cabins records the maximum. LOA: PassageMaker gives 53 ft 1 in, Power & Motoryacht 50 ft 6 in; PassageMaker used. Displacement is dry. Engines 2 x 370 hp Yanmar 8LV370. first_year from Multihulls World's May 2020 review describing the 'this year's' Miami debut.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.powerandmotoryacht.com/boats/sea-trial-and-review-of-the-leopard-53-power-catamaran"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.powerandmotoryacht.com/boats/sea-trial-and-review-of-the-leopard-53-power-catamaran"
+    },
+    {
+      "field": "designer",
+      "url": "https://passagemaker.com/cruiser-reviews/leopard-53-powercat-review/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.multihulls-world.com/review/motor/leopard-53-pc-at-last-a-proper-catamaran"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://passagemaker.com/cruiser-reviews/leopard-53-powercat-review/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://passagemaker.com/cruiser-reviews/leopard-53-powercat-review/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://passagemaker.com/cruiser-reviews/leopard-53-powercat-review/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://passagemaker.com/cruiser-reviews/leopard-53-powercat-review/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.powerandmotoryacht.com/boats/sea-trial-and-review-of-the-leopard-53-power-catamaran"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/review/motor/leopard-53-pc-at-last-a-proper-catamaran"
+    }
+  ],
+  "reviews": [
+    {
+      "publication": "Power & Motoryacht",
+      "title": "Tested: Leopard 53 Powercat",
+      "date": "2020-08-12",
+      "url": "https://www.powerandmotoryacht.com/boats/sea-trial-and-review-of-the-leopard-53-power-catamaran",
+      "summary": "Louisa Beckett takes the boat across to the Bahamas and finds it more than capable as a long-range cruiser."
+    },
+    {
+      "publication": "PassageMaker",
+      "title": "Great Expectations",
+      "url": "https://passagemaker.com/cruiser-reviews/leopard-53-powercat-review/",
+      "summary": "Recommends the 53 PC for family cruising, longer passages or charter work, with particular praise for its roomy, easily reached berths."
+    }
+  ],
+  "builder_key": "Leopard",
+  "layout": {
+    "cabins": "4 (charter version), 3 en suite guest cabins plus forepeak",
+    "heads": "5 toilets and 5 showers",
+    "berths": "Up to 9 guests; queen beds in guest cabins, single berth in port forepeak",
+    "galley": "up",
+    "versions": [
+      "Charter (Moorings 534 PC): 4 cabins, 5 heads"
+    ],
+    "layout_url": "https://www.moorings.com/yachts/power-fleet/catamarans/534-pc-4-cabin",
+    "layout_url_label": "The Moorings 534 PC page, floor plan",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.moorings.com/yachts/power-fleet/catamarans/534-pc-4-cabin"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.moorings.com/yachts/power-fleet/catamarans/534-pc-4-cabin"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.moorings.com/yachts/power-fleet/catamarans/534-pc-4-cabin"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.moorings.com/yachts/power-fleet/catamarans/534-pc-4-cabin"
+      },
+      {
+        "field": "layout_url",
+        "url": "https://www.moorings.com/yachts/power-fleet/catamarans/534-pc-4-cabin"
+      }
+    ],
+    "notes": "Galley is open-plan with the saloon. Leopard's own 53 PC page failed to load (server error), so the Moorings charter page, which shows the floor plan image, is linked instead. Leopard's 51 PC page calls the 53 PC its successor."
+  },
+  "brand": "content/brands/leopard.json"
+}

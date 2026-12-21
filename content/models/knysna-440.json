@@ -1,0 +1,87 @@
+{
+  "name": "Knysna 440",
+  "builder": "Knysna Yacht Company",
+  "builder_country": "South Africa",
+  "designer": "Angelo Lavranos",
+  "type": "cruising",
+  "first_year": 2005,
+  "loa_m": 13.45,
+  "beam_m": 7.2,
+  "displacement_kg": 9000.0,
+  "sail_area_m2": 116.0,
+  "cabins": "4",
+  "history": "The 440 was one of Knysna's early production cats, drawn by South African naval architect Angelo Lavranos and first built in 2005. It set the yard's pattern of a four-cabin owner's boat sized for ocean passages rather than charter.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://multihulls-world.com/technical-specifications/knysna-yacht-company-pty-ltd/knysna-440"
+    },
+    {
+      "field": "builder",
+      "url": "https://multihulls-world.com/technical-specifications/knysna-yacht-company-pty-ltd/knysna-440"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailboatdata.com/builder/knysna-yacht-company/"
+    },
+    {
+      "field": "designer",
+      "url": "https://multihulls-world.com/technical-specifications/knysna-yacht-company-pty-ltd/knysna-440"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/builder/knysna-yacht-company/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://multihulls-world.com/technical-specifications/knysna-yacht-company-pty-ltd/knysna-440"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://multihulls-world.com/technical-specifications/knysna-yacht-company-pty-ltd/knysna-440"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://multihulls-world.com/technical-specifications/knysna-yacht-company-pty-ltd/knysna-440"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://multihulls-world.com/technical-specifications/knysna-yacht-company-pty-ltd/knysna-440"
+    },
+    {
+      "field": "cabins",
+      "url": "https://multihulls-world.com/technical-specifications/knysna-yacht-company-pty-ltd/knysna-440"
+    },
+    {
+      "field": "history",
+      "url": "https://sailboatdata.com/builder/knysna-yacht-company/"
+    }
+  ],
+  "notes": "Displacement not stated as light or loaded. Sail area is mainsail 75 m2 plus genoa 41 m2.",
+  "reviews": [],
+  "layout": {
+    "cabins": "4",
+    "berths": "4 doubles",
+    "helm": "helm with access to all sail controls and a cabin beside it",
+    "versions": [],
+    "layout_url": "https://www.catamaransite.com/reference/knysna-440-upgraded-st-francis-44/",
+    "layout_url_label": "Knysna 440 review with layout on CatamaranSite",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://multihulls-world.com/technical-specifications/knysna-yacht-company-pty-ltd/knysna-440"
+      },
+      {
+        "field": "berths",
+        "url": "https://multihulls-world.com/technical-specifications/knysna-yacht-company-pty-ltd/knysna-440"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.catamaransite.com/reference/knysna-440-upgraded-st-francis-44/"
+      }
+    ],
+    "notes": "Review page includes an image captioned Knysna 440 Layout; buyers could choose several cabin, head and saloon layouts."
+  },
+  "brand": "content/brands/knysna.json",
+  "builder_key": "Knysna"
+}

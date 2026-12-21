@@ -1,0 +1,73 @@
+{
+  "name": "Sailcraft Iroquois",
+  "builder": "Sailcraft Ltd",
+  "builder_country": "United Kingdom",
+  "designer": "Rod Macalpine-Downie",
+  "type": "classic cruising",
+  "first_year": 1968,
+  "hulls_built": "over 400",
+  "loa_m": 9.14,
+  "beam_m": 4.11,
+  "displacement_kg": 2976.0,
+  "sail_area_m2": 42.5,
+  "history": "Rod Macalpine-Downie, designer of C-Class champion catamarans and later the Crossbow speed-record boats, drew the Iroquois as a 30 ft racer-cruiser that debuted in 1968, with the Mk2 following in 1969. Sailcraft built more than 400, making it one of the most successful British cruising catamarans of its era. Its profile echoes his wing-masted C-Class winner Lady Helmsman.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Rod_Macalpine-Downie"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/technical-specifications/performance-sailcraft-europe-ltd/iroquois"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/performance-sailcraft-europe-ltd/iroquois"
+    },
+    {
+      "field": "first_year",
+      "url": "https://goodoldboat.com/?p=115735"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/Rod_Macalpine-Downie"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/performance-sailcraft-europe-ltd/iroquois"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/performance-sailcraft-europe-ltd/iroquois"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/performance-sailcraft-europe-ltd/iroquois"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/performance-sailcraft-europe-ltd/iroquois"
+    },
+    {
+      "field": "history",
+      "url": "https://goodoldboat.com/?p=115735"
+    }
+  ],
+  "notes": "Sail area is mainsail 17.2 m2 plus genoa 25.3 m2. Multihulls World lists the builder as Performance SailCraft Europe Ltd. Good Old Boat gives displacement as 6,560 lb (2,975.57 kg), consistent with Multihulls World.",
+  "reviews": [
+    {
+      "publication": "Good Old Boat",
+      "title": "Hirondelle... and Two More British-Bred Catamarans",
+      "date": "2025-06-06",
+      "url": "https://goodoldboat.com/?p=115735",
+      "summary": "Rob Mazza compares the Iroquois with the Hirondelle and Prout Sirocco 26, tracing its lineage to Macalpine-Downie's wing-masted C-Class champion Lady Helmsman."
+    }
+  ],
+  "builder_key": "Iroquois Catamarans",
+  "layout": {
+    "versions": [],
+    "sources": [],
+    "notes": "No layout facts found; Multihulls World review is paywalled. Good Old Boat credits the design to Rod Macalpine-Downie (1968)."
+  },
+  "brand": "content/brands/iroquois-catamarans.json"
+}

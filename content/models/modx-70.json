@@ -1,0 +1,99 @@
+{
+  "name": "MODX 70",
+  "builder": "Océan Développement (MODX)",
+  "builder_country": "France",
+  "designer": "VPLP",
+  "type": "cruising",
+  "first_year": 2024,
+  "loa_m": 21.33,
+  "beam_m": 10.0,
+  "draft_m": 2.0,
+  "displacement_kg": 23000.0,
+  "sail_area_m2": 250.0,
+  "cabins": "3 or 4 guest cabins plus 2 forepeak crew cabins",
+  "history": "The MODX 70 was launched in La Rochelle in July 2024 as a 100 per cent electric bluewater catamaran, with a retractable mast and inflatable wing on each hull in place of conventional sails and rigging. Solar panels, hydrogeneration and a large battery bank give it unlimited range under sail and about 110 miles under motor at 5 knots.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.modx-catamarans.com"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.yacht.de/en/yachts/cruising-yachts/modx-58-three-fuselages-one-wing-new-directions/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/modx-70-launch-of-a-truly-innovative-catamaran"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/modx-70-launch-of-a-truly-innovative-catamaran"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/modx-70-launch-of-a-truly-innovative-catamaran"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/modx-70-launch-of-a-truly-innovative-catamaran"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/modx-70-launch-of-a-truly-innovative-catamaran"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/modx-70-launch-of-a-truly-innovative-catamaran"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/modx-70-launch-of-a-truly-innovative-catamaran"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boatinternational.com/yachts/editorial-features/modx-70-electric-sailing-catamaran-review"
+    },
+    {
+      "field": "history",
+      "url": "https://www.modx-catamarans.com"
+    }
+  ],
+  "notes": "Sail area is two wings of 125 m2 each (Multihulls World and BOAT International body text); BOAT International's spec table gives 2 x 100 m2. Displacement 23 t from Multihulls World. Power: 2 x 40 kW electric motors and a 250 kWh battery (BOAT International).",
+  "reviews": [
+    {
+      "publication": "BOAT International",
+      "title": "How the MODX 70 is reinventing the sailing catamaran",
+      "url": "https://www.boatinternational.com/yachts/editorial-features/modx-70-electric-sailing-catamaran-review",
+      "summary": "Sam Fortescue presents the MODX 70 as a bold all-electric cruiser that removes conventional rigging, best suited to bluewater sailors happy to sail on the wind's terms (June 2026 issue)."
+    }
+  ],
+  "layout": {
+    "cabins": "Owner version: owner suite across most of the starboard hull and two guest cabins to port; four-cabin version: a double and a twin in each hull, all en suite; two forepeak cabins for crew",
+    "berths": "8 to 10 guests plus 2 to 3 crew",
+    "helm": "single-person operation from a touchscreen interface",
+    "versions": [
+      "Owner: starboard owner hull, 2 guest cabins to port",
+      "Charter: 4 en suite cabins, double and twin in each hull"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boatinternational.com/yachts/editorial-features/modx-70-electric-sailing-catamaran-review"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boatinternational.com/yachts/editorial-features/modx-70-electric-sailing-catamaran-review"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boatinternational.com/yachts/editorial-features/modx-70-electric-sailing-catamaran-review"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.boatinternational.com/yachts/editorial-features/modx-70-electric-sailing-catamaran-review"
+      }
+    ]
+  },
+  "brand": "content/brands/modx.json",
+  "builder_key": "MODX"
+}

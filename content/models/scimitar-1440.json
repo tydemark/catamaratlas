@@ -1,0 +1,69 @@
+{
+  "name": "Scimitar 1440",
+  "builder": "Scimitar Power Catamarans",
+  "builder_country": "Australia",
+  "designer": "Scimitar Power Catamarans",
+  "type": "power",
+  "loa_m": 14.4,
+  "beam_m": 6.5,
+  "draft_m": 1.15,
+  "displacement_kg": 15000.0,
+  "cabins": "3 or 4",
+  "history": "The 1440 is one of two larger models added after the 2022 relaunch, offered in flybridge or sedan form as a long-range cruiser. It was listed as in pre-production development but available to order in 2025.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://boatsonline.com.au/boat-research/scimitar/1440/2025/78086"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://boatsonline.com.au/boat-research/scimitar/1440/2025/78086"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://boatsonline.com.au/boat-research/scimitar/1440/2025/78086"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://boatsonline.com.au/boat-research/scimitar/1440/2025/78086"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://boatsonline.com.au/boat-research/scimitar/1440/2025/78086"
+    },
+    {
+      "field": "cabins",
+      "url": "https://boatsonline.com.au/boat-research/scimitar/1440/2025/78086"
+    },
+    {
+      "field": "history",
+      "url": "https://boatsonline.com.au/boat-research/scimitar/1440/2025/78086"
+    }
+  ],
+  "notes": "Length conflict: Boatsonline gives 14.40 m, the builder site lists 15.7 m (51.5 ft), likely including platforms. Displacement is the listing's own estimate. GRP hull, Yanmar 250 hp diesels on shafts.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3, with option for a 4th",
+    "berths": "8",
+    "versions": [
+      "Flybridge",
+      "Sedan"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://boatsonline.com.au/boat-research/scimitar/1440/2025/78086"
+      },
+      {
+        "field": "berths",
+        "url": "https://boatsonline.com.au/boat-research/scimitar/1440/2025/78086"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.scimitarboats.com.au/"
+      }
+    ]
+  },
+  "brand": "content/brands/scimitar-boats.json",
+  "builder_key": "Scimitar Boats"
+}

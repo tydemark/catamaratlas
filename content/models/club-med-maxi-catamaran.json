@@ -1,0 +1,63 @@
+{
+  "name": "Club Med (maxi catamaran)",
+  "builder": "Multiplast",
+  "designer": "Gilles Ollier",
+  "type": "racing",
+  "first_year": 2000,
+  "hulls_built": "1",
+  "loa_m": 33.5,
+  "beam_m": 16.5,
+  "displacement_kg": 21000.0,
+  "cabins": "none",
+  "history": "Multiplast built Club Med to Gilles Ollier's design for The Race, the first of three maxi cats from the yard for that event, and launched it in May 2000. Grant Dalton skippered it to victory in The Race, and as Club Med and later Maiden 2 it set the 24-hour distance record three times, peaking at 694.78 nautical miles in 2002. Renamed Doha 2006, it won the Oryx Quest under Brian Thompson.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/Doha_2006_(yacht)"
+    },
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Doha_2006_(yacht)"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Doha_2006_(yacht)"
+    },
+    {
+      "field": "type",
+      "url": "https://en.wikipedia.org/wiki/Doha_2006_(yacht)"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Doha_2006_(yacht)"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Doha_2006_(yacht)"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Doha_2006_(yacht)"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/Doha_2006_(yacht)"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Doha_2006_(yacht)"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Doha_2006_(yacht)"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.multiplast.eu/en/?p=869"
+    }
+  ],
+  "notes": "Mast height 40 m; crew 13. Sail area not given on the pages read. Wikipedia names Gitana 13, winner of the Jules Verne Trophy with Bruno Peyron, as a sister ship.",
+  "reviews": [],
+  "builder_key": "Multiplast",
+  "brand": "content/brands/multiplast.json"
+}

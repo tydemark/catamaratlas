@@ -1,0 +1,67 @@
+{
+  "name": "Vybe 43",
+  "builder": "Cantiere del Vybe",
+  "builder_country": "Italy",
+  "designer": "Adam Younger (naval architecture), Abbasli Design (styling)",
+  "type": "power",
+  "first_year": 2026,
+  "loa_m": 12.67,
+  "beam_m": 3.97,
+  "draft_m": 1.0,
+  "cabins": "2",
+  "history": "The Vybe 43 is a powercat no wider than a monohull, with twin asymmetric triple-step hulls and up to 53 knots on twin Mercury V12s. The first two boats launched for the 2026 Cannes Yachting Festival.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/vybe-43-the-powercat-no-wider-than-a-monohull"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/vybe-43-the-powercat-no-wider-than-a-monohull"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/vybe-43-the-powercat-no-wider-than-a-monohull"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/vybe-43-the-powercat-no-wider-than-a-monohull"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/vybe-43-the-powercat-no-wider-than-a-monohull"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/vybe-43-the-powercat-no-wider-than-a-monohull"
+    }
+  ],
+  "notes": "Top speeds are builder estimates: 53 kn with Mercury V12 600 hp, 46 kn with Volvo Penta D6 480 hp.",
+  "reviews": [
+    {
+      "publication": "Katamarans",
+      "title": "VYBE 43 Review: Italy's New Power Catamaran",
+      "date": "2026-08-15",
+      "url": "https://www.katamarans.com/vybe-43-review/",
+      "summary": "A confident debut with two en suite master cabins and a foil-free stepped hull, though its performance claims await independent testing."
+    }
+  ],
+  "layout": {
+    "cabins": "2",
+    "heads": "2",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.katamarans.com/vybe-43-review/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.katamarans.com/vybe-43-review/"
+      }
+    ],
+    "notes": "Two master cabins with en suites; cockpit with two dining areas under a carbon hardtop."
+  },
+  "brand": "content/brands/vybe-yachts.json",
+  "builder_key": "Vybe Yachts"
+}

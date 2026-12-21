@@ -1,0 +1,98 @@
+{
+  "name": "Lagoon 52",
+  "builder": "Lagoon",
+  "builder_country": "France",
+  "designer": "Van Peteghem/Lauriot-Prevost (VPLP); exterior by Patrick le Quement; interior by Nauta Design",
+  "type": "cruising",
+  "first_year": 2011,
+  "last_year": 2022,
+  "loa_m": 15.85,
+  "beam_m": 8.74,
+  "draft_m": 1.55,
+  "displacement_kg": 26038.0,
+  "sail_area_m2": 177.0,
+  "cabins": "3 to 6",
+  "history": "Replacing the Lagoon 500, the 52 came as the F with a full-width flybridge or the S Sportop with a raised helm under a rigid bimini. A later redesign moved the mast aft for a bigger foretriangle, which meant reshaping the hulls and adding new internal structure. It was built until 2022.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_52"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_52"
+    },
+    {
+      "field": "last_year",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_52"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_52"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_52"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_52"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_52"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_52"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_52"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_52"
+    }
+  ],
+  "notes": "last_year taken from article text. Sail area is the upwind total. Sleeps six to 14.",
+  "reviews": [
+    {
+      "publication": "Sail",
+      "title": "Boat Review: Lagoon 52",
+      "date": "2014-06-09",
+      "url": "https://sailmagazine.com/boats/lagoon-52-2/",
+      "summary": "Tom Dove found the 52 fast, sturdy and comfortable for cruising or charter, with a vague helm at speed and the price as its main drawbacks."
+    }
+  ],
+  "builder_key": "Lagoon",
+  "layout": {
+    "cabins": "3 to 6",
+    "heads": "3 to 6",
+    "berths": "6 to 14",
+    "helm": "single helm wheel",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-52-f"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-52-f"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-52-f"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-52-f"
+      }
+    ],
+    "notes": "Page covers the flybridge Lagoon 52 F; a 52 S page also exists on Boat-Specs.",
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/lagoon/lagoon-52-f",
+    "layout_url_label": "Boat-Specs Lagoon 52 F page"
+  },
+  "brand": "content/brands/lagoon.json"
+}

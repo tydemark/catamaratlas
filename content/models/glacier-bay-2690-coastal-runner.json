@@ -1,0 +1,76 @@
+{
+  "name": "Glacier Bay 2690 Coastal Runner",
+  "builder": "Glacier Bay",
+  "builder_country": "United States",
+  "type": "power",
+  "first_year": 2000,
+  "last_year": 2008,
+  "loa_m": 7.95,
+  "beam_m": 2.67,
+  "draft_m": 0.53,
+  "displacement_kg": 2626.3,
+  "cabins": "1",
+  "history": "Larry Graf founded Glacier Bay in 1990 and grew it into one of the largest catamaran builders, its boats built on foam-filled twin hulls of displacement form. The 2690 Coastal Runner, built from 2000 to 2008, combines a cuddy with queen berth and convertible dinette with twin 150 hp outboards. World Cat acquired Glacier Bay in 2009.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/2690-coastal-runner-2000-08"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://worldcat.com/about-us/history/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/2690-coastal-runner-2000-08"
+    },
+    {
+      "field": "last_year",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/2690-coastal-runner-2000-08"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/2690-coastal-runner-2000-08"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/2690-coastal-runner-2000-08"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/2690-coastal-runner-2000-08"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/2690-coastal-runner-2000-08"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/2690-coastal-runner-2000-08"
+    },
+    {
+      "field": "history",
+      "url": "https://passagemaker.com/trawlertalk/larry-graf-interview/"
+    }
+  ],
+  "notes": "Length 26 ft 1 in is HMY's listed length; draft 1 ft 9 in is hull draft; 5,790 lb is dry weight. Builder country from World Cat's history, which places Glacier Bay in the Pacific Northwest and records the 2009 acquisition. Glacier Bay's founding (1990, Larry Graf) from PassageMaker.",
+  "reviews": [],
+  "builder_key": "Glacier Bay",
+  "layout": {
+    "cabins": "1 cuddy cabin",
+    "berths": "Queen berth plus convertible dinette",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/2690-coastal-runner-2000-08"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/2690-coastal-runner-2000-08"
+      }
+    ],
+    "notes": "From the existing record. No layout drawing page opened this round."
+  },
+  "brand": "content/brands/glacier-bay.json"
+}

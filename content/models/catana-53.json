@@ -1,0 +1,101 @@
+{
+  "name": "Catana 53",
+  "builder": "Catana",
+  "builder_country": "France",
+  "designer": "Bureau d'études Catana",
+  "type": "performance cruising",
+  "first_year": 2013,
+  "loa_m": 16.18,
+  "beam_m": 8.65,
+  "draft_m": 1.43,
+  "displacement_kg": 14000.0,
+  "sail_area_m2": 172.0,
+  "cabins": "3-4",
+  "history": "The Catana 53 was drawn by the yard's own design office and went on to be named Best Cruising Multihull Over 50 Feet in Cruising World's Boat of the Year awards. Twin daggerboards and a displacement-length ratio near 97 make it far lighter for its length than mainstream cruising cats. It was the last new Catana before the Ocean Class, and for several years the only model in the range.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://sailboatdata.com/sailboat/catana-53/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailboatdata.com/builder/catana-fra"
+    },
+    {
+      "field": "designer",
+      "url": "https://sailboatdata.com/sailboat/catana-53/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/sailboat/catana-53/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatdata.com/sailboat/catana-53/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailboatdata.com/sailboat/catana-53/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailboatdata.com/sailboat/catana-53/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailboatdata.com/sailboat/catana-53/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailboatdata.com/sailboat/catana-53/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.cruisingworld.com/boat-review-catana-53/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/review/catamaran/catana-ocean-class-new-catamaran-new-generation"
+    }
+  ],
+  "notes": "draft_m is boards up; 3.60 m boards down. displacement_kg is light. Cabins: three in the owner's version, four in the family layout, per Cruising World.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Boat Review: Catana 53",
+      "date": "2019-07-25",
+      "url": "https://www.cruisingworld.com/boat-review-catana-53/",
+      "summary": "Mark Pillsbury describes a fast, sturdy offshore platform with transom helm stations and an inside nav station, chosen as the best cruising multihull over 50 feet."
+    }
+  ],
+  "builder_key": "Catana",
+  "layout": {
+    "cabins": "3 to 4",
+    "heads": "3 to 5",
+    "berths": "6 to 10",
+    "helm": "twin wheels",
+    "versions": [],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-53",
+    "layout_url_label": "Boat-Specs Catana 53 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-53"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-53"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-53"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-53"
+      }
+    ],
+    "notes": "Open aft cockpit. Four layout drawings in the Boat-Specs gallery."
+  },
+  "brand": "content/brands/catana.json"
+}

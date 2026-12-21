@@ -1,0 +1,33 @@
+{
+  "name": "Looping 16 M",
+  "builder": "Looping",
+  "builder_country": "France",
+  "designer": "Patrick Luscher",
+  "type": "cruising",
+  "loa_m": 16.08,
+  "beam_m": 8.2,
+  "displacement_kg": 10000.0,
+  "history": "The Looping 16 M is a 16 m Luscher design built by Chantier Delhay, larger than the Looping 50. It is listed at about 10 tonnes.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/chantier-delhay/looping-16-m"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/chantier-delhay/looping-16-m"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/chantier-delhay/looping-16-m"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/chantier-delhay/looping-16-m"
+    }
+  ],
+  "notes": "Only the mainsail is listed, at 79 m2. Country follows the existing brand record on the site; not stated on the source page.",
+  "reviews": [],
+  "brand": "content/brands/looping.json",
+  "builder_key": "Looping"
+}

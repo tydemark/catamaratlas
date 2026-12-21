@@ -1,0 +1,113 @@
+{
+  "name": "Fountaine Pajot Helia 44",
+  "builder": "Fountaine Pajot",
+  "builder_country": "France",
+  "designer": "Berret Racoupeau Yachts Design",
+  "type": "cruising",
+  "first_year": 2012,
+  "last_year": 2019,
+  "loa_m": 13.3,
+  "beam_m": 7.4,
+  "draft_m": 1.15,
+  "displacement_kg": 10800.0,
+  "sail_area_m2": 115.0,
+  "cabins": "3-4",
+  "history": "The Helia 44 replaced the Orana 44 and proved popular from the start, with about 50 built in its first year or so, most in the three-cabin owner layout. An Evolution version followed in 2016, and the Elba 45 took its place in 2019.",
+  "sources": [
+    {
+      "field": "loa_m",
+      "url": "https://uk.boats.com/reviews/fountaine-pajot-helia-44-review-classy-cat/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://uk.boats.com/reviews/fountaine-pajot-helia-44-review-classy-cat/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://uk.boats.com/reviews/fountaine-pajot-helia-44-review-classy-cat/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://uk.boats.com/reviews/fountaine-pajot-helia-44-review-classy-cat/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://uk.boats.com/reviews/fountaine-pajot-helia-44-review-classy-cat/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://uk.boats.com/reviews/fountaine-pajot-helia-44-review-classy-cat/"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/helia-44-evolution"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/helia-44-evolution"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/helia-44-evolution"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/builder/fountaine-pajot/"
+    },
+    {
+      "field": "last_year",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/helia-44-evolution"
+    },
+    {
+      "field": "history",
+      "url": "https://uk.boats.com/reviews/fountaine-pajot-helia-44-review-classy-cat/"
+    }
+  ],
+  "notes": "Specs are for the original Helia 44 from the boats.com review; displacement is empty weight and sail area is main (70 m2) plus genoa (45 m2). boat-specs.com lists the 2016 Evolution with 1.2 m draft and 16,535 kg maximum displacement. last_year is the Evolution's last hull per boat-specs. Replacement by Elba 45 per SAIL (https://sailmagazine.com/boats/boat-review-fountaine-pajot-elba-45/); Orana replaced by Helia per sailboatdata.com.",
+  "reviews": [
+    {
+      "publication": "boats.com",
+      "title": "Fountaine Pajot Helia 44 review: classy cat",
+      "date": "2014-12-07",
+      "url": "https://uk.boats.com/reviews/fountaine-pajot-helia-44-review-classy-cat/",
+      "summary": "Rupert Holmes finds the Helia 44 spacious, stylish and comfortable, and brisk under sail thanks to its light displacement."
+    }
+  ],
+  "builder_key": "Fountaine Pajot",
+  "layout": {
+    "cabins": "3 or 4",
+    "heads": "4",
+    "berths": "8",
+    "helm": "raised flybridge helm reached from cockpit or side deck",
+    "versions": [
+      "Owner's: suite filling the starboard hull",
+      "Charter: 4 cabins"
+    ],
+    "layout_url": "https://www.theglobesailor.com/helia-44-specifications-sm2686.html",
+    "layout_url_label": "Fountaine Pajot Helia 44 specs and layout on The Globe Sailor",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.cruisingworld.com/sailboats/helia-44-races/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.cruisingworld.com/sailboats/helia-44-races/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.cruisingworld.com/sailboats/helia-44-races/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.theglobesailor.com/helia-44-specifications-sm2686.html"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.theglobesailor.com/helia-44-specifications-sm2686.html"
+      }
+    ],
+    "notes": "From Cruising World's review (Mark Pillsbury, 30 August 2013), which shows no plan and does not state head counts or galley position."
+  },
+  "brand": "content/brands/fountaine-pajot.json"
+}

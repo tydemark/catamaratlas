@@ -1,0 +1,63 @@
+{
+  "name": "Grainger 425",
+  "builder": "Grainger Designs",
+  "builder_country": "Australia",
+  "designer": "Tony Grainger",
+  "type": "performance cruising",
+  "loa_m": 13.0,
+  "beam_m": 7.0,
+  "draft_m": 1.0,
+  "displacement_kg": 7500.0,
+  "cabins": "4",
+  "history": "The Grainger 425 is a fast cruising catamaran drawn by Tony Grainger and built to his plans by independent yards. The example listed by Boatshed was built professionally in 2010 by Peter Grout of The Boating Warehouse in Queensland.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://bvi.boatshed.com/grainger_425-boat-260171.html"
+    },
+    {
+      "field": "designer",
+      "url": "https://bvi.boatshed.com/grainger_425-boat-260171.html"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://bvi.boatshed.com/grainger_425-boat-260171.html"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://bvi.boatshed.com/grainger_425-boat-260171.html"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://bvi.boatshed.com/grainger_425-boat-260171.html"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://bvi.boatshed.com/grainger_425-boat-260171.html"
+    },
+    {
+      "field": "cabins",
+      "url": "https://bvi.boatshed.com/grainger_425-boat-260171.html"
+    }
+  ],
+  "notes": "Figures are for one boat (built 2010) as listed by a broker, not official design figures. No total sail area given; the listing shows mainsail 60 m2 and headsail 33 m2 (plus a 65 m2 screecher). Draft is maximum draft. First year of the design not found.",
+  "reviews": [],
+  "layout": {
+    "cabins": "4",
+    "heads": "3",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://bvi.boatshed.com/grainger_425-boat-260171.html"
+      },
+      {
+        "field": "heads",
+        "url": "https://bvi.boatshed.com/grainger_425-boat-260171.html"
+      }
+    ],
+    "notes": "Heads are electric, per the broker listing for the 2010 boat."
+  },
+  "brand": "content/brands/grainger-designs.json",
+  "builder_key": "Grainger Designs"
+}

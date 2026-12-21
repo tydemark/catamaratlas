@@ -1,0 +1,32 @@
+{
+  "name": "PowerCat 2400 Sports",
+  "builder": "Powercat Marine",
+  "builder_country": "Australia",
+  "type": "power",
+  "loa_m": 7.4,
+  "beam_m": 2.5,
+  "displacement_kg": 2000.0,
+  "history": "The 2400 Sports is a trailerable fishing and family catamaran from Power Cat Marine in Caboolture, Queensland. It is a smaller version of the PowerCat 3000.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.tradeaboat.com.au/news-reviews/9737-power-cat-2400-sports-review"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.tradeaboat.com.au/news-reviews/9737-power-cat-2400-sports-review"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.tradeaboat.com.au/news-reviews/9737-power-cat-2400-sports-review"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.tradeaboat.com.au/news-reviews/9737-power-cat-2400-sports-review"
+    }
+  ],
+  "notes": "Weight is the approximate hull and engine weight.",
+  "reviews": [],
+  "brand": "content/brands/powercat-marine.json",
+  "builder_key": "Powercat Marine"
+}

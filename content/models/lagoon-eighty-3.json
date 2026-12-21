@@ -1,0 +1,86 @@
+{
+  "name": "Lagoon Eighty 3",
+  "builder": "Lagoon",
+  "builder_country": "France",
+  "designer": "VPLP Design (naval architecture); Patrick Le Quément (exterior); Nauta Design (interior)",
+  "type": "power",
+  "first_year": 2026,
+  "loa_m": 23.91,
+  "beam_m": 11.0,
+  "draft_m": 1.27,
+  "displacement_kg": 68500.0,
+  "cabins": "4 to 6",
+  "history": "Announced in October 2025, the Eighty 3 is Lagoon's motor flagship and had its world premiere at the Lagoon Exclusive Days in Bordeaux in March 2026. Two 580 hp John Deere diesels and 8,500 litres of fuel give a stated range of 3,500 nautical miles. A single-level main deck, a lowering swim platform and an owner's suite with a private terrace mark it out from Lagoon's earlier power models.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.catamarans-lagoon.com/boats/eighty-3"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.catamarans-lagoon.com/boats/eighty-3"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.catamarans-lagoon.com/boats/eighty-3"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.catamarans-lagoon.com/boats/eighty-3"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.catamarans-lagoon.com/boats/eighty-3"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.catamarans-lagoon.com/boats/eighty-3"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.catamarans-lagoon.com/news/article/lagoon-eighty-3-elegance-yacht-lagoon-spirit"
+    },
+    {
+      "field": "history",
+      "url": "https://www.catamarans-lagoon.com/news/article/lagoon-eighty-3-elegance-yacht-lagoon-spirit"
+    }
+  ],
+  "notes": "loa_m is hull length; Lagoon gives 24.4 m overall with all options. Displacement is light displacement (EEC). Boote reports a price of 8,861,000 euros.",
+  "reviews": [
+    {
+      "publication": "Boote",
+      "title": "Lagoon Eighty 3: New flagship with lots of light and clean lines",
+      "date": "2026-04-23",
+      "url": "https://www.boote-magazin.de/en/boats/catamarans/lagoon-eighty-3-new-flagship-with-lots-of-light-and-clean-lines/",
+      "summary": "Sees a spacious, technically sophisticated long-range platform built for comfort rather than speed."
+    }
+  ],
+  "layout": {
+    "cabins": "4 to 6, plus crew areas",
+    "berths": "8 to 16",
+    "versions": [
+      "4 cabins, galley down",
+      "5 cabins, galley down",
+      "5 cabins, galley up"
+    ],
+    "layout_url": "https://www.catamarans-lagoon.com/boats/eighty-3",
+    "layout_url_label": "Lagoon's Eighty 3 page (Versions)",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.catamarans-lagoon.com/boats/eighty-3"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.catamarans-lagoon.com/boats/eighty-3"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.catamarans-lagoon.com/boats/eighty-3"
+      }
+    ],
+    "notes": "Helm position not stated on the builder page; flybridge listed as a layout area. Galley offered up or down."
+  },
+  "builder_key": "Lagoon",
+  "brand": "content/brands/lagoon.json"
+}

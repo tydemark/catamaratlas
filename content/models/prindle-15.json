@@ -1,0 +1,42 @@
+{
+  "name": "Prindle 15",
+  "builder": "Prindle",
+  "builder_country": "United States",
+  "designer": "Geoffrey Prindle",
+  "type": "beach",
+  "first_year": 1978,
+  "loa_m": 4.57,
+  "beam_m": 2.44,
+  "displacement_kg": 118.0,
+  "history": "The Prindle 15 is a 15 foot beach catamaran built from 1978, pitched as a more refined alternative to the Hobie 14. Its asymmetric hulls give lift upwind and its full bows resist pitchpoling.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Prindle_18"
+    },
+    {
+      "field": "designer",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-15/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-15/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-15/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-15/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-15/"
+    }
+  ],
+  "notes": "Built by Prindle/Lear Siegler Marine, later Performance Catamarans Inc.",
+  "reviews": [],
+  "brand": "content/brands/prindle.json",
+  "builder_key": "Prindle"
+}

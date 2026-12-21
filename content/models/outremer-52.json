@@ -1,0 +1,103 @@
+{
+  "name": "Outremer 52",
+  "builder": "Outremer Yachting",
+  "builder_country": "France",
+  "designer": "VPLP, with Patrick Le Quément and Franck Darnet",
+  "type": "performance cruising",
+  "first_year": 2023,
+  "loa_m": 15.73,
+  "beam_m": 7.89,
+  "draft_m": 1.07,
+  "displacement_kg": 12800.0,
+  "sail_area_m2": 155.0,
+  "cabins": "3 or 4",
+  "history": "The Outremer 52 replaced the Outremer 51, of which 101 were built, and follows the open-plan style of the larger 55 in a smaller, easier-to-handle package. Yachting World's 200-mile test recorded double-digit averages and concluded that it sets a new bar for bluewater cruising.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/outremer-52-review-exclusive-200-mile-test"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/outremer-52-review-exclusive-200-mile-test"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://itboat.com/models/16110-52"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/outremer-52-review-exclusive-200-mile-test"
+    },
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/models/16110-52"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/outremer-52-review-exclusive-200-mile-test"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/outremer-52-review-exclusive-200-mile-test"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/outremer-52-review-exclusive-200-mile-test"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/outremer-52-review-exclusive-200-mile-test"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://itboat.com/models/16110-52"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/outremer-52-review-exclusive-200-mile-test"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/outremer-52-review-exclusive-200-mile-test"
+    }
+  ],
+  "notes": "Draft 1.07 m is likely boards up (itboat gives 1.00 m). Displacement is lightship; loaded is 15,700 kg. Sail area is main 95 m² plus genoa 60 m² (itboat); self-tacking jib is 45 m². itboat gives LOA 15.70 m and beam 7.85 m.",
+  "reviews": [
+    {
+      "publication": "Yachting World",
+      "title": "Outremer 52 review: exclusive 200-mile test",
+      "date": "2023-06-15",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/outremer-52-review-exclusive-200-mile-test",
+      "summary": "Toby Hodges finds it fast and rewarding offshore, with the galley, finish and noise insulation as areas to improve."
+    }
+  ],
+  "builder_key": "Outremer",
+  "layout": {
+    "cabins": "3 or 4",
+    "galley": "up",
+    "versions": [
+      "Pro: 3 cabins",
+      "Offshore: 4 cabins",
+      "Forward port My Free Space: double, office with bunks, dressing room or child's cabin"
+    ],
+    "layout_url": "https://catamaran-outremer.com/en/catamarans/outremer-52/",
+    "layout_url_label": "Outremer's Outremer 52 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://catamaran-outremer.com/en/catamarans/outremer-52/"
+      },
+      {
+        "field": "galley",
+        "url": "https://catamaran-outremer.com/en/catamarans/outremer-52/"
+      },
+      {
+        "field": "versions",
+        "url": "https://catamaran-outremer.com/en/catamarans/outremer-52/"
+      }
+    ],
+    "notes": "Plan files are named Version-OFFSHORE and Version-PRO plus a deck plan; matching Pro to 3 cabins and Offshore to 4 is inferred from tab order. Galley 'opens onto' both cockpit and saloon, read as saloon level. Helm seat sized for two; helm type not stated."
+  },
+  "brand": "content/brands/outremer.json"
+}

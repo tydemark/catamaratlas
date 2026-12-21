@@ -1,0 +1,96 @@
+{
+  "name": "Sunreef 80",
+  "builder": "Sunreef Yachts",
+  "builder_country": "Poland",
+  "type": "cruising",
+  "first_year": 2017,
+  "loa_m": 24.4,
+  "beam_m": 11.5,
+  "draft_m": 1.8,
+  "sail_area_m2": 355.0,
+  "cabins": "5",
+  "history": "The Sunreef 80 is the Polish builder's large sailing catamaran and made its debut alongside the first Sunreef 60 at the Cannes Yachting Festival. It carries a 200 m² mainsail and is laid out for owners and guests with crew aboard.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://itboat.com/models/7622-80"
+    },
+    {
+      "field": "builder",
+      "url": "https://itboat.com/models/7622-80"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://itboat.com/models/7622-80"
+    },
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/models/7622-80"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://itboat.com/models/7622-80"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://itboat.com/models/7622-80"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://itboat.com/models/7622-80"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://itboat.com/models/7622-80"
+    },
+    {
+      "field": "cabins",
+      "url": "https://itboat.com/models/7622-80"
+    },
+    {
+      "field": "history",
+      "url": "https://www.luxuo.com/motoring/yachting/sunreef-60-yacht-style-review.html"
+    }
+  ],
+  "notes": "Sail area is main 200 m² plus genoa 155 m² (itboat). Cabins are guest cabins; itboat lists 10 guests. Layouts vary.",
+  "reviews": [],
+  "builder_key": "Sunreef",
+  "layout": {
+    "cabins": "5",
+    "heads": "5",
+    "berths": "10",
+    "helm": "flybridge",
+    "versions": [
+      "Classic",
+      "Solar",
+      "Electric",
+      "80 Eco"
+    ],
+    "layout_url": "https://yachtway.com/models/sunreef-80/",
+    "layout_url_label": "YachtWay Sunreef 80 model page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://nauticexpo.com/prod/sunreef-yachts/product-21250-518316.html"
+      },
+      {
+        "field": "helm",
+        "url": "https://nauticexpo.com/prod/sunreef-yachts/product-21250-518316.html"
+      },
+      {
+        "field": "versions",
+        "url": "https://nauticexpo.com/prod/sunreef-yachts/product-21250-518316.html"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtway.com/models/sunreef-80/"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/models/sunreef-80/"
+      }
+    ],
+    "notes": "Main helm on a 54 m2 flybridge. Guest and crew split not stated."
+  },
+  "brand": "content/brands/sunreef.json"
+}

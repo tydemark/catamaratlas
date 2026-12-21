@@ -1,0 +1,124 @@
+{
+  "name": "Lagoon 470",
+  "builder": "Lagoon",
+  "builder_country": "France",
+  "designer": "Van Peteghem Lauriot-Prevost",
+  "type": "cruising",
+  "first_year": 1998,
+  "last_year": 2005,
+  "hulls_built": "51",
+  "loa_m": 14.5,
+  "beam_m": 7.9,
+  "draft_m": 1.35,
+  "displacement_kg": 9330.0,
+  "sail_area_m2": 109.9,
+  "cabins": "4",
+  "history": "The 470 replaced the Lagoon 47 with a reworked hull and deck, and was offered in charter and owner layouts with the galley up or down. About 51 were built before it was replaced in 2005.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_470"
+    },
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_470"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_470"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_470"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_470"
+    },
+    {
+      "field": "last_year",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_470"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_470"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_470"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_470"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_470"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_470"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_470"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Lagoon_470"
+    },
+    {
+      "field": "history",
+      "url": "https://www.cruisingworld.com/sailboats/lagoon-470-better-breed-cat/"
+    }
+  ],
+  "notes": "Wikipedia gives sail area as 109.904 m2.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Lagoon 470",
+      "date": "2003-09-03",
+      "url": "https://www.cruisingworld.com/sailboats/lagoon-470-better-breed-cat/",
+      "summary": "Ralph Naranjo finds it well built and roomy, with better light-air speed when fitted with a gennaker, but notes the exposed deckhouse."
+    }
+  ],
+  "layout": {
+    "cabins": "4",
+    "heads": "3 or 4",
+    "berths": "9",
+    "helm": "single helm to port",
+    "versions": [
+      "Charter 4-cabin",
+      "Owner galley-up",
+      "Owner galley-down"
+    ],
+    "layout_url": "https://www.theglobesailor.com/lagoon-470-specifications-sm1205.html",
+    "layout_url_label": "GlobeSailor Lagoon 470 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.cruisingworld.com/sailboats/lagoon-470-better-breed-cat/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.cruisingworld.com/sailboats/lagoon-470-better-breed-cat/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.cruisingworld.com/sailboats/lagoon-470-better-breed-cat/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.cruisingworld.com/sailboats/lagoon-470-better-breed-cat/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.theglobesailor.com/lagoon-470-specifications-sm1205.html"
+      }
+    ],
+    "notes": "Galley position depends on version.",
+    "layout_note": "Charter specification page"
+  },
+  "brand": "content/brands/lagoon.json",
+  "builder_key": "Lagoon"
+}

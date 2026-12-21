@@ -1,0 +1,60 @@
+{
+  "name": "C-Cat 37",
+  "builder": "Comar Yachts (C-Catamarans)",
+  "builder_country": "Italy",
+  "designer": "Marc Lombard Yacht Design Group",
+  "type": "performance cruising",
+  "first_year": 2016,
+  "loa_m": 11.67,
+  "beam_m": 5.84,
+  "draft_m": 0.98,
+  "displacement_kg": 5000.0,
+  "sail_area_m2": 78.0,
+  "history": "The C-Cat 37 was Comar's first catamaran, a light composite sandwich cruiser drawn with Marc Lombard's studio. Its success led to the larger C-Cat 48 and later the C-Cat 38.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://marclombard.com/en/c-cat-37/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://marclombard.com/en/c-cat-37/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/review/catamaran/c-cat-38-lightweight-and-high-performance"
+    },
+    {
+      "field": "first_year",
+      "url": "https://marclombard.com/en/c-cat-37/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://marclombard.com/en/c-cat-37/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://marclombard.com/en/c-cat-37/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://marclombard.com/en/c-cat-37/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://marclombard.com/en/c-cat-37/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://marclombard.com/en/c-cat-37/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/review/catamaran/c-cat-38-lightweight-and-high-performance"
+    }
+  ],
+  "notes": "Designer's page gives 2016; Multihulls World says the range began in 2015. LOA 11.67 m overall, hull length 11.00 m. Displacement is light ship (5,500 kg full load). Sail area is mainsail 46 m2 plus genoa 32 m2. No longer on the builder's model list, which now shows the C-Cat 38.",
+  "reviews": [],
+  "brand": "content/brands/c-catamarans.json",
+  "builder_key": "C-Catamarans"
+}

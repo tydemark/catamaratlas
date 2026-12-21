@@ -1,0 +1,91 @@
+{
+  "name": "Bali Catspace",
+  "builder": "Bali Catamarans (Catana Group)",
+  "builder_country": "France",
+  "designer": "Lasta Design; concept by Olivier Poncin",
+  "type": "cruising",
+  "first_year": 2019,
+  "loa_m": 12.31,
+  "beam_m": 6.55,
+  "draft_m": 1.19,
+  "displacement_kg": 9401.61,
+  "sail_area_m2": 100.99,
+  "cabins": "3-4",
+  "history": "First shown at the Paris Boat Show in 2019, the Catspace packs a four-cabin, four-head layout into a 40-foot hull, with each cabin built around a double berth. It opened a separate Catspace line within the Catana Group, offered in sail and motor versions. Cruising World's test praised its helm setup for short-handed sailing.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.boatingnz.co.nz/2020/02/bali-catspace/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boatingnz.co.nz/2020/02/bali-catspace/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boatingnz.co.nz/2020/02/bali-catspace/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boatingnz.co.nz/2020/02/bali-catspace/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://multihulls-world.com/technical-specifications/bali-catamarans/bali-catspace"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://cruisingworld.com/?p=49411"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://cruisingworld.com/?p=49411"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://cruisingworld.com/?p=49411"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://cruisingworld.com/?p=49411"
+    },
+    {
+      "field": "cabins",
+      "url": "https://cruisingworld.com/?p=49411"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boatingnz.co.nz/2020/02/bali-catspace/"
+    }
+  ],
+  "notes": "first_year inferred from Boating NZ (Feb 2020): 'first displayed at last year's Paris Boat Show'. Beam, draft, displacement and sail area converted from Cruising World's 21 ft 6 in, 3 ft 11 in, 20,727 lb and 1,087 sq ft. Multihulls World gives 9.20 t and labels 101 m2 as mainsail, apparently the total. Cruising World credits the design to Catana's in-house team, Boating NZ to Lasta Design. Sail and motor versions both noted by Boating NZ.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Sailboat Review: New Models from Bali Catamaran",
+      "date": "2022-11-14",
+      "url": "https://cruisingworld.com/?p=49411",
+      "summary": "Mark Pillsbury finds the Catspace a comfortable ride with a helm well arranged for short-handed sailing, though he would add a code zero for light-air reaching."
+    }
+  ],
+  "builder_key": "Bali",
+  "layout": {
+    "cabins": "3 to 4",
+    "helm": "elevated helm on the flybridge",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://catamaranguru.com/new-yachts/bali-yachts/bali-catspace/"
+      },
+      {
+        "field": "helm",
+        "url": "https://catamaranguru.com/new-yachts/bali-yachts/bali-catspace/"
+      }
+    ],
+    "notes": "Dealer model page with cabin deck floor plans.",
+    "layout_url": "https://catamaranguru.com/new-yachts/bali-yachts/bali-catspace/",
+    "layout_url_label": "Bali Catspace floor plans on CatamaranGuru (dealer)"
+  },
+  "brand": "content/brands/bali.json"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Vision 484",
+  "builder": "Vision Yachts",
+  "builder_country": "South Africa",
+  "type": "cruising",
+  "first_year": 2027,
+  "loa_m": 14.75,
+  "beam_m": 8.0,
+  "draft_m": 1.37,
+  "cabins": "3",
+  "history": "The 484 is a new design rather than a stretched 444, with a three-cabin layout and a payload of 4,300 kg. Its launch event is set for March 2027 in Knysna.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://www.visionyachts.com"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.visionyachts.com"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.visionyachts.com"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.visionyachts.com"
+    },
+    {
+      "field": "cabins",
+      "url": "https://pdf.nauticexpo.com/pdf/vision-yachts/vision-yachts-catalogue/199055-137072.html"
+    }
+  ],
+  "notes": "first_year is the planned launch (19 to 21 March 2027) from the builder site; an older catalogue said 2026.",
+  "reviews": [],
+  "brand": "content/brands/vision-yachts.json",
+  "builder_key": "Vision Yachts"
+}

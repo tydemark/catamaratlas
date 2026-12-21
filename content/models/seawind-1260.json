@@ -1,0 +1,113 @@
+{
+  "name": "Seawind 1260",
+  "builder": "Seawind Catamarans",
+  "builder_country": "Australia",
+  "designer": "Richard Ward",
+  "type": "cruising",
+  "first_year": 2018,
+  "loa_m": 12.45,
+  "beam_m": 6.8,
+  "draft_m": 1.16,
+  "displacement_kg": 8200.0,
+  "sail_area_m2": 94.2,
+  "cabins": "3-4",
+  "history": "The Seawind 1260 shares much with the smaller 1160 and 1190 Sport, but its infused, foam-cored hulls carry far less wood and stiffer tabbed lockers. It made its debut at the Miami boat show in 2018 and was named Cruising World's best cruising catamaran under 50 feet for 2019. Like the rest of the range it is built at Seawind's yard in Vietnam.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.boat-specs.com/sailing/sailboats/seawind-catamarans/seawind-1260"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boat-specs.com/sailing/sailboats/seawind-catamarans/seawind-1260"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boat-specs.com/sailing/sailboats/seawind-catamarans/seawind-1260"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boat-specs.com/sailing/sailboats/seawind-catamarans/seawind-1260"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/seawind-catamarans/seawind-1260"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/seawind-catamarans/seawind-1260"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/seawind-catamarans/seawind-1260"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boat-specs.com/sailing/sailboats/seawind-catamarans/seawind-1260"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boat-specs.com/sailing/sailboats/seawind-catamarans/seawind-1260"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boat-specs.com/sailing/sailboats/seawind-catamarans/seawind-1260"
+    },
+    {
+      "field": "history",
+      "url": "https://cruisingworld.com/seawind-1260-catamaran-review"
+    }
+  ],
+  "notes": "loa_m is hull length per boat-specs.com; Cruising World gives LOA as 41 ft. Displacement is light (MLC). Sail area is upwind. Australian company, built in Vietnam. The 2019 award is from boat-specs.com; Miami debut year inferred from the June 2018 Cruising World review.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Seawind 1260 Catamaran Review",
+      "date": "2018-06-13",
+      "url": "https://cruisingworld.com/seawind-1260-catamaran-review",
+      "summary": "Mark Pillsbury finds a well-balanced 41 footer that sails with real performance while keeping comfortable living space."
+    }
+  ],
+  "builder_key": "Seawind",
+  "layout": {
+    "cabins": "3 (owner's) or 4 (charter/family)",
+    "heads": "2",
+    "berths": "6 to 10",
+    "galley": "up",
+    "helm": "twin outboard wheels under a hard targa",
+    "versions": [
+      "Owner's: 3 cabins",
+      "Charter/family: 4 cabins"
+    ],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/seawind-catamarans/seawind-1260",
+    "layout_url_label": "Boat-Specs Seawind 1260 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.sailboat-cruising.com/Seawind-1260-catamaran-review.html"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.sailboat-cruising.com/Seawind-1260-catamaran-review.html"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.sailboat-cruising.com/Seawind-1260-catamaran-review.html"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.sailboat-cruising.com/Seawind-1260-catamaran-review.html"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boat-specs.com/sailing/sailboats/seawind-catamarans/seawind-1260"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/seawind-catamarans/seawind-1260"
+      }
+    ],
+    "notes": "No plan drawing found on a page opened."
+  },
+  "brand": "content/brands/seawind.json"
+}

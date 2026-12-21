@@ -1,0 +1,95 @@
+{
+  "name": "Fountaine Pajot MY5",
+  "builder": "Fountaine Pajot",
+  "builder_country": "France",
+  "designer": "Daniel Andrieu (naval architect); Pierangeli Andreani studio (design)",
+  "type": "power",
+  "first_year": 2018,
+  "loa_m": 12.9,
+  "beam_m": 6.02,
+  "draft_m": 1.07,
+  "displacement_kg": 20865.25,
+  "cabins": "3",
+  "history": "The MY5 is the first flybridge model in Fountaine Pajot's motor yacht range, drawn by naval architect Daniel Andrieu with styling by the Andreani studio. It was previously sold as the MY40. Three cabins and two heads fit within 42 ft, and Volvo Penta IPS pod drives come as standard.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.yachtingmagazine.com/?p=65853"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.yacht.de/en/yachts/catamarans/fountaine-pajot-fp48-review-a-tried-and-tested-design-in-a-well-executed-new-version/"
+    },
+    {
+      "field": "designer",
+      "url": "https://old.itboat.com/en/models/8688-fountaine-pajot-my5"
+    },
+    {
+      "field": "first_year",
+      "url": "https://old.itboat.com/en/models/8688-fountaine-pajot-my5"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yachtingmagazine.com/?p=65853"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yachtingmagazine.com/?p=65853"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.yachtingmagazine.com/?p=65853"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.yachtingmagazine.com/?p=65853"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yachtingmagazine.com/?p=65853"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtingmagazine.com/?p=65853"
+    }
+  ],
+  "notes": "builder_country from a Yacht (yacht.de) FP48 review naming the Aigrefeuille plant near La Rochelle. first_year: itboat says 'from 2018' while its overview text says 2019. itboat lists 12.91 m LOA, 5.96 m beam, 1.12 m draft, 14 t light and 25 t loaded; Yachting figures used (46,000 lb, condition not stated). Engines: twin 300 hp IPS, 370 or 440 hp optional.",
+  "reviews": [
+    {
+      "publication": "Yachting",
+      "title": "Fountaine Pajot MY5 Reviewed",
+      "date": "2024-08-28",
+      "url": "https://www.yachtingmagazine.com/?p=65853",
+      "summary": "Sam White describes a three-cabin flybridge powercat on IPS pods with a layout aimed at family cruising."
+    }
+  ],
+  "builder_key": "Fountaine Pajot",
+  "layout": {
+    "cabins": "3",
+    "heads": "3",
+    "berths": "6",
+    "versions": [],
+    "layout_url": "https://yachtway.com/models/fountaine-pajot-my5",
+    "layout_url_label": "YachtWay Fountaine Pajot MY5 model page",
+    "sources": [
+      {
+        "field": "notes",
+        "url": "https://www.yachtbuyer.com/en-gb/news/fountaine-pajot-launches-new-model-and-renames-existing-models"
+      },
+      {
+        "field": "cabins",
+        "url": "https://yachtway.com/models/fountaine-pajot-my5"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtway.com/models/fountaine-pajot-my5"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/models/fountaine-pajot-my5"
+      }
+    ],
+    "notes": "Formerly the MY40; renamed MY5 in February 2021. Layout not found in this round."
+  },
+  "brand": "content/brands/fountaine-pajot.json"
+}

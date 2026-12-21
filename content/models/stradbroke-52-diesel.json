@@ -1,0 +1,17 @@
+{
+  "name": "Stradbroke 52 Diesel",
+  "builder": "Stradbroke Yachts",
+  "builder_country": "Australia",
+  "type": "cruising",
+  "history": "The 52 is the yard's flagship aluminium design, with twin diesels, a forward cockpit, an inside helm and forward lounges. The Delos 53 hybrid was developed from it.",
+  "sources": [
+    {
+      "field": "history",
+      "url": "https://stradbrokeyachts.com/"
+    }
+  ],
+  "notes": "No dimensions published on the builder's home page. A 52 ft unpainted aluminium yacht built by the founder was sold to a private owner (TradeMutt).",
+  "reviews": [],
+  "brand": "content/brands/stradbroke-yachts.json",
+  "builder_key": "Stradbroke Yachts"
+}

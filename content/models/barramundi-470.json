@@ -1,0 +1,87 @@
+{
+  "name": "Barramundi 470",
+  "builder": "Barramundi Boatyard",
+  "builder_country": "Sri Lanka",
+  "designer": "Erik Lerouge",
+  "type": "performance cruising",
+  "loa_m": 14.7,
+  "beam_m": 7.8,
+  "draft_m": 1.1,
+  "displacement_kg": 7200.0,
+  "sail_area_m2": 172.0,
+  "cabins": "3",
+  "history": "The Barramundi 470 is a Lerouge-designed cruising and regatta cat built by Barramundi Boatyard in Sri Lanka. It was offered in Pure and Fast versions with three double cabins.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.multihulls-world.com/technical-specifications/barramundi/barramundi-470"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.sailingtheweb.com/en/sailboat/erik+lerouge/barramundi+470"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.sailingtheweb.com/en/sailboat/erik+lerouge/barramundi+470"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/barramundi/barramundi-470"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/barramundi/barramundi-470"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/barramundi/barramundi-470"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.sailingtheweb.com/en/sailboat/erik+lerouge/barramundi+470"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/barramundi/barramundi-470"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/barramundi/barramundi-470"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.sailingtheweb.com/en/sailboat/erik+lerouge/barramundi+470"
+    },
+    {
+      "field": "history",
+      "url": "https://www.sailingtheweb.com/en/sailboat/erik+lerouge/barramundi+470"
+    }
+  ],
+  "notes": "Sail area is mainsail 86 m2 plus genoa 86 m2. Sailing the Web gives LOA 14.94 m, beam 7.62 m, sail area 140.33 m2 and displacement 2,948 kg, which conflicts with Multihulls World.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3",
+    "heads": "2",
+    "berths": "8",
+    "versions": [
+      "Pure",
+      "Fast"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.sailingtheweb.com/en/sailboat/erik+lerouge/barramundi+470"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.sailingtheweb.com/en/sailboat/erik+lerouge/barramundi+470"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.sailingtheweb.com/en/sailboat/erik+lerouge/barramundi+470"
+      }
+    ]
+  },
+  "brand": "content/brands/erik-lerouge.json",
+  "builder_key": "Erik Lerouge"
+}

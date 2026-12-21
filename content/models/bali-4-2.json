@@ -1,0 +1,90 @@
+{
+  "name": "Bali 4.2",
+  "builder": "Bali Catamarans (Catana Group)",
+  "builder_country": "France",
+  "type": "cruising",
+  "first_year": 2021,
+  "loa_m": 12.84,
+  "beam_m": 7.07,
+  "draft_m": 1.22,
+  "displacement_kg": 15900.0,
+  "sail_area_m2": 85.0,
+  "cabins": "3-4",
+  "history": "The 4.2 premiered at the 2021 Cannes Yachting Festival and packs the brand's lifting aft door, forward cockpit and large foredeck lounge into 42 ft. It is offered with three cabins, giving the owner the port hull, or four.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://yachtstyle.co/review-Bali-4-2-sailing-catamaran/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://itboat.com/models/11756-bali-4-2"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://itboat.com/models/11756-bali-4-2"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://itboat.com/models/11756-bali-4-2"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://itboat.com/models/11756-bali-4-2"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://itboat.com/models/11756-bali-4-2"
+    },
+    {
+      "field": "cabins",
+      "url": "https://yachtstyle.co/review-Bali-4-2-sailing-catamaran/"
+    },
+    {
+      "field": "history",
+      "url": "https://yachtstyle.co/review-Bali-4-2-sailing-catamaran/"
+    }
+  ],
+  "notes": "Displacement is full load. Sail area is mainsail 50 m2 plus self-tacking jib 35 m2.",
+  "reviews": [
+    {
+      "publication": "Yacht Style",
+      "title": "Bali 4.2 packs signature features into 42ft",
+      "date": "2021-10-06",
+      "url": "https://yachtstyle.co/review-Bali-4-2-sailing-catamaran/",
+      "summary": "Emmanuel van Deth praises the space and comfort for the size and a stiff, safe platform suited to relaxed sailing in moderate winds."
+    }
+  ],
+  "layout": {
+    "cabins": "3-4",
+    "galley": "up",
+    "helm": "raised helm with access to the flybridge lounge",
+    "versions": [
+      "3 cabins (owner's hull to port)",
+      "4 cabins"
+    ],
+    "layout_url": "https://catamaranguru.com/new-yachts/bali-yachts/bali-4-2/",
+    "layout_url_label": "Bali 4.2 floor plans on CatamaranGuru (dealer)",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://yachtstyle.co/review-Bali-4-2-sailing-catamaran/"
+      },
+      {
+        "field": "galley",
+        "url": "https://yachtstyle.co/review-Bali-4-2-sailing-catamaran/"
+      },
+      {
+        "field": "versions",
+        "url": "https://yachtstyle.co/review-Bali-4-2-sailing-catamaran/"
+      },
+      {
+        "field": "helm",
+        "url": "https://catamaranguru.com/new-yachts/bali-yachts/bali-4-2/"
+      }
+    ],
+    "notes": "Galley forward in the saloon. Optional forepeak berth and head."
+  },
+  "brand": "content/brands/bali.json",
+  "builder_key": "Bali"
+}

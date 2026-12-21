@@ -1,0 +1,60 @@
+{
+  "name": "Iliad 60",
+  "builder": "Iliad Catamarans",
+  "builder_country": "Australia",
+  "designer": "Riccardo Bulgarelli",
+  "type": "power",
+  "loa_m": 18.46,
+  "beam_m": 8.1,
+  "draft_m": 1.4,
+  "displacement_kg": 41000.0,
+  "history": "The Iliad 60 replaced the builder's 62 and moves the mid-size model upmarket, with 5,000 litres of fuel for a range of more than 3,500 nm. Owners can configure the accommodation with extra cabins, an office, a workshop or crew quarters, and specify hybrid propulsion.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/iliad-60-australian-long-range-cruiser-moves-upmarket"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/iliad-60-australian-long-range-cruiser-moves-upmarket"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/iliad-60-australian-long-range-cruiser-moves-upmarket"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/iliad-60-australian-long-range-cruiser-moves-upmarket"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/iliad-60-australian-long-range-cruiser-moves-upmarket"
+    }
+  ],
+  "notes": "Displacement is light displacement.",
+  "reviews": [],
+  "layout": {
+    "cabins": "4",
+    "heads": "4",
+    "berths": "8",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://yachtway.com/brands/iliad-yachts-for-sale/60/"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtway.com/brands/iliad-yachts-for-sale/60/"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/brands/iliad-yachts-for-sale/60/"
+      }
+    ],
+    "layout_url": "https://yachtway.com/brands/iliad-yachts-for-sale/60/",
+    "layout_url_label": "YachtWay Iliad 60 page"
+  },
+  "brand": "content/brands/iliad-catamarans.json",
+  "builder_key": "Iliad Catamarans"
+}

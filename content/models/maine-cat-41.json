@@ -1,0 +1,100 @@
+{
+  "name": "Maine Cat 41",
+  "builder": "Maine Cat",
+  "builder_country": "USA",
+  "designer": "Dick Vermeulen",
+  "type": "performance cruising",
+  "first_year": 2004,
+  "loa_m": 12.65,
+  "beam_m": 7.01,
+  "draft_m": 2.13,
+  "displacement_kg": 5533.83,
+  "sail_area_m2": 92.53,
+  "cabins": "2 doubles plus 2 singles",
+  "history": "Maine Cat launched the 41 late in 2004 at its yard in Bremen, Maine, as a bigger sister to the Maine Cat 30. Dick Vermeulen drew an open bridgedeck cat with daggerboards, a permanent hard top over a sheltered cockpit and the steering station inside that shelter. Each hull carries a queen cabin with its own head, plus a single berth.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/maine-cat-41/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/maine-cat-41/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/maine-cat-41/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/maine-cat-41/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/maine-cat-41/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/maine-cat-41/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/maine-cat-41/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/maine-cat-41/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/maine-cat-41/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/maine-cat-41/"
+    }
+  ],
+  "notes": "Converted from 41.5 ft, 23 ft, 7 ft (boards down; 2.5 ft / 0.76 m boards up), 12,200 lb, 996 sq ft. Practical Sailor's text gives about 14,000 lb for a cruising-equipped boat and a 19,200 lb design displacement, which conflicts with its spec table; Multihulls World lists 12.67 m LOA and 5,500 kg. Sail area is main 715 sq ft plus self-tacking jib 281 sq ft.",
+  "reviews": [
+    {
+      "publication": "Practical Sailor",
+      "title": "Maine Cat 41 Used Boat Review",
+      "date": "2024-07-31",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/maine-cat-41/",
+      "summary": "Darrell Nicholson finds a close-winded, comfortable passagemaker but questions whether owners will see its quoted top speeds or justify its premium price."
+    }
+  ],
+  "layout": {
+    "cabins": "2 queen cabins plus 2 single berths",
+    "heads": "2 (one per queen cabin)",
+    "berths": "Queen aft in each hull, single berth in each hull, office area in the starboard hull",
+    "galley": "down",
+    "helm": "inside the hard-top cockpit shelter",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.practical-sailor.com/sailboat-reviews/maine-cat-41/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.practical-sailor.com/sailboat-reviews/maine-cat-41/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.practical-sailor.com/sailboat-reviews/maine-cat-41/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.practical-sailor.com/sailboat-reviews/maine-cat-41/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.practical-sailor.com/sailboat-reviews/maine-cat-41/"
+      }
+    ],
+    "notes": "Galley sits in the port hull. Practical Sailor describes the plan but shows no drawing."
+  },
+  "builder_key": "Maine Cat",
+  "brand": "content/brands/maine-cat.json"
+}

@@ -1,0 +1,78 @@
+{
+  "name": "Leopard 44",
+  "builder": "Robertson and Caine",
+  "builder_country": "South Africa",
+  "designer": "Morrelli and Melvin",
+  "type": "cruising",
+  "first_year": 2010,
+  "loa_m": 12.98,
+  "beam_m": 7.25,
+  "draft_m": 1.27,
+  "displacement_kg": 12615.0,
+  "sail_area_m2": 122.91,
+  "history": "The Leopard 44 is a Morrelli and Melvin design built by Robertson and Caine in Cape Town. It carries a rotating mast on a fractional sloop rig and was supplied with twin 29 hp Yanmar diesels. Tankage is generous for its length, with 700 litres of fuel and 780 litres of water.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://sailboatdata.com/sailboat/leopard-44/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.cruisingworld.com/sailboats/leopard-46-leap-leisure/"
+    },
+    {
+      "field": "designer",
+      "url": "https://sailboatdata.com/sailboat/leopard-44/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/sailboat/leopard-44/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatdata.com/sailboat/leopard-44/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailboatdata.com/sailboat/leopard-44/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailboatdata.com/sailboat/leopard-44/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailboatdata.com/sailboat/leopard-44/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailboatdata.com/sailboat/leopard-44/"
+    },
+    {
+      "field": "history",
+      "url": "https://sailboatdata.com/sailboat/leopard-44/"
+    }
+  ],
+  "notes": "sailboatdata.com's model page gives first built 2010, while its Robertson and Caine builder list shows 2011. Sail area is the reported figure (main 76 m2 plus genoa 47 m2). Last year of production not found. 'Cape Town' location from the Leopard 52 builder page, which names Robertson and Caine of Cape Town.",
+  "reviews": [],
+  "layout": {
+    "cabins": "4",
+    "heads": "4",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://yachtway.com/models/leopard-catamarans-44/"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtway.com/models/leopard-catamarans-44/"
+      }
+    ],
+    "notes": "Model page has a deck layout section with one layout image.",
+    "layout_url": "https://yachtway.com/models/leopard-catamarans-44/",
+    "layout_url_label": "YachtWay Leopard 44 model page"
+  },
+  "builder_key": "Leopard",
+  "brand": "content/brands/leopard.json"
+}

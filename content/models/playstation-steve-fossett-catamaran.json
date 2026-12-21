@@ -1,0 +1,73 @@
+{
+  "name": "PlayStation (Steve Fossett catamaran)",
+  "builder": "Cookson Boatworks",
+  "builder_country": "New Zealand",
+  "designer": "Gino Morrelli and Pete Melvin",
+  "type": "racing",
+  "first_year": 1998,
+  "hulls_built": "1",
+  "loa_m": 37.9,
+  "beam_m": 18.2,
+  "draft_m": 4.48,
+  "displacement_kg": 27000.0,
+  "cabins": "none",
+  "history": "Cookson built PlayStation in Auckland for Steve Fossett, launching at 105 ft and lengthening it to 125 ft in 2000 to curb pitching. In October 2001 it crossed the Atlantic in 4 days 17 hours and logged 687 nautical miles in 24 hours. Renamed Cheyenne, it set a 58-day round-the-world record in 2004 before conversion to a power catamaran after a 2006 dismasting.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/PlayStation_(yacht)"
+    },
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/PlayStation_(yacht)"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/PlayStation_(yacht)"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/PlayStation_(yacht)"
+    },
+    {
+      "field": "type",
+      "url": "https://en.wikipedia.org/wiki/PlayStation_(yacht)"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/PlayStation_(yacht)"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/PlayStation_(yacht)"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/PlayStation_(yacht)"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/PlayStation_(yacht)"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/PlayStation_(yacht)"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/PlayStation_(yacht)"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/PlayStation_(yacht)"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/PlayStation_(yacht)"
+    }
+  ],
+  "notes": "LOA is after the 2000 lengthening. Draft with daggerboards down. Sail area left null: Wikipedia's infobox (1,036 m2 upwind, 644 m2 downwind) conflicts with its text (676 m2 upwind, 1,081 m2 downwind). Mast 41 m; crew 12.",
+  "reviews": [],
+  "builder_key": "America's Cup teams",
+  "brand": "content/brands/america-s-cup-teams.json"
+}

@@ -1,0 +1,66 @@
+{
+  "name": "Odisea 64",
+  "builder": "Wama Yachts",
+  "builder_country": "Tunisia",
+  "type": "cruising",
+  "loa_m": 19.5,
+  "beam_m": 9.4,
+  "draft_m": 1.5,
+  "displacement_kg": 36000.0,
+  "cabins": "5",
+  "history": "The Odisea 64 is the flagship of the aluminium sailing range that Wama Yachts launched with Odisea Catamarans. Announced in early 2026, it pairs a forward-facing control station and a door to the foredeck with five cabins for ten guests plus crew.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-64-the-flagship-of-the-new-sailing-range-from-wama-yachts"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-64-the-flagship-of-the-new-sailing-range-from-wama-yachts"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-64-the-flagship-of-the-new-sailing-range-from-wama-yachts"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-64-the-flagship-of-the-new-sailing-range-from-wama-yachts"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-64-the-flagship-of-the-new-sailing-range-from-wama-yachts"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-64-the-flagship-of-the-new-sailing-range-from-wama-yachts"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-64-the-flagship-of-the-new-sailing-range-from-wama-yachts"
+    }
+  ],
+  "notes": "Displacement given as 36 t. Metric figures as printed by Multihulls World.",
+  "reviews": [],
+  "layout": {
+    "cabins": "5",
+    "berths": "10 plus crew",
+    "helm": "Forward-facing control station",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-64-the-flagship-of-the-new-sailing-range-from-wama-yachts"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-64-the-flagship-of-the-new-sailing-range-from-wama-yachts"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-64-the-flagship-of-the-new-sailing-range-from-wama-yachts"
+      }
+    ]
+  },
+  "brand": "content/brands/odisea.json",
+  "builder_key": "Odisea"
+}

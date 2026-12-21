@@ -1,0 +1,73 @@
+{
+  "name": "Prout Quasar 50",
+  "builder": "Prout & Sons",
+  "builder_country": "United Kingdom",
+  "designer": "Prout brothers",
+  "type": "classic cruising",
+  "first_year": 1980,
+  "loa_m": 14.94,
+  "beam_m": 7.16,
+  "draft_m": 1.01,
+  "displacement_kg": 9071.85,
+  "sail_area_m2": 109.44,
+  "history": "The Quasar grew out of the Ocean Ranger 45, a fast offshore catamaran the Prout brothers drew for the physiologist and mountaineer Griffith Pugh. The 50 was built in fibreglass from 1980, rigged as a cutter with a high sail area for its weight. Prout itself was sold to the Winfair Group in 2000.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://sailboatlab.com/data_sheet/5946/0"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailboatlab.com/data_sheet/5946/0"
+    },
+    {
+      "field": "designer",
+      "url": "https://uk.boats.com/reviews/prout-45-ocean-ranger-review/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatlab.com/data_sheet/5946/0"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatlab.com/data_sheet/5946/0"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailboatlab.com/data_sheet/5946/0"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailboatlab.com/data_sheet/5946/0"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailboatlab.com/data_sheet/5946/0"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailboatlab.com/data_sheet/5946/0"
+    },
+    {
+      "field": "history",
+      "url": "https://uk.boats.com/reviews/prout-45-ocean-ranger-review/"
+    }
+  ],
+  "notes": "Despite the name, LOA is listed as 49 ft (LWL 46 ft). Sail area is the 100% figure of 1,178 sq ft. Specs agree with listingsport.com. Multihulls World's 'Prout 50' sheet describes a different, modern China-built boat and was not used.",
+  "reviews": [],
+  "builder_key": "Prout",
+  "layout": {
+    "versions": [
+      "Quasar 50",
+      "Quasar 50 Espace (1988, beam increased by 3 ft)"
+    ],
+    "sources": [
+      {
+        "field": "versions",
+        "url": "https://katamarans.com/product-tag/prout"
+      }
+    ],
+    "notes": "No accommodation details or plan found."
+  },
+  "brand": "content/brands/prout.json"
+}

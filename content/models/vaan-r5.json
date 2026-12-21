@@ -1,0 +1,85 @@
+{
+  "name": "Vaan R5",
+  "builder": "Vaan Yachts",
+  "builder_country": "Netherlands",
+  "designer": "Dykstra Naval Architects",
+  "type": "performance cruising",
+  "loa_m": 14.95,
+  "beam_m": 7.94,
+  "draft_m": 1.35,
+  "displacement_kg": 18000.0,
+  "sail_area_m2": 125.0,
+  "cabins": "3 or 4",
+  "history": "Announced in 2021, the R5 is built from up to 70 percent recycled aluminium and runs on twin electric saildrives. It comes with a short coachroof and open cockpit or a longer Life-Aboard coachroof, and was named a Multihull of the Year for 2024.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.dykstra-na.nl/designs/vaan-r5/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/vaan-r5-review-the-50ft-electric-multihull-pushing-sustainable-sailing"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.dykstra-na.nl/designs/vaan-r5/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.dykstra-na.nl/designs/vaan-r5/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/vaan-r5-review-the-50ft-electric-multihull-pushing-sustainable-sailing"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.dykstra-na.nl/designs/vaan-r5/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/vaan-r5-review-the-50ft-electric-multihull-pushing-sustainable-sailing"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/vaan-r5-review-the-50ft-electric-multihull-pushing-sustainable-sailing"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.vaan.yachts"
+    }
+  ],
+  "notes": "Dykstra gives beam 7.99 m; Yachting World and Multihulls World give 7.94 m. Draft 1.35 m, 2.10 m with optional centreboards (Multihulls World's 2021 figures were 1.20 m and 2.0 m). Sail area is upwind (mainsail 80 m2 plus self-tacking jib 45 m2).",
+  "reviews": [
+    {
+      "publication": "Yachting World",
+      "title": "Vaan R5 review: the 50ft electric multihull pushing sustainable sailing",
+      "date": "2025-11-10",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/vaan-r5-review-the-50ft-electric-multihull-pushing-sustainable-sailing",
+      "summary": "Finds the R5 a quieter, lower-impact way to cruise a 50 ft catamaran without giving up performance or comfort."
+    }
+  ],
+  "layout": {
+    "cabins": "3 or 4",
+    "versions": [
+      "R5 open cockpit",
+      "R5-LA Life-Aboard with longer coachroof"
+    ],
+    "layout_url": "https://www.catamaransite.com/brand/vaan-r5/",
+    "layout_url_label": "CatamaranSite Vaan R5 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.vaan.yachts"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.multihulls-world.com/news-catamaran-trimaran/vaan-r5-an-aluminum-catamaran-with-two-sizes-of-coachroof"
+      }
+    ],
+    "notes": "The Life-Aboard version has a saloon of about 30 m2.",
+    "layout_note": "Drawing file is named deck layout; may show the deck rather than the cabins"
+  },
+  "brand": "content/brands/vaan.json",
+  "builder_key": "Vaan"
+}

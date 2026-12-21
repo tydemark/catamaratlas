@@ -1,0 +1,18 @@
+{
+  "name": "Wave 60",
+  "builder": "Wave Catamarans",
+  "builder_country": "Poland",
+  "type": "cruising",
+  "loa_m": 18.38,
+  "history": "The Wave 60 is the yard's current flagship, built to custom or semi-custom order in Szczecin. It succeeds the Wave 58 at the top of the range.",
+  "sources": [
+    {
+      "field": "loa_m",
+      "url": "https://itboat.com/shipyards/1029-wave-catamarans"
+    }
+  ],
+  "notes": "Only overall length confirmed on a page opened.",
+  "reviews": [],
+  "brand": "content/brands/wave-catamarans.json",
+  "builder_key": "Wave Catamarans"
+}

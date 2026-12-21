@@ -1,0 +1,84 @@
+{
+  "name": "Cation (Roger Hill 18.5m)",
+  "builder": "Jon Douglas",
+  "designer": "Roger Hill",
+  "type": "performance cruising",
+  "hulls_built": "1 (custom)",
+  "loa_m": 18.53,
+  "beam_m": 9.0,
+  "draft_m": 3.87,
+  "displacement_kg": 15560.0,
+  "sail_area_m2": 137.9,
+  "cabins": "4",
+  "history": "Cation is an 18.5 m custom cruising catamaran drawn by New Zealand designer Roger Hill for owner Graham Catley and built by Jon Douglas. Boating NZ reviewed her at Gulf Harbour in 2017, describing two master suites and two guest cabins with deep retracting boards that draw 600 mm when raised.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://boatingnz.wpcharged.nz/boat-reviews/roger-hill-18-5m-cat/"
+    },
+    {
+      "field": "designer",
+      "url": "https://boatingnz.wpcharged.nz/boat-reviews/roger-hill-18-5m-cat/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://boatingnz.wpcharged.nz/boat-reviews/roger-hill-18-5m-cat/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://boatingnz.wpcharged.nz/boat-reviews/roger-hill-18-5m-cat/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://boatingnz.wpcharged.nz/boat-reviews/roger-hill-18-5m-cat/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://boatingnz.wpcharged.nz/boat-reviews/roger-hill-18-5m-cat/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://boatingnz.wpcharged.nz/boat-reviews/roger-hill-18-5m-cat/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://boatingnz.wpcharged.nz/boat-reviews/roger-hill-18-5m-cat/"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://boatingnz.wpcharged.nz/boat-reviews/roger-hill-18-5m-cat/"
+    }
+  ],
+  "notes": "One-off, not a production model. Draft 3.865 m boards down per spec sheet (text says 3.8 m), 0.6 m retracted. Displacement is the spec-sheet figure; text says about 12 t lightship. Build location not stated.",
+  "reviews": [
+    {
+      "publication": "Boating NZ",
+      "title": "Roger Hill 18.5m sailing cat Cation",
+      "url": "https://boatingnz.wpcharged.nz/boat-reviews/roger-hill-18-5m-cat/",
+      "summary": "In the July 2017 issue, Lawrence Schaffler tours a big, fast Kiwi custom cat built for long-range family cruising."
+    }
+  ],
+  "layout": {
+    "cabins": "4 (2 master suites, 2 guest cabins)",
+    "heads": "3 (ensuite to each master, 1 shared by guests)",
+    "helm": "twin helms",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://boatingnz.wpcharged.nz/boat-reviews/roger-hill-18-5m-cat/"
+      },
+      {
+        "field": "heads",
+        "url": "https://boatingnz.wpcharged.nz/boat-reviews/roger-hill-18-5m-cat/"
+      },
+      {
+        "field": "helm",
+        "url": "https://boatingnz.wpcharged.nz/boat-reviews/roger-hill-18-5m-cat/"
+      }
+    ],
+    "notes": "Helm count implied by mainsheet being worked from either helm."
+  },
+  "builder_key": "Jon Douglas",
+  "brand": "content/brands/jon-douglas.json"
+}

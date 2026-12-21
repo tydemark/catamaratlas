@@ -1,0 +1,83 @@
+{
+  "name": "Fountaine Pajot Tobago 35",
+  "builder": "Fountaine Pajot",
+  "builder_country": "France",
+  "designer": "Joubert-Nivelt and Flahault Design",
+  "type": "cruising",
+  "first_year": 1993,
+  "last_year": 1996,
+  "hulls_built": "95",
+  "loa_m": 10.67,
+  "beam_m": 5.79,
+  "draft_m": 0.94,
+  "displacement_kg": 3629.0,
+  "sail_area_m2": 67.91,
+  "history": "The Tobago 35 was Fountaine Pajot's compact cruising catamaran of the mid-1990s, drawn by Joubert-Nivelt with Flahault Design. Ninety-five were built between 1993 and 1996 in owner and charter versions.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://sailboatdata.com/sailboat/tobago-35/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/sailboat/tobago-35/"
+    },
+    {
+      "field": "last_year",
+      "url": "https://sailboatdata.com/sailboat/tobago-35/"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://sailboatdata.com/sailboat/tobago-35/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatdata.com/sailboat/tobago-35/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailboatdata.com/sailboat/tobago-35/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailboatdata.com/sailboat/tobago-35/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailboatdata.com/sailboat/tobago-35/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailboatdata.com/sailboat/tobago-35/"
+    },
+    {
+      "field": "history",
+      "url": "https://sailboatdata.com/sailboat/tobago-35/"
+    }
+  ],
+  "notes": "Converted from 35 ft, 19 ft, 3.08 ft, 8,000 lb and 731 sq ft. Multihulls World (https://www.multihulls-world.com/technical-specifications/fountaine-pajot/tobago-35) gives 10.6 m, 5.85 m beam, 4,600 kg and 40 m2 main plus 28 m2 jib.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3",
+    "versions": [
+      "Owner's",
+      "Charter"
+    ],
+    "layout_url": "https://www.catamaransite.com/brand/fp-35-tobago/",
+    "layout_url_label": "CatamaranSite Fountaine Pajot Tobago 35 page",
+    "sources": [
+      {
+        "field": "versions",
+        "url": "https://sailboatdata.com/sailboat/tobago-35/"
+      },
+      {
+        "field": "cabins",
+        "url": "https://www.catamaransite.com/brand/fp-35-tobago/"
+      }
+    ],
+    "notes": "Cabin and head counts for each version not found.",
+    "layout_note": "Owner's version described"
+  },
+  "builder_key": "Fountaine Pajot",
+  "brand": "content/brands/fountaine-pajot.json"
+}

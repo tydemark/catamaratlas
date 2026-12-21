@@ -1,0 +1,87 @@
+{
+  "name": "Fountaine Pajot Venezia 42",
+  "builder": "Fountaine Pajot",
+  "builder_country": "France",
+  "designer": "Joubert-Nivelt",
+  "type": "cruising",
+  "first_year": 1992,
+  "last_year": 2000,
+  "hulls_built": "200",
+  "loa_m": 12.9,
+  "beam_m": 6.86,
+  "draft_m": 1.19,
+  "displacement_kg": 6169.0,
+  "sail_area_m2": 90.12,
+  "history": "Introduced in 1992, the Venezia 42 became one of the best-known Fountaine Pajot cruisers of the 1990s, with around 200 hulls built. It was replaced by the Belize 43 in 2000, and the larger Bahia 46 was developed as its big sister.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://sailboatdata.com/sailboat/venezia-42/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailboatdata.com/sailboat/venezia-42/"
+    },
+    {
+      "field": "designer",
+      "url": "https://sailboatdata.com/sailboat/venezia-42/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/sailboat/venezia-42/"
+    },
+    {
+      "field": "last_year",
+      "url": "https://sailboatdata.com/sailboat/venezia-42/"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://sailboatdata.com/sailboat/venezia-42/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatdata.com/sailboat/venezia-42/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailboatdata.com/sailboat/venezia-42/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailboatdata.com/sailboat/venezia-42/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailboatdata.com/sailboat/venezia-42/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailboatdata.com/sailboat/venezia-42/"
+    },
+    {
+      "field": "history",
+      "url": "https://sailboatdata.com/sailboat/venezia-42/"
+    }
+  ],
+  "notes": "sailboatdata.com lists Joubert-Nivelt as designer and also links Flahault Design & Associates. Sail area is the reported figure. Wikipedia (https://en.wikipedia.org/wiki/Fountaine-Pajot) also gives 1992 as the launch year.",
+  "reviews": [],
+  "builder_key": "Fountaine Pajot",
+  "layout": {
+    "cabins": "4 to 6",
+    "heads": "2",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.catamaransite.com/brand/fp-42-venezia/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.catamaransite.com/brand/fp-42-venezia/"
+      }
+    ],
+    "layout_url": "https://www.catamaransite.com/brand/fp-42-venezia/",
+    "layout_url_label": "CatamaranSite Fountaine Pajot Venezia 42 page"
+  },
+  "brand": "content/brands/fountaine-pajot.json"
+}

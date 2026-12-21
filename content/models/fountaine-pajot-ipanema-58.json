@@ -1,0 +1,118 @@
+{
+  "name": "Fountaine Pajot Ipanema 58",
+  "builder": "Fountaine Pajot",
+  "builder_country": "France",
+  "designer": "Berret Racoupeau Yachts Design",
+  "type": "cruising",
+  "first_year": 2015,
+  "last_year": 2020,
+  "loa_m": 17.81,
+  "beam_m": 8.88,
+  "draft_m": 1.4,
+  "displacement_kg": 23000.0,
+  "sail_area_m2": 169.0,
+  "cabins": "5-6",
+  "history": "The Ipanema 58 replaced the Sanya 57 as the flagship of the Fountaine Pajot sailing range, offered with five or six cabins and an optional lounge layout that moves the galley into a hull. Boat-specs.com records the last hull in 2020.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/ipanema-58"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/ipanema-58"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/ipanema-58"
+    },
+    {
+      "field": "last_year",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/ipanema-58"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/ipanema-58"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/ipanema-58"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/ipanema-58"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/ipanema-58"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/ipanema-58"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/ipanema-58"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/builder/fountaine-pajot/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boats.com/reviews/fountaine-pajot-ipanema-58-flagship-of-the-fleet/"
+    }
+  ],
+  "notes": "First year varies: sailboatdata.com's builder list gives 2015 (boats.com reviewed it in November 2015), boat-specs.com 2016, Wikipedia 2014. Displacement is light (maximum 30,000 kg). Sail area is upwind main (102 m2) plus genoa (67 m2).",
+  "reviews": [
+    {
+      "publication": "boats.com",
+      "title": "Fountaine Pajot Ipanema 58: Flagship of the Fleet",
+      "date": "2015-11-02",
+      "url": "https://www.boats.com/reviews/fountaine-pajot-ipanema-58-flagship-of-the-fleet/",
+      "summary": "Zuzana Prochazka finds a generous, luxurious flagship with flexible galley-up and lounge layouts."
+    }
+  ],
+  "builder_key": "Fountaine Pajot",
+  "layout": {
+    "cabins": "6 in charter version; owner's suite plus 3 or 4 cabins in Maestro; crew quarters",
+    "heads": "One per cabin in charter version, each with separate shower",
+    "berths": "10 to 12",
+    "galley": "up",
+    "helm": "wheel offset to starboard under a small bimini, below the flybridge",
+    "versions": [
+      "Charter: 6 identical en suite cabins plus crew quarters",
+      "Maestro: larger owner's suite plus 3 or 4 cabins, galley up or down in the starboard hull"
+    ],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/ipanema-58",
+    "layout_url_label": "Boat-Specs Fountaine Pajot Ipanema 58 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "http://www.sailmagazine.com/boat-reviews/boat-review-fountaine-pajot-ipanema-58/"
+      },
+      {
+        "field": "heads",
+        "url": "http://www.sailmagazine.com/boat-reviews/boat-review-fountaine-pajot-ipanema-58/"
+      },
+      {
+        "field": "galley",
+        "url": "http://www.sailmagazine.com/boat-reviews/boat-review-fountaine-pajot-ipanema-58/"
+      },
+      {
+        "field": "helm",
+        "url": "http://www.sailmagazine.com/boat-reviews/boat-review-fountaine-pajot-ipanema-58/"
+      },
+      {
+        "field": "versions",
+        "url": "http://www.sailmagazine.com/boat-reviews/boat-review-fountaine-pajot-ipanema-58/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/ipanema-58"
+      }
+    ],
+    "notes": "From SAIL's review (Tom Dove, 14 April 2016), which shows no plan. Galley is in the saloon as standard; the Maestro can move it down into the starboard hull."
+  },
+  "brand": "content/brands/fountaine-pajot.json"
+}

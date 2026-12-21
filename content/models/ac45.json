@@ -1,0 +1,74 @@
+{
+  "name": "AC45",
+  "builder": "Core Builders Composites and TP Cookson",
+  "builder_country": "New Zealand",
+  "designer": "Mike Drummond and Oracle Racing",
+  "type": "racing",
+  "first_year": 2011,
+  "loa_m": 13.45,
+  "beam_m": 6.9,
+  "draft_m": 2.7,
+  "displacement_kg": 1290.0,
+  "sail_area_m2": 131.5,
+  "cabins": "none",
+  "history": "Oracle Racing and Mike Drummond designed the AC45 wing-sailed catamaran for the America's Cup World Series, which began in 2011 as a lead-in to the 2013 and 2017 Cups. The fleet was converted to foiling AC45F boats in 2015 and reached peak speeds of 37 knots. Crews were five, plus a guest.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/AC45"
+    },
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/AC45"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/AC45"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/AC45"
+    },
+    {
+      "field": "type",
+      "url": "https://en.wikipedia.org/wiki/AC45"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/AC45"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/AC45"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/AC45"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/AC45"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/AC45"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/AC45"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/AC45"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/AC45"
+    }
+  ],
+  "notes": "Weight given as 1,290 to 1,320 kg; lower figure used. Sail area is wing 83.5 m2 plus jib 48 m2; gennaker 125 m2. Draft is maximum.",
+  "reviews": [],
+  "builder_key": "America's Cup teams",
+  "brand": "content/brands/america-s-cup-teams.json",
+  "commons_category": "Category:AC45"
+}

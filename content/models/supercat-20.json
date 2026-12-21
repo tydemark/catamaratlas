@@ -1,0 +1,68 @@
+{
+  "name": "Supercat 20",
+  "builder": "Formula Catamarans",
+  "builder_country": "United States",
+  "designer": "Bill Roberts",
+  "type": "beach",
+  "first_year": 1980,
+  "loa_m": 6.1,
+  "beam_m": 3.66,
+  "draft_m": 1.07,
+  "displacement_kg": 204.12,
+  "cabins": "none",
+  "history": "The Supercat 20 is a 20 ft beach cat built as a fast daysailer and racer, using elliptical hull sections meant to resist pitchpoling. Production was limited and the boats are now rare, with a following among vintage beach cat sailors.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://goodoldboat.com/saildata/boat/supercat-20/"
+    },
+    {
+      "field": "builder",
+      "url": "https://goodoldboat.com/saildata/boat/supercat-20/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://goodoldboat.com/saildata/boat/supercat-20/"
+    },
+    {
+      "field": "designer",
+      "url": "https://goodoldboat.com/saildata/boat/supercat-20/"
+    },
+    {
+      "field": "type",
+      "url": "https://goodoldboat.com/saildata/boat/supercat-20/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://goodoldboat.com/saildata/boat/supercat-20/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://goodoldboat.com/saildata/boat/supercat-20/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://goodoldboat.com/saildata/boat/supercat-20/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://goodoldboat.com/saildata/boat/supercat-20/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://goodoldboat.com/saildata/boat/supercat-20/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://goodoldboat.com/saildata/boat/supercat-20/"
+    },
+    {
+      "field": "history",
+      "url": "https://goodoldboat.com/saildata/boat/supercat-20/"
+    }
+  ],
+  "notes": "All figures from a sailboat data listing (Good Old Boat saildata) that hedges on builder and designer (it also mentions Steve Edmunds and a later link with Boston Whaler); verify before publishing. Converted from 20 ft LOA, 12 ft beam, 3.5 ft max draft, 450 lb. Sail area left null because the page computed it from rig dimensions.",
+  "reviews": [],
+  "builder_key": "Formula Catamarans",
+  "brand": "content/brands/formula-catamarans.json"
+}

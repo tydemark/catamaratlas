@@ -1,0 +1,79 @@
+{
+  "name": "Privilège Serie 5",
+  "builder": "Privilège Marine",
+  "builder_country": "France",
+  "designer": "Marc Lombard (interior Franck Darnet)",
+  "type": "cruising",
+  "first_year": 2016,
+  "loa_m": 15.24,
+  "beam_m": 7.98,
+  "draft_m": 1.57,
+  "displacement_kg": 16000.0,
+  "sail_area_m2": 141.0,
+  "cabins": "3-4",
+  "history": "The Serie 5 grew out of the Privilège 515, a 50-footer shown at the 2009 Grand Pavois whose career was cut short by problems at the yard. Marc Lombard's team reworked it with a slightly longer waterline, more sail and a better deck plan, and Franck Darnet restyled the interior. Early owners took the boat on long voyages, including a round-the-world departure from Marseille.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/technical-specifications/privilege-marine/privilege-serie-5"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://itboat.com/models/7003-privilege-serie-5"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/privilege-marine/privilege-serie-5"
+    },
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/models/7003-privilege-serie-5"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/privilege-marine/privilege-serie-5"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/privilege-marine/privilege-serie-5"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://itboat.com/models/7003-privilege-serie-5"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/privilege-marine/privilege-serie-5"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/privilege-marine/privilege-serie-5"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.multihulls-world.com/technical-specifications/privilege-marine/privilege-serie-5"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/review/catamaran/privilege-serie-5-a-real-privilege-to-sail"
+    }
+  ],
+  "notes": "itboat marks the model discontinued but gives no end year, so last_year is null. sail_area_m2 is main 88 + genoa 53 as listed by Multihulls World. itboat gives 16.8 t half-load displacement.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Privilege Serie 5: A real Privilege to sail",
+      "date": "2016-12-16",
+      "url": "https://www.multihulls-world.com/review/catamaran/privilege-serie-5-a-real-privilege-to-sail",
+      "summary": "A sail test aboard one of the first Serie 5s that frames it as a thoughtful restyling of the 515 by a builder with a strong reputation (full verdict behind a paywall)."
+    }
+  ],
+  "builder_key": "Privilège",
+  "layout": {
+    "versions": [],
+    "sources": [],
+    "layout_url": "https://www.catamaransite.com/brand/privilege-serie-5/",
+    "layout_url_label": "CatamaranSite Privilege Serie 5 page"
+  },
+  "brand": "content/brands/privilege.json"
+}

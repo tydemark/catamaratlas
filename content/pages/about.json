@@ -1,0 +1,30 @@
+{
+  "title": "About Catamaratlas",
+  "in_menu": true,
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "A field guide to catamarans",
+      "text": "Catamaratlas brings together the builders, models and history of twin-hulled boats, from Polynesian voyaging canoes to today's cruising and racing cats."
+    },
+    {
+      "_template": "text",
+      "heading": "How the atlas works",
+      "body": {
+        "type": "root",
+        "children": [
+          { "type": "p", "children": [{ "type": "text", "text": "Every specification links to the page it came from. Photos carry the photographer's credit and licence, and floorplans link to each builder's own drawings." }] }
+        ]
+      }
+    },
+    {
+      "_template": "comparison",
+      "heading": "Three Lagoons side by side",
+      "rows": [
+        { "model": "content/models/lagoon-380.json" },
+        { "model": "content/models/lagoon-450.json" },
+        { "model": "content/models/lagoon-60.json" }
+      ]
+    }
+  ]
+}

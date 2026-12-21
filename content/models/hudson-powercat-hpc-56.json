@@ -1,0 +1,43 @@
+{
+  "name": "Hudson Powercat HPC 56",
+  "builder": "Hudson Powercats",
+  "builder_country": "China",
+  "designer": "Bill Dixon",
+  "type": "power",
+  "loa_m": 17.63,
+  "beam_m": 8.0,
+  "draft_m": 1.34,
+  "displacement_kg": 35000.0,
+  "cabins": "3 to 4",
+  "history": "The HPC 56 is the largest boat in the 2018 Hudson Powercat brochure, a 17.6 m Bill Dixon design offered with three or four cabins.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://imgs.yachthub.com/1/7/2/3/0/3/hpc-brochure-2018.08.29-web.pdf"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://imgs.yachthub.com/1/7/2/3/0/3/hpc-brochure-2018.08.29-web.pdf"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://imgs.yachthub.com/1/7/2/3/0/3/hpc-brochure-2018.08.29-web.pdf"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://imgs.yachthub.com/1/7/2/3/0/3/hpc-brochure-2018.08.29-web.pdf"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://imgs.yachthub.com/1/7/2/3/0/3/hpc-brochure-2018.08.29-web.pdf"
+    },
+    {
+      "field": "cabins",
+      "url": "https://imgs.yachthub.com/1/7/2/3/0/3/hpc-brochure-2018.08.29-web.pdf"
+    }
+  ],
+  "notes": "Displacement is the half-load figure of 35 t. Country follows the existing brand record on the site; not stated on the source page.",
+  "reviews": [],
+  "brand": "content/brands/hudson-powercats.json",
+  "builder_key": "Hudson Powercats"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Woods Sagitta",
+  "builder": "Woods Designs",
+  "builder_country": "United Kingdom",
+  "designer": "Woods Designs",
+  "type": "performance cruising",
+  "loa_m": 9.14,
+  "beam_m": 5.95,
+  "displacement_kg": 2700.0,
+  "history": "The Sagitta is a 30 foot performance cruising catamaran designed by Richard Woods and built in the UK by the Multihull Centre. It is raced as well as cruised.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/technical-specifications/multihull-centre/sagitta"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/multihull-centre/sagitta"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/multihull-centre/sagitta"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/multihull-centre/sagitta"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/multihull-centre/sagitta"
+    }
+  ],
+  "notes": "Also sold as the Sagitta 30. Only the mainsail is listed, at 46 m2.",
+  "reviews": [],
+  "brand": "content/brands/woods-designs.json",
+  "builder_key": "Woods Designs"
+}

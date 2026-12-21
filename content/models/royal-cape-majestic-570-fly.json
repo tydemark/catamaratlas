@@ -1,0 +1,81 @@
+{
+  "name": "Royal Cape Majestic 570 Fly",
+  "builder": "Royal Cape Catamarans",
+  "builder_country": "South Africa",
+  "designer": "Royal Cape Catamarans",
+  "type": "cruising",
+  "loa_m": 17.37,
+  "beam_m": 8.53,
+  "draft_m": 1.4,
+  "displacement_kg": 21999.68,
+  "cabins": "4",
+  "history": "The Majestic 570 is the largest of the Majestic range, built by hand in Durban with a protected helm and a panoramic flybridge above it. Layouts are customised, up to six en-suite doubles.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://yachtway.com/models/royal-cape-catamarans-majestic-570-fly"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://yachtway.com/models/royal-cape-catamarans-majestic-570-fly"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://yachtway.com/models/royal-cape-catamarans-majestic-570-fly"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://yachtway.com/models/royal-cape-catamarans-majestic-570-fly"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://yachtway.com/models/royal-cape-catamarans-majestic-570-fly"
+    },
+    {
+      "field": "cabins",
+      "url": "https://yachtway.com/models/royal-cape-catamarans-majestic-570-fly"
+    }
+  ],
+  "notes": "Imperial figures converted (57 ft, 28 ft, 4.6 ft, 48,501 lb). Only the mainsail (1,163 sq ft, 108.05 m2) is given, so total sail area is null.",
+  "reviews": [
+    {
+      "publication": "Catamaran Site",
+      "title": "Inside the Royal Cape Majestic 570: A Hand-Built Cruiser",
+      "url": "https://www.catamaransite.com/reference/inside-the-royal-cape-majestic-570-a-hand-built-cruiser/",
+      "summary": "A walk-through of the hand-built 57 footer covering its custom cabin layouts, well-equipped galley and protected helm under a flybridge."
+    }
+  ],
+  "layout": {
+    "cabins": "4 (up to 6)",
+    "heads": "4",
+    "galley": "up",
+    "helm": "protected helm with flybridge above",
+    "versions": [
+      "custom, up to 6 en-suite doubles"
+    ],
+    "layout_url": "https://www.catamaransite.com/brand/royal-cape-570-majestic/",
+    "layout_url_label": "CatamaranSite Royal Cape 570 Majestic page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://yachtway.com/models/royal-cape-catamarans-majestic-570-fly"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtway.com/models/royal-cape-catamarans-majestic-570-fly"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.catamaransite.com/reference/inside-the-royal-cape-majestic-570-a-hand-built-cruiser/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.catamaransite.com/reference/inside-the-royal-cape-majestic-570-a-hand-built-cruiser/"
+      }
+    ],
+    "notes": "Galley extends to the cockpit.",
+    "layout_note": "Page names the model Majestic 570 without saying Fly"
+  },
+  "brand": "content/brands/royal-cape.json",
+  "builder_key": "Royal Cape"
+}

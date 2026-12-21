@@ -1,0 +1,61 @@
+{
+  "name": "Nacra Inter 20",
+  "builder": "Nacra",
+  "type": "beach",
+  "loa_m": 6.1,
+  "beam_m": 2.59,
+  "displacement_kg": 177.0,
+  "sail_area_m2": 22.0,
+  "cabins": "none",
+  "history": "The Inter 20 is a 20 ft two-person catamaran from Nacra and was chosen as the one-design boat for the Worrell 1000 race in 2001. It carries a main, jib and a large asymmetric spinnaker.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/Nacra_Sailing"
+    },
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Nacra_Sailing"
+    },
+    {
+      "field": "type",
+      "url": "https://multihulls-world.com/technical-specifications/inter-20"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://multihulls-world.com/technical-specifications/inter-20"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://multihulls-world.com/technical-specifications/inter-20"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://multihulls-world.com/technical-specifications/inter-20"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://multihulls-world.com/technical-specifications/inter-20"
+    },
+    {
+      "field": "cabins",
+      "url": "https://multihulls-world.com/technical-specifications/inter-20"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Nacra_Sailing"
+    }
+  ],
+  "notes": "Sail area is main 18 m2 plus jib 4 m2; spinnaker 23 m2. Multihulls World gives weight 177 kg (390 lb), while the Nacra Sailing article gives 410 lb (185.97 kg).",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Inter 18 and Inter 20",
+      "date": "2020-07-02",
+      "url": "https://www.multihulls-world.com/review/catamaran/inter-18-and-inter-20-cool-cats-make-the-summer-sizzle",
+      "summary": "A boat test of Nacra's Inter 18 and Inter 20; only the introduction is free to read."
+    }
+  ],
+  "builder_key": "Nacra Sailing",
+  "brand": "content/brands/nacra-sailing.json"
+}

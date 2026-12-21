@@ -1,0 +1,62 @@
+{
+  "name": "Grainger Raku 32",
+  "builder": "Grainger Designs",
+  "builder_country": "Australia",
+  "designer": "Tony Grainger",
+  "type": "performance cruising",
+  "loa_m": 9.2,
+  "history": "The Raku 32 grew from a request by Martin Vanzulli for a small, quick cruising cat suited to the shallow, choppy Rio de la Plata, after he admired Grainger's Flying Fish 11. Presented in 2018, it was offered as kits through two composite suppliers and aims to bridge the gap between a cruising cat and a fast day boat.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.graingerdesigns.net/raku-catamarans/raku-32/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/raku-32"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.graingerdesigns.net/raku-catamarans/raku-32/"
+    }
+  ],
+  "notes": "LOA is the 9.2 m the design started from, as stated on the official page. Also announced in 2017 to 2018 as the Grainger 920 (Cat Sailing News). Tiller steering, daggerboards, twin outboards and a permanent hard top.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Raku 32",
+      "date": "2018-07-29",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/raku-32",
+      "summary": "A short news piece presenting the Raku 32 as a liveaboard small cat with near standing headroom, sold as kits for delivery worldwide."
+    }
+  ],
+  "layout": {
+    "heads": "2",
+    "galley": "up",
+    "helm": "tiller",
+    "versions": [
+      "two queen berths for two couples (optional arrangement)"
+    ],
+    "sources": [
+      {
+        "field": "heads",
+        "url": "https://www.graingerdesigns.net/raku-catamarans/raku-32/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.graingerdesigns.net/raku-catamarans/raku-32/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.graingerdesigns.net/raku-catamarans/raku-32/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.graingerdesigns.net/raku-catamarans/raku-32/"
+      }
+    ],
+    "notes": "One bathroom aft in each hull, a single berth forward in each hull, convertible sofa beds in the forward cabin, compact galley and nav station just inside the bridgedeck cabin."
+  },
+  "brand": "content/brands/grainger-designs.json",
+  "builder_key": "Grainger Designs"
+}

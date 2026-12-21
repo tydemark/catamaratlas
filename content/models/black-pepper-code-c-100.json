@@ -1,0 +1,57 @@
+{
+  "name": "Black Pepper Code C.100",
+  "builder": "Black Pepper Yachts",
+  "builder_country": "France",
+  "designer": "F. Pérus and R. Scolari (naval architects); Yacht Design Collective (design)",
+  "type": "performance cruising",
+  "first_year": 2027,
+  "loa_m": 30.0,
+  "beam_m": 14.2,
+  "draft_m": 0.9,
+  "displacement_kg": 60000.0,
+  "sail_area_m2": 410.0,
+  "cabins": "3-4 plus crew",
+  "history": "The C.100 scales the Code C concept up to 30 m, again built entirely in carbon and epoxy. Its launch is planned for 2027, with owner, guest, captain and crew layouts on offer.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.blackpepper.fr/wp-content/uploads/2026/04/BPY-Catamarans-range-0426_BD.pdf"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.blackpepper.fr/wp-content/uploads/2026/04/BPY-Catamarans-range-0426_BD.pdf"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.blackpepper.fr/wp-content/uploads/2026/04/BPY-Catamarans-range-0426_BD.pdf"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.blackpepper.fr/wp-content/uploads/2026/04/BPY-Catamarans-range-0426_BD.pdf"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.blackpepper.fr/wp-content/uploads/2026/04/BPY-Catamarans-range-0426_BD.pdf"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.blackpepper.fr/wp-content/uploads/2026/04/BPY-Catamarans-range-0426_BD.pdf"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.blackpepper.fr/wp-content/uploads/2026/04/BPY-Catamarans-range-0426_BD.pdf"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.blackpepper.fr/wp-content/uploads/2026/04/BPY-Catamarans-range-0426_BD.pdf"
+    },
+    {
+      "field": "history",
+      "url": "https://www.blackpepper.fr/wp-content/uploads/2026/04/BPY-Catamarans-range-0426_BD.pdf"
+    }
+  ],
+  "notes": "Not yet launched (planned 2027). Draft boards up; 4.20 m boards down. Displacement 60 to 70 t. Sail area 410 m2 upwind, 475 m2 downwind.",
+  "reviews": [],
+  "brand": "content/brands/black-pepper.json",
+  "builder_key": "Black Pepper"
+}

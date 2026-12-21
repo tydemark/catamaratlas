@@ -1,0 +1,100 @@
+{
+  "name": "Horizon PC74",
+  "builder": "Horizon Yachts (Horizon Power Catamarans)",
+  "builder_country": "Taiwan",
+  "designer": "Angelo Lavranos (hull); JC Espinosa (interior)",
+  "type": "power",
+  "loa_m": 22.48,
+  "beam_m": 8.64,
+  "draft_m": 1.8,
+  "displacement_kg": 73999.97,
+  "cabins": "4 plus crew",
+  "history": "The PC74 is the flagship of Horizon's power catamaran series, with a hull by Angelo Lavranos and an interior plan by JC Espinosa. A main-deck master suite is joined by three guest staterooms below and separate captain and crew cabins. Twin 1,150 hp Caterpillar C18 ACERT diesels provide the power.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://powerandmotoryacht.com/boats/tested-horizon-pc74/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/review/motor/horizon-pc60-outstanding-space-and-comfort"
+    },
+    {
+      "field": "designer",
+      "url": "https://powerandmotoryacht.com/boats/tested-horizon-pc74/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://powerandmotoryacht.com/boats/tested-horizon-pc74/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://powerandmotoryacht.com/boats/tested-horizon-pc74/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://powerandmotoryacht.com/boats/tested-horizon-pc74/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://powerandmotoryacht.com/boats/tested-horizon-pc74/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://powerandmotoryacht.com/boats/tested-horizon-pc74/"
+    },
+    {
+      "field": "history",
+      "url": "https://powerandmotoryacht.com/boats/tested-horizon-pc74/"
+    }
+  ],
+  "notes": "Displacement 163,142 lb converted; condition not stated. Builder country from Multihulls World, which places the Horizon Yachts yard in Kaohsiung. Launch year not stated on pages read; P&MY tested it in 2018.",
+  "reviews": [
+    {
+      "publication": "Power & Motoryacht",
+      "title": "Tested: Horizon PC74",
+      "date": "2018-08-24",
+      "url": "https://powerandmotoryacht.com/boats/tested-horizon-pc74/",
+      "summary": "Louisa Beckett tests the flagship and traces the series back to The Powercat Company and the first PC60."
+    }
+  ],
+  "builder_key": "Horizon Power Cats",
+  "layout": {
+    "cabins": "4: main-deck master forward, a VIP forward in each hull, guest twin (converts to queen) in port hull; captain's and crew cabins aft in starboard hull",
+    "heads": "Lower cabins en suite; enclosed flybridge head; YachtBuyer lists 6 guest heads, a day head and 1 crew head",
+    "berths": "3 kings and 1 convertible twin",
+    "galley": "up",
+    "helm": "flybridge",
+    "versions": [],
+    "layout_url": "https://powerandmotoryacht.com/boats/tested-horizon-pc74/",
+    "layout_url_label": "Power & Motoryacht test with layout drawings",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://powerandmotoryacht.com/boats/tested-horizon-pc74/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.yachtbuyer.com/en/horizon/new/pc74"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.yachtbuyer.com/en/horizon/new/pc74"
+      },
+      {
+        "field": "galley",
+        "url": "https://powerandmotoryacht.com/boats/tested-horizon-pc74/"
+      },
+      {
+        "field": "helm",
+        "url": "https://powerandmotoryacht.com/boats/tested-horizon-pc74/"
+      },
+      {
+        "field": "layout_url",
+        "url": "https://powerandmotoryacht.com/boats/tested-horizon-pc74/"
+      }
+    ],
+    "notes": "Galley on the main deck to starboard. Horizon customises layouts, including moving bulkheads. YachtBuyer also shows deck plans: https://www.yachtbuyer.com/en/horizon/new/pc74"
+  },
+  "brand": "content/brands/horizon-power-cats.json"
+}

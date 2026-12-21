@@ -1,0 +1,46 @@
+{
+  "name": "Odisea 48",
+  "builder": "Wama Yachts",
+  "builder_country": "Tunisia",
+  "type": "performance cruising",
+  "loa_m": 14.6,
+  "beam_m": 7.6,
+  "draft_m": 0.57,
+  "displacement_kg": 11600.0,
+  "cabins": "3 or 4",
+  "history": "The Odisea 48 was the first boat announced in Wama Yachts' sailing range after the Tunisian yard showed its Wama 42 power catamaran at Cannes in 2025. It is an aluminium cruiser with daggerboards, a rounded low-freeboard hull and no flybridge, priced from 1.1 million euros before tax.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-48-wama-yachts-is-setting-sail"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-48-wama-yachts-is-setting-sail"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-48-wama-yachts-is-setting-sail"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-48-wama-yachts-is-setting-sail"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-48-wama-yachts-is-setting-sail"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-48-wama-yachts-is-setting-sail"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/odisea-48-wama-yachts-is-setting-sail"
+    }
+  ],
+  "notes": "Draft 0.57 m with daggerboards up, 1.8 m with boards down. Also called ODC 48. Metric figures as printed by Multihulls World.",
+  "reviews": [],
+  "brand": "content/brands/odisea.json",
+  "builder_key": "Odisea"
+}

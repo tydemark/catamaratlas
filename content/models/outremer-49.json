@@ -1,0 +1,91 @@
+{
+  "name": "Outremer 49",
+  "builder": "Outremer Yachting",
+  "designer": "Frédéric Neuman",
+  "type": "performance cruising",
+  "first_year": 2010,
+  "loa_m": 14.98,
+  "beam_m": 7.45,
+  "draft_m": 2.35,
+  "displacement_kg": 9980.0,
+  "sail_area_m2": 129.0,
+  "cabins": "3-4",
+  "history": "The Outremer 49 is a Frédéric Neuman design first built in 2010 and now discontinued. It steers with twin tillers from an aft cockpit and offers three or four cabins with two heads, sleeping six to ten.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-49"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-49"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-49"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-49"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-49"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-49"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-49"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-49"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-49"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-49"
+    }
+  ],
+  "notes": "Boat-Specs gives hull length 14.98 m, recorded as loa_m. Draft 2.35 m is the only figure given, probably boards down. Light displacement. Sail area is upwind (mainsail 89 m2 plus Solent 40 m2). Boat-Specs lists it as discontinued without a last year. Not in Outremer's own brief list (40, 42, 43, 48, 57, 64); added as verified.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3 to 4",
+    "heads": "2",
+    "berths": "6 to 10",
+    "helm": "twin tillers",
+    "versions": [
+      "3 cabins, 2 heads",
+      "4 cabins, 2 heads"
+    ],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-49",
+    "layout_url_label": "Boat-Specs Outremer 49 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-49"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-49"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-49"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boat-specs.com/sailing/sailboats/outremer-yachting/outremer-49"
+      }
+    ],
+    "notes": "Layout drawings shown in the Boat-Specs gallery (images 3 and 4)."
+  },
+  "builder_key": "Outremer",
+  "brand": "content/brands/outremer.json"
+}

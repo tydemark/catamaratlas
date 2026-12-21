@@ -1,0 +1,92 @@
+{
+  "name": "Garcia Explocat 52",
+  "builder": "Garcia Yachting",
+  "builder_country": "France",
+  "designer": "Pierre Delion",
+  "type": "cruising",
+  "first_year": 2020,
+  "loa_m": 16.95,
+  "beam_m": 8.2,
+  "draft_m": 1.5,
+  "displacement_kg": 18900.0,
+  "sail_area_m2": 159.0,
+  "cabins": "3 to 4",
+  "history": "The Explocat 52 brought Garcia's aluminium expedition approach to a catamaran, developed with input from sister yards Outremer and Gunboat and interiors by Darnet Design. A revised v2 with larger hull ports and a choice of Haven-Deck or Sky-Deck cockpit followed at Cannes in 2025, by which time sixteen had been ordered.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/garcia-explocat-52-review-a-go-anywhere-aluminium-catamaran"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.sail-world.com/news/230371/New-Garcia-Explocat-52-launched"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/garcia-explocat-52-review-a-go-anywhere-aluminium-catamaran"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/garcia-explocat-52-review-a-go-anywhere-aluminium-catamaran"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/garcia-explocat-52-review-a-go-anywhere-aluminium-catamaran"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/garcia-explocat-52-review-a-go-anywhere-aluminium-catamaran"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/fiche-technique/garcia-yachting/garcia-explocat-52"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.sail-world.com/news/230371/New-Garcia-Explocat-52-launched"
+    }
+  ],
+  "notes": "LOA includes bowsprit. Displacement is Yachting World's light figure; Garcia's launch release and Multihulls World give 18.6 t. Sail area is main plus jib (107 + 52 m2); with genoa it is 167 m2, the upwind figure in the launch release. First year is the launch announcement (July 2020).",
+  "reviews": [
+    {
+      "publication": "Yachting World",
+      "title": "Garcia Explocat 52 review: A go-anywhere aluminium catamaran",
+      "date": "2021-02-23",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/garcia-explocat-52-review-a-go-anywhere-aluminium-catamaran",
+      "summary": "Rupert Holmes found a rugged, well-finished aluminium cat capable of easy 250-mile days with the tankage and stowage for long self-sufficient voyages."
+    }
+  ],
+  "layout": {
+    "cabins": "3 to 4",
+    "berths": "6 to 10",
+    "helm": "Pivoting helm column, steerable from a high or low position",
+    "versions": [
+      "Haven-Deck (v2)",
+      "Sky-Deck (v2)",
+      "Owner's layout"
+    ],
+    "layout_url": "https://www.catamaransite.com/brand/explocat-52/",
+    "layout_url_label": "CatamaranSite Explocat 52 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.sail-world.com/news/230371/New-Garcia-Explocat-52-launched"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.sail-world.com/news/230371/New-Garcia-Explocat-52-launched"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boatnews.com/story/49992/explocat-52-v2-garcia-yachts-unveils-new-version-with-redesigned-cockpit-and-more-light"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.boatnews.com/story/49992/explocat-52-v2-garcia-yachts-unveils-new-version-with-redesigned-cockpit-and-more-light"
+      }
+    ],
+    "notes": "Sky-Deck moves all manoeuvres to the upper cockpit and allows an outside galley; Haven-Deck keeps the lower helm station for short-handed sailing. The pendular helm was fitted from hull 2."
+  },
+  "brand": "content/brands/garcia-yachts.json",
+  "builder_key": "Garcia Yachts"
+}

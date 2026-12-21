@@ -1,0 +1,83 @@
+{
+  "name": "Island Packet PacketCat 35",
+  "builder": "Island Packet Yachts",
+  "builder_country": "United States",
+  "designer": "Robert K. (Bob) Johnson",
+  "type": "cruising",
+  "first_year": 1992,
+  "last_year": 1997,
+  "hulls_built": "41",
+  "loa_m": 10.67,
+  "beam_m": 4.57,
+  "draft_m": 0.76,
+  "displacement_kg": 4989.52,
+  "sail_area_m2": 55.74,
+  "cabins": "2",
+  "history": "Drawn by Island Packet founder Bob Johnson, the PacketCat 35 was built in Largo, Florida, from 1992 to 1997, with 41 hulls completed. Its distinctive submerged central Deltapod was meant to break up waves between the hulls and soften the ride. The layout gives two private staterooms, each with its own head and shower, for two couples.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://goodoldboat.com/saildata/boat/island-packet-packet-cat-35/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://goodoldboat.com/saildata/boat/island-packet-packet-cat-35/"
+    },
+    {
+      "field": "designer",
+      "url": "https://goodoldboat.com/saildata/boat/island-packet-packet-cat-35/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://goodoldboat.com/saildata/boat/island-packet-packet-cat-35/"
+    },
+    {
+      "field": "last_year",
+      "url": "https://goodoldboat.com/saildata/boat/island-packet-packet-cat-35/"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://goodoldboat.com/saildata/boat/island-packet-packet-cat-35/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boats.com/reviews/perry-design-review-packet-cat-35/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boats.com/reviews/perry-design-review-packet-cat-35/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boats.com/reviews/perry-design-review-packet-cat-35/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boats.com/reviews/perry-design-review-packet-cat-35/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boats.com/reviews/perry-design-review-packet-cat-35/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boats.com/reviews/perry-design-review-packet-cat-35/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boats.com/reviews/perry-design-review-packet-cat-35/"
+    }
+  ],
+  "notes": "Displacement is Bob Perry's 11,000 lb; Good Old Boat gives 12,500 lb (lightship about 11,900 lb). LWL 31 ft. Twin 27 hp diesels.",
+  "reviews": [
+    {
+      "publication": "Sailing Magazine (via boats.com)",
+      "title": "Perry Design Review: Packet Cat 35",
+      "date": "2000-09-13",
+      "url": "https://www.boats.com/reviews/perry-design-review-packet-cat-35/",
+      "summary": "Bob Perry likes the two-couple layout, cockpit and sheer but doubts the hydrodynamic benefit of the Deltapod."
+    }
+  ],
+  "builder_key": "Island Packet Yachts",
+  "brand": "content/brands/island-packet-yachts.json"
+}

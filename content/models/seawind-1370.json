@@ -1,0 +1,103 @@
+{
+  "name": "Seawind 1370",
+  "builder": "Seawind Catamarans",
+  "builder_country": "Australia",
+  "designer": "Seawind Catamarans, with Yacht Design Collective",
+  "type": "cruising",
+  "loa_m": 13.7,
+  "beam_m": 7.6,
+  "displacement_kg": 11000.0,
+  "sail_area_m2": 116.0,
+  "cabins": "3",
+  "history": "The Seawind 1370 is a new design from the Australian builder, which now produces boats in Vietnam and at a newer yard in Turkey. It had more than 70 orders by early 2024, though Covid delayed the first hulls. Cruising World named it Best Midsize Multihull for 2025.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://boatingnz.co.nz/boat-reviews/seawind-1370"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://boatingnz.co.nz/boat-reviews/seawind-1370"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.cruisingworld.com/sailboats/seawind-1370-catamaran-review/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://boatingnz.co.nz/boat-reviews/seawind-1370"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://boatingnz.co.nz/boat-reviews/seawind-1370"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://boatingnz.co.nz/boat-reviews/seawind-1370"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1370"
+    },
+    {
+      "field": "cabins",
+      "url": "https://boatingnz.co.nz/boat-reviews/seawind-1370"
+    },
+    {
+      "field": "history",
+      "url": "https://boatingnz.co.nz/boat-reviews/seawind-1370"
+    }
+  ],
+  "notes": "Sail area is main 80 m2 plus genoa 36 m2 (Multihulls World). Boating NZ prints a draft of 0.3 m, which looks like an error, so draft is null. Boating NZ credits the design to Seawind; Cruising World says Yacht Design Collective did hull modelling with the Seawind team. Award detail from Cruising World.",
+  "reviews": [
+    {
+      "publication": "Boating NZ",
+      "title": "Boat Review: Seawind 1370",
+      "date": "2024-02-22",
+      "url": "https://boatingnz.co.nz/boat-reviews/seawind-1370",
+      "summary": "John Eichelsheim rates it four out of five, a well-equipped, easy-to-sail cruiser with strong handling and a practical layout."
+    },
+    {
+      "publication": "Cruising World",
+      "title": "Seawind 1370 Review: A Bluewater Catamaran Built for Cruising Couples",
+      "date": "2025-07-24",
+      "url": "https://www.cruisingworld.com/sailboats/seawind-1370-catamaran-review/",
+      "summary": "Mark Pillsbury sees a well-equipped fast cruiser with liveaboard comfort, suited to couples planning bluewater passages."
+    }
+  ],
+  "builder_key": "Seawind",
+  "layout": {
+    "cabins": "3",
+    "heads": "2",
+    "berths": "6",
+    "galley": "up",
+    "helm": "twin protected helms in the cockpit, at saloon level",
+    "versions": [],
+    "layout_url": "https://yachtway.com/brands/seawind-catamarans-yachts-for-sale/1370/",
+    "layout_url_label": "YachtWay Seawind 1370 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.seawindcats.com/seawind-1370/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.seawindcats.com/seawind-1370/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.seawindcats.com/seawind-1370/"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtway.com/brands/seawind-catamarans-yachts-for-sale/1370/"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/brands/seawind-catamarans-yachts-for-sale/1370/"
+      }
+    ],
+    "notes": "Owner's hull can be closed off from the saloon by a sliding door; starboard forward cabin has a folding bunk (Seawind FAQ). No plan drawing seen; builder page links a 360 tour."
+  },
+  "brand": "content/brands/seawind.json"
+}

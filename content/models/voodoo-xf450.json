@@ -1,0 +1,61 @@
+{
+  "name": "Voodoo XF450",
+  "builder": "Voodoo Yachts",
+  "builder_country": "New Zealand",
+  "designer": "Christian Oliver Design (interior)",
+  "type": "power",
+  "first_year": 2025,
+  "loa_m": 36.3,
+  "beam_m": 10.5,
+  "cabins": "5",
+  "history": "The XF450 is Voodoo's flagship, unveiled in December 2025 as a 36 m, 450 GT catamaran expected to cruise at 30 knots. It has five guest cabins including a full-beam owner's suite and berths for up to eight crew.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.boatinternational.com/yachts/news/voodoo-yachts-flagship-hydrofoil-catamaran-yacht-design"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boatinternational.com/yachts/news/voodoo-yachts-flagship-hydrofoil-catamaran-yacht-design"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boatinternational.com/yachts/news/voodoo-yachts-flagship-hydrofoil-catamaran-yacht-design"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boatinternational.com/yachts/news/voodoo-yachts-flagship-hydrofoil-catamaran-yacht-design"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boatinternational.com/yachts/news/voodoo-yachts-flagship-hydrofoil-catamaran-yacht-design"
+    }
+  ],
+  "notes": "Design stage; first_year is the unveiling year. Length given as overall size, not stated as LOA. Exterior designer not named.",
+  "reviews": [],
+  "layout": {
+    "cabins": "5",
+    "heads": "8",
+    "berths": "5 doubles",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yachtbuyer.com/en-us/pachoud/new/xf450"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.yachtbuyer.com/en-us/pachoud/new/xf450"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.yachtbuyer.com/en-us/pachoud/new/xf450"
+      }
+    ],
+    "layout_url": "https://www.yachtbuyer.com/en-us/pachoud/new/xf450",
+    "layout_url_label": "YachtBuyer Voodoo XF450 page",
+    "layout_note": "Deck plans for each deck; 4 more crew cabins"
+  },
+  "brand": "content/brands/voodoo-yachts.json",
+  "builder_key": "Voodoo Yachts"
+}

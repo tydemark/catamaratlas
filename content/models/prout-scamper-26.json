@@ -1,0 +1,40 @@
+{
+  "name": "Prout Scamper 26",
+  "builder": "G. Prout & Sons",
+  "builder_country": "United Kingdom",
+  "type": "classic cruising",
+  "first_year": 1983,
+  "hulls_built": "about 8",
+  "loa_m": 7.92,
+  "history": "The Scamper was a trailerable 26 ft catamaran with an open bridgedeck, launched in 1983 at 9,995 pounds plus VAT, with a trailer for 1,500 pounds more. Only about eight were built. Practical Boat Owner and Yachting World both tested it in 1984 and 1985.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://katamarans.com/product-tag/prout"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://katamarans.com/product-tag/prout"
+    },
+    {
+      "field": "first_year",
+      "url": "https://katamarans.com/product-tag/prout"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://katamarans.com/product-tag/prout"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://katamarans.com/product-tag/prout"
+    },
+    {
+      "field": "history",
+      "url": "https://katamarans.com/product-tag/prout"
+    }
+  ],
+  "notes": "Number built is one owner's recollection quoted by katamarans.com. LOA is nominal 26 ft.",
+  "reviews": [],
+  "builder_key": "Prout",
+  "brand": "content/brands/prout.json"
+}

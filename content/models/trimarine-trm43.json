@@ -1,0 +1,47 @@
+{
+  "name": "Trimarine TRM43",
+  "builder": "Trimarine",
+  "builder_country": "Portugal",
+  "designer": "Christophe Barreau and Frédéric Neuman",
+  "type": "performance cruising",
+  "loa_m": 13.08,
+  "beam_m": 7.92,
+  "draft_m": 1.0,
+  "displacement_kg": 5600.0,
+  "sail_area_m2": 89.0,
+  "history": "The TRM43 is a semi-custom bluewater performance catamaran announced in 2026 and aimed at crews of one to four. Its builder's site shows the first hull under construction and launched at the Moita yard.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.cruisingworld.com/sailboats/trimarine-announces-trm43/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.cruisingworld.com/sailboats/trimarine-announces-trm43/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.cruisingworld.com/sailboats/trimarine-announces-trm43/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.cruisingworld.com/sailboats/trimarine-announces-trm43/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.cruisingworld.com/sailboats/trimarine-announces-trm43/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.cruisingworld.com/sailboats/trimarine-announces-trm43/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.trimarine.com/en/boatyard-en/facility-en/"
+    }
+  ],
+  "notes": "Draft adjustable 1.0 to 2.5 m. Light displacement 5.6 t. Sail area is mainsail 55 m2 plus smallest Solent 34 m2 (Solent up to 42.5 m2; Code 0 60 m2). Cruising World text calls it a catamaran though its page tags say trimaran. Berths for 6 to 8.",
+  "reviews": [],
+  "brand": "content/brands/trimarine.json",
+  "builder_key": "Trimarine"
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Chris White Atlantic 57",
+  "builder": "Alwoplast; Aquidneck Custom Composites",
+  "builder_country": "Chile; United States",
+  "designer": "Chris White",
+  "type": "performance cruising",
+  "loa_m": 17.37,
+  "beam_m": 8.64,
+  "draft_m": 2.39,
+  "displacement_kg": 12020.2,
+  "sail_area_m2": 132.02,
+  "history": "The Atlantic 57 refines the Atlantic 55 with longer hulls, a larger foretriangle, an added staysail and asymmetric daggerboards, and weighs about 1,500 lb less. Several were built in the United States by Aquidneck Custom Composites and later boats by Alwoplast in Chile, all with carbon masts. One owner reported a 3,700-mile Canaries to Caicos crossing in 17 days.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://chriswhitedesigns.com/a57-recent"
+    },
+    {
+      "field": "builder",
+      "url": "https://chriswhitedesigns.com/a57-recent"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.cruisingworld.com/bridge-between-eras/"
+    },
+    {
+      "field": "designer",
+      "url": "https://chriswhitedesigns.com/a57-recent"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://chriswhitedesigns.com/a57-recent"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://chriswhitedesigns.com/a57-recent"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://chriswhitedesigns.com/a57-recent"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://chriswhitedesigns.com/a57-recent"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://chriswhitedesigns.com/a57-recent"
+    },
+    {
+      "field": "history",
+      "url": "https://chriswhitedesigns.com/a57-recent"
+    }
+  ],
+  "notes": "Converted from designer imperial figures: LOA 57 ft, beam 28 ft 4 in, draft 7 ft 10 in boards down (3 ft 5 in boards up), displacement 26,500 lb, sail area main 983 plus blade jib 438 sq ft (genoa 810 sq ft). Alwoplast's Chilean location is from Cruising World's 2015 profile of Chris White. Cabin count not stated.",
+  "reviews": [],
+  "builder_key": "Atlantic Catamarans",
+  "layout": {
+    "cabins": "Master cabin amidships in each hull plus an aft double in each hull",
+    "heads": "1 amidships in each hull",
+    "galley": "down",
+    "helm": "forward cockpit wheel plus inside helm in the saloon",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.katamarans.com/atlantic-57/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.katamarans.com/atlantic-57/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.katamarans.com/atlantic-57/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.katamarans.com/atlantic-57/"
+      }
+    ],
+    "notes": "Galley in the starboard hull; port hull can take extra berths, an office or a workshop. Forepeaks hold sails and fenders."
+  },
+  "brand": "content/brands/atlantic-catamarans.json"
+}

@@ -1,0 +1,81 @@
+{
+  "name": "Outremer 64",
+  "builder": "Outremer Yachting",
+  "designer": "VPLP",
+  "type": "performance cruising",
+  "loa_m": 20.5,
+  "beam_m": 8.9,
+  "draft_m": 1.5,
+  "displacement_kg": 20400.0,
+  "sail_area_m2": 208.0,
+  "cabins": "3-4 plus skipper",
+  "history": "The Outremer 64 is the largest model in Outremer's current range, a VPLP design built on a one-off basis with styling input from Patrick Le Quément and interiors by Franck Darnet Design. Steering is from one dual-position helm station, used standing or seated, with the controls gathered around it. Owners choose between standard and master-suite plans with three cabins plus a skipper's cabin, or an offshore plan with four cabins plus a skipper's cabin.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://catamaran-outremer.com/en/catamarans/outremer-64/"
+    },
+    {
+      "field": "designer",
+      "url": "https://catamaran-outremer.com/en/catamarans/outremer-64/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://catamaran-outremer.com/en/catamarans/outremer-64/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://catamaran-outremer.com/en/catamarans/outremer-64/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://catamaran-outremer.com/en/catamarans/outremer-64/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://catamaran-outremer.com/en/catamarans/outremer-64/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://catamaran-outremer.com/en/catamarans/outremer-64/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://catamaran-outremer.com/en/catamarans/outremer-64/"
+    },
+    {
+      "field": "history",
+      "url": "https://catamaran-outremer.com/en/catamarans/outremer-64/"
+    }
+  ],
+  "notes": "Length 20.50 m as listed by Outremer (not labelled LOA). Draft 1.50 m boards up, 3.20 m boards down. Displacement given as 20.4 / 28.7 t; the lower figure is recorded as light. Upwind sail area 208 m2 (mainsail 133 m2 plus Solent jib 75 m2). Cabin counts read from layout tab labels (3+1, 4+1). Launch year and builder country not stated on the page.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3 plus skipper's cabin, or 4 plus skipper's cabin",
+    "helm": "single dual-position helm station",
+    "versions": [
+      "Standard: 3+1 cabins",
+      "Master suite: 3+1 cabins",
+      "Offshore: 4+1 cabins"
+    ],
+    "layout_url": "https://catamaran-outremer.com/en/catamarans/outremer-64/",
+    "layout_url_label": "Outremer's Outremer 64 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://catamaran-outremer.com/en/catamarans/outremer-64/"
+      },
+      {
+        "field": "helm",
+        "url": "https://catamaran-outremer.com/en/catamarans/outremer-64/"
+      },
+      {
+        "field": "versions",
+        "url": "https://catamaran-outremer.com/en/catamarans/outremer-64/"
+      }
+    ],
+    "notes": "Two MyFreeSpace areas can be set up as cabins or other uses. Head count and galley position not stated."
+  },
+  "builder_key": "Outremer",
+  "brand": "content/brands/outremer.json"
+}

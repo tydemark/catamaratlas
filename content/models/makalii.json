@@ -1,0 +1,48 @@
+{
+  "name": "Makaliʻi",
+  "builder": "Na Kalai Waʻa (canoe carvers led by Clay Bertelmann)",
+  "builder_country": "United States",
+  "type": "voyaging canoe",
+  "first_year": 1995,
+  "loa_m": 16.46,
+  "sail_area_m2": 46.45,
+  "history": "Makaliʻi was the third Hawaiian voyaging canoe after Hōkūleʻa and Hawaiʻiloa, built on Hawaiʻi Island by carvers led by Clay Bertelmann and launched at Kawaihae in 1995. Its maiden voyage that year went to Taputapuatea on Raʻiatea and on to Nuku Hiva. It is named for the Pleiades, whose evening rising opens the Makahiki season.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://archive.hokulea.com/ike/kalai_waa/makalii.html"
+    },
+    {
+      "field": "builder",
+      "url": "https://archive.hokulea.com/ike/kalai_waa/makalii.html"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://archive.hokulea.com/ike/kalai_waa/makalii.html"
+    },
+    {
+      "field": "type",
+      "url": "https://archive.hokulea.com/ike/kalai_waa/makalii.html"
+    },
+    {
+      "field": "first_year",
+      "url": "https://archive.hokulea.com/ike/kalai_waa/makalii.html"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://archive.hokulea.com/ike/kalai_waa/makalii.html"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://archive.hokulea.com/ike/kalai_waa/makalii.html"
+    },
+    {
+      "field": "history",
+      "url": "https://archive.hokulea.com/ike/kalai_waa/makalii.html"
+    }
+  ],
+  "notes": "Length is the maximum hull length of 54 ft (47 ft waterline). Sail area converted from 500 sq ft. The source gives a loaded displacement of 65 tons, which looks implausible for a 54 ft canoe, so it is left null.",
+  "reviews": [],
+  "builder_key": "Na Kalai Waʻa (canoe carvers led by Clay Bertelmann)",
+  "brand": "content/brands/na-kalai-waa-canoe-carvers-led-by-clay-bertelmann.json"
+}

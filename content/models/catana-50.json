@@ -1,0 +1,96 @@
+{
+  "name": "Catana 50",
+  "builder": "Catana",
+  "builder_country": "France",
+  "designer": "Christophe Barreau",
+  "type": "performance cruising",
+  "first_year": 2009,
+  "last_year": 2013,
+  "loa_m": 15.2,
+  "beam_m": 7.93,
+  "draft_m": 1.2,
+  "displacement_kg": 13600.0,
+  "sail_area_m2": 170.0,
+  "cabins": "3",
+  "history": "Designed by longtime Catana collaborator Christophe Barreau to replace the 471, the Catana 50 was named Best Cruising Multihull in Cruising World's Boat of the Year awards. It pairs daggerboards that drop for upwind work with two outboard steering stations and twin 75 hp diesels. Cruising World saw it as a crossover between luxury, practicality and performance, best suited to an experienced skipper.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://sailboatdata.com/sailboat/catana-50/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailboatdata.com/builder/catana-fra"
+    },
+    {
+      "field": "designer",
+      "url": "https://sailboatdata.com/sailboat/catana-50/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/sailboat/catana-50/"
+    },
+    {
+      "field": "last_year",
+      "url": "https://sailboatdata.com/sailboat/catana-50/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatdata.com/sailboat/catana-50/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailboatdata.com/sailboat/catana-50/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailboatdata.com/sailboat/catana-50/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailboatdata.com/sailboat/catana-50/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailboatdata.com/sailboat/catana-50/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.cruisingworld.com/sailboats/catana-50-couples-quest/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.cruisingworld.com/sailboats/catana-50-couples-quest/"
+    }
+  ],
+  "notes": "draft_m is boards up; 2.95 m boards down. displacement_kg is light; Cruising World quotes about 33,000 lb (14,968.55 kg). Cruising World's September 2008 article describes Boat of the Year sea trials the previous October, which predates sailboatdata's 2009 first-built year. Cabins: three-cabin owner layout as described by Cruising World.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Catana 50",
+      "date": "2008-09-15",
+      "url": "https://www.cruisingworld.com/sailboats/catana-50-couples-quest/",
+      "summary": "Mark Pillsbury profiles an owner couple and judges the 50 a capable long-range voyager, though less at ease in crowded harbours."
+    }
+  ],
+  "builder_key": "Catana",
+  "layout": {
+    "cabins": "3",
+    "heads": "2",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.catamaransite.com/brand/catana-50/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.catamaransite.com/brand/catana-50/"
+      }
+    ],
+    "layout_url": "https://www.catamaransite.com/brand/catana-50/",
+    "layout_url_label": "CatamaranSite Catana 50 page",
+    "layout_note": "One drawing is of the later Ocean Class version"
+  },
+  "brand": "content/brands/catana.json"
+}

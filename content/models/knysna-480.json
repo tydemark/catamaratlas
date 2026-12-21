@@ -1,0 +1,117 @@
+{
+  "name": "Knysna 480",
+  "builder": "Knysna Yacht Company",
+  "builder_country": "South Africa",
+  "designer": "Angelo Lavranos",
+  "type": "cruising",
+  "loa_m": 14.63,
+  "beam_m": 8.23,
+  "draft_m": 1.19,
+  "displacement_kg": 12450.2,
+  "sail_area_m2": 124.3,
+  "cabins": "4",
+  "history": "The Knysna 480 is an Angelo Lavranos design built by Kevin Fouche's Knysna Yacht Company on the Garden Route coast of South Africa. Hull number one was sailed from Cape Town to Miami by its owners, crossing from Saint Helena to French Guiana in 29 days. By late 2011 the yard was nearing its 70th catamaran since 2002, building the 480 alongside the smaller 440.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://sailmagazine.com/boats/knysna-480/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailmagazine.com/boats/knysna-480/"
+    },
+    {
+      "field": "designer",
+      "url": "https://sailmagazine.com/boats/knysna-480/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailmagazine.com/boats/knysna-480/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailmagazine.com/boats/knysna-480/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailmagazine.com/boats/knysna-480/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailmagazine.com/boats/knysna-480/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailmagazine.com/boats/knysna-480/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.cruisingworld.com/sailboats/knysna-480-new-cat-set-prowl/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.cruisingworld.com/sailboats/knysna-480-new-cat-set-prowl/"
+    }
+  ],
+  "notes": "Converted from Sail: LOA 48 ft, beam 27 ft, draft 3 ft 11 in, displacement 27,448 lb light ship (34,172 lb or 15,500.16 kg full load), sail area 1,338 sq ft main and genoa. Cabins reflect the four-cabin owner's boat Cruising World sailed; three- and four-head versions exist. The Knysna 500 is already in the atlas.",
+  "reviews": [
+    {
+      "publication": "Sail",
+      "title": "Knysna 480",
+      "date": "2011-05-21",
+      "url": "https://sailmagazine.com/boats/knysna-480/",
+      "summary": "Andrew Burton sees a comfortable, capable boat for extended ocean cruising, backed by the owners' fast passage from South Africa."
+    },
+    {
+      "publication": "Cruising World",
+      "title": "Knysna 480: New Cat Set to Prowl",
+      "date": "2011-12-09",
+      "url": "https://www.cruisingworld.com/sailboats/knysna-480-new-cat-set-prowl/",
+      "summary": "Mark Pillsbury likes the good-looking, bluewater-ready cat, with cockpit visibility and winch placement the main drawbacks."
+    }
+  ],
+  "builder_key": "Knysna",
+  "layout": {
+    "cabins": "4",
+    "heads": "3 (owner boat tested); 4 en suite in the charter version",
+    "berths": "Athwartships queen berths fore and aft in the hulls",
+    "galley": "up",
+    "helm": "bulkhead helm to starboard with raised seat under a bimini opening",
+    "versions": [
+      "Owner's (as tested): 4 cabins, 3 heads, galley up to port",
+      "Charter: 4 cabins, 4 heads",
+      "Galley-down version available"
+    ],
+    "layout_url": "https://www.filovent.com/us/catamaran/knysna-480/62587.html",
+    "layout_url_label": "Filovent Knysna 480 charter listing",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.cruisingworld.com/sailboats/knysna-480-new-cat-set-prowl/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.cruisingworld.com/sailboats/knysna-480-new-cat-set-prowl/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.cruisingworld.com/sailboats/knysna-480-new-cat-set-prowl/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.cruisingworld.com/sailboats/knysna-480-new-cat-set-prowl/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.cruisingworld.com/sailboats/knysna-480-new-cat-set-prowl/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.cruisingworld.com/sailboats/knysna-480-new-cat-set-prowl/"
+      }
+    ],
+    "notes": "Cruising World review, December 2011. Aft-facing nav station in the saloon, L-shaped settee to starboard. No floorplan drawing on the page.",
+    "layout_note": "Single charter yacht listing (2009 boat) with its layout plan; 2 more crew cabins"
+  },
+  "brand": "content/brands/knysna.json"
+}

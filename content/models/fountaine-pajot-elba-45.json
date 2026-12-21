@@ -1,0 +1,113 @@
+{
+  "name": "Fountaine Pajot Elba 45",
+  "builder": "Fountaine Pajot",
+  "builder_country": "France",
+  "designer": "Berret Racoupeau Yachts Design",
+  "type": "cruising",
+  "first_year": 2019,
+  "loa_m": 13.45,
+  "beam_m": 7.55,
+  "draft_m": 1.2,
+  "displacement_kg": 14000.0,
+  "sail_area_m2": 124.0,
+  "cabins": "3-4",
+  "history": "The Elba 45 replaced the Helia 44 in 2019 with an all-new hull drawn by Olivier Racoupeau, slightly longer and beamier than its predecessor. It was named Cruising World's best charter boat and SAIL's best multihull cruiser from 41 to 50 feet in 2020.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/elba-45"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/elba-45"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/elba-45"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/elba-45"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/elba-45"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/elba-45"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/elba-45"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/elba-45"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/elba-45"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/elba-45"
+    },
+    {
+      "field": "history",
+      "url": "https://sailmagazine.com/boats/boat-review-fountaine-pajot-elba-45/"
+    }
+  ],
+  "notes": "Wikipedia gives 2020 as launch year. SAIL lists 31,360 lb displacement. Sail area is upwind main (75 m2) plus genoa (49 m2). Awards per boat-specs.com.",
+  "reviews": [
+    {
+      "publication": "SAIL",
+      "title": "Boat Review: Fountaine Pajot Elba 45",
+      "date": "2019-10-14",
+      "url": "https://sailmagazine.com/boats/boat-review-fountaine-pajot-elba-45/",
+      "summary": "Sam Fortescue rates it a safe, comfortable family cruiser that improves on the Helia 44 in efficiency and performance."
+    }
+  ],
+  "builder_key": "Fountaine Pajot",
+  "layout": {
+    "cabins": "3 or 4, plus crew berth in the starboard bow",
+    "heads": "4 in Quatuor",
+    "berths": "6 to 10",
+    "galley": "up",
+    "helm": "bulkhead helm",
+    "versions": [
+      "Maestro: owner's suite filling the port hull with large shower room and heads",
+      "Quatuor: 4 cabins, 4 heads"
+    ],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/elba-45",
+    "layout_url_label": "Boat-Specs Fountaine Pajot Elba 45 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://sailmagazine.com/boats/boat-review-fountaine-pajot-elba-45/"
+      },
+      {
+        "field": "heads",
+        "url": "https://sailmagazine.com/boats/boat-review-fountaine-pajot-elba-45/"
+      },
+      {
+        "field": "galley",
+        "url": "https://sailmagazine.com/boats/boat-review-fountaine-pajot-elba-45/"
+      },
+      {
+        "field": "helm",
+        "url": "https://sailmagazine.com/boats/boat-review-fountaine-pajot-elba-45/"
+      },
+      {
+        "field": "versions",
+        "url": "https://sailmagazine.com/boats/boat-review-fountaine-pajot-elba-45/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/elba-45"
+      }
+    ],
+    "notes": "From SAIL's review (Sam Fortescue, 14 October 2019), which shows no interior plan. Galley in the saloon along the port side. Room for a crew head in the port bow. Succeeded by the FP 44 in 2025 (sailboatdata)."
+  },
+  "brand": "content/brands/fountaine-pajot.json"
+}

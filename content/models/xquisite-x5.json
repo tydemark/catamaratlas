@@ -1,0 +1,68 @@
+{
+  "name": "Xquisite X5",
+  "builder": "Xquisite Yachts (built by Phoenix Marine)",
+  "builder_country": "South Africa",
+  "type": "cruising",
+  "cabins": "3-4",
+  "history": "The Xquisite X5 is built in South Africa by Phoenix Marine exclusively for Xquisite Yachts, the company founded by Tamas and Sarah Hamor. Cruising World's Boat of the Year judges named it Most Innovative for its seagoing details and electrical systems, and it made 7 knots closehauled in 8 to 10 knots of breeze. A later X5 Plus followed.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.cruisingworld.com/xquisite-x5/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.cruisingworld.com/xquisite-x5/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.cruisingworld.com/xquisite-x5/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.cruisingworld.com/xquisite-x5/"
+    }
+  ],
+  "notes": "Dimensions not captured: the fetch budget ran out before a spec page could be opened. The X5 Plus mention rests on search results for that later model and should be confirmed.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Xquisite X5",
+      "date": "2017-06-01",
+      "url": "https://www.cruisingworld.com/xquisite-x5/",
+      "summary": "Mark Pillsbury reports the Boat of the Year judges' Most Innovative award and their praise for its sailing and systems."
+    }
+  ],
+  "layout": {
+    "cabins": "3 (owner's) or 4 (charter)",
+    "heads": "One en suite head and shower per cabin",
+    "helm": "raised helm to port",
+    "versions": [
+      "Owner's: owner's cabin with en suite in the starboard hull, double cabins with en suites to port",
+      "Charter: 4 cabins"
+    ],
+    "layout_url": "https://www.catamaransite.com/brand/xquisite-x5/",
+    "layout_url_label": "CatamaranSite Xquisite X5 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.cruisingworld.com/xquisite-x5/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.cruisingworld.com/xquisite-x5/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.cruisingworld.com/xquisite-x5/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.cruisingworld.com/xquisite-x5/"
+      }
+    ],
+    "layout_note": "One drawing is of the X5 Plus"
+  },
+  "builder_key": "Xquisite Yachts",
+  "brand": "content/brands/xquisite-yachts.json"
+}

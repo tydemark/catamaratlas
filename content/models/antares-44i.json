@@ -1,0 +1,75 @@
+{
+  "name": "Antares 44i",
+  "builder": "Antares Yachts (formerly PDQ)",
+  "builder_country": "Canada",
+  "designer": "Ted Clements",
+  "type": "cruising",
+  "loa_m": 13.41,
+  "beam_m": 6.63,
+  "draft_m": 1.22,
+  "displacement_kg": 11793.4,
+  "sail_area_m2": 79.8,
+  "cabins": "3",
+  "history": "Antares Yachts grew out of PDQ in Whitby, Ontario, where its first 44-footer sold 27 boats. The 44i, with the 'i' for inclusive equipment, is built in Buenos Aires and sold as a long-term liveaboard and ocean cruiser rather than a charter platform. It offers galley-up or galley-down layouts with three staterooms and full-depth skegs under the hulls.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://sailingmagazine.net/article-permalink-742.html"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailingmagazine.net/article-permalink-742.html"
+    },
+    {
+      "field": "designer",
+      "url": "https://sailingmagazine.net/article-permalink-742.html"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailingmagazine.net/article-permalink-742.html"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailingmagazine.net/article-permalink-742.html"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailingmagazine.net/article-permalink-742.html"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailingmagazine.net/article-permalink-742.html"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailingmagazine.net/article-permalink-742.html"
+    },
+    {
+      "field": "cabins",
+      "url": "https://sailingmagazine.net/article-permalink-742.html"
+    },
+    {
+      "field": "history",
+      "url": "https://sailingmagazine.net/article-permalink-742.html"
+    }
+  ],
+  "notes": "Displacement is Perry's 'voyaging' figure; Multihulls World lists 10,205 kg, LOA 13.6 m, beam 6.6 m. Hulls built in Argentina for a Canadian company.",
+  "reviews": [
+    {
+      "publication": "Sailing Magazine",
+      "title": "Antares 44i",
+      "date": "2009-08-01",
+      "url": "https://sailingmagazine.net/article-permalink-742.html",
+      "summary": "Bob Perry likes the clean lines and weight-conscious build but notes the 2 ft 6 in bridgedeck clearance is below the 30 inches he prefers."
+    }
+  ],
+  "builder_key": "Antares",
+  "layout": {
+    "versions": [],
+    "sources": [],
+    "layout_url": "https://www.catamaransite.com/brand/antares-44/",
+    "layout_url_label": "CatamaranSite Antares 44 page",
+    "layout_note": "Page covers the Antares 44 range, not the 44i by name"
+  },
+  "brand": "content/brands/antares.json"
+}

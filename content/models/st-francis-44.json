@@ -1,0 +1,61 @@
+{
+  "name": "St Francis 44",
+  "builder": "St Francis Marine",
+  "builder_country": "South Africa",
+  "designer": "Angelo Lavranos",
+  "type": "cruising",
+  "first_year": 1999,
+  "last_year": 2005,
+  "loa_m": 13.45,
+  "beam_m": 7.2,
+  "draft_m": 0.95,
+  "displacement_kg": 6999.84,
+  "sail_area_m2": 99.4,
+  "history": "The St Francis 44 is an Angelo Lavranos design built by St Francis Marine in foam-cored fibreglass, with twin keels and a fractional sloop rig. Twin 27 hp Yanmar saildrives were standard. Its light displacement for the length gives it a lively sail area to displacement ratio for a cruising cat.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.keelindex.com/boat/st-francis-44"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.keelindex.com/boat/st-francis-44"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.keelindex.com/boat/st-francis-44"
+    },
+    {
+      "field": "last_year",
+      "url": "https://www.keelindex.com/boat/st-francis-44"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.keelindex.com/boat/st-francis-44"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.keelindex.com/boat/st-francis-44"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.keelindex.com/boat/st-francis-44"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.keelindex.com/boat/st-francis-44"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.keelindex.com/boat/st-francis-44"
+    },
+    {
+      "field": "history",
+      "url": "https://www.keelindex.com/boat/st-francis-44"
+    }
+  ],
+  "notes": "Converted from feet and pounds: LOA 44.13 ft, beam 23.62 ft, draft 3.12 ft, displacement 15,432 lb, sail area 1,069.93 sq ft. Builder country is not stated on keelindex; it matches the atlas's existing St Francis 50 record and should be checked. Brokerage listings refer to earlier Mark II hulls, so 1999 may be the start of a later run rather than the first boat. The Knysna 440 is described in search results as an upgraded St Francis 44, but that page returned empty.",
+  "reviews": [],
+  "builder_key": "St Francis Marine",
+  "brand": "content/brands/st-francis-marine.json"
+}

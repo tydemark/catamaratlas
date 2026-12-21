@@ -1,0 +1,112 @@
+{
+  "name": "Formula 18 (class)",
+  "builder": "Various (Nacra, Hobie Cat Europe, White Formula, Goodall Design, AHPC)",
+  "designer": "Class rule by Olivier Bovyn and Pierre-Charles Barraud",
+  "type": "beach",
+  "first_year": 1994,
+  "hulls_built": "several thousand",
+  "loa_m": 5.52,
+  "beam_m": 2.6,
+  "draft_m": 1.4,
+  "displacement_kg": 180.0,
+  "sail_area_m2": 21.3,
+  "cabins": "none",
+  "history": "Olivier Bovyn and Pierre-Charles Barraud wrote the Formula 18 rule in 1994 with support from the French federation (FFV), after earlier ICCA rules failed to catch on. World Sailing recognised it about 18 months later, and several thousand boats have since been sold by builders including Nacra and Hobie. Its success inspired the Formula 16 class.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/Formula_18"
+    },
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Formula_18"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Formula_18"
+    },
+    {
+      "field": "type",
+      "url": "https://en.wikipedia.org/wiki/Formula_18"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Formula_18"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/Formula_18"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Formula_18"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Formula_18"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Formula_18"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Formula_18"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Formula_18"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Formula_18"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Formula_18"
+    }
+  ],
+  "notes": "This is a box-rule class, not a single model. Figures are the class reference values; draft is upwind. Sail area is upwind; downwind 42.3 m2. Wikipedia gives 1994 as the year of the revised rule.",
+  "reviews": [],
+  "builder_key": "Hobie Cat",
+  "brand": "content/brands/hobie-cat.json",
+  "commons_category": "Category:Formula 18 (Catamaran)",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Formula_18_catamaran_sailboat_1377.jpg/960px-Formula_18_catamaran_sailboat_1377.jpg",
+      "commons_file": "Formula 18 catamaran sailboat 1377.jpg",
+      "width": 1349,
+      "height": 1957,
+      "credit": "Ahunt",
+      "licence": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Formula_18_catamaran_sailboat_1377.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Formula_18_catamaran_sailboat_1655.jpg/960px-Formula_18_catamaran_sailboat_1655.jpg",
+      "commons_file": "Formula 18 catamaran sailboat 1655.jpg",
+      "width": 1096,
+      "height": 1522,
+      "credit": "Ahunt",
+      "licence": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Formula_18_catamaran_sailboat_1655.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Formula_18_Catamaran_sailboat_5767.jpg/960px-Formula_18_Catamaran_sailboat_5767.jpg",
+      "commons_file": "Formula 18 Catamaran sailboat 5767.jpg",
+      "width": 1174,
+      "height": 1582,
+      "credit": "Ahunt",
+      "licence": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Formula_18_Catamaran_sailboat_5767.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

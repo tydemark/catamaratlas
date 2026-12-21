@@ -1,0 +1,29 @@
+{
+  "name": "Nautitech",
+  "listed": true,
+  "full_name": "Nautitech Catamarans",
+  "found": true,
+  "country": "France",
+  "status": "active",
+  "summary": "Nautitech Catamarans builds performance cruising catamarans in Rochefort, near La Rochelle, known for its Open range with helms set aft on each hull and a single open living space. The yard sits within the Bavaria Yachtbau group but keeps its own design, purchasing and sales teams, with Marc Lombard as its long-standing architect.",
+  "makes": "sailing and power catamarans",
+  "sources": [
+    "https://www.yacht.de/en/yachts/catamarans/nautitech-41-type-s-a-performance-cruiser-on-two-skids-put-to-the-test/",
+    "https://www.lejournaldesentreprises.com/article/nautitech-catamarans-prend-le-large-et-sancre-dans-le-marche-premium-2079220",
+    "https://www.multihulls-world.com/technical-specifications/nautitech-catamarans/nautitech-47-power"
+  ],
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Bavaria-yachts-nautitech-40-open.jpg/960px-Bavaria-yachts-nautitech-40-open.jpg",
+      "commons_file": "Bavaria-yachts-nautitech-40-open.jpg",
+      "width": 5472,
+      "height": 3648,
+      "credit": "BavariaYachtbau",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bavaria-yachts-nautitech-40-open.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

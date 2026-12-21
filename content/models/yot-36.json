@@ -1,0 +1,76 @@
+{
+  "name": "YOT 36",
+  "builder": "YOT Power Catamarans (Catana Group)",
+  "builder_country": "France",
+  "designer": "J&J Design (styling)",
+  "type": "power",
+  "first_year": 2023,
+  "loa_m": 10.92,
+  "beam_m": 3.99,
+  "cabins": "2",
+  "history": "The YOT 36 launched the brand at the 2023 Cannes Yachting Festival with twin 300 hp outboards and fold-out side platforms. A later version moved to twin 400 hp Mercury V10 outboards and added an electric option with ePropulsion motors and a 94 kWh battery.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://yot-power-catamarans.com"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boote-magazin.de/en/boats/catamarans/yot-36-catamaran-with-more-power-and-electric-drive/"
+    },
+    {
+      "field": "designer",
+      "url": "https://catamaranguru.com/yot-power-catamarans/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boote-magazin.de/en/boats/catamarans/yot-36-catamaran-with-more-power-and-electric-drive/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boote-magazin.de/en/boats/catamarans/yot-36-catamaran-with-more-power-and-electric-drive/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boote-magazin.de/en/boats/catamarans/yot-36-catamaran-with-more-power-and-electric-drive/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boote-magazin.de/en/boats/catamarans/yot-36-catamaran-with-more-power-and-electric-drive/"
+    }
+  ],
+  "notes": "Beam 5.40 m with the platforms folded out. Two heads.",
+  "reviews": [
+    {
+      "publication": "BOOTE",
+      "title": "YOT 36: catamaran with more power and electric drive",
+      "date": "2026-03-12",
+      "url": "https://www.boote-magazin.de/en/boats/catamarans/yot-36-catamaran-with-more-power-and-electric-drive/",
+      "summary": "Describes the upgraded 36 as stable, quiet and easy to handle, while noting that most claims come from the builder."
+    }
+  ],
+  "layout": {
+    "cabins": "2",
+    "heads": "2",
+    "versions": [
+      "Twin outboard",
+      "Electric"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boote-magazin.de/en/boats/catamarans/yot-36-catamaran-with-more-power-and-electric-drive/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boote-magazin.de/en/boats/catamarans/yot-36-catamaran-with-more-power-and-electric-drive/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.boote-magazin.de/en/boats/catamarans/yot-36-catamaran-with-more-power-and-electric-drive/"
+      }
+    ]
+  },
+  "brand": "content/brands/yot.json",
+  "builder_key": "YOT"
+}

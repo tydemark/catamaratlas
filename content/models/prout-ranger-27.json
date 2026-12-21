@@ -1,0 +1,48 @@
+{
+  "name": "Prout Ranger 27",
+  "builder": "G. Prout & Sons",
+  "builder_country": "United Kingdom",
+  "designer": "Roland and Francis Prout",
+  "type": "historic",
+  "first_year": 1962,
+  "loa_m": 8.07,
+  "beam_m": 3.8,
+  "draft_m": 0.61,
+  "displacement_kg": 1179.34,
+  "sail_area_m2": 26.94,
+  "history": "The Ranger is described as the first all-fibreglass production catamaran, launched in the early 1960s. It set the pattern for the Prout cruising range that followed.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://sailboatlab.com/data_sheet/5990/0"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/G._Prout_%26_Sons"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatlab.com/data_sheet/5990/0"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailboatlab.com/data_sheet/5990/0"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailboatlab.com/data_sheet/5990/0"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailboatlab.com/data_sheet/5990/0"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailboatlab.com/data_sheet/5990/0"
+    }
+  ],
+  "notes": "Boats.com dates the Ranger 27/31 from 1961; Wikipedia and Sailboatlab give 1962. Sail area is 100% foretriangle plus main. Designer listed simply as 'Prout'.",
+  "reviews": [],
+  "brand": "content/brands/prout.json",
+  "builder_key": "Prout"
+}

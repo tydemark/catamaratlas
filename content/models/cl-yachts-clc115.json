@@ -1,0 +1,89 @@
+{
+  "name": "CL Yachts CLC115",
+  "builder": "CL Yachts (Cheoy Lee Shipyards)",
+  "builder_country": "Hong Kong, China",
+  "designer": "Incat Crowther (naval architecture and exterior), Supertomato Studio (interior)",
+  "type": "power",
+  "first_year": 2025,
+  "loa_m": 35.0,
+  "beam_m": 10.49,
+  "cabins": "5 plus 1 convertible",
+  "history": "Unveiled at the 2025 Fort Lauderdale boat show, the CLC115 is CL Yachts' first catamaran and the first of its C-Series. It is a tri-deck explorer-style cat with a main-deck owner's suite, a foredeck spa pool and a resin-infused GRP hull built to RINA class.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.yachtingmagazine.com/yachts/cl-clc115-spotlight/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.yachtingmagazine.com/yachts/cl-clc115-spotlight/"
+    },
+    {
+      "field": "designer",
+      "url": "https://marineindustrynews.co.uk/cl-yachts-launches-clc115-catamaran/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://marineindustrynews.co.uk/cl-yachts-launches-clc115-catamaran/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://marineindustrynews.co.uk/cl-yachts-launches-clc115-catamaran/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yachtingmagazine.com/yachts/cl-clc115-spotlight/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://marineindustrynews.co.uk/cl-yachts-launches-clc115-catamaran/"
+    },
+    {
+      "field": "history",
+      "url": "https://marineindustrynews.co.uk/cl-yachts-launches-clc115-catamaran/"
+    }
+  ],
+  "notes": "LOA given as 35 m (Marine Industry News) and 115 ft (Yachting); YachtBuyer lists 118 ft 5 in. Beam 34 ft 5 in converted. Twin 1,300 hp MAN V8 diesels, optional hybrid; 18 kn top, 10 kn cruise. Crew quarters for 8.",
+  "reviews": [
+    {
+      "publication": "Yachting",
+      "title": "The CLC115 Is a Superyacht Cat Built for Staying Aboard",
+      "date": "2026-06-19",
+      "url": "https://www.yachtingmagazine.com/yachts/cl-clc115-spotlight/",
+      "summary": "Sam White looks at a three-deck power cat built for long stays, with a full-beam owner's suite and outdoor space on every level."
+    }
+  ],
+  "layout": {
+    "cabins": "5 plus 1 convertible",
+    "heads": "8",
+    "berths": "up to 12 guests",
+    "versions": [
+      "main-deck owner's suite",
+      "mid-deck owner's suite layout"
+    ],
+    "layout_url": "https://www.yachtbuyer.com/en-us/cl-yachts/new/clc115",
+    "layout_url_label": "YachtBuyer CL Yachts CLC115 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://marineindustrynews.co.uk/cl-yachts-launches-clc115-catamaran/"
+      },
+      {
+        "field": "berths",
+        "url": "https://marineindustrynews.co.uk/cl-yachts-launches-clc115-catamaran/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.yachtingmagazine.com/yachts/cl-clc115-spotlight/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.yachtbuyer.com/en-us/cl-yachts/new/clc115"
+      }
+    ],
+    "notes": "Four en suite guest cabins on the mid deck; the convertible room can be an office, gym or nursery. Mid-deck owner's layout named in a YachtBuyer headline only (page not opened).",
+    "layout_note": "Deck plans for each deck; 5 more crew cabins"
+  },
+  "brand": "content/brands/cl-yachts.json",
+  "builder_key": "CL Yachts"
+}

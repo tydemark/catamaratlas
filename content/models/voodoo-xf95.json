@@ -1,0 +1,51 @@
+{
+  "name": "Voodoo XF95",
+  "builder": "Voodoo Yachts",
+  "builder_country": "New Zealand",
+  "type": "power",
+  "first_year": 2024,
+  "loa_m": 28.5,
+  "beam_m": 9.5,
+  "history": "Announced in July 2024, the XF95 is a 28.5 m hydrofoil-assisted cat with a 40 knot top speed. Its accommodation is built to order, with one plan placing the owner's cabin beside a sauna and gym.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://www.boatinternational.com/yachts/news/voodoo-yachts-xf95-catamaran-hydrofoil-model"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boatinternational.com/yachts/news/voodoo-yachts-xf95-catamaran-hydrofoil-model"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boatinternational.com/yachts/news/voodoo-yachts-xf95-catamaran-hydrofoil-model"
+    }
+  ],
+  "notes": "first_year is the announcement year. Length given as overall size, not stated as LOA. Volume 245 GT.",
+  "reviews": [],
+  "layout": {
+    "cabins": "5",
+    "heads": "6",
+    "berths": "5 doubles",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yachtbuyer.com/en-us/pachoud/new/xf95"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.yachtbuyer.com/en-us/pachoud/new/xf95"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.yachtbuyer.com/en-us/pachoud/new/xf95"
+      }
+    ],
+    "layout_url": "https://www.yachtbuyer.com/en-us/pachoud/new/xf95",
+    "layout_url_label": "YachtBuyer Voodoo XF95 page",
+    "layout_note": "Deck plans with standard and optional layouts; 2 more crew cabins"
+  },
+  "brand": "content/brands/voodoo-yachts.json",
+  "builder_key": "Voodoo Yachts"
+}

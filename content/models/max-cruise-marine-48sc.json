@@ -1,0 +1,71 @@
+{
+  "name": "Max Cruise Marine 48SC",
+  "builder": "Max Cruise Marine",
+  "builder_country": "Vietnam",
+  "designer": "Terry Dewhurst",
+  "type": "performance cruising",
+  "loa_m": 14.6,
+  "beam_m": 8.0,
+  "draft_m": 1.35,
+  "displacement_kg": 10600.0,
+  "cabins": "up to 4",
+  "history": "The 48SC is the builder's most popular model, with a saloon open to the cockpit and a forward-facing nav station. Owners choose between mini keels and daggerboards and between diesel or hybrid shaft drive.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.katamarans.com/max-cruise-marine-catamarans/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://katamarans.com/max-cruise-marine-48sc"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://katamarans.com/max-cruise-marine-48sc"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://katamarans.com/max-cruise-marine-48sc"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://katamarans.com/max-cruise-marine-48sc"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.katamarans.com/max-cruise-marine-catamarans/"
+    }
+  ],
+  "notes": "Draft converted from 4 ft 5 in with mini keels; 2.4 m with boards down. Displacement is light. Up to four cabins and two heads, customisable.",
+  "reviews": [],
+  "layout": {
+    "cabins": "up to 4",
+    "heads": "2",
+    "galley": "up",
+    "versions": [
+      "Owner",
+      "Guest"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.katamarans.com/max-cruise-marine-catamarans/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.katamarans.com/max-cruise-marine-catamarans/"
+      },
+      {
+        "field": "galley",
+        "url": "https://katamarans.com/max-cruise-marine-48sc"
+      },
+      {
+        "field": "versions",
+        "url": "https://katamarans.com/max-cruise-marine-48sc"
+      }
+    ],
+    "notes": "Owner's version has a queen aft and a large shower room forward; guest hull has a queen aft and a double forward. Galley sits beside the saloon dining table."
+  },
+  "brand": "content/brands/max-cruise-marine.json",
+  "builder_key": "Max Cruise Marine"
+}

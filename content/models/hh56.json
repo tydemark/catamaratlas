@@ -1,0 +1,90 @@
+{
+  "name": "HH56",
+  "builder": "HH Catamarans",
+  "builder_country": "China",
+  "designer": "Morrelli & Melvin",
+  "type": "performance cruising",
+  "loa_m": 16.7,
+  "beam_m": 8.1,
+  "draft_m": 1.3,
+  "displacement_kg": 14400.0,
+  "sail_area_m2": 204.0,
+  "cabins": "2-4",
+  "history": "The all-carbon HH56 evolved from the HH55 and steers from a central wheel in a forward cockpit just aft of the mast. It has hybrid propulsion with a 46.7 kWh battery and solar panels, and four layouts from two to four cabins.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hh56-an-all-carbon-construction-and-hybrid-propulsion"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hh56-an-all-carbon-construction-and-hybrid-propulsion"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hh56-an-all-carbon-construction-and-hybrid-propulsion"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hh56-an-all-carbon-construction-and-hybrid-propulsion"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hh56-an-all-carbon-construction-and-hybrid-propulsion"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hh56-an-all-carbon-construction-and-hybrid-propulsion"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.hhcatamarans.com/hh56"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hh56-an-all-carbon-construction-and-hybrid-propulsion"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://tradeonlytoday.com/post-type-feature/a-rising-multihull-brand/"
+    }
+  ],
+  "notes": "Draft 1.30 m boards up, 3.30 m down. Displacement is light. Sail area is mainsail 125 m2 plus genoa 79 m2.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "HH56: An All-carbon Construction and Hybrid Propulsion",
+      "date": "2024-11-04",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/hh56-an-all-carbon-construction-and-hybrid-propulsion",
+      "summary": "Kim Wellington presents the HH56 as a lighter all-carbon development of the 55 with a forward cockpit and a sizeable hybrid battery bank."
+    }
+  ],
+  "layout": {
+    "cabins": "2 to 4",
+    "galley": "up",
+    "helm": "forward cockpit with central helm; optional aft tiller chairs",
+    "versions": [
+      "3-cabin owner",
+      "4-cabin",
+      "Flex Space (workshop, office or bunk room) in place of a cabin",
+      "2-cabin with extra storage"
+    ],
+    "sources": [
+      {
+        "field": "versions",
+        "url": "https://www.hhcatamarans.com/hh56"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.hhcatamarans.com/hh56"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.hhcatamarans.com/hh56"
+      }
+    ],
+    "notes": "Island galley in the saloon."
+  },
+  "brand": "content/brands/hh.json",
+  "builder_key": "HH"
+}

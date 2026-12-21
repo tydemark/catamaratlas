@@ -1,0 +1,68 @@
+{
+  "name": "Current Marine CM46",
+  "builder": "Current Marine",
+  "builder_country": "South Africa",
+  "designer": "Schionning Design",
+  "type": "performance cruising",
+  "first_year": 2021,
+  "loa_m": 14.2,
+  "beam_m": 7.4,
+  "draft_m": 1.2,
+  "displacement_kg": 6500.0,
+  "sail_area_m2": 114.0,
+  "history": "The CM46 is an all-carbon Schionning design with inverted bows, an aft-set coachroof and deep daggerboards, built with a deliberately plain interior to save weight. An early boat, Wahoo, was billed by the trade press as the world's lightest catamaran of its size, and the design was shown at Annapolis.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://sailboatdata.com/builder/current-marine/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailboatdata.com/builder/current-marine/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/videos-catamaran-trimaran/cm46-a-schionning-design-built-in-south-africa"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/builder/current-marine/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/videos-catamaran-trimaran/cm46-a-schionning-design-built-in-south-africa"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/videos-catamaran-trimaran/cm46-a-schionning-design-built-in-south-africa"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/videos-catamaran-trimaran/cm46-a-schionning-design-built-in-south-africa"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/videos-catamaran-trimaran/cm46-a-schionning-design-built-in-south-africa"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/videos-catamaran-trimaran/cm46-a-schionning-design-built-in-south-africa"
+    },
+    {
+      "field": "history",
+      "url": "https://www.ibinews.com/home/south-african-boatbuilder-sells-worlds-lightest-catamaran/25641.article"
+    }
+  ],
+  "notes": "Draft is boards up. Sail area is mainsail 68 m2 plus genoa 46 m2. Standard 60 ft rig can be lengthened by about 1 m. IBI reports Wahoo at about 4 t including mast, well below the 6.5 t quoted by Multihulls World.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "CM46: A Schionning Design Built in South Africa",
+      "date": "2024-10-23",
+      "url": "https://www.multihulls-world.com/videos-catamaran-trimaran/cm46-a-schionning-design-built-in-south-africa",
+      "summary": "Dominic Salander looks over a sporty all-carbon cat at Annapolis and notes the builder's claim of peak speeds above 25 knots."
+    }
+  ],
+  "brand": "content/brands/current-marine.json",
+  "builder_key": "Current Marine"
+}

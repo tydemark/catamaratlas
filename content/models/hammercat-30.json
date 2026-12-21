@@ -1,0 +1,49 @@
+{
+  "name": "HammerCat 30",
+  "builder": "Hammer Yachts",
+  "builder_country": "South Africa",
+  "type": "power",
+  "loa_m": 8.74,
+  "beam_m": 2.86,
+  "draft_m": 0.4,
+  "displacement_kg": 2950.0,
+  "history": "The HammerCat 30 is the smallest boat in the range, an open centre-console fishing cat with stepped hulls for offshore running. It takes twin Mercury outboards of 150 to 225 hp and has a range of about 350 miles at 25 mph.",
+  "sources": [
+    {
+      "field": "loa_m",
+      "url": "https://www.hammeryachts.com/HammerCat-30"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.hammeryachts.com/HammerCat-30"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.hammeryachts.com/HammerCat-30"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.hammeryachts.com/HammerCat-30"
+    },
+    {
+      "field": "history",
+      "url": "https://www.hammeryachts.com/HammerCat-30"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/review/motor/hammercat-30-not-just-for-fishing"
+    }
+  ],
+  "notes": "Draft given as 0.4 m / 16 in.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "HammerCat 30: Not Just for Fishing...",
+      "date": "2025-10-30",
+      "url": "https://www.multihulls-world.com/review/motor/hammercat-30-not-just-for-fishing",
+      "summary": "A test off Fort Lauderdale presents the 30 as a sporty fishing cat whose double-stepped hulls give it good seakeeping."
+    }
+  ],
+  "brand": "content/brands/hammer-yachts.json",
+  "builder_key": "Hammer Yachts"
+}

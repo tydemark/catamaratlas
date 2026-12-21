@@ -1,0 +1,43 @@
+{
+  "name": "Te Aurere",
+  "builder": "Hekenukumai (Hec) Busby",
+  "builder_country": "New Zealand",
+  "type": "voyaging canoe",
+  "loa_m": 17.37,
+  "beam_m": 5.49,
+  "history": "Te Aurere was the first waka hourua of the modern Māori voyaging revival, built under Hekenukumai Busby from two kauri trunks from Herekino Forest. Its maiden voyage in 1992 went to Rarotonga, and it has since sailed to Hawaiʻi, Tahiti, the Marquesas, New Caledonia and Norfolk Island. It usually sails with a crew of up to 14 and was being refitted for relaunch in 2022.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://boatingnz.co.nz/traditional-treasures-part-ii/"
+    },
+    {
+      "field": "builder",
+      "url": "https://boatingnz.co.nz/traditional-treasures-part-ii/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://boatingnz.co.nz/traditional-treasures-part-ii/"
+    },
+    {
+      "field": "type",
+      "url": "https://boatingnz.co.nz/traditional-treasures-part-ii/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://boatingnz.co.nz/traditional-treasures-part-ii/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://boatingnz.co.nz/traditional-treasures-part-ii/"
+    },
+    {
+      "field": "history",
+      "url": "https://boatingnz.co.nz/traditional-treasures-part-ii/"
+    }
+  ],
+  "notes": "Converted from 57 ft length and 18 ft beam (article also gives 17.4 m and 5.5 m). Launch year not stated; maiden voyage 1992.",
+  "reviews": [],
+  "builder_key": "Hekenukumai (Hec) Busby",
+  "brand": "content/brands/hekenukumai-hec-busby.json"
+}

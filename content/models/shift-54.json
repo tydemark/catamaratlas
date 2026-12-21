@@ -1,0 +1,80 @@
+{
+  "name": "Shift 54+",
+  "builder": "Shift Yachts",
+  "builder_country": "New Zealand",
+  "designer": "James Hakes (design and engineering), Paul Hakes (construction)",
+  "type": "performance cruising",
+  "loa_m": 16.45,
+  "beam_m": 7.77,
+  "draft_m": 0.62,
+  "displacement_kg": 10380.0,
+  "sail_area_m2": 184.0,
+  "cabins": "2 to 3",
+  "history": "The 54+ is the debut model of Shift Yachts, drawn by James Hakes as an owner-operated performance cruiser with daggerboards and an optional full-carbon build. Hulls are built by Adventure Yachts in Thailand, with the first expected in early 2028.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.katamarans.com/shift-54/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/shift-yachts/shift-54"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/shift-yachts/shift-54"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.katamarans.com/shift-54/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/shift-yachts/shift-54"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.katamarans.com/shift-54/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://marineindustrynews.co.uk/shift-yachts-brand-debuts-with-16-5m-performance-cruising-catamaran/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.katamarans.com/shift-54/"
+    }
+  ],
+  "notes": "Draft 0.62 m boards up, 3.65 m boards down. Displacement is light ship. Sail area is mainsail 102 m2 plus genoa 82 m2. LOA 16.45 m is hull length; 17.7 m with swim steps deployed. Cabins: Katamarans describes two owner cabins, Marine Industry News three cabins (two ensuite, one configurable).",
+  "reviews": [],
+  "layout": {
+    "cabins": "2 owner cabins, or 3 with one configurable",
+    "galley": "up",
+    "helm": "helm chairs with reversible backs that convert to day beds",
+    "versions": [
+      "Carbon-reinforced E-glass with aluminium rig",
+      "Full carbon/epoxy with rotating carbon mast"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.katamarans.com/shift-54/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.katamarans.com/shift-54/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.katamarans.com/shift-54/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.katamarans.com/shift-54/"
+      }
+    ],
+    "notes": "Open-plan saloon with galley island; saloon table lowers to an extra berth."
+  },
+  "brand": "content/brands/shift-yachts.json",
+  "builder_key": "Shift Yachts"
+}

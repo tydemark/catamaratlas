@@ -1,0 +1,66 @@
+{
+  "name": "Ocean Explorer OE62",
+  "builder": "Ocean Explorer Catamarans",
+  "builder_country": "Finland",
+  "designer": "German Frers",
+  "type": "performance cruising",
+  "loa_m": 21.0,
+  "beam_m": 9.2,
+  "draft_m": 0.9,
+  "displacement_kg": 24000.0,
+  "cabins": "4 guest cabins",
+  "history": "The OE62 is the newest Ocean Explorer, a Frers design with a longer waterline, a refined deck layout and a lighter composite hull than earlier models. Electric winches and furlers let two people handle it, and hybrid or fully electric propulsion is offered.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://ca.boats.com/sailing-boats/2027-ocean-explorer-catamarans-62-10058618"
+    },
+    {
+      "field": "designer",
+      "url": "https://ca.boats.com/sailing-boats/2027-ocean-explorer-catamarans-62-10058618"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://ca.boats.com/sailing-boats/2027-ocean-explorer-catamarans-62-10058618"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://ca.boats.com/sailing-boats/2027-ocean-explorer-catamarans-62-10058618"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://ca.boats.com/sailing-boats/2027-ocean-explorer-catamarans-62-10058618"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://ca.boats.com/sailing-boats/2027-ocean-explorer-catamarans-62-10058618"
+    },
+    {
+      "field": "cabins",
+      "url": "https://ca.boats.com/sailing-boats/2027-ocean-explorer-catamarans-62-10058618"
+    },
+    {
+      "field": "history",
+      "url": "https://ca.boats.com/sailing-boats/2027-ocean-explorer-catamarans-62-10058618"
+    }
+  ],
+  "notes": "Figures from a boats.com listing of a 2027 boat. Draft 0.9 m boards up, 3.2 m boards down. Launch year not stated.",
+  "reviews": [],
+  "layout": {
+    "cabins": "4 guest cabins, each en suite",
+    "heads": "4",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://ca.boats.com/sailing-boats/2027-ocean-explorer-catamarans-62-10058618"
+      },
+      {
+        "field": "heads",
+        "url": "https://ca.boats.com/sailing-boats/2027-ocean-explorer-catamarans-62-10058618"
+      }
+    ]
+  },
+  "brand": "content/brands/ocean-explorer.json",
+  "builder_key": "Ocean Explorer"
+}

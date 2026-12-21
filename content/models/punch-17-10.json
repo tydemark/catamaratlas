@@ -1,0 +1,53 @@
+{
+  "name": "Punch 17.10",
+  "builder": "Multicat Algarve",
+  "builder_country": "Portugal",
+  "designer": "Mortain and Mavrikios",
+  "type": "cruising",
+  "loa_m": 17.1,
+  "beam_m": 9.0,
+  "draft_m": 1.52,
+  "displacement_kg": 16000.0,
+  "sail_area_m2": 195.0,
+  "history": "The 17.10 leads the Portuguese relaunch of the Punch range and stays close to the earlier Punch 1700. It is strip-planked throughout, with recycled PET foam and bio-sourced resin used across the new range.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/punch-1710-wood/epoxy-catamarans-making-a-big-comeback"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/punch-1710-wood/epoxy-catamarans-making-a-big-comeback"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/punch-1710-wood/epoxy-catamarans-making-a-big-comeback"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/punch-1710-wood/epoxy-catamarans-making-a-big-comeback"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/punch-1710-wood/epoxy-catamarans-making-a-big-comeback"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/punch-1710-wood/epoxy-catamarans-making-a-big-comeback"
+    }
+  ],
+  "notes": "Announced in 2022. Displacement is light. Sail area is mainsail 121 m2 plus genoa 74 m2. Berths 6 to 8.",
+  "reviews": [],
+  "layout": {
+    "berths": "6 to 8",
+    "versions": [],
+    "sources": [
+      {
+        "field": "berths",
+        "url": "https://www.multihulls-world.com/news-catamaran-trimaran/punch-1710-wood/epoxy-catamarans-making-a-big-comeback"
+      }
+    ]
+  },
+  "brand": "content/brands/punch.json",
+  "builder_key": "Punch"
+}

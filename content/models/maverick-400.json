@@ -1,0 +1,42 @@
+{
+  "name": "Maverick 400",
+  "builder": "Maverick Yachts",
+  "builder_country": "South Africa",
+  "designer": "Phil Southwell",
+  "type": "cruising",
+  "loa_m": 12.2,
+  "beam_m": 7.45,
+  "displacement_kg": 9500.0,
+  "sail_area_m2": 92.0,
+  "history": "The Maverick 400 is a 12.2 m cruising catamaran from Maverick Yachts in South Africa, drawn by Phil Southwell. The builder listed it alongside the larger Maverick 440, both as custom builds.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/adressbook/shipyards/maverick-yachts"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/maverick-yachts/maverick-400-custom"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/maverick-yachts/maverick-400-custom"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/maverick-yachts/maverick-400-custom"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/maverick-yachts/maverick-400-custom"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/maverick-yachts/maverick-400-custom"
+    }
+  ],
+  "notes": "Listed as Maverick 400 Custom. Sail area is main 59.4 m2 plus genoa 32.6 m2.",
+  "reviews": [],
+  "brand": "content/brands/maverick-yachts.json",
+  "builder_key": "Maverick Yachts"
+}

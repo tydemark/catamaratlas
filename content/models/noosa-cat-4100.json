@@ -1,0 +1,107 @@
+{
+  "name": "Noosa Cat 4100",
+  "builder": "Noosa Cat",
+  "builder_country": "Australia",
+  "type": "power",
+  "loa_m": 12.26,
+  "beam_m": 3.5,
+  "draft_m": 0.52,
+  "displacement_kg": 6800.0,
+  "cabins": "2",
+  "history": "Noosa Cat, based at Noosaville in Queensland, traces its roots to the Shark Cat brand that professional fisherman Bruce Harris created in 1972; Wayne Hennig took over in 1990. The 4100 is a 12-metre twin-diesel cat offered with sterndrive, shaft or Volvo Penta IPS drives and in flybridge and extended-cabin forms. Reviewers have praised its soft ride and composure on bar crossings.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://yachtandboat.com.au/?p=411"
+    },
+    {
+      "field": "builder",
+      "url": "https://yachtandboat.com.au/?p=411"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://yachtandboat.com.au/?p=411"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://yachtandboat.com.au/?p=411"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://yachtandboat.com.au/?p=411"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://yachtandboat.com.au/?p=411"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://yachtandboat.com.au/?p=411"
+    },
+    {
+      "field": "cabins",
+      "url": "https://yachtandboat.com.au/?p=410"
+    },
+    {
+      "field": "history",
+      "url": "https://yachtandboat.com.au/?p=411"
+    }
+  ],
+  "notes": "Displacement 6,800 kg is Yacht and Boat's listed weight for the 4100GT IPS (condition not stated). Builder town from the August 2006 Flybridge Extended Cabin review. First year not stated on pages read.",
+  "reviews": [
+    {
+      "publication": "Yacht and Boat",
+      "title": "Noosa Cat 4100GT (IPS) Review",
+      "date": "2006-03-01",
+      "url": "https://yachtandboat.com.au/?p=411",
+      "summary": "Kevan Wolfe tests twin Volvo Penta D6 370s on IPS drives, reaching about 36 knots in flat water."
+    },
+    {
+      "publication": "Yacht and Boat",
+      "title": "Noosa Cat 4100 Flybridge Extended Cabin Review",
+      "date": "2006-08-01",
+      "url": "https://yachtandboat.com.au/?p=410",
+      "summary": "Finds a seaworthy, soft-riding cat that handles bar crossings and rough chop well, with some outward lean in tight turns."
+    }
+  ],
+  "layout": {
+    "cabins": "2 forward cabins in the hulls",
+    "heads": "1, to port ahead of the cabins",
+    "berths": "Twin bunks in each cabin (4 berths)",
+    "galley": "up",
+    "helm": "flybridge plus lower helm",
+    "versions": [
+      "Flybridge Extended Cabin",
+      "4100GT"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://yachtandboat.com.au/?p=410"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtandboat.com.au/?p=410"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtandboat.com.au/?p=410"
+      },
+      {
+        "field": "galley",
+        "url": "https://yachtandboat.com.au/?p=410"
+      },
+      {
+        "field": "helm",
+        "url": "https://yachtandboat.com.au/?p=410"
+      },
+      {
+        "field": "versions",
+        "url": "https://yachtandboat.com.au/?p=411"
+      }
+    ],
+    "notes": "Layout facts from the Flybridge Extended Cabin test boat. Galley to starboard in the saloon, L-shaped lounge to port."
+  },
+  "builder_key": "Noosa Cat",
+  "brand": "content/brands/noosa-cat.json"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Marsaudon Composites TS42 (ORC 42)",
+  "builder": "Marsaudon Composites (now ORC)",
+  "builder_country": "France",
+  "designer": "Christophe Barreau",
+  "type": "performance cruising",
+  "first_year": 2014,
+  "hulls_built": "18 (sailing, per a 2021 page)",
+  "displacement_kg": 7610.0,
+  "sail_area_m2": 90.0,
+  "history": "The TS42 was the first model Marsaudon Composites built in Lorient in 2014, a light Christophe Barreau design that set the template for the yard's tiller-steered fast cruisers. It was later sold as the ORC 42 and was replaced in the range by the ORC 57.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/annuaire/catamaran-trimaran/chantier/orc-catamarans"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/annuaire/catamaran-trimaran/chantier/orc-catamarans"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/marsaudon-composites/ts-42"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.multihulls-world.com/annuaire/catamaran-trimaran/chantier/orc-catamarans"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://www.yachting-pleasure.com/?p=11729"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/marsaudon-composites/ts-42"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/marsaudon-composites/ts-42"
+    }
+  ],
+  "notes": "The Multihulls World spec page lists LOA 14.86 m and beam 7.39 m, which do not fit a 42 ft boat, so length and beam were left empty. Sail area is mainsail 56 m2 plus jib 34 m2.",
+  "reviews": [],
+  "brand": "content/brands/orc.json",
+  "builder_key": "ORC"
+}

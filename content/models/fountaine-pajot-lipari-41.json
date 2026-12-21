@@ -1,0 +1,87 @@
+{
+  "builder": "Fountaine Pajot",
+  "builder_country": "France",
+  "type": "cruising",
+  "reviews": [],
+  "name": "Fountaine Pajot Lipari 41",
+  "designer": "Joubert-Nivelt",
+  "first_year": 2010,
+  "loa_m": 11.95,
+  "beam_m": 6.73,
+  "draft_m": 1.15,
+  "displacement_kg": 7600.0,
+  "sail_area_m2": 89.5,
+  "cabins": "3-4",
+  "history": "The Lipari 41 was Fountaine Pajot's 12 m cruising catamaran from 2010, drawn by Joubert-Nivelt and later updated as the Lipari 41 Evolution. It was offered as a four-cabin Quatuor for charter or a three-cabin Maestro with an owner's suite.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/lipari-41-evolution/20167-83030.html"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/builder/fountaine-pajot/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/lipari-41-evolution/20167-83030.html"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/lipari-41-evolution/20167-83030.html"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/lipari-41-evolution/20167-83030.html"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/lipari-41-evolution/20167-83030.html"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/lipari-41-evolution/20167-83030.html"
+    },
+    {
+      "field": "cabins",
+      "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/lipari-41-evolution/20167-83030.html"
+    },
+    {
+      "field": "history",
+      "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/lipari-41-evolution/20167-83030.html"
+    }
+  ],
+  "notes": "Figures from the Lipari 41 Evolution brochure; light displacement 7.6 t. Sail area is 56 m2 main plus 33.5 m2 genoa. Engines 2 x 20 hp. sailboatdata lists LOA 11.95 m and first built 2010.",
+  "layout": {
+    "cabins": "3 or 4",
+    "heads": "2",
+    "berths": "6",
+    "versions": [
+      "Quatuor: 4 double cabins, 2 bathrooms",
+      "Maestro: owner's suite with bathroom, 2 guest cabins sharing a bathroom"
+    ],
+    "layout_url": "https://yachtway.com/models/fountaine-pajot-lipari-41/",
+    "layout_url_label": "YachtWay Fountaine Pajot Lipari 41 model page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/lipari-41-evolution/20167-83030.html"
+      },
+      {
+        "field": "heads",
+        "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/lipari-41-evolution/20167-83030.html"
+      },
+      {
+        "field": "versions",
+        "url": "https://pdf.nauticexpo.com/pdf/fountaine-pajot-catamarans/lipari-41-evolution/20167-83030.html"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/models/fountaine-pajot-lipari-41/"
+      }
+    ],
+    "notes": "Galley work area opens onto the cockpit dining space; level not stated. Brochure text only, no plan confirmed."
+  },
+  "builder_key": "Fountaine Pajot",
+  "brand": "content/brands/fountaine-pajot.json"
+}

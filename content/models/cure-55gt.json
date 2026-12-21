@@ -1,0 +1,81 @@
+{
+  "name": "Cure 55GT",
+  "builder": "Cure Marine (McConaghy Group)",
+  "builder_country": "Australia",
+  "designer": "Paul Bury (Bury Design) with the Cure Design team",
+  "type": "performance cruising",
+  "loa_m": 17.59,
+  "beam_m": 8.69,
+  "draft_m": 1.3,
+  "displacement_kg": 9115.0,
+  "sail_area_m2": 164.0,
+  "history": "The Cure 55 was Cure Marine's first production model, a full-carbon cruising cat aimed at sustained speeds above 20 knots, and hull one was tested on the Gold Coast. It was nominated for Multihull of the Year 2025, and production moved to McConaghy's Zhuhai plant after the 2025 joint venture.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://curemarine.com.au/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/cure-55-first-look-ultimate-performance-catamaran"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.sailsmagazine.com.au/cure-new-models/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://curemarine.com.au/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://curemarine.com.au/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/cure-55-first-look-ultimate-performance-catamaran"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/cure-55-first-look-ultimate-performance-catamaran"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/cure-55-first-look-ultimate-performance-catamaran"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/review/catamaran/cure-55-all-carbon-for-performance-without-forgetting-comfort"
+    }
+  ],
+  "notes": "Builder site gives LOA 17.59 m; Yachting World gives 17.78 m including the sprit. Draft 1.30 m boards up, 2.41 m down. Displacement 9,115 kg per Yachting World's data box, though its text predicts 9.5 t. Sail area is upwind. Launch year not stated on pages read (first look published January 2024).",
+  "reviews": [
+    {
+      "publication": "Yachting World",
+      "title": "Cure 55 first look: Ultimate performance catamaran?",
+      "date": "2024-01-22",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/cure-55-first-look-ultimate-performance-catamaran",
+      "summary": "Toby Hodges previews a light, all-carbon Australian cruising cat built to rival far pricier performance multihulls."
+    }
+  ],
+  "layout": {
+    "cabins": "3",
+    "heads": "2",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.catamaransite.com/brand/cure-55/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.catamaransite.com/brand/cure-55/"
+      }
+    ],
+    "layout_url": "https://www.catamaransite.com/brand/cure-55/",
+    "layout_url_label": "CatamaranSite Cure 55 page",
+    "layout_note": "Page names the Cure 55 without saying GT"
+  },
+  "brand": "content/brands/cure.json",
+  "builder_key": "Cure"
+}

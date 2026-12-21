@@ -1,0 +1,50 @@
+{
+  "name": "VMG 53",
+  "builder": "VMG (Velocity Made Good)",
+  "builder_country": "United States",
+  "designer": "VPLP Design",
+  "type": "trimaran",
+  "first_year": 2027,
+  "loa_m": 16.0,
+  "history": "The VMG 53 is a composite bluewater trimaran from VPLP, with interior by Christophe Chedal Anglay and engineering by Thorne Yacht Design. The first hull was under construction in Cape Town in 2026, with launch planned for 2027 in Regatta, standard and full-carbon GP editions.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/vmg-53-a-new-fast-cruising-trimaran-is-born"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.sail-world.com/news/297141/VMG-launches-with-new-VMG-53-under-construction"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/vmg-53-a-new-fast-cruising-trimaran-is-born"
+    }
+  ],
+  "notes": "first_year is the planned first delivery (January 2027 per Sail-World; Yacht.de says spring 2027). Builder site gives weight 16.5 to 19.5 t for the Regatta edition and about 16 t for the GP; no single displacement recorded.",
+  "reviews": [
+    {
+      "publication": "YACHT (yacht.de)",
+      "title": "VMG 53: Performance Tri from Cape Town",
+      "date": "2026-06-18",
+      "url": "https://www.yacht.de/en/yachts/vmg-53-performance-tri-from-cape-town/",
+      "summary": "Martin Hager introduces the VPLP designed 16 m trimaran and the team building it in Cape Town."
+    }
+  ],
+  "layout": {
+    "versions": [
+      "VMG 53 Regatta",
+      "VMG 53",
+      "VMG 53 GP"
+    ],
+    "sources": [
+      {
+        "field": "versions",
+        "url": "https://vmgtrimarans.com"
+      }
+    ],
+    "notes": "Editions differ in construction: E-glass and carbon, infused epoxy, or full carbon."
+  },
+  "brand": "content/brands/vmg-trimarans.json",
+  "builder_key": "VMG Trimarans"
+}

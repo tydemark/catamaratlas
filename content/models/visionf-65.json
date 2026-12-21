@@ -1,0 +1,43 @@
+{
+  "name": "VisionF 65",
+  "builder": "VisionF Yachts",
+  "builder_country": "Turkey",
+  "designer": "VisionF Yachts",
+  "type": "power",
+  "loa_m": 18.88,
+  "beam_m": 8.94,
+  "draft_m": 1.3,
+  "displacement_kg": 70000.0,
+  "cabins": "4 to 5",
+  "history": "The 65 is VisionF's entry-size composite cat, with all-en-suite guest cabins for eight to ten and two crew cabins. It is offered as a hybrid with twin Volvo Penta D8 diesels.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.yachtbuyer.com/en-gb/visionf/new/visionf-65"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yachtbuyer.com/en-gb/visionf/new/visionf-65"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yachtbuyer.com/en-gb/visionf/new/visionf-65"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.yachtbuyer.com/en-gb/visionf/new/visionf-65"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.yachtbuyer.com/en-gb/visionf/new/visionf-65"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yachtbuyer.com/en-gb/visionf/new/visionf-65"
+    }
+  ],
+  "notes": "Listed as VisionF 65 Hybrid. Page gives two full-load drafts, 1.30 m and 1.45 m. Displacement is full load. Likely the production version of the VisionF 60 announced in 2022 (Yachting, 22 Dec 2022), not confirmed.",
+  "reviews": [],
+  "brand": "content/brands/visionf-yachts.json",
+  "builder_key": "VisionF Yachts"
+}

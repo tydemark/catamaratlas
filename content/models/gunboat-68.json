@@ -1,0 +1,107 @@
+{
+  "name": "Gunboat 68",
+  "builder": "Gunboat (Grand Large Yachting)",
+  "builder_country": "France",
+  "designer": "VPLP, with Patrick Le Quément and Christophe Chedal Anglay",
+  "type": "performance cruising",
+  "loa_m": 20.75,
+  "beam_m": 9.1,
+  "draft_m": 1.2,
+  "displacement_kg": 17800.0,
+  "sail_area_m2": 218.0,
+  "cabins": "4-6",
+  "history": "Gunboat went insolvent in late 2015 after build problems with the Gunboat 60 in China and the capsize of the foiling G4, and Grand Large Yachting, owner of Outremer, Allures and Garcia, bought the brand in 2016. The VPLP-designed 68 was its first new model under the new owners, a carbon performance cruiser with slim hulls and a self-tacking jib, built at La Grande-Motte. The first boat launched roughly two and a half years after the takeover.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.gunboat.com/series/gunboat68/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.gunboat.com/series/gunboat68/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.gunboat.com/series/gunboat68/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.gunboat.com/series/gunboat68/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.gunboat.com/series/gunboat68/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.gunboat.com/series/gunboat68/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.gunboat.com/series/gunboat68/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.yacht.de/en/yachts/%20cruising%20yachts/gunboat-68-carbon-bullet-as-a-touring-boat/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.gunboat.com/series/gunboat68/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yacht.de/en/yachts/%20cruising%20yachts/gunboat-68-carbon-bullet-as-a-touring-boat/"
+    }
+  ],
+  "notes": "Draft is board up; 3.76 m board down. Displacement is the builder's standard-specification figure (23,800 kg at max load). Sail area is upwind. First-hull year not stated on any page opened; Multihulls World implies about 2018-2019.",
+  "reviews": [
+    {
+      "publication": "YACHT (yacht.de)",
+      "title": "Gunboat 68: Carbon bullet as a touring boat",
+      "date": "2016-10-28",
+      "url": "https://www.yacht.de/en/yachts/%20cruising%20yachts/gunboat-68-carbon-bullet-as-a-touring-boat/",
+      "summary": "A design preview rather than a sail test, setting out how the new owners planned to rebuild the brand with a slim-hulled carbon cruiser that, unlike the G4, does not fly on foils."
+    },
+    {
+      "publication": "Multihulls World",
+      "title": "Gunboat 68: When a cruising catamaran becomes a work of art",
+      "date": "2019-03-22",
+      "url": "https://www.multihulls-world.com/review/catamaran/gunboat-68-when-a-cruising-catamaran-becomes-a-work-of-art",
+      "summary": "Places the 68 as the first new-generation Gunboat after the Grand Large takeover; the full test sits behind a paywall."
+    }
+  ],
+  "builder_key": "Gunboat",
+  "layout": {
+    "cabins": "4, 5 or 6",
+    "heads": "4",
+    "berths": "8",
+    "versions": [
+      "4-cabin",
+      "5-cabin",
+      "6-cabin"
+    ],
+    "layout_url": "https://yachtway.com/models/gunboat-68/",
+    "layout_url_label": "YachtWay Gunboat 68 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.gunboat.com/series/gunboat68/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.gunboat.com/series/gunboat68/"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtway.com/models/gunboat-68/"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/models/gunboat-68/"
+      }
+    ],
+    "notes": "Semi-custom layouts with movable bridgedeck and cockpit furniture. Builder page shows no plan; a brochure PDF exists on gunboat.com but was not opened.",
+    "layout_note": "Builder offers 4, 5 and 6 cabin layouts"
+  },
+  "brand": "content/brands/gunboat.json"
+}

@@ -1,0 +1,108 @@
+{
+  "name": "Fountaine Pajot Astrea 42",
+  "builder": "Fountaine Pajot",
+  "builder_country": "France",
+  "designer": "Berret Racoupeau Yachts Design",
+  "type": "cruising",
+  "first_year": 2018,
+  "loa_m": 12.58,
+  "beam_m": 7.2,
+  "draft_m": 1.25,
+  "displacement_kg": 12700.0,
+  "sail_area_m2": 111.0,
+  "cabins": "3-4",
+  "history": "The Astrea 42 was launched in 2018 as an all-new design for its size, borrowing features from the Saona 47 rather than directly replacing the Helia 44. It won European Yacht of the Year in the multihull category for 2019.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/astrea-42"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/astrea-42"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/astrea-42"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/astrea-42"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/astrea-42"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/astrea-42"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/astrea-42"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/astrea-42"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/astrea-42"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/astrea-42"
+    },
+    {
+      "field": "history",
+      "url": "https://sailmagazine.com/boats/boat-review-fountaine-pajot-astrea-42/"
+    }
+  ],
+  "notes": "loa_m is hull length. boat-specs gives 12,700 kg light (MLC) displacement; SAIL gives 23,000 lb lightship (10,433 kg). Sail area is boat-specs' upwind total (main 70 m2, Solent 41 m2).",
+  "reviews": [
+    {
+      "publication": "SAIL",
+      "title": "Boat Review: Fountaine Pajot Astrea 42",
+      "date": "2019-02-28",
+      "url": "https://sailmagazine.com/boats/boat-review-fountaine-pajot-astrea-42/",
+      "summary": "Zuzana Prochazka found a production cat that points high and accelerates quickly in light air, and is easy to get used to."
+    }
+  ],
+  "builder_key": "Fountaine Pajot",
+  "layout": {
+    "cabins": "3 or 4 (atlas record); owner's suite fills the starboard hull",
+    "heads": "3 to 4",
+    "berths": "6 to 10",
+    "galley": "up",
+    "helm": "raised helm to starboard, split into sail-control and steering pods",
+    "versions": [
+      "Owner's: full-length starboard hull suite with queen berth aft and separate head and shower forward"
+    ],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/astrea-42",
+    "layout_url_label": "Boat-Specs Fountaine Pajot Astrea 42 page",
+    "sources": [
+      {
+        "field": "galley",
+        "url": "https://www.cruisingworld.com/boat-review-fountaine-pajot-astrea-42/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.cruisingworld.com/boat-review-fountaine-pajot-astrea-42/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.cruisingworld.com/boat-review-fountaine-pajot-astrea-42/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/astrea-42"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/astrea-42"
+      }
+    ],
+    "notes": "From Cruising World's review (Herb McCormick, 2 July 2019), which shows no plan and does not count cabins or heads. Galley in the saloon by the cockpit doors."
+  },
+  "brand": "content/brands/fountaine-pajot.json"
+}

@@ -1,0 +1,106 @@
+{
+  "name": "Dazcat 1495",
+  "builder": "Dazcat (Multimarine), Millbrook, Cornwall",
+  "builder_country": "United Kingdom",
+  "designer": "Darren Newton",
+  "type": "performance cruising",
+  "loa_m": 14.75,
+  "beam_m": 7.55,
+  "draft_m": 0.8,
+  "displacement_kg": 6500.0,
+  "sail_area_m2": 106.4,
+  "cabins": "2-4",
+  "history": "The first 1495, Hissy Fit, was built as a demonstrator for Dazcat director Simon Baker, and the yard finished boats from spartan racer to comfortable cruiser to suit each owner. It was runner-up in the multihull class of European Yacht of the Year, and new hulls are still offered to order.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/dazcat-1495-boat-test-a-cutting-edge-catamaran"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/dazcat-1495-boat-test-a-cutting-edge-catamaran"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/dazcat-1495-boat-test-a-cutting-edge-catamaran"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/dazcat-1495-boat-test-a-cutting-edge-catamaran"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/dazcat-1495-boat-test-a-cutting-edge-catamaran"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/dazcat-1495-boat-test-a-cutting-edge-catamaran"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/dazcat-1495-boat-test-a-cutting-edge-catamaran"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/dazcat-1495-boat-test-a-cutting-edge-catamaran"
+    },
+    {
+      "field": "cabins",
+      "url": "https://theyachtmarket.com/en/boats-for-sale/dazcat/1495/id1065026"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/dazcat-1495-boat-test-a-cutting-edge-catamaran"
+    }
+  ],
+  "notes": "Draft 0.80 m board up, 2.20 m board down. Displacement is lightship (the text also says 6.7 t). Sail area with 100% foretriangle. Two cabins standard; the demo boat had a narrow third forward cabin and a current new-build listing shows 4 cabins and LOA 49 ft. Launch year not stated (test published March 2016).",
+  "reviews": [
+    {
+      "publication": "Yachting World",
+      "title": "Dazcat 1495 boat test, a cutting edge cat",
+      "date": "2016-03-03",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/dazcat-1495-boat-test-a-cutting-edge-catamaran",
+      "summary": "Toby Hodges calls it a connoisseur's yacht for experienced sailors that works as both a fast cruiser and an offshore racer."
+    }
+  ],
+  "layout": {
+    "cabins": "2 standard, optional third forward cabin",
+    "heads": "2",
+    "berths": "4 to 9",
+    "galley": "down",
+    "helm": "twin raised outboard helms with winches alongside",
+    "versions": [
+      "2-cabin owner layout",
+      "3-cabin with forward cabin and extra head"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yachtingworld.com/reviews/boat-tests/dazcat-1495-boat-test-a-cutting-edge-catamaran"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.yachtingworld.com/reviews/boat-tests/dazcat-1495-boat-test-a-cutting-edge-catamaran"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.yachtingworld.com/reviews/boat-tests/dazcat-1495-boat-test-a-cutting-edge-catamaran"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.yachtingworld.com/reviews/boat-tests/dazcat-1495-boat-test-a-cutting-edge-catamaran"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.yachtingworld.com/reviews/boat-tests/dazcat-1495-boat-test-a-cutting-edge-catamaran"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.yachtingworld.com/reviews/boat-tests/dazcat-1495-boat-test-a-cutting-edge-catamaran"
+      }
+    ],
+    "notes": "Galley is in the starboard hull, set so the cook sits at saloon eye level with a view of the horizon."
+  },
+  "brand": "content/brands/dazcat.json",
+  "builder_key": "Dazcat"
+}

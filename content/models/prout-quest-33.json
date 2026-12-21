@@ -1,0 +1,57 @@
+{
+  "name": "Prout Quest 33",
+  "builder": "G. Prout & Sons",
+  "builder_country": "United Kingdom",
+  "type": "classic cruising",
+  "first_year": 1985,
+  "loa_m": 10.06,
+  "beam_m": 4.37,
+  "draft_m": 0.76,
+  "displacement_kg": 4318.2,
+  "history": "The Quest 33CS was an upgraded Quest 31 with longer aft berths, at the cost of extra weight and limited headroom. Its shallow draft and modest beam suit canal cruising, and it carries a cutter rig with a skeg-hung rudder.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.listingsport.com/fr/sailboats/prout/quest-33"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/G._Prout_%26_Sons"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/G._Prout_%26_Sons"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.listingsport.com/fr/sailboats/prout/quest-33"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.listingsport.com/fr/sailboats/prout/quest-33"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.listingsport.com/fr/sailboats/prout/quest-33"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.listingsport.com/fr/sailboats/prout/quest-33"
+    },
+    {
+      "field": "history",
+      "url": "https://katamarans.com/product-tag/prout"
+    }
+  ],
+  "notes": "Also sold as Quest 33CS. Launch year conflicts: Wikipedia 1985, katamarans.com 1983 (heading) and 1985 (list), listingsport 1971. LWL 29.5 ft.",
+  "reviews": [],
+  "layout": {
+    "versions": [],
+    "sources": [],
+    "layout_url": "https://www.catamaransite.com/brand/prout-33-quest/",
+    "layout_url_label": "CatamaranSite Prout 33 Quest page",
+    "layout_note": "Drawing shows an owner's version"
+  },
+  "builder_key": "Prout",
+  "brand": "content/brands/prout.json"
+}

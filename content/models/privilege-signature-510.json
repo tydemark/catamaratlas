@@ -1,0 +1,64 @@
+{
+  "name": "Privilège Signature 510",
+  "builder": "Privilège Marine",
+  "builder_country": "France",
+  "designer": "Marc Lombard (naval architect), Darnet Design (design)",
+  "type": "cruising",
+  "loa_m": 15.24,
+  "beam_m": 7.98,
+  "draft_m": 1.57,
+  "displacement_kg": 16800.0,
+  "sail_area_m2": 165.0,
+  "cabins": "3 to 4",
+  "history": "The Signature 510 is a 50 ft bluewater cruiser from the HanseYachts era with the owner's suite forward in the central nacelle. It continues the brand's heavy-build, long-range approach in a more modern interior.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://privilege-marine.com/en/our-range/privilege-signature-510/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://privilege-marine.com/en/our-range/privilege-signature-510/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/privilege-marine/privilege-signature-510"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://privilege-marine.com/en/our-range/privilege-signature-510/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/privilege-marine/privilege-signature-510"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://privilege-marine.com/en/our-range/privilege-signature-510/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://privilege-marine.com/en/our-range/privilege-signature-510/"
+    }
+  ],
+  "notes": "Sail area is the builder's total (mainsail 88 m2, genoa 57 m2, staysail 20 m2). Builder gives 17 t light and 25 t full load; Multihulls World gives 16.8 t. Builder's page shows beam as 23 ft beside 7.98 m; 7.98 m is about 26 ft 2 in.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3 to 4",
+    "versions": [
+      "3 cabins",
+      "4 cabins"
+    ],
+    "layout_url": "https://www.catamaransite.com/brand/privilege-510/",
+    "layout_url_label": "CatamaranSite Privilege 510 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://privilege-marine.com/en/our-range/privilege-signature-510/"
+      }
+    ],
+    "notes": "Owner's suite forward in the central nacelle."
+  },
+  "brand": "content/brands/privilege.json",
+  "builder_key": "Privilège"
+}

@@ -1,0 +1,94 @@
+{
+  "name": "Nautitech 48 Open",
+  "builder": "Nautitech Catamarans",
+  "designer": "Marc Lombard",
+  "type": "performance cruising",
+  "loa_m": 14.6,
+  "beam_m": 7.97,
+  "draft_m": 1.55,
+  "displacement_kg": 13500.0,
+  "sail_area_m2": 127.5,
+  "cabins": "2-4",
+  "history": "The Nautitech 48 Open is the flagship of the Nautitech range, a Marc Lombard design that keeps the Open concept of helm stations set aft and outboard on each hull. The standard plan gives the port hull to an owner's suite, while the starboard hull holds two cabins and two heads, one of which can be fitted as an office. Buyers choose between Sport and Explorer option packages.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/technical-specifications/nautitech-catamarans/nautitech-48-open"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/nautitech-catamarans/nautitech-48-open"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/nautitech-catamarans/nautitech-48-open"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/nautitech-catamarans/nautitech-48-open"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boats.com/reviews/nautitech-48-open-review/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/nautitech-catamarans/nautitech-48-open"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/nautitech-catamarans/nautitech-48-open"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.multihulls-world.com/technical-specifications/nautitech-catamarans/nautitech-48-open"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boats.com/reviews/nautitech-48-open-review/"
+    }
+  ],
+  "notes": "Sail area is mainsail 85 m2 plus jib 42.5 m2 (Multihulls World). boats.com gives 1,370 sq ft upwind (127.28 m2), LOA 47 ft 9 in (14.55 m), beam 26 ft 2 in (7.97 m) and displacement 29,768 lb (13,502.70 kg). Draft 5 ft 1 in converted from boats.com. Launch year not stated on the pages opened; boats.com shows the 2024 model. Builder country not stated on the pages opened.",
+  "reviews": [
+    {
+      "publication": "boats.com",
+      "title": "Nautitech 48 Open Review",
+      "date": "2024-04-30",
+      "url": "https://www.boats.com/reviews/nautitech-48-open-review/",
+      "summary": "Zuzana Prochazka found the boat exhilarating yet solid and forgiving under sail, and said she would be comfortable taking it offshore."
+    }
+  ],
+  "layout": {
+    "cabins": "2 to 4; standard plan has an owner's suite in the port hull and two cabins in the starboard hull",
+    "heads": "3 in the standard plan (one in the owner's hull, two in the starboard hull)",
+    "galley": "up",
+    "helm": "twin aft helms, outboard on each hull",
+    "versions": [
+      "Standard: owner's port hull, 2 cabins and 2 heads to starboard",
+      "One starboard cabin can be an office (SmartRoom)"
+    ],
+    "layout_url": "https://www.boats.com/reviews/nautitech-48-open-review/",
+    "layout_url_label": "boats.com review with layout image",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boats.com/reviews/nautitech-48-open-review/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boats.com/reviews/nautitech-48-open-review/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.boats.com/reviews/nautitech-48-open-review/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boats.com/reviews/nautitech-48-open-review/"
+      }
+    ],
+    "notes": "Galley is in the saloon on the starboard side. The layout image is captioned 'cabin design and layout' on boats.com."
+  },
+  "builder_key": "Nautitech",
+  "brand": "content/brands/nautitech.json"
+}

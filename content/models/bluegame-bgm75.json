@@ -1,0 +1,91 @@
+{
+  "name": "Bluegame BGM75",
+  "builder": "Bluegame (Sanlorenzo group)",
+  "builder_country": "Italy",
+  "designer": "Briand Yacht Design (naval architecture); Bluegame in-house team, Zuccon International Project and Lissoni & Partners (design)",
+  "type": "power",
+  "loa_m": 22.7,
+  "beam_m": 8.15,
+  "draft_m": 1.3,
+  "displacement_kg": 48000.0,
+  "cabins": "3-4 plus crew",
+  "history": "The BGM75 was presented in 2023 as the multihull of the Bluegame range, with hulls by Philippe Briand that are a little narrower than most power catamarans. It runs on Volvo Penta IPS pods and topped out at about 22 knots in Yachting's test.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.yachtingmagazine.com/yachts/bluegame-bgm75-power-catamaran-reviewed/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/bgm75-a-catamaran-when-it-comes-to-the-hulls"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/bgm75-a-catamaran-when-it-comes-to-the-hulls"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/bgm75-a-catamaran-when-it-comes-to-the-hulls"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/bgm75-a-catamaran-when-it-comes-to-the-hulls"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yachtingmagazine.com/yachts/bluegame-bgm75-power-catamaran-reviewed/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtingmagazine.com/yachts/bluegame-bgm75-power-catamaran-reviewed/"
+    }
+  ],
+  "notes": "Engines twin 800 hp Volvo Penta IPS1050 standard, 900 hp IPS1200 optional.",
+  "reviews": [
+    {
+      "publication": "Yachting",
+      "title": "Bluegame BGM75 Power Catamaran Reviewed",
+      "date": "2025-02-28",
+      "url": "https://www.yachtingmagazine.com/yachts/bluegame-bgm75-power-catamaran-reviewed/",
+      "summary": "Phil Draper concludes the design team got it right and that the BGM75 is a true Bluegame in build and character."
+    }
+  ],
+  "layout": {
+    "cabins": "3-4",
+    "heads": "4",
+    "berths": "3 doubles",
+    "helm": "lower standing helm and upper main helm",
+    "versions": [
+      "galley-down, 3 staterooms",
+      "galley-up, 4 staterooms"
+    ],
+    "layout_url": "https://www.yachtbuyer.com/en/bluegame/new/bgm75",
+    "layout_url_label": "YachtBuyer Bluegame BGM75 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yachtingmagazine.com/yachts/bluegame-bgm75-power-catamaran-reviewed/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.yachtingmagazine.com/yachts/bluegame-bgm75-power-catamaran-reviewed/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.yachtingmagazine.com/yachts/bluegame-bgm75-power-catamaran-reviewed/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.yachtbuyer.com/en/bluegame/new/bgm75"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.yachtbuyer.com/en/bluegame/new/bgm75"
+      }
+    ],
+    "notes": "Full-beam owner's stateroom forward; crew cabin and mess aft in the starboard hull in both versions.",
+    "layout_note": "Deck plans with standard and optional layouts; 2 more crew cabins"
+  },
+  "brand": "content/brands/bluegame-bgm.json",
+  "builder_key": "Bluegame BGM"
+}

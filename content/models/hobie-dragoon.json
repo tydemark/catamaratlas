@@ -1,0 +1,90 @@
+{
+  "name": "Hobie Dragoon",
+  "builder": "Hobie Cat Europe",
+  "designer": "Hobie Cat Europe",
+  "type": "beach",
+  "first_year": 2001,
+  "loa_m": 3.9,
+  "beam_m": 2.2,
+  "displacement_kg": 98.0,
+  "sail_area_m2": 10.96,
+  "cabins": "none",
+  "history": "Hobie Cat Europe designed the Dragoon as a youth trainer for racing sailors of about 12 to 14. It carries a twin trapeze and an optional spinnaker, and it holds World Sailing (ISAF) international class status. Class championships have drawn British, German, South African and Belgian medallists.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Dragoon"
+    },
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Dragoon"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Dragoon"
+    },
+    {
+      "field": "type",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Dragoon"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Dragoon"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Dragoon"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Dragoon"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Dragoon"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Dragoon"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Dragoon"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Hobie_Dragoon"
+    }
+  ],
+  "notes": "Length is hull length (LOH) 3.9 m. Weight is boat weight 98 kg. Sail area is 118 sq ft (main and jib) converted exactly; Wikipedia rounds it to 11.0 m2. Spinnaker adds 10.31 m2. Builder country not stated on the page.",
+  "reviews": [],
+  "builder_key": "Hobie Cat",
+  "brand": "content/brands/hobie-cat.json",
+  "commons_category": "Category:Hobie Dragoon",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Hobie_Cat_NZ7_0538_(50206292383).jpg/960px-Hobie_Cat_NZ7_0538_(50206292383).jpg",
+      "commons_file": "Hobie Cat NZ7 0538 (50206292383).jpg",
+      "width": 2636,
+      "height": 2636,
+      "credit": "Bengt Nyman from Vaxholm, Sweden",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hobie_Cat_NZ7_0538_(50206292383).jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Sailboats_%40_Internautique_de_Saint-Jorioz_%40_Sentier_des_Roseli%C3%A8res_%40_Lake_Annecy_%40_Saint-Jorioz_(50478908272).jpg/960px-Sailboats_%40_Internautique_de_Saint-Jorioz_%40_Sentier_des_Roseli%C3%A8res_%40_Lake_Annecy_%40_Saint-Jorioz_(50478908272).jpg",
+      "commons_file": "Sailboats @ Internautique de Saint-Jorioz @ Sentier des Roselières @ Lake Annecy @ Saint-Jorioz (50478908272).jpg",
+      "width": 4864,
+      "height": 3648,
+      "credit": "Guilhem Vellut from Annecy, France",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sailboats_@_Internautique_de_Saint-Jorioz_@_Sentier_des_Roselières_@_Lake_Annecy_@_Saint-Jorioz_(50478908272).jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

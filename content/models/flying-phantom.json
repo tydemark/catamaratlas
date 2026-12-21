@@ -1,0 +1,63 @@
+{
+  "name": "Flying Phantom",
+  "builder": "Phantom International",
+  "designer": "Martin Fischer",
+  "type": "beach",
+  "first_year": 2013,
+  "loa_m": 5.52,
+  "beam_m": 3.0,
+  "displacement_kg": 155.0,
+  "sail_area_m2": 23.5,
+  "cabins": "none",
+  "history": "Martin Fischer designed the Flying Phantom in 2013 as an 18 ft one-design that lifts clear of the water on curved daggerboard foils. Phantom International builds it, and it is the boat of the Red Bull Foiling Generation series.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/Flying_Phantom_(catamaran)"
+    },
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Flying_Phantom_(catamaran)"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Flying_Phantom_(catamaran)"
+    },
+    {
+      "field": "type",
+      "url": "https://en.wikipedia.org/wiki/Flying_Phantom_(catamaran)"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Flying_Phantom_(catamaran)"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Flying_Phantom_(catamaran)"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Flying_Phantom_(catamaran)"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Flying_Phantom_(catamaran)"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Flying_Phantom_(catamaran)"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/Flying_Phantom_(catamaran)"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Flying_Phantom_(catamaran)"
+    }
+  ],
+  "notes": "Length is hull length (LOH). Weight is hull weight. Sail area is main 18 m2 plus jib 5.5 m2; gennaker 24 m2.",
+  "reviews": [],
+  "builder_key": "Phantom International",
+  "brand": "content/brands/phantom-international.json"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Catana",
+  "listed": true,
+  "full_name": "Catana",
+  "found": true,
+  "country": "France",
+  "founded": 1984,
+  "status": "active",
+  "summary": "Catana was founded in 1984 at Cogolin near Saint-Tropez by engineers Jean-Pierre Prade and Thierry Goyard, and has built its performance cruising catamarans at Canet-en-Roussillon since 1997. Olivier Poncin took over in 2003 and grew it into the Catana Group, home of Bali, and the brand now continues with the Catana OC.",
+  "makes": "performance cruising sailing catamarans",
+  "sources": [
+    "https://skippers.ch/en/news/sailing-ocean/catana-group-40-years-of-catamaran-passion-109422/"
+  ],
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/THOSYMA_CATANA_catamarans_6759.jpg/960px-THOSYMA_CATANA_catamarans_6759.jpg",
+      "commons_file": "THOSYMA CATANA catamarans 6759.jpg",
+      "width": 3264,
+      "height": 2448,
+      "credit": "gillfoto",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:THOSYMA_CATANA_catamarans_6759.jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/THOSYMA_CATANA_catamarans_6755.jpg/960px-THOSYMA_CATANA_catamarans_6755.jpg",
+      "commons_file": "THOSYMA CATANA catamarans 6755.jpg",
+      "width": 2448,
+      "height": 3264,
+      "credit": "gillfoto",
+      "licence": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:THOSYMA_CATANA_catamarans_6755.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

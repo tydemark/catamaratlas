@@ -1,0 +1,105 @@
+{
+  "name": "Knysna 550",
+  "builder": "Knysna Yacht Company",
+  "builder_country": "South Africa",
+  "designer": "VDS Marine Design",
+  "type": "cruising",
+  "first_year": 2026,
+  "loa_m": 16.83,
+  "beam_m": 9.06,
+  "displacement_kg": 19600.0,
+  "sail_area_m2": 196.44,
+  "cabins": "3 or 4",
+  "history": "The 550 grows the Knysna 500 platform into a 55-footer developed with VDS Marine Design, with wave-piercing bows and 1,000 litres each of fuel and water. It launched in 2026 in Sky Lounge and Solar Explorer versions and was shortlisted for Multihull of the Year 2026.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.cruisingworld.com/?p=62298"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.cruisingworld.com/?p=62298"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.cruisingworld.com/?p=62298"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.cruisingworld.com/?p=62298"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.cruisingworld.com/?p=62298"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/knysna-yacht-company-pty-ltd/knysna-550"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/knysna-yacht-company-pty-ltd/knysna-550"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/knysna-yacht-company-pty-ltd/knysna-550"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/knysna-yacht-company-pty-ltd/knysna-550"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.cruisingworld.com/?p=62298"
+    },
+    {
+      "field": "history",
+      "url": "https://www.cruisingworld.com/?p=62298"
+    }
+  ],
+  "notes": "Sail area is mainsail 133.8 m2 plus genoa 62.64 m2. Sailboatdata lists the 550 as first built in 2021; Cruising World reports its launch in 2026. VDS Marine Design is credited as a design collaborator.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Knysna Launches 55-Foot Bluewater Catamaran",
+      "date": "2026-06-12",
+      "url": "https://www.cruisingworld.com/?p=62298",
+      "summary": "Announces the 550 with its two deck versions, en-suite cabins and Annapolis debut."
+    }
+  ],
+  "layout": {
+    "cabins": "3 or 4",
+    "heads": "3 or 4",
+    "berths": "Double en-suite cabins",
+    "helm": "raised protected helm station",
+    "versions": [
+      "550SL (sky lounge)",
+      "550SE (solar explorer)"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.cruisingworld.com/?p=62298"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.cruisingworld.com/?p=62298"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.cruisingworld.com/?p=62298"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.cruisingworld.com/?p=62298"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.knysnayachtco.com/"
+      }
+    ],
+    "notes": "Heads inferred from all cabins being en suite."
+  },
+  "brand": "content/brands/knysna.json",
+  "builder_key": "Knysna"
+}

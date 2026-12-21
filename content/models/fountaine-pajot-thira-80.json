@@ -1,0 +1,78 @@
+{
+  "name": "Fountaine Pajot Thira 80",
+  "builder": "Fountaine Pajot",
+  "builder_country": "France",
+  "designer": "Berret-Racoupeau",
+  "type": "cruising",
+  "first_year": 2024,
+  "loa_m": 23.98,
+  "beam_m": 11.09,
+  "draft_m": 2.1,
+  "sail_area_m2": 340.0,
+  "cabins": "4 in Maestro VIP; versions for 4 to 7 guest cabins",
+  "history": "The Thira 80 is a 24 m sailing yacht and the largest sailing catamaran Fountaine Pajot had built when it appeared in 2024. In 2025 the builder moved its large yachts into a separate Fountaine Pajot Yachts brand, and the Thira 80 is now sold as the FPY 80S, with a motor sister called the FPY 80.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://sailboatdata.com/sailboat/thira-80/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/sailboat/thira-80/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatdata.com/sailboat/thira-80/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailboatdata.com/sailboat/thira-80/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailboatdata.com/sailboat/thira-80/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.yachts-fountaine-pajot.com/en/yachts/fpy80s"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yachts-fountaine-pajot.com/en/yachts/fpy80s"
+    },
+    {
+      "field": "history",
+      "url": "https://figaronautisme.meteoconsult.fr/actus-nautisme-bateaux/2025-10-01/81819-fountaine-pajot-yachts-une-nouvelle-signature-haut-de-gamme-revelee-a-monaco"
+    }
+  ],
+  "notes": "The builder's Thira 80 URL now redirects to the FPY 80S page. Draft conflict: sailboatdata 2.10 m maximum, builder 1.99 m. Displacement omitted: sailboatdata lists 6,600 kg, which is not credible for a 24 m yacht, and the builder's comparison table gives 77.7 t unloaded with its other weight fields blank. Sail area is upwind (200 m2 main plus 140 m2 genoa); gennaker 300 m2. Interior by Racoupeau Design.",
+  "reviews": [],
+  "layout": {
+    "cabins": "4 in Maestro VIP (owner's suite, VIP cabin, 2 doubles); Maestro versions for 4 to 7 guests",
+    "heads": "4 in Maestro VIP",
+    "versions": [
+      "Maestro VIP, galley down: owner's suite, VIP, 2 doubles, 4 bathrooms",
+      "Maestro VIP, galley up",
+      "Maestro for 4, 5, 6 or 7 guests"
+    ],
+    "layout_url": "https://www.catamarans-fountaine-pajot.com/catamarans-a-voile/catamaran-fpy-80s/",
+    "layout_url_label": "FPY 80S (Thira 80) deck plans on catamarans-fountaine-pajot.com",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yachts-fountaine-pajot.com/en/yachts/fpy80s"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.yachts-fountaine-pajot.com/en/yachts/fpy80s"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.yachts-fountaine-pajot.com/en/yachts/fpy80s"
+      }
+    ],
+    "notes": "Galley up or galley down depending on version."
+  },
+  "builder_key": "Fountaine Pajot",
+  "brand": "content/brands/fountaine-pajot.json"
+}

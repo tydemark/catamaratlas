@@ -1,0 +1,104 @@
+{
+  "name": "Horizon PC68",
+  "builder": "Horizon Yachts",
+  "designer": "Angelo Lavranos with Horizon's in-house team",
+  "type": "power",
+  "loa_m": 20.73,
+  "beam_m": 7.47,
+  "draft_m": 1.62,
+  "displacement_kg": 50400.0,
+  "cabins": "4",
+  "history": "The PC68 sits between the PC60 and PC74 in Horizon's power catamaran range, with a hull by Angelo Lavranos and Horizon's own design team. Twin 850 hp MAN diesels give a cruise near 20 knots and roughly 1,400 nautical miles at 10 knots from 1,500 gallons of fuel. Founder Richard Ford has said production will stay low-volume to protect build quality and resale value.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.yachtbuyer.com/en/horizon/new/pc68"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.yachtbuyer.com/en/horizon/new/pc68"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.yachtbuyer.com/en/horizon/new/pc68"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.yachtbuyer.com/en/horizon/new/pc68"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.yachtbuyer.com/en/horizon/new/pc68"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.yachtbuyer.com/en/horizon/new/pc68"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yachtingmagazine.com/yachts/horizon-pc-68-reviewed/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtingmagazine.com/yachts/horizon-pc-68-reviewed/"
+    }
+  ],
+  "notes": "Displacement 50,400 kg is YachtBuyer's half-load figure; Yachting gives 111,112 lb. Draft at full load. Yachting gives beam 24 ft 6 in (7.47 m) and draft 5 ft 4 in (1.63 m). Builder country not stated on pages read.",
+  "reviews": [
+    {
+      "publication": "Yachting",
+      "title": "Horizon Power Catamarans 68 Reviewed",
+      "date": "2023-09-22",
+      "url": "https://www.yachtingmagazine.com/yachts/horizon-pc-68-reviewed/",
+      "summary": "Tom Serio finds a stable, long-range and roomy cat with flexible layouts, topping out at 24.8 knots."
+    }
+  ],
+  "layout": {
+    "cabins": "4: master to starboard, VIP to port, a twin cabin in each hull",
+    "heads": "All cabins en suite plus a flybridge day head",
+    "berths": "2 doubles, 4 singles",
+    "galley": "up",
+    "helm": "flybridge",
+    "versions": [
+      "Standard: open main-deck saloon, 4 lower cabins",
+      "Option: full-beam main-deck master",
+      "Option: 3 lower cabins",
+      "Flybridge: open or skylounge"
+    ],
+    "layout_url": "https://www.yachtbuyer.com/en/horizon/new/pc68",
+    "layout_url_label": "YachtBuyer deck plans",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yachtingmagazine.com/yachts/horizon-pc-68-reviewed/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.yachtingmagazine.com/yachts/horizon-pc-68-reviewed/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.yachtbuyer.com/en/horizon/new/pc68"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.yachtingmagazine.com/yachts/horizon-pc-68-reviewed/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.yachtingmagazine.com/yachts/horizon-pc-68-reviewed/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.yachtbuyer.com/en/horizon/new/pc68"
+      },
+      {
+        "field": "layout_url",
+        "url": "https://www.yachtbuyer.com/en/horizon/new/pc68"
+      }
+    ],
+    "notes": "Galley on the main deck forward of the saloon."
+  },
+  "builder_key": "Horizon Power Cats",
+  "brand": "content/brands/horizon-power-cats.json"
+}

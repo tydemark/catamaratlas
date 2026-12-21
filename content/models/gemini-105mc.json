@@ -1,0 +1,136 @@
+{
+  "name": "Gemini 105Mc",
+  "builder": "Performance Cruising Inc. (Gemini Catamarans)",
+  "builder_country": "United States",
+  "designer": "Tony Smith",
+  "type": "cruising",
+  "first_year": 1993,
+  "last_year": 2011,
+  "loa_m": 10.21,
+  "beam_m": 4.27,
+  "draft_m": 0.46,
+  "displacement_kg": 4218.41,
+  "sail_area_m2": 64.1,
+  "cabins": "3",
+  "history": "British-born Tony Smith and his wife Susan founded Performance Cruising in 1980, and the Gemini line began with the Phoenix after a mould fire in 1981. The Gemini 3400 of 1993 introduced a lifting rudder, was reworked as the 105M in 1995, and became the 105Mc with a taller mast, bigger main and screecher option. Its 14-foot beam lets it fit a monohull slip, and centreboards give it a very shoal draft for coastal cruising.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/gemini-105mc/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/gemini-105mc/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/gemini-105mc/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boatsailmag.com/boats/gemini-105mc/"
+    },
+    {
+      "field": "last_year",
+      "url": "https://www.boatsailmag.com/boats/gemini-105mc/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boatsailmag.com/boats/gemini-105mc/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boatsailmag.com/boats/gemini-105mc/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boatsailmag.com/boats/gemini-105mc/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boatsailmag.com/boats/gemini-105mc/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/gemini-105mc/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boatsailmag.com/boats/gemini-105mc/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/gemini-105mc/"
+    }
+  ],
+  "notes": "first_year/last_year are boatsailmag's production span for the 3400/105 family; the 'Mc' version came later than 1993. Draft is boards up (about 1.52 m boards down). Sail area is main 340 sq ft + 150% genoa 350 sq ft. Practical Sailor lists displacement as 9,600 lb.",
+  "reviews": [
+    {
+      "publication": "Practical Sailor",
+      "title": "Gemini 105Mc",
+      "date": "2003-04-10",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/gemini-105mc/",
+      "summary": "Darrell Nicholson judges the third-generation Gemini an improvement on its predecessors, crediting weight savings, the taller rig and the screecher option."
+    },
+    {
+      "publication": "Multihulls World",
+      "title": "Gemini 105 Mc: A Traditional Catamaran Design for New Times",
+      "date": "2016-12-16",
+      "url": "https://www.multihulls-world.com/review/catamaran/gemini-105-mc-a-traditional-catamaran-design-for-new-times",
+      "summary": "Pitches the boat as a cosy, sound 'sailing cottage' and good value for a couple's weekend or longer cruising; the full test is paywalled."
+    }
+  ],
+  "builder_key": "Gemini",
+  "layout": {
+    "cabins": "3 (master forward to starboard, 2 aft)",
+    "heads": "1 (forward to port)",
+    "berths": "Queen in master, double in each aft cabin, dinette converts to a double",
+    "helm": "cockpit wheel moved outboard, seat with forward view",
+    "versions": [
+      "3400 (1993)",
+      "105M",
+      "105Mc"
+    ],
+    "layout_url": "https://www.catamaransite.com/brand/gemini-105/",
+    "layout_url_label": "CatamaranSite Gemini 105 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/gemini-105mc/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/gemini-105mc/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/gemini-105mc/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/gemini-105mc/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.practical-sailor.com/sailboat-reviews/used_sailboats/gemini-105mc/"
+      }
+    ],
+    "notes": "Galley on the starboard side of the saloon with nav station to port; Practical Sailor does not say whether it is raised or sunken.",
+    "layout_note": "Page covers the Gemini 105 family, including the 105Mc"
+  },
+  "brand": "content/brands/gemini.json",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Gemini_105mc_within_Chichester_Marina_-_geograph.org.uk_-_794759.jpg",
+      "commons_file": "Gemini 105mc within Chichester Marina - geograph.org.uk - 794759.jpg",
+      "width": 640,
+      "height": 480,
+      "credit": "Basher Eyre",
+      "licence": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gemini_105mc_within_Chichester_Marina_-_geograph.org.uk_-_794759.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

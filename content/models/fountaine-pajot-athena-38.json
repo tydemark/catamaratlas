@@ -1,0 +1,59 @@
+{
+  "name": "Fountaine Pajot Athena 38",
+  "builder": "Fountaine Pajot",
+  "builder_country": "France",
+  "designer": "Joubert-Nivelt and O. Flahault Design",
+  "type": "cruising",
+  "first_year": 1994,
+  "loa_m": 11.6,
+  "beam_m": 6.3,
+  "displacement_kg": 5300.0,
+  "sail_area_m2": 85.0,
+  "history": "The Athena 38 followed the Tobago 35 from 1994 as Fountaine Pajot's mid-size cruising catamaran, designed by Joubert-Nivelt with Olivier Flahault. It carried twin 20 hp engines and a 50 m2 mainsail on a 6.3 m beam.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/fountaine-pajot/athena-38"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/builder/fountaine-pajot/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/fountaine-pajot/athena-38"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/fountaine-pajot/athena-38"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/fountaine-pajot/athena-38"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/fountaine-pajot/athena-38"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/technical-specifications/fountaine-pajot/athena-38"
+    }
+  ],
+  "notes": "Sail area is 50 m2 main plus 35 m2 jib from Multihulls World. First year is sailboatdata's first-built year. Engines 2 x 20 hp; 360 l water, 170 l fuel. Multihulls World labels displacement without saying light or loaded.",
+  "reviews": [],
+  "layout": {
+    "versions": [],
+    "layout_url": "https://www.multihulls-world.com/technical-specifications/fountaine-pajot/athena-38",
+    "layout_url_label": "Multihulls World spec page with plan",
+    "sources": [
+      {
+        "field": "layout_url",
+        "url": "https://www.multihulls-world.com/technical-specifications/fountaine-pajot/athena-38"
+      }
+    ],
+    "notes": "The spec page carries a plan image (athena38plan); cabin counts not stated in its text."
+  },
+  "builder_key": "Fountaine Pajot",
+  "brand": "content/brands/fountaine-pajot.json"
+}

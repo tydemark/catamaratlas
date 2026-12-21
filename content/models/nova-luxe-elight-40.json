@@ -1,0 +1,36 @@
+{
+  "name": "Nova Luxe Elight 40",
+  "builder": "Nova Luxe Yachts",
+  "type": "power",
+  "loa_m": 12.19,
+  "beam_m": 6.4,
+  "draft_m": 0.74,
+  "displacement_kg": 5805.98,
+  "history": "The Elight 40 is a solar-assisted electric power catamaran, shown publicly in 2020 and offered with an open nacelle for professional use or a closed nacelle for private owners. Twin motors of 15 to 60 kW run on a 48 V system with up to 6 kWp of solar on the roof.",
+  "sources": [
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/elight-40-nova-luxe-open-nacelle-for-professional-use-or-closed-nacelle-for-private-owners"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/elight-40-nova-luxe-open-nacelle-for-professional-use-or-closed-nacelle-for-private-owners"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/elight-40-nova-luxe-open-nacelle-for-professional-use-or-closed-nacelle-for-private-owners"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/elight-40-nova-luxe-open-nacelle-for-professional-use-or-closed-nacelle-for-private-owners"
+    },
+    {
+      "field": "history",
+      "url": "https://powerboat.world/news/226783/Novaluxe-Excellent-first-public-showing"
+    }
+  ],
+  "notes": "Displacement converted from 12,800 lb; the same article also gives 6.4 t, so the figure is uncertain.",
+  "reviews": [],
+  "brand": "content/brands/nova-luxe-yachts.json",
+  "builder_key": "Nova Luxe Yachts"
+}

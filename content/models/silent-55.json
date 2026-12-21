@@ -1,0 +1,84 @@
+{
+  "name": "Silent 55",
+  "builder": "Silent Yachts",
+  "designer": "Michael Köhler",
+  "type": "power",
+  "loa_m": 13.4,
+  "beam_m": 7.2,
+  "draft_m": 0.75,
+  "displacement_kg": 11000.0,
+  "cabins": "3 to 6",
+  "history": "Michael Köhler and his wife Heike spent five years and 15,000 nautical miles testing a solar electric prototype before founding Silent Yachts and building the Solarwave 46 in 2009. The Silent 55 carries about 10 kW of roof-mounted solar panels feeding a battery bank and twin electric motors, with a generator as backup. An upgraded version shown at Cannes in 2019 made 250 kW motors standard.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://boatingnz.co.nz/boat-reviews/silent-yacht-55"
+    },
+    {
+      "field": "designer",
+      "url": "https://boatingnz.co.nz/boat-reviews/silent-yacht-55"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://boatingnz.co.nz/boat-reviews/silent-yacht-55"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://boatingnz.co.nz/boat-reviews/silent-yacht-55"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://boatingnz.co.nz/boat-reviews/silent-yacht-55"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://boatingnz.co.nz/boat-reviews/silent-yacht-55"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.yachtingworld.com/boat-test/review-silent-55-solar-powered-yacht-118869"
+    },
+    {
+      "field": "history",
+      "url": "https://boatingnz.co.nz/boat-reviews/silent-yacht-55"
+    }
+  ],
+  "notes": "Conflicts: Yachting World gives beam 8.47 m and displacement 17 t; Boating NZ gives 7.2 m and 11,000 kg (condition not stated). Boating NZ figures used. Yachting World (January 2019) says the boat debuted at Cannes, which suggests 2018, but no year is stated. Builder country not stated on pages read.",
+  "reviews": [
+    {
+      "publication": "Yachting World",
+      "title": "Review: Silent 55, the extraordinary solar powered yacht",
+      "date": "2019-01-18",
+      "url": "https://www.yachtingworld.com/boat-test/review-silent-55-solar-powered-yacht-118869",
+      "summary": "Sam Fortescue trials the boat off Mallorca and details its 140 kWh battery and roughly 10 kW solar array."
+    },
+    {
+      "publication": "Boating New Zealand",
+      "title": "Silent Yacht 55",
+      "date": "2019-10-14",
+      "url": "https://boatingnz.co.nz/boat-reviews/silent-yacht-55",
+      "summary": "John Eichelsheim reviews the upgraded 2019 boat and the Köhlers' path from prototype to production."
+    }
+  ],
+  "builder_key": "Silent Yachts",
+  "layout": {
+    "cabins": "3 to 6 depending on version",
+    "heads": "4",
+    "versions": [],
+    "layout_url": "https://www.yachtbuyer.com/en-us/silent-yachts/new/silent-55",
+    "layout_url_label": "YachtBuyer Silent 55 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://boatingnz.co.nz/boat-reviews/silent-yacht-55"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.yachtbuyer.com/en-us/silent-yachts/new/silent-55"
+      }
+    ],
+    "notes": "From the existing record; no layout page could be opened this round (shared fetch budget ran out).",
+    "layout_note": "Page covers the second generation boat, 2019 to 2023"
+  },
+  "brand": "content/brands/silent-yachts.json"
+}

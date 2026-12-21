@@ -1,0 +1,120 @@
+{
+  "name": "Gemini 3000",
+  "builder": "Performance Cruising Inc.",
+  "builder_country": "United States",
+  "designer": "Ken Shaw and Tony Smith",
+  "type": "cruising",
+  "first_year": 1981,
+  "last_year": 1990,
+  "hulls_built": "153 (Gemini 31 and 3000)",
+  "loa_m": 9.3,
+  "beam_m": 4.27,
+  "draft_m": 1.45,
+  "displacement_kg": 2957.42,
+  "sail_area_m2": 39.48,
+  "cabins": "3",
+  "history": "Ken Shaw drew the original lines in 1969. After a fire destroyed his Telstar trimaran moulds in 1981, Tony Smith used old Aristocat catamaran moulds to launch the Gemini 31, and about 27 boats later lengthened it into the Gemini 3000. The line ran on through the 3200, 3400, 105M and Legacy 35, with more than 1,200 Geminis built in total.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/sailboats-21-30ft/gemini-31-3000/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/sailboats-21-30ft/gemini-31-3000/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/sailboats-21-30ft/gemini-31-3000/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/sailboats-21-30ft/gemini-31-3000/"
+    },
+    {
+      "field": "last_year",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/sailboats-21-30ft/gemini-31-3000/"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/sailboats-21-30ft/gemini-31-3000/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/sailboats-21-30ft/gemini-31-3000/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/sailboats-21-30ft/gemini-31-3000/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/sailboats-21-30ft/gemini-31-3000/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/sailboats-21-30ft/gemini-31-3000/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/sailboats-21-30ft/gemini-31-3000/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/sailboats-21-30ft/gemini-31-3000/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/sailboats-21-30ft/gemini-31-3000/"
+    }
+  ],
+  "notes": "Years and hull count cover the Gemini 31 and 3000 together; the 3000 itself followed the 31 about three years after 1981. Draft is with centreboards down (1.33 ft up). Specs as quoted from sailboatdata.com in the review.",
+  "reviews": [
+    {
+      "publication": "Practical Sailor",
+      "title": "Gemini 31/3000 Used Boat Review",
+      "date": "2026-08-19",
+      "url": "https://www.practical-sailor.com/sailboat-reviews/sailboats-21-30ft/gemini-31-3000/",
+      "summary": "Rates the Gemini a roomy, affordable coastal cruiser with good light-air speed, marked down for finish quality and limited bluewater suitability."
+    }
+  ],
+  "builder_key": "Gemini",
+  "layout": {
+    "cabins": "3 (forward double to starboard, quarter cabin in each hull)",
+    "heads": "1 with shower (port bow)",
+    "berths": "64 x 75 in double forward; 48 x 75 in bunks aft",
+    "galley": "down",
+    "helm": "bulkhead wheel under pilothouse",
+    "versions": [
+      "Several interior plans offered over the production run"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.practical-sailor.com/sailboat-reviews/sailboats-21-30ft/gemini-31-3000/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.practical-sailor.com/sailboat-reviews/sailboats-21-30ft/gemini-31-3000/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.practical-sailor.com/sailboat-reviews/sailboats-21-30ft/gemini-31-3000/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.practical-sailor.com/sailboat-reviews/sailboats-21-30ft/gemini-31-3000/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.practical-sailor.com/sailboat-reviews/sailboats-21-30ft/gemini-31-3000/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.practical-sailor.com/sailboat-reviews/sailboats-21-30ft/gemini-31-3000/"
+      }
+    ],
+    "notes": "Galley in the starboard hull; pilothouse added after hull 10. Layout described from one charter boat; plans varied."
+  },
+  "brand": "content/brands/gemini.json"
+}

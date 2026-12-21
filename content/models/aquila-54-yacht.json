@@ -1,0 +1,107 @@
+{
+  "name": "Aquila 54 Yacht",
+  "builder": "Aquila (built by Sino Eagle Group)",
+  "builder_country": "China",
+  "type": "power",
+  "loa_m": 16.51,
+  "beam_m": 7.67,
+  "draft_m": 1.37,
+  "displacement_kg": 23753.27,
+  "cabins": "3 to 5",
+  "history": "The 54 was Aquila's newest launch in 2021 and had 27 pre-sales before the first boat was delivered. It carries the brand's walk-through Portuguese bridge to the bow and offers three, four or five cabin layouts for private or charter use. Volvo Penta D6 diesels are standard, with Volvo D8 and Cummins QSB6.7 upgrades available.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://powerandmotoryacht.com/boats/review-of-the-aquila-54-power-catamaran/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.tradeaboat.com.au/news-reviews/13705-power-catamaran-review-aquila-36-sport"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://powerandmotoryacht.com/boats/review-of-the-aquila-54-power-catamaran/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://powerandmotoryacht.com/boats/review-of-the-aquila-54-power-catamaran/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://powerandmotoryacht.com/boats/review-of-the-aquila-54-power-catamaran/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://powerandmotoryacht.com/boats/review-of-the-aquila-54-power-catamaran/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://powerandmotoryacht.com/boats/review-of-the-aquila-54-power-catamaran/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtingmagazine.com/story/yachts/aquila-54-powercat-review/"
+    }
+  ],
+  "notes": "Displacement 52,367 lb converted; loading condition not stated. P&MY body text says D6 360 hp, spec list 380 hp; Yachting says 380 hp. Builder country taken from TradeABoat, which states the whole Aquila range (22 to 70 ft) comes from Sino Eagle's factory in China. Launch year not stated; P&MY 'New Boat' piece dated July 2020.",
+  "reviews": [
+    {
+      "publication": "Power & Motoryacht",
+      "title": "New Boat: Aquila 54",
+      "date": "2020-07-27",
+      "url": "https://powerandmotoryacht.com/boats/review-of-the-aquila-54-power-catamaran/",
+      "summary": "Charlie Levine introduces the 54 and its bulbous bows, forward bridge access and choice of cabin layouts."
+    },
+    {
+      "publication": "Yachting",
+      "title": "Aquila 54 Power Catamaran Review",
+      "date": "2021-07-16",
+      "url": "https://www.yachtingmagazine.com/story/yachts/aquila-54-powercat-review/",
+      "summary": "Michael Verdon runs a D8-powered boat out of Clearwater, Florida, recording 22 knots top speed and 15.5 knots cruise."
+    }
+  ],
+  "builder_key": "Aquila",
+  "layout": {
+    "cabins": "3 standard (master plus 2 doubles, all en suite); 4 or 5 optional; 1 crew cabin",
+    "heads": "3 guest heads standard (up to 5) plus 1 crew head",
+    "berths": "3 doubles standard; 6 guests standard, 10 optional",
+    "galley": "up",
+    "versions": [
+      "Standard: 3 cabins, galley up",
+      "Option: 4 cabins, galley up",
+      "Option: 4 cabins, galley down",
+      "Option: 5 cabins, galley up",
+      "Flybridge: open standard, or skylounge with or without interior stairs"
+    ],
+    "layout_url": "https://www.yachtbuyer.com/en-us/aquila/new/aquila-54",
+    "layout_url_label": "YachtBuyer deck plans",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.yachtbuyer.com/en-us/aquila/new/aquila-54"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.yachtbuyer.com/en-us/aquila/new/aquila-54"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.yachtbuyer.com/en-us/aquila/new/aquila-54"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.yachtbuyer.com/en-us/aquila/new/aquila-54"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.yachtbuyer.com/en-us/aquila/new/aquila-54"
+      },
+      {
+        "field": "layout_url",
+        "url": "https://www.yachtbuyer.com/en-us/aquila/new/aquila-54"
+      }
+    ],
+    "notes": "Galley up is the standard layout; galley down is an option. Helm position not stated on the page read."
+  },
+  "brand": "content/brands/aquila.json"
+}

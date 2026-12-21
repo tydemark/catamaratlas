@@ -1,0 +1,101 @@
+{
+  "name": "Catalac 9M",
+  "builder": "Catalac",
+  "builder_country": "United Kingdom",
+  "designer": "Tom Lack",
+  "type": "classic cruising",
+  "last_year": 1986,
+  "hulls_built": "255",
+  "loa_m": 8.92,
+  "beam_m": 4.19,
+  "draft_m": 0.76,
+  "displacement_kg": 3628.74,
+  "history": "Tom Lack set up Catalac in Christchurch, Dorset, in 1976, and the 9M (also sold as the 29 and 30) became the most successful boat in the range. It shares its hulls with the shorter 8M but adds a platform aft of the cockpit and has the range's only stepped sheerline. Valued for safety, load carrying and a sheltered steering position, it was briefly revived in the US in the 1990s as the Catalac 900.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "last_year",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+    }
+  ],
+  "notes": "last_year is when the company closed. Yachting Monthly credits the design to Tom Lack with MG Duff, gives 1971 as the design year, and lists LOA 8.81 m, beam 4.2 m, draft 0.7 m, displacement 4,410 kg. Displacement above is Wikipedia's dry weight.",
+  "reviews": [
+    {
+      "publication": "Yachting Monthly",
+      "title": "Catalac 30",
+      "date": "2009-07-09",
+      "url": "https://www.yachtingmonthly.com/?p=10021",
+      "summary": "A used-boat profile that praises the roomy, well-finished interior, big galley and easily handled small rig, and sums the boat up as a good floating home with motor-sailer performance."
+    }
+  ],
+  "builder_key": "Catalac",
+  "layout": {
+    "cabins": "Forward double (starboard hull), forward single (port hull), aft single (port hull)",
+    "heads": "1, aft starboard hull",
+    "berths": "Double forward, singles in hulls, saloon settee and table convert to a double",
+    "galley": "down",
+    "helm": "wheel in sheltered aft cockpit",
+    "versions": [],
+    "layout_url": "https://www.catamaransite.com/brand/catalac-9m/",
+    "layout_url_label": "Catamaransite Catalac 9M layouts",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.catamaransite.com/brand/catalac-9m/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.catamaransite.com/brand/catalac-9m/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.catamaransite.com/brand/catalac-9m/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.catamaransite.com/brand/catalac-9m/"
+      },
+      {
+        "field": "helm",
+        "url": "https://en.wikipedia.org/wiki/Catalac_catamarans"
+      }
+    ],
+    "notes": "Galley in the port hull. Catamaransite names John Winterbotham as designer, Wikipedia Tom Lack."
+  },
+  "brand": "content/brands/catalac.json"
+}

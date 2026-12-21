@@ -1,0 +1,116 @@
+{
+  "name": "PDQ 36",
+  "builder": "PDQ Yachts Inc.",
+  "builder_country": "Canada",
+  "designer": "Alan Slater",
+  "type": "cruising",
+  "first_year": 1991,
+  "last_year": 2003,
+  "hulls_built": "100",
+  "loa_m": 11.1,
+  "beam_m": 5.56,
+  "draft_m": 0.86,
+  "displacement_kg": 3628.74,
+  "sail_area_m2": 45.52,
+  "cabins": "2 doubles plus extra berth",
+  "history": "Built in Ontario from 1991, the PDQ 36 was a light, shoal-draft cruiser with twin outboards and twin rudders. The Mark II arrived in 1994 in Classic and Long Range Cruiser forms, the latter with inboard diesels and more tankage, and the Mark III of 1998 added an optional hard-top bimini. About 100 were built before production ended in 2003.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://sailboatdata.com/?p=66106"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boats.com/reviews/perry-design-review-pdq-36"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boats.com/reviews/perry-design-review-pdq-36"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/?p=66106"
+    },
+    {
+      "field": "last_year",
+      "url": "https://sailboatdata.com/?p=66106"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://sailboatdata.com/?p=66106"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatdata.com/?p=66106"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailboatdata.com/?p=66106"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailboatdata.com/?p=66106"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailboatdata.com/?p=66106"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailboatdata.com/?p=66106"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boats.com/reviews/perry-design-review-pdq-36"
+    },
+    {
+      "field": "history",
+      "url": "https://sailboatdata.com/?p=66106"
+    }
+  ],
+  "notes": "Designer conflict: Bob Perry credits Alan Slater; sailboatdata.com lists Ted Clements. LWL 34.33 ft. A racier tall fractional rig was also offered.",
+  "reviews": [
+    {
+      "publication": "Sailing Magazine (via boats.com)",
+      "title": "Perry Design Review: PDQ 36",
+      "date": "2000-08-28",
+      "url": "https://www.boats.com/reviews/perry-design-review-pdq-36",
+      "summary": "Bob Perry likes the balance, shoal draft and twin rudders but finds the cockpit seats too low for forward visibility."
+    }
+  ],
+  "builder_key": "PDQ Yachts",
+  "layout": {
+    "cabins": "2 double cabins forward plus extra sleeping space aft of the galley",
+    "heads": "1 (starboard hull)",
+    "berths": "2 doubles forward plus 1 extra berth to port",
+    "galley": "down",
+    "helm": "raised bulkhead helm in cockpit",
+    "versions": [],
+    "layout_url": "https://www.catamaransite.com/brand/pdq-36/",
+    "layout_url_label": "CatamaranSite PDQ 36 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boats.com/reviews/perry-design-review-pdq-36"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boats.com/reviews/perry-design-review-pdq-36"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boats.com/reviews/perry-design-review-pdq-36"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.boats.com/reviews/perry-design-review-pdq-36"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boats.com/reviews/perry-design-review-pdq-36"
+      }
+    ],
+    "notes": "Galley in the port hull; U-shaped dinette in the saloon (Bob Perry, boats.com, 2000)."
+  },
+  "brand": "content/brands/pdq-yachts.json"
+}

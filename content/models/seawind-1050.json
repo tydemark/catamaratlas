@@ -1,0 +1,54 @@
+{
+  "name": "Seawind 1050",
+  "builder": "Seawind Catamarans",
+  "builder_country": "Australia",
+  "designer": "Fortabat Yacht Design",
+  "type": "cruising",
+  "loa_m": 10.5,
+  "beam_m": 6.3,
+  "displacement_kg": 3200.0,
+  "sail_area_m2": 45.0,
+  "history": "The 1050 is a compact 10.5 m Seawind driven by a single 9.9 hp outboard. Its design is credited to Fortabat Yacht Design rather than the brand's usual in-house team.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1050"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1050"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1050"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1050"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1050"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1050"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1050"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1050"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/technical-specifications/seawind-catamarans/seawind-1050"
+    }
+  ],
+  "notes": "Only one spec sheet opened; production years and status not confirmed. Sail area is mainsail 32 m2 plus jib 13 m2; spinnaker 50 m2.",
+  "reviews": [],
+  "brand": "content/brands/seawind.json",
+  "builder_key": "Seawind"
+}

@@ -1,0 +1,70 @@
+{
+  "name": "Amaryllis",
+  "builder_country": "United States",
+  "designer": "Nathanael Greene Herreshoff",
+  "type": "historic",
+  "first_year": 1876,
+  "last_year": 1876,
+  "hulls_built": "1",
+  "loa_m": 7.57,
+  "beam_m": 4.47,
+  "draft_m": 0.51,
+  "history": "Nathanael Herreshoff's twin-hulled sloop was launched at Bristol, Rhode Island, in May 1876 and sailed through the fleet at the New York Centennial Regatta that June. A protest saw the prize handed to the second boat, and yacht clubs went on to shut catamarans out of their races for decades. Her light truss structure with flexible joints is now seen as an early blueprint for high-performance multihulls.",
+  "notes": "Builder credit conflicts between sources (Herreshoff Manufacturing Company vs. John B. Herreshoff), so builder is left null. Yachting World gives 10 m/33 ft LOA, which conflicts with the Herreshoff Catalogue's 24 ft 10 in; the catalogue figure is used. Rig recorded as gaff sloop, first rigged with a lateen sail.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://herreshoff.info/Docs/ES187601_Amaryllis.htm"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Amaryllis_(catamaran)"
+    },
+    {
+      "field": "first_year",
+      "url": "https://herreshoff.info/Docs/ES187601_Amaryllis.htm"
+    },
+    {
+      "field": "last_year",
+      "url": "https://herreshoff.info/Docs/ES187601_Amaryllis.htm"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://herreshoff.info/Docs/ES187601_Amaryllis.htm"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://herreshoff.info/Docs/ES187601_Amaryllis.htm"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://herreshoff.info/Docs/ES187601_Amaryllis.htm"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://herreshoff.info/Docs/ES187601_Amaryllis.htm"
+    },
+    {
+      "field": "history",
+      "url": "https://herreshoff.info/Docs/ES187601_Amaryllis.htm"
+    }
+  ],
+  "reviews": [
+    {
+      "publication": "Sailing World",
+      "title": "Ahead of His Time",
+      "date": "2017-04-13",
+      "url": "https://www.sailingworld.com/?p=67173",
+      "summary": "Joe Berkeley argues that Herreshoff's 1870s catamaran foreshadowed modern America's Cup multihulls in speed and structural thinking."
+    },
+    {
+      "publication": "Yachting World",
+      "title": "World's coolest yachts: Amaryllis",
+      "date": "2024-04-01",
+      "url": "https://www.yachtingworld.com/yachts-and-gear/worlds-coolest-yachts-amaryllis-151059",
+      "summary": "A short tribute nominated by designer Antoine Koch, recalling the 1876 disqualification and his sighting of the boat at the Herreshoff Museum in 2010."
+    }
+  ],
+  "builder_key": "Class rule or one-off build",
+  "brand": "content/brands/class-rule-or-one-off-build.json"
+}

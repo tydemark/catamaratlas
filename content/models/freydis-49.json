@@ -1,0 +1,76 @@
+{
+  "name": "Freydis 49",
+  "builder": "Tournier Marine",
+  "builder_country": "France",
+  "designer": "Erik Lerouge",
+  "type": "cruising",
+  "first_year": 2007,
+  "loa_m": 14.93,
+  "beam_m": 7.8,
+  "draft_m": 1.1,
+  "displacement_kg": 7500.15,
+  "sail_area_m2": 145.95,
+  "cabins": "4",
+  "history": "The Freydis 49 is the yard's offshore cruising model, a CE category A catamaran with a carbon mast and an optional daggerboard version. It followed the Freydis 43 and 46 as the line grew longer through the 2000s.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://shipyards.marinelink.com/yard/tournier-marine"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatlab.com/data_sheet/8287/0"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://nauticexpo.com/prod/tournier-marine/product-24503-375834.html"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://nauticexpo.com/prod/tournier-marine/product-24503-375834.html"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://nauticexpo.com/prod/tournier-marine/product-24503-375834.html"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailboatlab.com/data_sheet/8287/0"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailboatlab.com/data_sheet/8287/0"
+    },
+    {
+      "field": "cabins",
+      "url": "https://sailboatlab.com/data_sheet/8287/0"
+    }
+  ],
+  "notes": "Displacement converted from 16,535 lb and sail area from 1,571 sq ft (100% foretriangle plus main) on a third-party data sheet that names the builder as Divers Francais. The builder listing gives 7.5 to 8 t in cruising trim and a 0.50/2.55 m draft for the daggerboard version; 1.10 m is the fixed keel draft.",
+  "reviews": [],
+  "layout": {
+    "cabins": "4",
+    "berths": "8",
+    "versions": [
+      "Fixed keels",
+      "Daggerboards"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://sailboatlab.com/data_sheet/8287/0"
+      },
+      {
+        "field": "berths",
+        "url": "https://sailboatlab.com/data_sheet/8287/0"
+      },
+      {
+        "field": "versions",
+        "url": "https://nauticexpo.com/prod/tournier-marine/product-24503-375834.html"
+      }
+    ],
+    "notes": "Berth count from a third-party data sheet (4 cabins plus saloon, sleeps 8)."
+  },
+  "brand": "content/brands/freydis.json",
+  "builder_key": "Freydis"
+}

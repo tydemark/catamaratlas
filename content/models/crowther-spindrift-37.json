@@ -1,0 +1,60 @@
+{
+  "name": "Crowther Spindrift 37",
+  "builder": "Various, from plans",
+  "builder_country": "Australia",
+  "designer": "Lock Crowther",
+  "type": "performance cruising",
+  "first_year": 1976,
+  "loa_m": 11.43,
+  "beam_m": 6.1,
+  "draft_m": 1.42,
+  "displacement_kg": 3175.15,
+  "sail_area_m2": 84.82,
+  "history": "The Spindrift 37 is one of the cruising catamarans of Australian multihull designer Lock Crowther (1940 to 1993), who also drew the Buccaneer series. It has been built by individual builders from plans since 1976 as a fibreglass masthead sloop with twin daggerboards. Raising the boards cuts draft to about half a metre.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.keelindex.com/boat/spindrift-37-crowther"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Lock_Crowther"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.keelindex.com/boat/spindrift-37-crowther"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.keelindex.com/boat/spindrift-37-crowther"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.keelindex.com/boat/spindrift-37-crowther"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.keelindex.com/boat/spindrift-37-crowther"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.keelindex.com/boat/spindrift-37-crowther"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.keelindex.com/boat/spindrift-37-crowther"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.keelindex.com/boat/spindrift-37-crowther"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Lock_Crowther"
+    }
+  ],
+  "notes": "Draft is boards down (1.67 ft up). LWL 34 ft. Single spec source (keelindex.com). A Spindrift 40 built in Gabon in 1988 is profiled at katamarans.com.",
+  "reviews": [],
+  "builder_key": "Crowther Design",
+  "brand": "content/brands/crowther-design.json"
+}

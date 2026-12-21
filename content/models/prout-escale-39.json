@@ -1,0 +1,94 @@
+{
+  "name": "Prout Escale 39",
+  "builder": "Prout",
+  "builder_country": "United Kingdom",
+  "type": "classic cruising",
+  "first_year": 1991,
+  "loa_m": 11.89,
+  "beam_m": 5.56,
+  "draft_m": 0.99,
+  "displacement_kg": 7111.87,
+  "sail_area_m2": 66.7,
+  "cabins": "3 doubles (layouts vary)",
+  "history": "Introduced in 1991, the Escale 39 descends from a line of Prout cruisers that included the Quest, Event 34, Snowgoose and Ocean Ranger 45. It was built for bluewater cruising and passagemaking, with three double berths and a head in each hull on the reviewed boat. Owners value its seakeeping and resale value, though bridgedeck clearance is modest.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.boats.com/reviews/prout-escale-39-cruising-catamaran/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://uk.boats.com/reviews/prout-45-ocean-ranger-review/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boats.com/reviews/prout-escale-39-cruising-catamaran/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boats.com/reviews/prout-escale-39-cruising-catamaran/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boats.com/reviews/prout-escale-39-cruising-catamaran/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boats.com/reviews/prout-escale-39-cruising-catamaran/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boats.com/reviews/prout-escale-39-cruising-catamaran/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boats.com/reviews/prout-escale-39-cruising-catamaran/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boats.com/reviews/prout-escale-39-cruising-catamaran/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boats.com/reviews/prout-escale-39-cruising-catamaran/"
+    }
+  ],
+  "notes": "Sail area is main (243 sq ft) plus genoa (475 sq ft); a 125 sq ft staysail is excluded. LWL 35 ft. Review quotes water as 154 gal in the table and 170 gal in the text. Prout's UK base is from the boats.com Ocean Ranger review.",
+  "reviews": [
+    {
+      "publication": "boats.com",
+      "title": "Prout Escale 39 Cruising Catamaran",
+      "date": "2004-10-28",
+      "url": "https://www.boats.com/reviews/prout-escale-39-cruising-catamaran/",
+      "summary": "An owner's account praising the Escale 39 as a handsome bluewater cruiser that looks after its crew, with overloading and low bridgedeck clearance as the main cautions."
+    }
+  ],
+  "builder_key": "Prout",
+  "layout": {
+    "cabins": "2 or 3 cabins",
+    "heads": "2 in the owner's version",
+    "galley": "down",
+    "versions": [
+      "Owner's: large saloon, 2 cabins, 2 heads",
+      "Three-cabin"
+    ],
+    "layout_url": "https://www.catamaransite.com/brand/prout-39-escale/",
+    "layout_url_label": "Catamaransite Escale 39 layouts",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.catamaransite.com/brand/prout-39-escale/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.catamaransite.com/brand/prout-39-escale/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.catamaransite.com/brand/prout-39-escale/"
+      }
+    ],
+    "notes": "Galley in the starboard hull on some boats. Catamaransite also notes 3 or 4 standard British layouts (Manta page)."
+  },
+  "brand": "content/brands/prout.json"
+}

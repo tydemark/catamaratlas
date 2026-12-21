@@ -1,0 +1,37 @@
+{
+  "name": "Twin Vee 280 GFX",
+  "builder": "Twin Vee",
+  "builder_country": "United States",
+  "type": "power",
+  "first_year": 2021,
+  "loa_m": 8.53,
+  "beam_m": 2.9,
+  "draft_m": 0.51,
+  "history": "The 280 GFX is a 28 foot centre-console catamaran for fishing and day use, powered by twin outboards. A dual-console version of the 280 GFX was announced in January 2024.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://marineindustrynews.co.uk/?p=150532"
+    },
+    {
+      "field": "first_year",
+      "url": "https://old.itboat.com/models/14068-twin-vee-powercats-280-center-console-gfx"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://old.itboat.com/models/14068-twin-vee-powercats-280-center-console-gfx"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://old.itboat.com/models/14068-twin-vee-powercats-280-center-console-gfx"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://old.itboat.com/models/14068-twin-vee-powercats-280-center-console-gfx"
+    }
+  ],
+  "notes": "Length is listed as 8.53 m rather than a formal LOA. itboat dates the GFX version from 2021.",
+  "reviews": [],
+  "brand": "content/brands/twin-vee.json",
+  "builder_key": "Twin Vee"
+}

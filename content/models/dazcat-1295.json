@@ -1,0 +1,33 @@
+{
+  "name": "Dazcat 1295",
+  "builder": "Dazcat",
+  "builder_country": "United Kingdom",
+  "type": "performance cruising",
+  "loa_m": 12.95,
+  "beam_m": 6.6,
+  "displacement_kg": 5250.0,
+  "sail_area_m2": 90.0,
+  "history": "The Dazcat 1295 is a 13 m performance cruising catamaran from Multimarine Composites, sitting between the 1195 and 1495 in the Dazcat range.",
+  "sources": [
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/multimarine-composites/dazcat-1295"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/multimarine-composites/dazcat-1295"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/multimarine-composites/dazcat-1295"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.multihulls-world.com/technical-specifications/multimarine-composites/dazcat-1295"
+    }
+  ],
+  "notes": "Sail area is main 60 m2 plus genoa 30 m2; spinnaker 145 m2 listed separately. Country follows the existing brand record on the site; not stated on the source page.",
+  "reviews": [],
+  "brand": "content/brands/dazcat.json",
+  "builder_key": "Dazcat"
+}

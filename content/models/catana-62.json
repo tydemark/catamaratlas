@@ -1,0 +1,93 @@
+{
+  "name": "Catana 62",
+  "builder": "Catana",
+  "builder_country": "France",
+  "designer": "Catana Design Office",
+  "type": "performance cruising",
+  "first_year": 2016,
+  "loa_m": 18.68,
+  "beam_m": 9.49,
+  "draft_m": 3.75,
+  "displacement_kg": 19200.0,
+  "sail_area_m2": 203.0,
+  "cabins": "3-5",
+  "history": "The Catana 62 was drawn by Catana's own design office and first built in 2016. It steers from twin helm wheels behind an open aft cockpit, and layouts offer three to five cabins with three to five heads.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-62"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-62"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-62"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-62"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-62"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-62"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-62"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-62"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-62"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-62"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-62"
+    }
+  ],
+  "notes": "Boat-Specs gives hull length 18.68 m only, recorded as loa_m. Draft 3.75 m is the only figure, probably boards down. Light displacement. Sail area is upwind: mainsail 121 m2 plus genoa 82 m2. Boat-Specs says still in production; not checked against Catana's own site.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3 to 5",
+    "heads": "3 to 5",
+    "berths": "6 to 10",
+    "helm": "twin wheels",
+    "versions": [],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-62",
+    "layout_url_label": "Boat-Specs Catana 62 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-62"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-62"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-62"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boat-specs.com/sailing/sailboats/catana/catana-62"
+      }
+    ],
+    "notes": "Two layout drawings shown in the Boat-Specs gallery."
+  },
+  "builder_key": "Catana",
+  "brand": "content/brands/catana.json"
+}

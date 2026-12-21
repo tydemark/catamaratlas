@@ -1,0 +1,83 @@
+{
+  "name": "Leopard 38",
+  "builder": "Robertson and Caine",
+  "builder_country": "South Africa",
+  "designer": "Morrelli and Melvin",
+  "type": "cruising",
+  "first_year": 2009,
+  "last_year": 2010,
+  "loa_m": 11.43,
+  "beam_m": 6.02,
+  "draft_m": 1.12,
+  "displacement_kg": 8977.0,
+  "sail_area_m2": 92.07,
+  "history": "The Leopard 38 was a Morrelli and Melvin design that Robertson and Caine built for only two seasons, 2009 and 2010. Most went into charter, where it ran as the Sunsail 384 and the Moorings 3900.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://sailboatdata.com/sailboat/leopard-38/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailboatdata.com/builder/robertson-caine/"
+    },
+    {
+      "field": "designer",
+      "url": "https://sailboatdata.com/sailboat/leopard-38/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/sailboat/leopard-38/"
+    },
+    {
+      "field": "last_year",
+      "url": "https://sailboatdata.com/sailboat/leopard-38/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailboatdata.com/sailboat/leopard-38/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailboatdata.com/sailboat/leopard-38/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailboatdata.com/sailboat/leopard-38/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailboatdata.com/sailboat/leopard-38/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailboatdata.com/sailboat/leopard-38/"
+    },
+    {
+      "field": "history",
+      "url": "https://sailboatdata.com/sailboat/leopard-38/"
+    }
+  ],
+  "notes": "Sail area is as reported by sailboatdata.com. Charter versions: Sunsail 384 and Moorings 3900. Twin 38 hp Yanmar diesels.",
+  "reviews": [],
+  "builder_key": "Leopard",
+  "layout": {
+    "cabins": "3",
+    "berths": "6",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.theglobesailor.com/leopard-38-specifications-sm1413.html"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.theglobesailor.com/leopard-38-specifications-sm1413.html"
+      }
+    ],
+    "notes": "Charter site model page with a layout drawing; it does not state which build years the page covers.",
+    "layout_url": "https://www.theglobesailor.com/leopard-38-specifications-sm1413.html",
+    "layout_url_label": "Leopard 38 specs and layout on The Globe Sailor"
+  },
+  "brand": "content/brands/leopard.json"
+}

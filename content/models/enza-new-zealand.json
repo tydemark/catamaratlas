@@ -1,0 +1,78 @@
+{
+  "name": "ENZA New Zealand",
+  "builder": "Canadair",
+  "builder_country": "Canada",
+  "designer": "Nigel Irens (redesign by Adrian Thomson)",
+  "type": "racing",
+  "first_year": 1983,
+  "hulls_built": "1",
+  "loa_m": 30.5,
+  "beam_m": 12.8,
+  "draft_m": 3.0,
+  "displacement_kg": 14500.0,
+  "sail_area_m2": 300.0,
+  "cabins": "none",
+  "history": "Canadair built this Nigel Irens catamaran in 1983 as Formule TAG. Renamed ENZA New Zealand, it took the Jules Verne Trophy in 1994 under Peter Blake and Robin Knox-Johnston in 74 days, 22 hours and 17 minutes. Later names included Royal & SunAlliance, Team Legato and Daedalus, and in 2017 it was rebuilt as the hydrogen-powered Energy Observer.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://en.wikipedia.org/wiki/ENZA_New_Zealand"
+    },
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/ENZA_New_Zealand"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/ENZA_New_Zealand"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/ENZA_New_Zealand"
+    },
+    {
+      "field": "type",
+      "url": "https://en.wikipedia.org/wiki/ENZA_New_Zealand"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/ENZA_New_Zealand"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/ENZA_New_Zealand"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/ENZA_New_Zealand"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/ENZA_New_Zealand"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/ENZA_New_Zealand"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/ENZA_New_Zealand"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/ENZA_New_Zealand"
+    },
+    {
+      "field": "cabins",
+      "url": "https://en.wikipedia.org/wiki/ENZA_New_Zealand"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/ENZA_New_Zealand"
+    }
+  ],
+  "notes": "Figures are from Wikipedia's current infobox; LOA reflects lengthening to 100 ft in 2000, so it was shorter as ENZA in 1994. Sail area is upwind; downwind 534 m2.",
+  "reviews": [],
+  "builder_key": "Canadair",
+  "brand": "content/brands/canadair.json"
+}

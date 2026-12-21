@@ -1,0 +1,41 @@
+{
+  "name": "PDQ MV34",
+  "builder": "PDQ Yachts",
+  "builder_country": "Canada",
+  "designer": "PDQ Yachts",
+  "type": "power",
+  "loa_m": 10.54,
+  "beam_m": 4.9,
+  "displacement_kg": 4500.0,
+  "history": "The MV34 was the power catamaran from PDQ Yachts, the Canadian builder better known for the PDQ 32 and 36 sailing cats. It was drawn in-house and runs on two 55 hp engines.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/technical-specifications/pdq-yachts-inc/pdq-mv-34"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/technical-specifications/pdq-yachts-inc/pdq-mv-34"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/technical-specifications/pdq-yachts-inc/pdq-mv-34"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/pdq-yachts-inc/pdq-mv-34"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/pdq-yachts-inc/pdq-mv-34"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.multihulls-world.com/technical-specifications/pdq-yachts-inc/pdq-mv-34"
+    }
+  ],
+  "notes": "Listed for the requested PDQ 34; the PDQ 34 is this power model. Engines 2 x 55 hp per Multihulls World.",
+  "reviews": [],
+  "builder_key": "PDQ Yachts",
+  "brand": "content/brands/pdq-yachts.json"
+}

@@ -1,0 +1,100 @@
+{
+  "name": "Hobie 16",
+  "builder": "Hobie Cat",
+  "builder_country": "United States; France",
+  "designer": "Hobie Alter, Phil Edwards",
+  "type": "beach",
+  "first_year": 1970,
+  "hulls_built": "135000",
+  "loa_m": 5.05,
+  "beam_m": 2.41,
+  "draft_m": 0.25,
+  "displacement_kg": 145.0,
+  "sail_area_m2": 20.0,
+  "history": "Hobie Alter's 16-footer arrived at the start of the 1970s and did more than any other boat to popularise the beach cat. Its asymmetric hulls track without daggerboards, so the boat can be sailed straight onto the sand. With more than 135,000 built, it ranks as the second-largest sailing fleet in the world.",
+  "notes": "Wikipedia infobox gives 1970; body text says introduced 1971. Draft is rudders up. Weight is hull weight. hulls_built is 'over 135,000'. Crew 1 to 4.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Hobie_16"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Hobie_16"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Hobie_16"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Hobie_16"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/Hobie_16"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Hobie_16"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Hobie_16"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Hobie_16"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Hobie_16"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Hobie_16"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Hobie_16"
+    }
+  ],
+  "reviews": [
+    {
+      "publication": "Scuttlebutt Sailing News",
+      "title": "Hobie 16: Still delivering a 'Hobie Day'",
+      "date": "2022-09-14",
+      "url": "https://sailingscuttlebutt.com/?p=115212",
+      "summary": "Ahead of the 2022 Worlds on the Costa Brava, the piece credits the Hobie 16 with introducing generations to sailing through a relaxed, welcoming class culture."
+    }
+  ],
+  "builder_key": "Hobie Cat",
+  "brand": "content/brands/hobie-cat.json",
+  "commons_category": "Category:Hobie 16",
+  "photos": [
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/100_5142_(634083643).jpg/960px-100_5142_(634083643).jpg",
+      "commons_file": "100 5142 (634083643).jpg",
+      "width": 2304,
+      "height": 1728,
+      "credit": "diluvi.com Anna i Adria",
+      "licence": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:100_5142_(634083643).jpg",
+      "fit": "auto",
+      "focus": "center"
+    },
+    {
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Catamarans,_La_Haule,_J%C3%A8rri.jpg/960px-Catamarans,_La_Haule,_J%C3%A8rri.jpg",
+      "commons_file": "Catamarans, La Haule, Jèrri.jpg",
+      "width": 1501,
+      "height": 1110,
+      "credit": "Man vyi",
+      "licence": "Public domain",
+      "licence_url": "",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Catamarans,_La_Haule,_Jèrri.jpg",
+      "fit": "auto",
+      "focus": "center"
+    }
+  ]
+}

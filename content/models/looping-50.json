@@ -1,0 +1,89 @@
+{
+  "name": "Looping 50",
+  "builder": "Looping (Patrick Lüscher designs)",
+  "builder_country": "France",
+  "designer": "Patrick Lüscher",
+  "type": "performance cruising",
+  "loa_m": 15.2,
+  "beam_m": 8.0,
+  "draft_m": 1.2,
+  "displacement_kg": 7500.0,
+  "sail_area_m2": 102.0,
+  "cabins": "4 doubles (typical)",
+  "history": "The Looping 50 is a light, fast cruising catamaran usually built as a custom one-off by a partner yard or an experienced amateur, so fit-out varies from boat to boat. The Aquablue version tested by Multihulls World carries an unconventional rig and is aimed at sailors planning demanding ocean projects.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.katamarans.com/looping-50/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.katamarans.com/looping-50/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.katamarans.com/looping-50/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.katamarans.com/looping-50/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.katamarans.com/looping-50/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.katamarans.com/looping-50/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.katamarans.com/looping-50/"
+    },
+    {
+      "field": "history",
+      "url": "https://multihulls-world.com/review/catamaran/looping-50-aquablue-version-a-revolutionary-rig-for-an-ocean-cruising-catamaran"
+    }
+  ],
+  "notes": "Displacement is light ship. Sail area is mainsail 70 m2 plus self-tacking jib 32 m2; gennaker 90 m2 not included. Katamarans.com gives beam as 8 m but pairs it with 15 ft, which does not match; 8 m kept, needs checking against a second source.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Looping 50' Aquablue Version",
+      "url": "https://multihulls-world.com/review/catamaran/looping-50-aquablue-version-a-revolutionary-rig-for-an-ocean-cruising-catamaran",
+      "summary": "A sea test of the Aquablue version that credits Lüscher as a rigorous and inventive architect and explains why experienced sailors pick Loopings for demanding voyages (full text behind a paywall)."
+    }
+  ],
+  "layout": {
+    "cabins": "4",
+    "heads": "2",
+    "berths": "4 doubles",
+    "galley": "up",
+    "versions": [
+      "Aquablue"
+    ],
+    "layout_url": "https://www.catamaransite.com/brand/looping-50/",
+    "layout_url_label": "CatamaranSite Looping 50 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.katamarans.com/looping-50/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.katamarans.com/looping-50/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.katamarans.com/looping-50/"
+      },
+      {
+        "field": "versions",
+        "url": "https://multihulls-world.com/review/catamaran/looping-50-aquablue-version-a-revolutionary-rig-for-an-ocean-cruising-catamaran"
+      }
+    ],
+    "notes": "Typical layout only, as most boats are custom. Galley usually on the starboard side of the saloon facing aft, opening to the cockpit through a sliding window."
+  },
+  "brand": "content/brands/looping.json",
+  "builder_key": "Looping"
+}

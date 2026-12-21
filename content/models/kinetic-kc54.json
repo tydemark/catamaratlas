@@ -1,0 +1,107 @@
+{
+  "name": "Kinetic KC54",
+  "builder": "Kinetic Catamarans",
+  "builder_country": "South Africa",
+  "designer": "Simonis Voogd Yacht Design",
+  "type": "performance cruising",
+  "first_year": 2021,
+  "loa_m": 16.51,
+  "beam_m": 8.43,
+  "draft_m": 3.2,
+  "displacement_kg": 16249.95,
+  "sail_area_m2": 147.99,
+  "cabins": "3 or 4",
+  "history": "Kinetic Catamarans is an American-owned builder working in Knysna, South Africa, which launched its first model, a 62-footer, in 2019. The KC54 followed as a smaller Simonis Voogd design with luxury fit-out and daggerboards, and Sail named it Best Large Multihull in its 2022 Best Boats.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://sailmagazine.com/multihulls/multihull-review-kinetic-54/"
+    },
+    {
+      "field": "builder",
+      "url": "https://sailmagazine.com/multihulls/multihull-review-kinetic-54/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://sailmagazine.com/multihulls/multihull-review-kinetic-54/"
+    },
+    {
+      "field": "designer",
+      "url": "https://sailmagazine.com/multihulls/multihull-review-kinetic-54/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/models/12551-kc54"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailmagazine.com/multihulls/multihull-review-kinetic-54/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailmagazine.com/multihulls/multihull-review-kinetic-54/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailmagazine.com/multihulls/multihull-review-kinetic-54/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailmagazine.com/multihulls/multihull-review-kinetic-54/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailmagazine.com/multihulls/multihull-review-kinetic-54/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://sailmagazine.com/multihulls/multihull-review-kinetic-54/"
+    },
+    {
+      "field": "history",
+      "url": "https://sailmagazine.com/multihulls/multihull-review-kinetic-54/"
+    }
+  ],
+  "notes": "Converted from Sail imperial figures: LOA 54 ft 2 in, beam 27 ft 8 in, draft 10 ft 6 in boards down (4 ft 6 in boards up), light-ship displacement 35,825 lb, sail area 1,593 sq ft. itboat lists the builder country as United States and full-load displacement as 22 t; builder country here is the build location.",
+  "reviews": [
+    {
+      "publication": "Sail",
+      "title": "Multihull Review: Kinetic 54",
+      "date": "2022-07-13",
+      "url": "https://sailmagazine.com/multihulls/multihull-review-kinetic-54/",
+      "summary": "Charles J. Doane finds it a well-thought-out luxury performance cat that hit 14 knots in about 10 knots of breeze."
+    }
+  ],
+  "builder_key": "Kinetic",
+  "layout": {
+    "cabins": "3 or 4",
+    "berths": "Forward berths athwartships in both versions",
+    "helm": "forward in the nacelle",
+    "versions": [
+      "3-cabin",
+      "4-cabin",
+      "Standard rig",
+      "Performance rig"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.multihulls-world.com/news-catamaran-trimaran/kc54-speed-comfort-and-easy-handling"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.multihulls-world.com/news-catamaran-trimaran/kc54-speed-comfort-and-easy-handling"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.multihulls-world.com/news-catamaran-trimaran/kc54-speed-comfort-and-easy-handling"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.multihulls-world.com/news-catamaran-trimaran/kc54-speed-comfort-and-easy-handling"
+      }
+    ],
+    "notes": "Sail handling in a forward cockpit; aft cockpit kept clear (Multihulls World, April 2020)."
+  },
+  "brand": "content/brands/kinetic.json"
+}

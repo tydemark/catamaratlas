@@ -1,0 +1,33 @@
+{
+  "name": "Hudson Powercat HPC 52",
+  "builder": "Hudson Powercats",
+  "builder_country": "China",
+  "designer": "Bill Dixon",
+  "type": "power",
+  "loa_m": 15.31,
+  "beam_m": 6.83,
+  "draft_m": 1.3,
+  "history": "The HPC 52 is a 15.3 m power catamaran from the Hudson Powercat range, designed by Bill Dixon. It shares its beam with the smaller HPC 48 on a longer hull.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://imgs.yachthub.com/1/7/2/3/0/3/hpc-brochure-2018.08.29-web.pdf"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://imgs.yachthub.com/1/7/2/3/0/3/hpc-brochure-2018.08.29-web.pdf"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://imgs.yachthub.com/1/7/2/3/0/3/hpc-brochure-2018.08.29-web.pdf"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://imgs.yachthub.com/1/7/2/3/0/3/hpc-brochure-2018.08.29-web.pdf"
+    }
+  ],
+  "notes": "Figures from a 2018 Hudson Powercat brochure. Country follows the existing brand record on the site; not stated on the source page.",
+  "reviews": [],
+  "brand": "content/brands/hudson-powercats.json",
+  "builder_key": "Hudson Powercats"
+}

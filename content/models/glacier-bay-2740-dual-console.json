@@ -1,0 +1,43 @@
+{
+  "name": "Glacier Bay 2740 Dual Console",
+  "builder": "Glacier Bay",
+  "builder_country": "United States",
+  "type": "power",
+  "first_year": 2011,
+  "last_year": 2017,
+  "loa_m": 8.23,
+  "beam_m": 2.67,
+  "draft_m": 0.51,
+  "displacement_kg": 3130.0,
+  "history": "The 2740 dual console is a 27 foot power catamaran built from 2011 to 2017 on a semi-displacement twin hull. It has a walk-in console with a head and a bow fishing area, and runs on twin outboards.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/2740-dual-console-2011-17"
+    },
+    {
+      "field": "last_year",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/2740-dual-console-2011-17"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/2740-dual-console-2011-17"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/2740-dual-console-2011-17"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/2740-dual-console-2011-17"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.hmy.com/yachting/powerboat-guide/glacier-bay/2740-dual-console-2011-17"
+    }
+  ],
+  "notes": "Weight is the listed dry weight of 6,900 lb. Also sold as the 2740 Renegade. Country follows the existing brand record on the site; not stated on the source page.",
+  "reviews": [],
+  "brand": "content/brands/glacier-bay.json",
+  "builder_key": "Glacier Bay"
+}

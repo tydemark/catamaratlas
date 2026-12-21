@@ -1,0 +1,83 @@
+{
+  "name": "Black Pepper Code C.69",
+  "builder": "Black Pepper Yachts",
+  "builder_country": "France",
+  "designer": "F. Pérus and R. Scolari (naval architects); Yacht Design Collective (design)",
+  "type": "performance cruising",
+  "first_year": 2025,
+  "loa_m": 21.1,
+  "beam_m": 9.5,
+  "draft_m": 1.2,
+  "displacement_kg": 25000.0,
+  "sail_area_m2": 210.0,
+  "cabins": "3-4 plus crew",
+  "history": "The C.69 is the smaller of Black Pepper's two catamarans, an infused full-carbon cruiser launched in 2025 for fast, refined ocean passages. Standard layout has a master cabin, three doubles and two crew berths.",
+  "sources": [
+    {
+      "field": "designer",
+      "url": "https://www.blackpepper.fr/wp-content/uploads/2026/04/BPY-Catamarans-range-0426_BD.pdf"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.blackpepper.fr/wp-content/uploads/2026/04/BPY-Catamarans-range-0426_BD.pdf"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.blackpepper.fr/wp-content/uploads/2026/04/BPY-Catamarans-range-0426_BD.pdf"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.blackpepper.fr/wp-content/uploads/2026/04/BPY-Catamarans-range-0426_BD.pdf"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.blackpepper.fr/wp-content/uploads/2026/04/BPY-Catamarans-range-0426_BD.pdf"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.blackpepper.fr/wp-content/uploads/2026/04/BPY-Catamarans-range-0426_BD.pdf"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.blackpepper.fr/wp-content/uploads/2026/04/BPY-Catamarans-range-0426_BD.pdf"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.blackpepper.fr/wp-content/uploads/2026/04/BPY-Catamarans-range-0426_BD.pdf"
+    },
+    {
+      "field": "history",
+      "url": "https://www.blackpepper.fr/wp-content/uploads/2026/04/BPY-Catamarans-range-0426_BD.pdf"
+    }
+  ],
+  "notes": "Draft boards up; 3.80 m boards down. Sail area 210 m2 upwind, 410 m2 downwind.",
+  "reviews": [],
+  "layout": {
+    "cabins": "4 plus crew",
+    "heads": "4",
+    "berths": "8",
+    "versions": [
+      "master plus 3 doubles plus 2 crew berths",
+      "3 or 4 cabins plus crew"
+    ],
+    "layout_url": "https://yachtway.com/models/black-pepper-code-c69/",
+    "layout_url_label": "YachtWay Black Pepper Code C.69 model page",
+    "sources": [
+      {
+        "field": "versions",
+        "url": "https://www.blackpepper.fr/wp-content/uploads/2026/04/BPY-Catamarans-range-0426_BD.pdf"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtway.com/models/black-pepper-code-c69/"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/models/black-pepper-code-c69/"
+      }
+    ],
+    "notes": "Model page has a deck layout section with one accommodation drawing."
+  },
+  "brand": "content/brands/black-pepper.json",
+  "builder_key": "Black Pepper"
+}

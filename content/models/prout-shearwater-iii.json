@@ -1,0 +1,65 @@
+{
+  "name": "Prout Shearwater III",
+  "builder": "G. Prout & Sons; Fairey Marine",
+  "builder_country": "United Kingdom",
+  "designer": "Francis & Roland Prout",
+  "type": "beach",
+  "first_year": 1956,
+  "hulls_built": "2000",
+  "loa_m": 5.03,
+  "beam_m": 2.29,
+  "draft_m": 0.91,
+  "displacement_kg": 120.0,
+  "sail_area_m2": 14.86,
+  "history": "Olympic canoeists Francis and Roland Prout began by lashing two kayaks together under a sail, then refined the idea into the Shearwater at the family boatyard on Canvey Island, Essex. The Shearwater III of 1956 was first sold as a kit, and the National Maritime Museum calls it the world's first production catamaran. It still races as a restricted development class with regular national championship fleets.",
+  "notes": "hulls_built is 'more than 2,000'. LOA is hull length (LOH). Draft 0.91 m is with boards down; 0.18 m boards up. Sail area is upwind. last_year unknown.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://en.wikipedia.org/wiki/Shearwater_III"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Shearwater_III"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Shearwater_III"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/Shearwater_III"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://en.wikipedia.org/wiki/Shearwater_III"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Shearwater_III"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Shearwater_III"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://en.wikipedia.org/wiki/Shearwater_III"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Shearwater_III"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Shearwater_III"
+    },
+    {
+      "field": "history",
+      "url": "https://en.wikipedia.org/wiki/Shearwater_III"
+    }
+  ],
+  "reviews": [],
+  "builder_key": "Prout",
+  "brand": "content/brands/prout.json"
+}

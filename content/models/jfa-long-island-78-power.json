@@ -1,0 +1,97 @@
+{
+  "name": "JFA Long Island 78 Power",
+  "builder": "JFA Yachts",
+  "builder_country": "France",
+  "designer": "Marc Lombard Design Group",
+  "type": "power",
+  "first_year": 2021,
+  "loa_m": 23.72,
+  "beam_m": 11.17,
+  "draft_m": 1.24,
+  "displacement_kg": 54000.0,
+  "cabins": "5",
+  "history": "The first Long Island 78 Power, 4Ever, was delivered in early 2021 and left Concarneau for a Mediterranean, Caribbean and Pacific itinerary. It pairs aluminium hulls with twin 500 hp engines for a range of more than 3,000 nautical miles at 8 knots.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-78-motor-yacht/"
+    },
+    {
+      "field": "builder",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-78-motor-yacht/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-78-motor-yacht/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-78-motor-yacht/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boatinternational.com/yachts/news/jfa-yachts-long-island-78-powercat-under-construction--36801"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-78-motor-yacht/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-78-motor-yacht/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-78-motor-yacht/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-78-motor-yacht/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boatinternational.com/yachts/news/jfa-yachts-long-island-78-powercat-under-construction--36801"
+    },
+    {
+      "field": "history",
+      "url": "https://www.boatinternational.com/yachts/news/jfa-yachts-long-island-78-powercat-under-construction--36801"
+    }
+  ],
+  "notes": "Light displacement. Boat International counts five staterooms including the owner's suite; the builder page describes five guest cabins plus the suite. Range given as 3,200 nm (builder) and 3,400 nm (Boat International).",
+  "reviews": [
+    {
+      "publication": "Boat International",
+      "title": "JFA Yachts Long Island 78 powercat 4Ever delivered",
+      "date": "2021-02-23",
+      "url": "https://www.boatinternational.com/yachts/news/jfa-yachts-long-island-78-powercat-under-construction--36801",
+      "summary": "Reports the delivery of the first 78 Power, a five-stateroom aluminium cat with a seawater pool and hydraulic tender platform."
+    }
+  ],
+  "layout": {
+    "cabins": "5",
+    "berths": "Owner's suite and one guest cabin in the port hull, three cabins in the starboard hull",
+    "galley": "up",
+    "helm": "enclosed flybridge wheelhouse",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boatinternational.com/yachts/news/jfa-yachts-long-island-78-powercat-under-construction--36801"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boatinternational.com/yachts/news/jfa-yachts-long-island-78-powercat-under-construction--36801"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-78-motor-yacht/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.jfa-yachts.com/fr/Yachts/long-island-78-motor-yacht/"
+      }
+    ]
+  },
+  "brand": "content/brands/jfa-yachts.json",
+  "builder_key": "JFA Yachts"
+}

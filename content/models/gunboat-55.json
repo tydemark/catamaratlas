@@ -1,0 +1,85 @@
+{
+  "name": "Gunboat 55",
+  "builder": "Gunboat",
+  "builder_country": "United States",
+  "designer": "Nigel Irens",
+  "type": "performance cruising",
+  "loa_m": 17.35,
+  "beam_m": 7.62,
+  "draft_m": 2.79,
+  "displacement_kg": 12500.1,
+  "sail_area_m2": 191.01,
+  "cabins": "2 or 3",
+  "history": "The 55 was the first Gunboat built in the company's own North Carolina yard, after its early boats came from South Africa. Designed by Nigel Irens as a semi-custom, all-carbon cruiser with a central helm, it sold 15 boats before the first hulls were built and was priced at around US$2 million.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://sailmagazine.com/boats/boat-review-gunboat-55-2/"
+    },
+    {
+      "field": "builder",
+      "url": "https://sailmagazine.com/boats/boat-review-gunboat-55-2/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/gunboat-55-boat-test-is-this-the-coolest-boat-in-the-caribbean"
+    },
+    {
+      "field": "designer",
+      "url": "https://sailmagazine.com/boats/boat-review-gunboat-55-2/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://sailmagazine.com/boats/boat-review-gunboat-55-2/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://sailmagazine.com/boats/boat-review-gunboat-55-2/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://sailmagazine.com/boats/boat-review-gunboat-55-2/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://sailmagazine.com/boats/boat-review-gunboat-55-2/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://sailmagazine.com/boats/boat-review-gunboat-55-2/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://sailmagazine.com/boats/boat-review-gunboat-55-2/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/gunboat-55-boat-test-is-this-the-coolest-boat-in-the-caribbean"
+    }
+  ],
+  "notes": "Converted from Sail imperial figures: LOA 56 ft 11 in, beam 25 ft, draft 9 ft 2 in boards down (2 ft boards up), light-ship displacement 27,558 lb, sail area 2,056 sq ft. Cabins: two queen staterooms, with the aft cabin optional as a third stateroom or office.",
+  "reviews": [
+    {
+      "publication": "Yachting World",
+      "title": "Gunboat 55 boat test: is this the coolest boat in the Caribbean?",
+      "date": "2015-07-01",
+      "url": "https://www.yachtingworld.com/reviews/boat-tests/gunboat-55-boat-test-is-this-the-coolest-boat-in-the-caribbean",
+      "summary": "Toby Hodges rates it the most impressive boat of his trip, steady at 15 to 20 knots on a reach but demanding respect for its power."
+    },
+    {
+      "publication": "Sail",
+      "title": "Boat Review: Gunboat 55",
+      "date": "2015-09-01",
+      "url": "https://sailmagazine.com/boats/boat-review-gunboat-55-2/",
+      "summary": "Peter Nielsen calls it the yardstick for its class, praising the build, central helm and nimble light-air speed."
+    }
+  ],
+  "builder_key": "Gunboat",
+  "layout": {
+    "versions": [],
+    "sources": [],
+    "layout_url": "https://www.catamaransite.com/brand/gunboat-55/",
+    "layout_url_label": "CatamaranSite Gunboat 55 page"
+  },
+  "brand": "content/brands/gunboat.json"
+}

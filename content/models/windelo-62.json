@@ -1,0 +1,61 @@
+{
+  "name": "Windelo 62",
+  "builder": "Windelo",
+  "builder_country": "France",
+  "type": "performance cruising",
+  "loa_m": 18.88,
+  "beam_m": 9.48,
+  "draft_m": 1.35,
+  "displacement_kg": 20400.0,
+  "sail_area_m2": 210.0,
+  "cabins": "up to 5",
+  "history": "The 62 is Windelo's largest model, with twin 45 kW electric motors, a diesel generator and room for up to five cabins plus a skipper. It is offered as Adventure and Yachting, with a 63 Sport version listed.",
+  "sources": [
+    {
+      "field": "loa_m",
+      "url": "https://www.windelo-catamaran.com/en/windelo-62/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.windelo-catamaran.com/en/windelo-62/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.windelo-catamaran.com/en/windelo-62/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.windelo-catamaran.com/en/windelo-62/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.windelo-catamaran.com/en/windelo-62/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.windelo-catamaran.com/en/windelo-62/"
+    }
+  ],
+  "notes": "Draft 1.35 m boards up, 3.00 m down. Displacement is indicative base weight. Sail area is mainsail 144 m2 plus Solent 66 m2, summed. Five-cabin layout only with the J-shaped galley. A Windelo 58 also exists.",
+  "reviews": [],
+  "layout": {
+    "cabins": "up to 5 plus skipper",
+    "versions": [
+      "Adventure",
+      "Yachting",
+      "63 Sport"
+    ],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.windelo-catamaran.com/en/windelo-62/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.windelo-catamaran.com/en/windelo-62/"
+      }
+    ]
+  },
+  "brand": "content/brands/windelo.json",
+  "builder_key": "Windelo"
+}

@@ -1,0 +1,109 @@
+{
+  "name": "Fountaine Pajot Alegria 67",
+  "builder": "Fountaine Pajot",
+  "builder_country": "France",
+  "designer": "Berret Racoupeau Yachts Design",
+  "type": "cruising",
+  "first_year": 2018,
+  "loa_m": 20.36,
+  "beam_m": 9.84,
+  "draft_m": 1.7,
+  "displacement_kg": 35000.0,
+  "sail_area_m2": 230.0,
+  "cabins": "4-8",
+  "history": "The Alegria 67 became the flagship of the Fountaine Pajot sailing range in 2018 and was shown at the Miami International Boat Show in 2019. It was named Multihull of the Year in the over 50 feet category for 2019.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/alegria-67"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/alegria-67"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/alegria-67"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/alegria-67"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/alegria-67"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/alegria-67"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/alegria-67"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/alegria-67"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/alegria-67"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/alegria-67"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/review/catamaran/alegria-67-uncompromising-luxury"
+    }
+  ],
+  "notes": "Displacement is light (MLC). Sail area is upwind main (130 m2) plus genoa (100 m2). Award per boat-specs.com.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Alegria 67: Uncompromising luxury",
+      "date": "2020-03-20",
+      "url": "https://www.multihulls-world.com/review/catamaran/alegria-67-uncompromising-luxury",
+      "summary": "The flagship is presented as easy to sail and fitted out for the most demanding guests."
+    }
+  ],
+  "builder_key": "Fountaine Pajot",
+  "layout": {
+    "cabins": "5 or 6",
+    "heads": "One en suite per cabin",
+    "berths": "8 to 16",
+    "helm": "twin steering stations with a lounge deck aft",
+    "versions": [
+      "Maestro: master suite plus 4 double guest cabins, all en suite",
+      "Charter: 6 doubles, or 5 doubles and 1 twin, all en suite",
+      "Galley on the main level or below deck in either version"
+    ],
+    "layout_url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/alegria-67",
+    "layout_url_label": "Boat-Specs Fountaine Pajot Alegria 67 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boatingnz.co.nz/boats-for-sale/fountaine-pajot-sailing-catamarans-alegria-67/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boatingnz.co.nz/boats-for-sale/fountaine-pajot-sailing-catamarans-alegria-67/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.boatingnz.co.nz/boats-for-sale/fountaine-pajot-sailing-catamarans-alegria-67/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.boatingnz.co.nz/boats-for-sale/fountaine-pajot-sailing-catamarans-alegria-67/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boat-specs.com/sailing/sailboats/fountaine-pajot/alegria-67"
+      }
+    ],
+    "notes": "From a Boating New Zealand boats-for-sale page, which shows no plan. Galley position is optional (main level or below), so galley is left blank."
+  },
+  "brand": "content/brands/fountaine-pajot.json"
+}

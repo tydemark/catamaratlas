@@ -1,0 +1,119 @@
+{
+  "name": "Leopard 46 (2006)",
+  "builder": "Robertson and Caine",
+  "builder_country": "South Africa",
+  "designer": "Morrelli and Melvin",
+  "type": "cruising",
+  "first_year": 2006,
+  "loa_m": 14.12,
+  "beam_m": 7.57,
+  "draft_m": 1.35,
+  "displacement_kg": 10980.0,
+  "sail_area_m2": 93.9,
+  "cabins": "3-4",
+  "history": "The first Leopard 46 was drawn by Gino Morrelli and Pete Melvin and launched in 2006, with a pronounced longitudinal step along each hull to keep the waterline slim while widening the accommodation above. It was sold to owners and into charter as the Moorings 4600, and was later replaced by the Leopard 48. Cruising World found it close to wind speed in light air, quick for a cruising cat of its day.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.cruisingworld.com/sailboats/leopard-46-leap-leisure/"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.cruisingworld.com/sailboats/leopard-46-leap-leisure/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.cruisingworld.com/sailboats/leopard-46-leap-leisure/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.multihulls-world.com/review/catamaran/leopard-46-stepped-hulls-for-speed-and-comfort"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.cruisingworld.com/sailboats/leopard-46-leap-leisure/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.cruisingworld.com/sailboats/leopard-46-leap-leisure/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.cruisingworld.com/sailboats/leopard-46-leap-leisure/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.cruisingworld.com/sailboats/leopard-46-leap-leisure/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.cruisingworld.com/sailboats/leopard-46-leap-leisure/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.cruisingworld.com/sailboats/leopard-46-leap-leisure/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/review/catamaran/leopard-46-stepped-hulls-for-speed-and-comfort"
+    }
+  ],
+  "notes": "Name disambiguated from the existing atlas entry 'Leopard 46' (2024 design). Metric figures as printed by Cruising World. The 93.9 m2 sail area looks low; listingsport's Moorings 4600 page gives 1,400 sq ft (130.06 m2) and 27,850 lb displacement, which may reflect a different measure or loaded weight. The Leopard 48 replacement link comes from the atlas's existing Leopard 48 record.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Leopard 46",
+      "date": "2007-08-10",
+      "url": "https://www.cruisingworld.com/sailboats/leopard-46-leap-leisure/",
+      "summary": "Two testers found the slim hulls quick in light air and the owner's layout very comfortable, while noting the boat's high price."
+    },
+    {
+      "publication": "Multihulls World",
+      "title": "Leopard 46: stepped hulls for speed and comfort",
+      "url": "https://www.multihulls-world.com/review/catamaran/leopard-46-stepped-hulls-for-speed-and-comfort",
+      "summary": "A secondhand test that explains how the stepped hulls cut wetted surface and slapping at anchor, and how short rudders and stub keels protect the boat."
+    }
+  ],
+  "layout": {
+    "cabins": "3 or 4",
+    "heads": "3 (owner's version); 4 in the four-cabin version",
+    "berths": "Queen berth aft in the owner's cabin, doubles in the guest cabins",
+    "galley": "up",
+    "helm": "raised helm to starboard with its own bimini",
+    "versions": [
+      "Owner's: 3 cabins, 3 heads, full starboard hull for the owner",
+      "4 cabins: starboard hull mirrors the port hull"
+    ],
+    "layout_url": "https://www.theglobesailor.com/leopard-46-specifications-sm1415.html",
+    "layout_url_label": "Leopard 46 specs and layout on The Globe Sailor",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.cruisingworld.com/sailboats/leopard-46-leap-leisure/"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.cruisingworld.com/sailboats/leopard-46-leap-leisure/"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.cruisingworld.com/sailboats/leopard-46-leap-leisure/"
+      },
+      {
+        "field": "galley",
+        "url": "https://www.cruisingworld.com/sailboats/leopard-46-leap-leisure/"
+      },
+      {
+        "field": "helm",
+        "url": "https://www.cruisingworld.com/sailboats/leopard-46-leap-leisure/"
+      },
+      {
+        "field": "versions",
+        "url": "https://www.cruisingworld.com/sailboats/leopard-46-leap-leisure/"
+      }
+    ],
+    "notes": "Galley sits to starboard at the aft end of the saloon, with a fold-out counter toward the cockpit. Four-head figure for the four-cabin version is inferred from the mirrored layout."
+  },
+  "builder_key": "Leopard",
+  "brand": "content/brands/leopard.json"
+}

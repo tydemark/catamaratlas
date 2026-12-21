@@ -1,0 +1,47 @@
+{
+  "name": "Taipan 4.9",
+  "builder": "AHPC (Australian High Performance Catamarans)",
+  "builder_country": "Australia",
+  "designer": "Greg Goodall and Jim Boyer",
+  "type": "beach",
+  "first_year": 1982,
+  "loa_m": 4.95,
+  "beam_m": 2.34,
+  "displacement_kg": 105.0,
+  "sail_area_m2": 18.2,
+  "history": "The Taipan 4.9 was designed in the early 1980s as a lighter development of the Mosquito catamaran. AHPC built professional Kevlar and fibreglass boats, while amateurs could build in plywood. It has a strong class in Australia's east and south.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://en.wikipedia.org/wiki/Taipan_4.9"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Taipan_4.9"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/builder/australian-high-performance-catamarans"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://en.wikipedia.org/wiki/Taipan_4.9"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Taipan_4.9"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://en.wikipedia.org/wiki/Taipan_4.9"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Taipan_4.9"
+    }
+  ],
+  "notes": "Sail area is main 14 m2 plus jib 4.2 m2; spinnaker 17.5 m2 extra. Weight is minimum rigged weight.",
+  "reviews": [],
+  "brand": "content/brands/ahpc-australian-high-performance-catamarans.json",
+  "builder_key": "AHPC (Australian High Performance Catamarans)"
+}

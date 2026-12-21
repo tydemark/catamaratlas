@@ -1,0 +1,58 @@
+{
+  "name": "Unicorn",
+  "designer": "John Mazzotti",
+  "type": "beach",
+  "hulls_built": "several hundred",
+  "loa_m": 5.49,
+  "beam_m": 2.29,
+  "displacement_kg": 108.0,
+  "sail_area_m2": 13.0,
+  "cabins": "none",
+  "history": "John Mazzotti designed the Unicorn in the late 1960s as a singlehanded A-class catamaran with a trapeze and una rig. Several hundred have been built, mostly in wood with some in fibreglass. The class held its 50th Nationals in 2019.",
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.sail-world.com/class/Unicorn/"
+    },
+    {
+      "field": "type",
+      "url": "https://www.sail-world.com/class/Unicorn/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.sail-world.com/class/Unicorn/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.sail-world.com/class/Unicorn/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.sail-world.com/class/Unicorn/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.sail-world.com/class/Unicorn/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.sail-world.com/class/Unicorn/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.yachtdatabase.com/en/review.jsp?id=Unicorn"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://www.yachtdatabase.com/en/review.jsp?id=Unicorn"
+    },
+    {
+      "field": "history",
+      "url": "https://www.sail-world.com/class/Unicorn/"
+    }
+  ],
+  "notes": "Weight is the all-up figure (hulls and trampoline 60 kg). Design year given only as late 1960s, so first_year is null. goodoldboat also credits Mazzotti but gives figures that conflict with the class site.",
+  "reviews": [],
+  "builder_key": "Class rule or one-off build",
+  "brand": "content/brands/class-rule-or-one-off-build.json"
+}

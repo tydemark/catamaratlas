@@ -1,0 +1,71 @@
+{
+  "name": "Ocean Explorer C60",
+  "builder": "Ocean Quality Systems (OQS)",
+  "builder_country": "Finland",
+  "designer": "German Frers",
+  "type": "performance cruising",
+  "first_year": 2013,
+  "loa_m": 18.5,
+  "beam_m": 9.08,
+  "draft_m": 2.0,
+  "cabins": "3 guest doubles plus 1 crew cabin",
+  "history": "The C60 was the first Ocean Explorer, with hulls coming out of the moulds in late 2012 and launch planned for summer 2013. It was pitched as an upscale long-term cruiser, built so close to the designer's weight targets that a hull came in about 10 kg over the theoretical figure.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/ocean-explorer-c60"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/ocean-explorer-c60"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/ocean-explorer-c60"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.boatinternational.com/yachts-for-sale/ocean-explorer-c-60-oqs-2014"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boatinternational.com/yachts-for-sale/ocean-explorer-c-60-oqs-2014"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.boatinternational.com/yachts-for-sale/ocean-explorer-c-60-oqs-2014"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.boatinternational.com/yachts-for-sale/ocean-explorer-c-60-oqs-2014"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/ocean-explorer-c60"
+    }
+  ],
+  "notes": "First year is the planned 2013 launch; the BOAT International listing is a 2014 boat. Dimensions from that listing; draft is maximum. Displacement listed as 20 with no unit.",
+  "reviews": [],
+  "layout": {
+    "cabins": "3 guest double cabins, each en suite, plus a 2-berth crew cabin with its own head",
+    "heads": "4",
+    "berths": "6 guests",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://www.boatinternational.com/yachts-for-sale/ocean-explorer-c-60-oqs-2014"
+      },
+      {
+        "field": "heads",
+        "url": "https://www.boatinternational.com/yachts-for-sale/ocean-explorer-c-60-oqs-2014"
+      },
+      {
+        "field": "berths",
+        "url": "https://www.boatinternational.com/yachts-for-sale/ocean-explorer-c-60-oqs-2014"
+      }
+    ]
+  },
+  "brand": "content/brands/ocean-explorer.json",
+  "builder_key": "Ocean Explorer"
+}

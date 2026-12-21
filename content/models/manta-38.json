@@ -1,0 +1,47 @@
+{
+  "name": "Manta 38",
+  "builder": "Manta Catamarans",
+  "builder_country": "United States",
+  "designer": "Erik Lerouge",
+  "type": "cruising",
+  "first_year": 1993,
+  "loa_m": 11.58,
+  "beam_m": 6.4,
+  "draft_m": 1.12,
+  "displacement_kg": 5897.0,
+  "history": "The Manta 38 is a cruising catamaran designed by Erik Lerouge and built in Florida from the mid-1990s. It has a vacuum-bagged foam-core hull and twin daggerboards, and many have made ocean crossings.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.goodoldboat.com/saildata/boat/manta-38"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.goodoldboat.com/saildata/boat/manta-38"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.goodoldboat.com/saildata/boat/manta-38"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.goodoldboat.com/saildata/boat/manta-38"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.goodoldboat.com/saildata/boat/manta-38"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.goodoldboat.com/saildata/boat/manta-38"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.goodoldboat.com/saildata/boat/manta-38"
+    }
+  ],
+  "notes": "Draft 3.67 ft boards up, 5 ft boards down. Spec table gives 1993 and lists Endeavour Catamaran Corp. as builder; the text says Manta Catamarans Inc.",
+  "reviews": [],
+  "brand": "content/brands/manta-catamarans.json",
+  "builder_key": "Manta Catamarans"
+}

@@ -1,0 +1,96 @@
+{
+  "name": "Excess 15",
+  "builder": "Excess Catamarans (Groupe Beneteau)",
+  "builder_country": "France",
+  "designer": "VPLP Design",
+  "type": "cruising",
+  "first_year": 2019,
+  "loa_m": 14.76,
+  "beam_m": 8.03,
+  "draft_m": 1.4,
+  "displacement_kg": 18400.0,
+  "sail_area_m2": 159.5,
+  "cabins": "3-6",
+  "history": "The Excess 15 was one of the two launch models when Groupe Beneteau introduced the Excess brand in 2019, aimed at monohull sailors who want multihull comfort without giving up the fun of sailing. Like the Excess 12 it drew on Lagoon hulls, with a VPLP design. Layouts run from a three-cabin owner's version to six cabins with forepeak crew berths.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://boat-specs.com/sailing/sailboats/excess-catamarans/excess-15"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://boat-specs.com/sailing/sailboats/excess-catamarans/excess-15"
+    },
+    {
+      "field": "designer",
+      "url": "https://boat-specs.com/sailing/sailboats/excess-catamarans/excess-15"
+    },
+    {
+      "field": "first_year",
+      "url": "https://boat-specs.com/sailing/sailboats/excess-catamarans/excess-15"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://boat-specs.com/sailing/sailboats/excess-catamarans/excess-15"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://boat-specs.com/sailing/sailboats/excess-catamarans/excess-15"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://boat-specs.com/sailing/sailboats/excess-catamarans/excess-15"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://boat-specs.com/sailing/sailboats/excess-catamarans/excess-15"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://boat-specs.com/sailing/sailboats/excess-catamarans/excess-15"
+    },
+    {
+      "field": "cabins",
+      "url": "https://boat-specs.com/sailing/sailboats/excess-catamarans/excess-15"
+    },
+    {
+      "field": "history",
+      "url": "https://www.cruisingworld.com/story/sailboats/excess-15-boat-review/"
+    }
+  ],
+  "notes": "loa_m is overall; hull length 14.31 m. displacement_kg is light (MLC). sail_area_m2 is the upwind total (mainsail 104.5 m2 plus jib 55 m2). Lagoon hull origin per Yachting World's Excess 14 review.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Excess 15 Boat Review",
+      "date": "2021-07-21",
+      "url": "https://www.cruisingworld.com/story/sailboats/excess-15-boat-review/",
+      "summary": "Mark Pillsbury finds a big, roomy cruising cat that is easy to handle and fun to sail, and says the whole test crew liked it a lot."
+    }
+  ],
+  "builder_key": "Excess",
+  "layout": {
+    "cabins": "3",
+    "heads": "3",
+    "berths": "6",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://yachtway.com/models/excess-15/"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtway.com/models/excess-15/"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/models/excess-15/"
+      }
+    ],
+    "notes": "Model page shows the 3-cabin, 3-head version layout.",
+    "layout_url": "https://yachtway.com/models/excess-15/",
+    "layout_url_label": "YachtWay Excess 15 model page"
+  },
+  "brand": "content/brands/excess.json"
+}

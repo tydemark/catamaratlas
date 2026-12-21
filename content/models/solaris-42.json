@@ -1,0 +1,62 @@
+{
+  "name": "Solaris 42",
+  "builder": "Solaris Catamarans Ltd",
+  "builder_country": "United Kingdom",
+  "designer": "Terence J. Compton",
+  "type": "classic cruising",
+  "first_year": 1975,
+  "last_year": 1987,
+  "hulls_built": "over 100",
+  "loa_m": 12.8,
+  "beam_m": 5.4,
+  "draft_m": 1.1,
+  "displacement_kg": 7615.0,
+  "cabins": "4",
+  "history": "The Solaris 42 was the first production boat from Solaris Marine of Southampton, designed by Terry Compton and built from 1975 to 1987. More than 100 were made. Its low bridge deck uses the patented Solaris hull form, giving standing headroom in the saloon.",
+  "sources": [
+    {
+      "field": "builder_country",
+      "url": "https://www.catamaransite.com/brand/solaris/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.catamaransite.com/brand/solaris-42/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.catamaransite.com/brand/solaris-42/"
+    },
+    {
+      "field": "last_year",
+      "url": "https://www.catamaransite.com/brand/solaris-42/"
+    },
+    {
+      "field": "hulls_built",
+      "url": "https://www.catamaransite.com/brand/solaris-42/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.catamaransite.com/brand/solaris-42/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.catamaransite.com/brand/solaris-42/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.catamaransite.com/brand/solaris-42/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.catamaransite.com/brand/solaris-42/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.catamaransite.com/brand/solaris-42/"
+    }
+  ],
+  "notes": "Draft 1.1 to 1.2 m. Displacement 7,615 kg for the UK version; a lighter-built US version sold by the American Catamaran Company is listed at 18,000 lb.",
+  "reviews": [],
+  "brand": "content/brands/solaris-catamarans-ltd.json",
+  "builder_key": "Solaris Catamarans Ltd"
+}

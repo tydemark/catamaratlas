@@ -1,0 +1,74 @@
+{
+  "name": "Voodoo XF75",
+  "builder": "Voodoo Yachts",
+  "builder_country": "New Zealand",
+  "type": "power",
+  "first_year": 2018,
+  "loa_m": 22.8,
+  "beam_m": 7.6,
+  "draft_m": 1.4,
+  "displacement_kg": 47000.0,
+  "cabins": "4",
+  "history": "The XF75 is Voodoo's 23 m adventure foiler, a lean composite cat sleeping eight guests in four cabins. Multihulls World tested it in 2025 and called its performance astounding.",
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://itboat.com/models/17646-voodoo-yachts-xf75"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://itboat.com/models/17646-voodoo-yachts-xf75"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://itboat.com/models/17646-voodoo-yachts-xf75"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://itboat.com/models/17646-voodoo-yachts-xf75"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://itboat.com/models/17646-voodoo-yachts-xf75"
+    },
+    {
+      "field": "cabins",
+      "url": "https://itboat.com/models/17646-voodoo-yachts-xf75"
+    }
+  ],
+  "notes": "Displacement is half load; draft is maximum. itBoat gives production from 2018, while Boat International describes the XF75 series as launched in 2025.",
+  "reviews": [
+    {
+      "publication": "Multihulls World",
+      "title": "Voodoo XF75: A Powercat Built for Extreme Adventure",
+      "date": "2025-10-30",
+      "url": "https://www.multihulls-world.com/review/motor/voodoo-xf75-a-powercat-built-for-extreme-adventure",
+      "summary": "A test of the foil-assisted 75 footer that praises the speed its lean composite build delivers (full text for subscribers)."
+    }
+  ],
+  "layout": {
+    "cabins": "4",
+    "heads": "5",
+    "berths": "8",
+    "versions": [],
+    "layout_url": "https://www.yachtbuyer.com/en-us/pachoud/new/xf75",
+    "layout_url_label": "YachtBuyer Voodoo XF75 page",
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://itboat.com/models/17646-voodoo-yachts-xf75"
+      },
+      {
+        "field": "heads",
+        "url": "https://itboat.com/models/17646-voodoo-yachts-xf75"
+      },
+      {
+        "field": "berths",
+        "url": "https://itboat.com/models/17646-voodoo-yachts-xf75"
+      }
+    ],
+    "layout_note": "Deck plans with standard and optional layouts"
+  },
+  "brand": "content/brands/voodoo-yachts.json",
+  "builder_key": "Voodoo Yachts"
+}

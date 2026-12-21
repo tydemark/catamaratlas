@@ -1,0 +1,103 @@
+{
+  "name": "Leopard 42",
+  "builder": "Robertson and Caine",
+  "builder_country": "South Africa",
+  "designer": "Simonis Voogd Design",
+  "type": "cruising",
+  "first_year": 2020,
+  "loa_m": 12.67,
+  "beam_m": 7.04,
+  "draft_m": 1.4,
+  "displacement_kg": 12467.0,
+  "sail_area_m2": 113.0,
+  "cabins": "3-4",
+  "history": "The current Leopard 42 replaced the Leopard 40, one of the brand's best sellers, and took 34 orders before its official launch. It is a heavier and roomier boat than its predecessor, offered with three or four cabins and heads. Roughly half the production run goes into bareboat charter fleets as the Moorings 4200.",
+  "sources": [
+    {
+      "field": "builder",
+      "url": "https://www.multihulls-world.com/review/catamaran/leopard-42-an-efficient-and-affordable-catamaran"
+    },
+    {
+      "field": "builder_country",
+      "url": "https://www.multihulls-world.com/review/catamaran/leopard-42-an-efficient-and-affordable-catamaran"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.cruisingworld.com/story/sailboats/leopard-42-boat-review/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://sailboatdata.com/builder/robertson-caine/"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.cruisingworld.com/story/sailboats/leopard-42-boat-review/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.cruisingworld.com/story/sailboats/leopard-42-boat-review/"
+    },
+    {
+      "field": "draft_m",
+      "url": "https://www.cruisingworld.com/story/sailboats/leopard-42-boat-review/"
+    },
+    {
+      "field": "displacement_kg",
+      "url": "https://www.cruisingworld.com/story/sailboats/leopard-42-boat-review/"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://www.cruisingworld.com/story/sailboats/leopard-42-boat-review/"
+    },
+    {
+      "field": "cabins",
+      "url": "https://www.cruisingworld.com/story/sailboats/leopard-42-boat-review/"
+    },
+    {
+      "field": "history",
+      "url": "https://www.multihulls-world.com/review/catamaran/leopard-42-an-efficient-and-affordable-catamaran"
+    }
+  ],
+  "notes": "This is the 2020 Leopard 42, not the earlier Morrelli and Melvin Leopard 42 of 2001 to 2004 (also sold as the Moorings 4200). Displacement is light ship. Sail area is standard sail plan. Moorings 4200 name for the charter version comes from the sailboatdata.com builder listing.",
+  "reviews": [
+    {
+      "publication": "Cruising World",
+      "title": "Leopard 42 Boat Review",
+      "date": "2021-07-23",
+      "url": "https://www.cruisingworld.com/story/sailboats/leopard-42-boat-review/",
+      "summary": "Herb McCormick finds a solid, well-sailing family cruiser that is more substantial than the Leopard 40 it replaced, with demand outrunning supply."
+    },
+    {
+      "publication": "Multihulls World",
+      "title": "Leopard 42: an efficient and affordable catamaran",
+      "date": "2021-03-23",
+      "url": "https://www.multihulls-world.com/review/catamaran/leopard-42-an-efficient-and-affordable-catamaran",
+      "summary": "The test opens on a boat shaped by owner feedback, with more interior volume than the 40 and a strong order book before launch."
+    }
+  ],
+  "builder_key": "Leopard",
+  "layout": {
+    "cabins": "3",
+    "heads": "3",
+    "berths": "6",
+    "versions": [],
+    "sources": [
+      {
+        "field": "cabins",
+        "url": "https://yachtway.com/models/leopard-catamarans-42/"
+      },
+      {
+        "field": "heads",
+        "url": "https://yachtway.com/models/leopard-catamarans-42/"
+      },
+      {
+        "field": "berths",
+        "url": "https://yachtway.com/models/leopard-catamarans-42/"
+      }
+    ],
+    "notes": "Model page shows the 3-cabin layout; the builder also offers a 4-cabin, 4-head version.",
+    "layout_url": "https://yachtway.com/models/leopard-catamarans-42/",
+    "layout_url_label": "YachtWay Leopard 42 model page"
+  },
+  "brand": "content/brands/leopard.json"
+}
