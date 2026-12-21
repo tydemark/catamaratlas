@@ -1,4 +1,67 @@
-import { defineConfig } from "tinacms";
+import React from "react";
+import { defineConfig, useCMS } from "tinacms";
+
+// Drop zone at the top of each model's form: every photo dropped here is uploaded and added
+// to the end of Photos, with its size read from the file and the crop set to keep the hulls in view.
+const h = React.createElement;
+function readSize(file: File): Promise<{ w: number; h: number } | null> {
+  return new Promise((done) => {
+    const url = URL.createObjectURL(file);
+    const img = new Image();
+    img.onload = () => { done({ w: img.naturalWidth, h: img.naturalHeight }); URL.revokeObjectURL(url); };
+    img.onerror = () => { done(null); URL.revokeObjectURL(url); };
+    img.src = url;
+  });
+}
+function PhotoDrop(props: any) {
+  const cms: any = useCMS();
+  const [over, setOver] = React.useState(false);
+  const [busy, setBusy] = React.useState(false);
+  const [msg, setMsg] = React.useState("");
+  const pick = React.useRef<HTMLInputElement>(null);
+  const plural = (n: number) => `${n} photo${n === 1 ? "" : "s"}`;
+  async function add(list: FileList | null) {
+    const files = Array.from(list || []).filter((f) => /^image\//.test(f.type));
+    if (!files.length) { setMsg("Drop JPEG, PNG or WebP photos."); return; }
+    setBusy(true);
+    setMsg(`Uploading ${plural(files.length)}…`);
+    const added: any[] = [];
+    for (const file of files) {
+      try {
+        const size = await readSize(file);
+        const [media] = await cms.media.persist([{ directory: "", file }]);
+        if (!media) continue;
+        const image = typeof cms.media?.store?.parse === "function" ? cms.media.store.parse(media) : media.src;
+        added.push({ image, fit: "auto", focus: "hull", ...(size ? { width: size.w, height: size.h } : {}) });
+      } catch (e) { /* skipped; counted below */ }
+    }
+    if (added.length) props.form.change("photos", [...(props.form.getState().values.photos || []), ...added]);
+    setBusy(false);
+    const missed = files.length - added.length;
+    setMsg(added.length
+      ? `Added ${plural(added.length)} to the end of Photos.${missed ? ` ${plural(missed)} did not upload.` : ""} Press Save to publish.`
+      : "The upload did not go through. Try again, or add the photo under Photos.");
+  }
+  return h("div", { style: { marginBottom: 24 } },
+    h("div", {
+      role: "button", tabIndex: 0,
+      onClick: () => !busy && pick.current && pick.current.click(),
+      onKeyDown: (e: any) => { if ((e.key === "Enter" || e.key === " ") && !busy && pick.current) { e.preventDefault(); pick.current.click(); } },
+      onDragOver: (e: any) => { e.preventDefault(); setOver(true); },
+      onDragLeave: () => setOver(false),
+      onDrop: (e: any) => { e.preventDefault(); setOver(false); if (!busy) add(e.dataTransfer.files); },
+      style: {
+        border: `2px dashed ${over ? "#0e6478" : "#9bb5bb"}`, borderRadius: 10, padding: "28px 16px", textAlign: "center",
+        background: over ? "#e6f2f4" : "#f6fafb", cursor: busy ? "wait" : "pointer", color: "#10222b", fontSize: 15, lineHeight: 1.4,
+      },
+    },
+      h("strong", { style: { display: "block", fontSize: 16, marginBottom: 4 } }, busy ? "Uploading…" : "Drop photos here"),
+      "or click to choose. You can add several at once.",
+    ),
+    h("input", { ref: pick, type: "file", accept: "image/*", multiple: true, style: { display: "none" }, onChange: (e: any) => { add(e.target.files); e.target.value = ""; } }),
+    msg ? h("p", { style: { margin: "8px 0 0", fontSize: 14, color: "#33505a" } }, msg) : null,
+  );
+}
 
 const branch =
   process.env.GITHUB_BRANCH ||
@@ -134,6 +197,7 @@ export default defineConfig({
         name: "model", label: "Models", path: "content/models", format: "json",
         ui: { router: ({ document }) => `/m/${document._sys.filename}/` },
         fields: [
+          { type: "string", name: "photo_drop", label: "Add photos", ui: { component: PhotoDrop } },
           { type: "string", name: "name", label: "Model name", isTitle: true, required: true },
           { type: "reference", name: "brand", label: "Brand", collections: ["brand"] },
           { type: "string", name: "builder_key", label: "Brand name as shown on the model" },
