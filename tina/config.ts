@@ -1,8 +1,9 @@
 import React from "react";
 import { defineConfig, useCMS } from "tinacms";
 
-// Drop zone at the top of each model's form: every photo dropped here is uploaded and added
-// to the end of Photos, with its size read from the file and the crop set to keep the hulls in view.
+// Add photos box at the top of each model's form. Photos dropped here are uploaded and added to the end
+// of Photos, with their size read from the file and the crop set to keep the hulls in view. The box also
+// opens the media library, and lists the photos on the model's brand page so one can be reused with a click.
 const h = React.createElement;
 function readSize(file: File): Promise<{ w: number; h: number } | null> {
   return new Promise((done) => {
@@ -20,6 +21,46 @@ function PhotoDrop(props: any) {
   const [msg, setMsg] = React.useState("");
   const pick = React.useRef<HTMLInputElement>(null);
   const plural = (n: number) => `${n} photo${n === 1 ? "" : "s"}`;
+  const values = () => props.form.getState().values || {};
+  const has = (image: string) => (values().photos || []).some((p: any) => p && p.image === image);
+  function append(list: any[]) {
+    const fresh = list.filter((p) => p && p.image && !has(p.image));
+    if (fresh.length) props.form.change("photos", [...(values().photos || []), ...fresh]);
+    return fresh.length;
+  }
+  // Photos already on this model's brand page, so one can be reused here without uploading it again.
+  const brandRef = String(values().brand || "");
+  const brandFile = brandRef.replace(/^.*\//, "");
+  const [brandPhotos, setBrandPhotos] = React.useState<any[]>([]);
+  const [brandName, setBrandName] = React.useState("");
+  const [, bump] = React.useState(0);
+  React.useEffect(() => {
+    let live = true;
+    setBrandPhotos([]);
+    if (!brandFile) return;
+    const keys = "image credit alt licence licence_url source_url fit focus commons_file width height";
+    cms.api.tina.request(`query($p: String!) { brand(relativePath: $p) { name photos { ${keys} } } }`, { variables: { p: brandFile } })
+      .then((r: any) => { if (live) { setBrandName(r?.brand?.name || ""); setBrandPhotos((r?.brand?.photos || []).filter((x: any) => x && x.image)); } })
+      .catch(() => {});
+    return () => { live = false; };
+  }, [brandFile]);
+  const base = (typeof window !== "undefined" ? window.location.pathname.split("/admin")[0] : "") || "";
+  const thumb = (src: string) => (/^\/(?!\/)/.test(src) ? base + src : src);
+  function reuse(p: any) {
+    const copy: any = {};
+    for (const [k, v] of Object.entries(p)) if (v !== null && v !== undefined && v !== "" && !k.startsWith("_")) copy[k] = v;
+    setMsg(append([copy]) ? "Added to the end of Photos. Press Save to publish." : "That photo is already in Photos.");
+    bump((n) => n + 1);
+  }
+  function library() {
+    cms.media.open({
+      allowDelete: false, directory: "",
+      onSelect: (media: any) => {
+        const image = typeof cms.media?.store?.parse === "function" ? cms.media.store.parse(media) : media.src;
+        setMsg(append([{ image, fit: "auto", focus: "hull" }]) ? "Added to the end of Photos. Press Save to publish." : "That photo is already in Photos.");
+      },
+    });
+  }
   async function add(list: FileList | null) {
     const files = Array.from(list || []).filter((f) => /^image\//.test(f.type));
     if (!files.length) { setMsg("Drop JPEG, PNG or WebP photos."); return; }
@@ -35,7 +76,7 @@ function PhotoDrop(props: any) {
         added.push({ image, fit: "auto", focus: "hull", ...(size ? { width: size.w, height: size.h } : {}) });
       } catch (e) { /* skipped; counted below */ }
     }
-    if (added.length) props.form.change("photos", [...(props.form.getState().values.photos || []), ...added]);
+    if (added.length) append(added);
     setBusy(false);
     const missed = files.length - added.length;
     setMsg(added.length
@@ -59,6 +100,26 @@ function PhotoDrop(props: any) {
       "or click to choose. You can add several at once.",
     ),
     h("input", { ref: pick, type: "file", accept: "image/*", multiple: true, style: { display: "none" }, onChange: (e: any) => { add(e.target.files); e.target.value = ""; } }),
+    h("button", {
+      type: "button", onClick: library,
+      style: { marginTop: 10, padding: "8px 14px", borderRadius: 8, border: "1px solid #9bb5bb", background: "#fff", color: "#0e6478", fontSize: 14, cursor: "pointer" },
+    }, "Choose from uploaded photos"),
+    brandPhotos.length ? h("div", { style: { marginTop: 16 } },
+      h("strong", { style: { display: "block", fontSize: 14, marginBottom: 6, color: "#10222b" } }, `On the ${brandName || "brand"} page`),
+      h("p", { style: { margin: "0 0 8px", fontSize: 13, color: "#33505a" } }, "Click a photo to add it to this model."),
+      h("div", { style: { display: "flex", flexWrap: "wrap", gap: 8 } },
+        ...brandPhotos.map((p: any, i: number) => {
+          const done = has(p.image);
+          return h("button", {
+            key: i, type: "button", disabled: done, onClick: () => reuse(p), title: done ? "Already in Photos" : "Add to this model",
+            style: { position: "relative", width: 96, height: 72, padding: 0, border: `2px solid ${done ? "#0e6478" : "#d3e0e3"}`, borderRadius: 8, overflow: "hidden", background: "#eef4f5", cursor: done ? "default" : "pointer" },
+          },
+            h("img", { src: thumb(p.image), alt: p.alt || "", style: { width: "100%", height: "100%", objectFit: "cover", opacity: done ? 0.55 : 1 } }),
+            done ? h("span", { style: { position: "absolute", left: 4, bottom: 4, fontSize: 11, background: "#0e6478", color: "#fff", borderRadius: 4, padding: "1px 5px" } }, "Added") : null,
+          );
+        }),
+      ),
+    ) : null,
     msg ? h("p", { style: { margin: "8px 0 0", fontSize: 14, color: "#33505a" } }, msg) : null,
   );
 }
@@ -109,9 +170,9 @@ const photoFields = [
   { type: "number", name: "width", label: "Original width (px)" },
   { type: "number", name: "height", label: "Original height (px)" },
 ];
-const photoList = (name = "photos", label = "Photos") => ({
+const photoList = (name = "photos", label = "Photos", description = "The first photo is the main one. Drag to reorder.") => ({
   type: "object", name, label, list: true,
-  description: "The first photo is the main one. Drag to reorder.",
+  description,
   ui: { itemProps: (i: any) => ({ label: i?.credit ? `Photo by ${i.credit}` : "Photo" }) },
   fields: photoFields,
 });
@@ -256,7 +317,7 @@ export default defineConfig({
         ui: { router: ({ document }) => `/b/${document._sys.filename}/` },
         fields: [
           { type: "string", name: "name", label: "Brand name", isTitle: true, required: true },
-          photoList("photos", "Brand photos"),
+          photoList("photos", "Brand photos", "To show one of these on a model as well, open that model and click the photo under Add photos."),
           { type: "string", name: "summary", label: "About the brand", ui: { component: "textarea" } },
           { type: "string", name: "full_name", label: "Full company name" },
           { type: "string", name: "country", label: "Country" },
