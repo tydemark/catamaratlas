@@ -84,7 +84,7 @@
       "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
       "source_url": "https://commons.wikimedia.org/wiki/File:Un_catamaran_de_sport_F_18_‘’Wild_Cat‘’.JPG",
       "fit": "auto",
-      "focus": "center"
+      "focus": "hull"
     }
   ]
 }

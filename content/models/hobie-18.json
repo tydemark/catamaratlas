@@ -82,7 +82,7 @@
       "licence_url": "https://creativecommons.org/licenses/by-sa/2.5/",
       "source_url": "https://commons.wikimedia.org/wiki/File:Hobie_18_Kiel2007.jpg",
       "fit": "auto",
-      "focus": "center"
+      "focus": "hull"
     },
     {
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Hobie_18_catamaran_sailboat_7995.jpg/960px-Hobie_18_catamaran_sailboat_7995.jpg",
@@ -94,7 +94,7 @@
       "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "source_url": "https://commons.wikimedia.org/wiki/File:Hobie_18_catamaran_sailboat_7995.jpg",
       "fit": "auto",
-      "focus": "center"
+      "focus": "hull"
     },
     {
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Hobie_18_catamaran_sailboat_4985.jpg/960px-Hobie_18_catamaran_sailboat_4985.jpg",
@@ -106,7 +106,7 @@
       "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "source_url": "https://commons.wikimedia.org/wiki/File:Hobie_18_catamaran_sailboat_4985.jpg",
       "fit": "auto",
-      "focus": "center"
+      "focus": "hull"
     }
   ]
 }

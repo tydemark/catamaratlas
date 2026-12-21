@@ -82,7 +82,7 @@
       "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "source_url": "https://commons.wikimedia.org/wiki/File:Formula_18_catamaran_sailboat_1377.jpg",
       "fit": "auto",
-      "focus": "center"
+      "focus": "hull"
     },
     {
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Formula_18_catamaran_sailboat_1655.jpg/960px-Formula_18_catamaran_sailboat_1655.jpg",
@@ -94,7 +94,7 @@
       "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "source_url": "https://commons.wikimedia.org/wiki/File:Formula_18_catamaran_sailboat_1655.jpg",
       "fit": "auto",
-      "focus": "center"
+      "focus": "hull"
     },
     {
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Formula_18_Catamaran_sailboat_5767.jpg/960px-Formula_18_Catamaran_sailboat_5767.jpg",
@@ -106,7 +106,7 @@
       "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "source_url": "https://commons.wikimedia.org/wiki/File:Formula_18_Catamaran_sailboat_5767.jpg",
       "fit": "auto",
-      "focus": "center"
+      "focus": "hull"
     }
   ]
 }

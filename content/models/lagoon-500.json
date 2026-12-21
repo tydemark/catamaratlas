@@ -111,7 +111,7 @@
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "source_url": "https://commons.wikimedia.org/wiki/File:At_Fuerteventura_2022_104.jpg",
       "fit": "auto",
-      "focus": "center"
+      "focus": "hull"
     },
     {
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/At_Fuerteventura_2022_107.jpg/960px-At_Fuerteventura_2022_107.jpg",
@@ -123,7 +123,7 @@
       "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
       "source_url": "https://commons.wikimedia.org/wiki/File:At_Fuerteventura_2022_107.jpg",
       "fit": "auto",
-      "focus": "center"
+      "focus": "hull"
     }
   ]
 }
