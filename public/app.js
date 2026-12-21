@@ -283,9 +283,15 @@ function route(){
   window.scrollTo(0,0);
 }
 
+/* shared filter helpers */
+const cabsOf=m=>{const s=String(m.cabins??'');if(/^none/i.test(s.trim()))return 0;const n=(s.match(/\d+/g)||[]).map(Number);return n.length?Math.max(...n):null};
+const SORTF={yearAsc:(a,b)=>(a.first_year||9999)-(b.first_year||9999),year:(a,b)=>(b.first_year||0)-(a.first_year||0),len:(a,b)=>(b.loa_m||0)-(a.loa_m||0),lenAsc:(a,b)=>(a.loa_m||999)-(b.loa_m||999),beam:(a,b)=>(b.beam_m||0)-(a.beam_m||0),cab:(a,b)=>(cabsOf(b)??-1)-(cabsOf(a)??-1),name:()=>0};
+function sortModels(list,s){const f=SORTF[s]||SORTF.name;return list.sort((a,b)=>f(a,b)||a.name.localeCompare(b.name))}
+const opt=(v,l,cur)=>`<option value="${esc(v)}"${String(cur)===String(v)?' selected':''}>${esc(l)}</option>`;
+
 /* browse */
 function filtered(){
-  const q=$('#q').value.trim().toLowerCase(), c=$('#fCountry').value, e=$('#fEra').value, l=$('#fLen').value, pr=$('#fProp').value, rv=$('#fRev').checked;
+  const q=$('#q').value.trim().toLowerCase(), c=$('#fCountry').value, e=$('#fEra').value, l=$('#fLen').value, pr=$('#fProp').value, rv=$('#fRev').checked, cb=+$('#fCab').value||0, cu=$('#fCur').checked;
   let list=models().filter(m=>{
     if(sel.types.size&&!sel.types.has(m.type))return false;
     if(c&&country(m.builder_country)!==c)return false;
@@ -293,11 +299,13 @@ function filtered(){
     if(l){const [a,b]=l.split('-').map(Number);if(!m.loa_m||m.loa_m<a||m.loa_m>=b)return false}
     if(pr&&(pr==='power')!==isPower(m))return false;
     if(rv&&!(m.reviews||[]).length)return false;
+    if(cb&&!((cabsOf(m)??-1)>=cb))return false;
+    if(cu&&m.last_year)return false;
     if(q&&![m.name,m.builder,m.designer,m.builder_country,m.history,TL[m.type]].join(' ').toLowerCase().includes(q))return false;
     return true;
   });
   const s=$('#sort').value;
-  list.sort((a,b)=>s==='year'?(b.first_year||0)-(a.first_year||0):s==='yearAsc'?(a.first_year||9999)-(b.first_year||9999):s==='len'?(b.loa_m||0)-(a.loa_m||0):a.name.localeCompare(b.name));
+  sortModels(list,s);
   return list;
 }
 function card(m){
@@ -383,30 +391,44 @@ function bcard(b){
   <div class="body"><h3><a href="#b-${esc(b.slug)}">${esc(b.name)}</a></h3><span class="small muted">${esc(bmeta(b).join(', ')||'Builder details still being checked')}</span></div>
   <div class="foot"><span class="small muted">${b.ms.length} model${b.ms.length>1?'s':''}</span><a class="tog" href="#b-${esc(b.slug)}" style="text-decoration:none;color:inherit">View brand</a></div></article>`;
 }
+const ctry=c=>{const x=country(c);return /^(usa|us|united states of america)$/i.test(x)?'United States':/^(uk|england|great britain)$/i.test(x)?'United Kingdom':x};
+const building=b=>b.status==='active'||(b.status!=='closed'&&b.ms.some(m=>!m.last_year&&m.first_year>=2018));
+const BSORT={az:null,most:(a,b)=>b.ms.length-a.ms.length,newest:(a,b)=>Math.max(0,...b.ms.map(m=>m.first_year||0))-Math.max(0,...a.ms.map(m=>m.first_year||0)),oldest:(a,b)=>Math.min(9999,...a.ms.map(m=>m.first_year||9999))-Math.min(9999,...b.ms.map(m=>m.first_year||9999)),big:(a,b)=>Math.max(0,...b.ms.map(m=>m.loa_m||0))-Math.max(0,...a.ms.map(m=>m.loa_m||0))};
+function fillBrandCountries(){const el=$('#bCountry');if(!el||el.dataset.n==String(BRANDS.length+BASE.length))return;const cur=el.value,cs=[...new Set(brandList().map(b=>ctry(b.country)).filter(Boolean))].sort();el.innerHTML=opt('','Any country',cur)+cs.map(c=>opt(c,c,cur)).join('');el.dataset.n=BRANDS.length+BASE.length}
 function renderBrands(){
-  const q=$('#bq').value.trim().toLowerCase();
+  fillBrandCountries();
+  const q=$('#bq').value.trim().toLowerCase(), so=$('#bSort').value, bc=$('#bCountry').value, l0=+$('#bL0').value||0, l1=+$('#bL1').value||0, onlyPh=$('#bPhoto').checked, act=$('#bActive').checked, noPw=$('#bNoPower').checked;
   let list=brandList();
+  if(noPw)list=list.map(b=>({...b,ms:b.ms.filter(m=>!isPower(m))})).filter(b=>b.ms.length);
   if(bsel!=='all')list=list.filter(b=>b.ms.some(m=>catOf(m.type)===bsel));
   if(q)list=list.filter(b=>[b.name,b.full_name,b.country,b.makes].join(' ').toLowerCase().includes(q));
+  if(bc)list=list.filter(b=>ctry(b.country)===bc);
+  if(l0||l1)list=list.filter(b=>b.ms.some(m=>m.loa_m&&(!l0||m.loa_m>=l0)&&(!l1||m.loa_m<=l1)));
+  if(onlyPh)list=list.filter(b=>bphotos(b,b.ms).length);
+  if(act)list=list.filter(building);
+  const flat=!!BSORT[so];
+  if(flat)list.sort((a,b)=>BSORT[so](a,b)||a.name.localeCompare(b.name,'en',{sensitivity:'base'}));
   const by={};for(const b of list){const L=/^[a-z]/i.test(b.name)?b.name[0].toUpperCase():'#';(by[L]??=[]).push(b)}
   const Ls=Object.keys(by).sort();
-  $('#az').innerHTML=q?'':Ls.map(L=>`<a href="#browse" data-jump="L-${L}">${L}</a>`).join('');
-  $('#bgrid').innerHTML=list.length?Ls.map(L=>`<h2 class="letter" id="L-${L}">${L}</h2><div class="grid">${by[L].map(bcard).join('')}</div>`).join(''):(q?'':'<div class="empty">No brands in this group yet.</div>');
+  $('#az').innerHTML=q||flat?'':Ls.map(L=>`<a href="#browse" data-jump="L-${L}">${L}</a>`).join('');
+  $('#bgrid').innerHTML=list.length?(flat?`<div class="grid">${list.map(bcard).join('')}</div>`:Ls.map(L=>`<h2 class="letter" id="L-${L}">${L}</h2><div class="grid">${by[L].map(bcard).join('')}</div>`).join('')):(q?'':'<div class="empty">No brands match these filters. <button class="tog" type="button" id="bClear2">Clear filters</button></div>');
   $('#bcount').textContent=`${list.length} brand${list.length===1?'':'s'}`;
+  $('#bReset').hidden=!(so!=='az'||bc||l0||l1||onlyPh||act||noPw);
   $$('#brandChips .chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.c===bsel));
-  if(q){const ms=models().filter(m=>[m.name,m.designer,m.builder_key].join(' ').toLowerCase().includes(q)&&(bsel==='all'||catOf(m.type)===bsel));
+  if(q){const ms=models().filter(m=>[m.name,m.designer,m.builder_key].join(' ').toLowerCase().includes(q)&&(bsel==='all'||catOf(m.type)===bsel)&&!(noPw&&isPower(m)));
     $('#bmodels').innerHTML=ms.length?`<h2 class="letter">Models matching “${esc(q)}”</h2><div class="grid">${ms.slice(0,24).map(card).join('')}</div>${ms.length>24?`<p class="small"><a href="#models" data-q="${esc(q)}">See all ${ms.length} matching models</a></p>`:''}${list.length?'<h2 class="letter">Brands</h2>':''}`:(list.length?'':`<div class="empty">Nothing matches “${esc(q)}”. <a href="#contribute">Add a model</a></div>`);
   }else $('#bmodels').innerHTML='';
   const empty=BRANDS.filter(b=>b.listed&&!(groups()[b.slug]||[]).length), pend=empty.filter(b=>b.found!==false).map(b=>b.name), nf=empty.filter(b=>b.found===false).map(b=>b.name);
-  $('#bpending').textContent=q?'':[pend.length?`Still being researched: ${pend.join(', ')}.`:'',nf.length?`No catamaran builder found yet under the name ${nf.join(', ')}.`:''].filter(Boolean).join(' ');
+  $('#bpending').textContent=q||!$('#bReset').hidden?'':[pend.length?`Still being researched: ${pend.join(', ')}.`:'',nf.length?`No catamaran builder found yet under the name ${nf.join(', ')}.`:''].filter(Boolean).join(' ');
   watchPhotos();
 }
+function clearBrandFilters(){$('#bSort').value='az';for(const id of ['#bCountry','#bL0','#bL1'])$(id).value='';for(const id of ['#bPhoto','#bActive','#bNoPower'])$(id).checked=false;bsel='all';renderBrands()}
 function bphotos(b,ms){const seen=new Set();return (b.photos||[]).filter(x=>x&&x.image).map(pinfo).concat(ms.flatMap(m=>photosOf(m).slice(0,1))).filter(p=>!seen.has(p.thumb)&&seen.add(p.thumb))}
 function bhero(b,ms){const p=bphotos(b,ms)[0];if(!p)return `<div class="phero"><span class="nophoto"><b>${esc(b.name)}</b><span>No photo yet</span></span></div>`;return `<div class="phero">${phHTML(p,b.name,true,true)}</div><div class="cap">${credit(p)}</div>`}
 function renderBuilder(s){
   const g=groups(),b=brandOf(s),el=$('#v-builder');
   if(!b||!g[s]){el.innerHTML=`<div class="band"><div class="wrap"><h1>Brand not found</h1><p><a href="#browse">All brands</a></p></div></div>`;return}
-  const list=g[s].slice().sort((a,c)=>(a.first_year||9999)-(c.first_year||9999)), r=repModel(list);
+  curB=s;const list=g[s].slice().sort((a,c)=>(a.first_year||9999)-(c.first_year||9999)), r=repModel(list);
   const meta=bmeta(b);
   el.innerHTML=`<div class="mhead"><div class="wrap">
   <div style="padding-bottom:28px"><div class="crumb"><a href="#browse">All brands</a></div>
@@ -417,12 +439,63 @@ function renderBuilder(s){
   ${/^https:\/\//.test(b.website||'')?`<div class="actions"><a class="btn ghost" href="${esc(b.website)}" rel="noopener">Official website</a></div>`:''}</div>
   <div class="art" id="bart"${tf(b,'photos')}>${bhero(b,list)}</div>
   </div></div>
-  <div class="band"><div class="wrap"><h2>${list.length} model${list.length>1?'s':''}, oldest first</h2><div class="grid mt">${list.map(card).join('')}</div>
+  <div class="band"><div class="wrap">${bTools(b,list)}<div class="bar"><h2 id="bmHead" style="margin:0"></h2><span id="bmCount" class="muted small"></span></div><p id="bmMiss" class="small muted"></p><div class="grid mt" id="bmGrid"></div>
   ${(b.sources||[]).length?`<section class="mt"><h2>Sources for this brand</h2><ol class="srcs">${b.sources.map(u=>`<li><a href="${esc(u)}" rel="noopener">${esc(host(u))}</a></li>`).join('')}</ol></section>`:''}
   </div></div>`;
-  watchPhotos();
+  renderBuilderList();
 
 }
+
+/* brand page: search, filter and sort its models */
+let curB='';const BF={};
+const BMS=[['yearAsc','Oldest first'],['year','Newest first'],['len','Longest first'],['lenAsc','Shortest first'],['beam','Widest first'],['cab','Most cabins'],['name','Name, A to Z']];
+const BMH={yearAsc:'oldest first',year:'newest first',len:'longest first',lenAsc:'shortest first',beam:'widest first',cab:'most cabins first',name:'A to Z'};
+const bfOf=s=>BF[s]??={q:'',sail:true,power:true,types:new Set(),y0:'',y1:'',l0:'',l1:'',beam:'',cab:'',cur:false,sort:'yearAsc'};
+const bfActive=f=>!!(f.q||!f.sail||!f.power||f.types.size||f.y0||f.y1||f.l0||f.l1||f.beam||f.cab||f.cur);
+function steps(vals,step){if(!vals.length)return [];const a=Math.floor(Math.min(...vals)/step)*step,b=Math.ceil(Math.max(...vals)/step)*step,o=[];for(let x=a;x<=b;x+=step)o.push(x);return o}
+function bTools(b,list){
+  if(list.length<4)return '';
+  const f=bfOf(b.slug), ys=list.map(m=>m.first_year).filter(Boolean), ls=list.map(m=>m.loa_m).filter(Boolean), bs=list.map(m=>m.beam_m).filter(Boolean), cs=list.map(cabN).filter(x=>x>0);
+  const pw=list.some(isPower), sl=list.some(m=>!isPower(m)), types=[...new Set(list.map(m=>m.type).filter(t=>t&&!(pw&&sl&&t==='power')))];
+  const lstep=ls.length&&Math.max(...ls)-Math.min(...ls)>14?2:1;
+  const yo=steps(ys,ys.length&&Math.max(...ys)-Math.min(...ys)>30?10:5).map(v=>Math.min(v,new Date().getFullYear())).filter((v,i,a)=>a.indexOf(v)===i), lo=steps(ls,lstep), bo=steps(bs,1).slice(1,-1), co=cs.length?[...Array(Math.max(...cs)).keys()].map(i=>i+1):[];
+  const sel_=(id,label,first,vals,cur,fmt)=>vals.length>1?`<label>${label}<select id="${id}">${opt('',first,cur)}${vals.map(v=>opt(v,fmt(v),cur)).join('')}</select></label>`:'';
+  const more=[sel_('bmY0','Built from','Any year',yo,f.y0,v=>v),sel_('bmY1','Built up to','Any year',yo,f.y1,v=>v),sel_('bmL0','Length from','Any length',lo,f.l0,v=>v+' m'),sel_('bmL1','Length up to','Any length',lo,f.l1,v=>v+' m'),sel_('bmBeam','Beam at least','Any beam',bo,f.beam,v=>v+' m'),sel_('bmCab','Cabins, at least','Any number',co.length>1?co:[],f.cab,v=>v),list.some(m=>m.last_year)?`<label class="check"><input type="checkbox" id="bmCur"${f.cur?' checked':''}>Hide models no longer built</label>`:''].join('');
+  return `<div class="mtools" role="search" aria-label="Find a ${esc(b.name)} model">
+  <div class="mtrow"><input id="bmq" type="text" placeholder="Search ${esc(b.name)} models" aria-label="Search ${esc(b.name)} models" autocomplete="off" value="${esc(f.q)}"><label class="small sortl">Sort <select id="bmSort">${BMS.map(([v,l])=>opt(v,l,f.sort)).join('')}</select></label></div>
+  ${pw&&sl||types.length>1?`<div class="mtrow">${pw&&sl?`<div class="chips" role="group" aria-label="Sail or power">${[['sail','Sail'],['power','Power']].map(([k,l])=>`<button type="button" class="chip" data-bp="${k}" aria-pressed="${f[k]}">${l}</button>`).join('')}</div>`:''}${types.length>1?`<div class="chips" role="group" aria-label="Type">${types.map(t=>`<button type="button" class="chip" data-bt="${esc(t)}" aria-pressed="${f.types.has(t)}">${esc(TL[t]||t)}</button>`).join('')}</div>`:''}</div>`:''}
+  ${more?`<details class="more"${f.y0||f.y1||f.l0||f.l1||f.beam||f.cab||f.cur?' open':''}><summary>Year, length, beam and cabins</summary><div class="mtgrid">${more}</div></details>`:''}
+  <div><button type="button" class="tog" id="bmReset"${bfActive(f)?'':' hidden'}>Clear filters</button></div></div>`;
+}
+function renderBuilderList(){
+  const s=curB, all=(groups()[s]||[]), grid=$('#bmGrid');if(!grid)return;
+  const f=bfOf(s), q=f.q.trim().toLowerCase(), n=k=>+f[k]||0;
+  let miss=0;
+  const list=sortModels(all.filter(m=>{
+    if(!f.sail&&!isPower(m))return false;if(!f.power&&isPower(m))return false;
+    if(f.types.size&&!f.types.has(m.type))return false;
+    if(q&&![m.name,m.designer,m.history,TL[m.type],m.cabins].join(' ').toLowerCase().includes(q))return false;
+    if(f.cur&&m.last_year)return false;
+    const need=[[f.y0||f.y1,m.first_year],[f.l0||f.l1,m.loa_m],[f.beam,m.beam_m],[f.cab,cabsOf(m)]];
+    if(need.some(([on,v])=>on&&(v==null||v===''))){miss++;return false}
+    if(n('y0')&&m.first_year<n('y0'))return false;if(n('y1')&&m.first_year>n('y1'))return false;
+    if(n('l0')&&m.loa_m<n('l0'))return false;if(n('l1')&&m.loa_m>n('l1'))return false;
+    if(n('beam')&&m.beam_m<n('beam'))return false;if(n('cab')&&cabsOf(m)<n('cab'))return false;
+    return true;
+  }),f.sort);
+  $('#bmHead').textContent=`${bfActive(f)?list.length+' of '+all.length:all.length} model${all.length>1?'s':''}, ${BMH[f.sort]||'oldest first'}`;
+  $('#bmCount').textContent='';
+  $('#bmMiss').textContent=miss?`${miss} more model${miss>1?'s have':' has'} no figure listed for this filter, so ${miss>1?'they are':'it is'} hidden.`:'';
+  grid.innerHTML=list.length?list.map(card).join(''):'<div class="empty">No models match these filters.</div>';
+  const r=$('#bmReset');if(r)r.hidden=!bfActive(f);
+  watchPhotos();
+}
+const BMID={bmq:'q',bmSort:'sort',bmY0:'y0',bmY1:'y1',bmL0:'l0',bmL1:'l1',bmBeam:'beam',bmCab:'cab'};
+$('#v-builder').addEventListener('input',e=>{const f=bfOf(curB),k=BMID[e.target.id];if(k){f[k]=e.target.value;renderBuilderList()}else if(e.target.id==='bmCur'){f.cur=e.target.checked;renderBuilderList()}});
+$('#v-builder').addEventListener('click',e=>{const f=bfOf(curB);
+  const p=e.target.closest('[data-bp]');if(p){f[p.dataset.bp]=!f[p.dataset.bp];p.setAttribute('aria-pressed',f[p.dataset.bp]);renderBuilderList();return}
+  const t=e.target.closest('[data-bt]');if(t){f.types.has(t.dataset.bt)?f.types.delete(t.dataset.bt):f.types.add(t.dataset.bt);t.setAttribute('aria-pressed',f.types.has(t.dataset.bt));renderBuilderList();return}
+  if(e.target.closest('#bmReset')){const so=f.sort;delete BF[curB];bfOf(curB).sort=so;renderBuilder(curB)}});
 
 /* timeline */
 function renderTimeline(){
@@ -508,9 +581,12 @@ addEventListener('hashchange',()=>{route();if(location.hash==='#contribute'){fil
 $('#eAdd').addEventListener('click',addRow);
 $('#bq').addEventListener('input',renderBrands);
 $('#brandChips').addEventListener('click',e=>{const c=e.target.closest('[data-c]');if(c){bsel=c.dataset.c;renderBrands()}});
+for(const id of ['#bSort','#bCountry','#bL0','#bL1','#bPhoto','#bActive','#bNoPower'])$(id).addEventListener('input',renderBrands);
+$('#bReset').addEventListener('click',clearBrandFilters);
+$('#bgrid').addEventListener('click',e=>{if(e.target.closest('#bClear2'))clearBrandFilters()});
 $('#v-browse').addEventListener('click',e=>{const a=e.target.closest('[data-jump]');if(a){e.preventDefault();document.getElementById(a.dataset.jump)?.scrollIntoView({behavior:'smooth'})}const q=e.target.closest('[data-q]');if(q){$('#q').value=q.dataset.q}});
-for(const id of ['#q','#fCountry','#fEra','#fLen','#fProp','#fRev','#sort'])$(id).addEventListener('input',renderBrowse);
-$('#fReset').addEventListener('click',()=>{for(const id of ['#q','#fCountry','#fEra','#fLen','#fProp'])$(id).value='';$('#fRev').checked=false;sel.types.clear();renderBrowse()});
+for(const id of ['#q','#fCountry','#fEra','#fLen','#fProp','#fRev','#fCab','#fCur','#sort'])$(id).addEventListener('input',renderBrowse);
+$('#fReset').addEventListener('click',()=>{for(const id of ['#q','#fCountry','#fEra','#fLen','#fProp','#fCab'])$(id).value='';$('#fRev').checked=false;$('#fCur').checked=false;sel.types.clear();renderBrowse()});
 
 $('#formEdit').addEventListener('submit',e=>{
   e.preventDefault();const rows=[];let err='';

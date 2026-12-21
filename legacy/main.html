@@ -11,6 +11,16 @@
 </div></div>
 <div class="band"><div class="wrap">
 <div class="bar"><div class="chips" id="brandChips" role="group" aria-label="Show brands that build"></div><span id="bcount" class="muted small"></span></div>
+<div class="btools" role="group" aria-label="Sort and filter brands">
+<label>Sort<select id="bSort"><option value="az">A to Z</option><option value="most">Most models</option><option value="newest">Newest launch first</option><option value="oldest">Earliest model first</option><option value="big">Largest boat first</option></select></label>
+<label>Country<select id="bCountry"><option value="">Any country</option></select></label>
+<label>Has a model from<select id="bL0"><option value="">Any length</option><option value="6">6 m</option><option value="8">8 m</option><option value="10">10 m</option><option value="12">12 m</option><option value="14">14 m</option><option value="16">16 m</option><option value="18">18 m</option><option value="20">20 m</option><option value="24">24 m</option><option value="30">30 m</option><option value="40">40 m</option></select></label>
+<label>Up to<select id="bL1"><option value="">Any length</option><option value="6">6 m</option><option value="8">8 m</option><option value="10">10 m</option><option value="12">12 m</option><option value="14">14 m</option><option value="16">16 m</option><option value="18">18 m</option><option value="20">20 m</option><option value="24">24 m</option><option value="30">30 m</option><option value="40">40 m</option></select></label>
+<label class="check"><input type="checkbox" id="bNoPower">Hide power cats</label>
+<label class="check"><input type="checkbox" id="bActive">Still building</label>
+<label class="check"><input type="checkbox" id="bPhoto">With photos</label>
+<div><button class="tog" type="button" id="bReset" hidden>Clear filters</button></div>
+</div>
 <nav class="az" id="az" aria-label="Jump to a letter"></nav>
 <div id="bmodels"></div>
 <div id="bgrid"></div>
@@ -30,12 +40,14 @@
 <label>First built<select id="fEra"><option value="">Any year</option><option value="0-1949">Before 1950</option><option value="1950-1979">1950 to 1979</option><option value="1980-1999">1980 to 1999</option><option value="2000-2014">2000 to 2014</option><option value="2015-2100">2015 onward</option></select></label>
 <label>Length overall<select id="fLen"><option value="">Any length</option><option value="0-8">Under 8 m</option><option value="8-12">8 to 12 m</option><option value="12-16">12 to 16 m</option><option value="16-99">Over 16 m</option></select></label>
 <label>Propulsion<select id="fProp"><option value="">Sail or power</option><option value="sail">Sail</option><option value="power">Power</option></select></label>
+<label>Cabins<select id="fCab"><option value="">Any number</option><option value="1">1 or more</option><option value="2">2 or more</option><option value="3">3 or more</option><option value="4">4 or more</option><option value="5">5 or more</option><option value="6">6 or more</option></select></label>
+<label class="check"><input type="checkbox" id="fCur">Hide models no longer built</label>
 <label class="check"><input type="checkbox" id="fRev">Has published reviews</label>
 <button class="tog" id="fReset" type="button">Clear filters</button>
 </aside>
 <div>
 <div class="bar"><span id="count" class="muted"></span>
-<label class="small">Sort <select id="sort" style="width:auto"><option value="name">Name</option><option value="year">First built, newest</option><option value="yearAsc">First built, oldest</option><option value="len">Length, longest</option></select></label></div>
+<label class="small">Sort <select id="sort" style="width:auto"><option value="name">Name</option><option value="year">First built, newest</option><option value="yearAsc">First built, oldest</option><option value="len">Length, longest</option><option value="lenAsc">Length, shortest</option><option value="beam">Beam, widest</option><option value="cab">Most cabins</option></select></label></div>
 <div class="grid" id="grid"></div>
 </div>
 </div></div>
