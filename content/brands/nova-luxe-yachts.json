@@ -1,15 +1,20 @@
 {
   "name": "Nova Luxe Yachts",
   "listed": true,
-  "full_name": "Nova Luxe Yachts",
+  "full_name": "Nova Luxe Yachts LLC",
   "found": true,
   "status": "active",
-  "summary": "Nova Luxe Yachts (also written Novaluxe) builds and re-engineers electric and hybrid power catamarans, led by the solar-assisted Elight 40 and Elight 44. The company is run by two brothers and has also supplied electric drive systems to other builders' cats.",
+  "summary": "Nova Luxe Yachts, also written Novaluxe, is a New York company that sells electric and hybrid-electric power catamarans, with hulls built under contract in Cape Town, Portugal and Thailand. The Elight range runs from the 12.2 m Elight 40 to the Elight 55, and the company also converts used power cats to electric drive.",
   "makes": "electric and hybrid power catamarans",
   "sources": [
     "https://www.multihulls-world.com/news-catamaran-trimaran/elight-40-nova-luxe-open-nacelle-for-professional-use-or-closed-nacelle-for-private-owners",
     "https://www.multihulls-world.com/news-catamaran-trimaran/elight-44-nova-luxe-a-new-even-more-seductive-design",
     "https://www.nauticexpo.com/prod/nova-luxe-yachts-27655.html",
-    "https://powerboat.world/news/226783/Novaluxe-Excellent-first-public-showing"
-  ]
+    "https://powerboat.world/news/226783/Novaluxe-Excellent-first-public-showing",
+    "https://www.uscgboating.org/content/manufacturers-identification-detail.php?id=8694",
+    "https://powerboat.world/news/265669/Elight-44-August-update",
+    "https://boatingsouthafrica.co.za/2020/09/08/bright-spark-meet-the-man-behind-the-scape-deal/"
+  ],
+  "country": "United States",
+  "website": "https://www.novaluxeyachts.com"
 }

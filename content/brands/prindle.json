@@ -1,5 +1,15 @@
 {
   "name": "Prindle",
   "listed": false,
-  "sources": []
+  "sources": [
+    "https://whichsailboat.com/2018/01/17/the-nacra-story",
+    "https://sailboatdata.com/designer/prindle-geoffrey"
+  ],
+  "full_name": "Prindle Catamarans (Surfglas Inc.)",
+  "country": "United States",
+  "founded": 1968,
+  "status": "closed",
+  "makes": "beach catamarans",
+  "summary": "Surfboard builder Geoff Prindle founded Surfglas in California in 1968 and put the Prindle 16 into production in 1971, followed by the 18, 15, 18-2 and 19. The company later traded as Prindle Catamarans, and in 1988 the brand was bought by Performance Catamarans, the maker of Nacra.",
+  "found": true
 }

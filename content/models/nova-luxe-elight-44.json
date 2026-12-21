@@ -14,10 +14,6 @@
       "url": "https://www.multihulls-world.com/news-catamaran-trimaran/elight-44-nova-luxe-a-new-even-more-seductive-design"
     },
     {
-      "field": "beam_m",
-      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/elight-44-nova-luxe-a-new-even-more-seductive-design"
-    },
-    {
       "field": "draft_m",
       "url": "https://www.multihulls-world.com/news-catamaran-trimaran/elight-44-nova-luxe-a-new-even-more-seductive-design"
     },
@@ -32,10 +28,15 @@
     {
       "field": "history",
       "url": "https://worthavenueyachts.com/yachts-for-sale/2024-nova-luxe-elight-44"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/elight-44-nova-luxe-a-new-even-more-seductive-design"
     }
   ],
   "notes": "Displacement 9.5 t (20,950 lb) per Multihulls World. Worth Avenue lists dry weight 22,000 lb for a 2024 hybrid boat.",
   "reviews": [],
   "brand": "content/brands/nova-luxe-yachts.json",
-  "builder_key": "Nova Luxe Yachts"
+  "builder_key": "Nova Luxe Yachts",
+  "builder_country": "South Africa"
 }

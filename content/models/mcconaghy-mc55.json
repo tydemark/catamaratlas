@@ -1,6 +1,6 @@
 {
   "name": "McConaghy MC55",
-  "builder": "McConaghy",
+  "builder": "McConaghy Boats",
   "builder_country": "Australia",
   "designer": "Ker Yacht Design",
   "type": "performance cruising",
@@ -24,10 +24,6 @@
       "url": "https://www.multihulls-world.com/technical-specifications/mcconaghy-boats/mc55"
     },
     {
-      "field": "beam_m",
-      "url": "https://www.multihulls-world.com/technical-specifications/mcconaghy-boats/mc55"
-    },
-    {
       "field": "draft_m",
       "url": "https://www.multihulls-world.com/news-catamaran-trimaran/mc55-a-modern-design-that-leaves-no-one-indifferent"
     },
@@ -37,6 +33,10 @@
     },
     {
       "field": "cabins",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/mc55-a-modern-design-that-leaves-no-one-indifferent"
+    },
+    {
+      "field": "beam_m",
       "url": "https://www.multihulls-world.com/news-catamaran-trimaran/mc55-a-modern-design-that-leaves-no-one-indifferent"
     }
   ],

@@ -18,10 +18,6 @@
       "url": "https://boatinternational.com/yachts-for-sale/air-yacht-80-custom-2028"
     },
     {
-      "field": "beam_m",
-      "url": "https://boatinternational.com/yachts-for-sale/air-yacht-80-custom-2028"
-    },
-    {
       "field": "draft_m",
       "url": "https://boatinternational.com/yachts-for-sale/air-yacht-80-custom-2028"
     },
@@ -32,6 +28,10 @@
     {
       "field": "history",
       "url": "https://www.yachtingworld.com/promotional-feature/air-yacht-80-a-dream-package-150824"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://boatinternational.com/yachts-for-sale/air-yacht-80-custom-2028"
     }
   ],
   "notes": "Weight quoted as 29.5 t (Yachting World), 30 t (airyacht.com) and 34 t (Yachtzoo); none is labelled displacement. Draft 1.2 m is the maximum listed with boards up. airyacht.com also refers to the boat as 77 ft / 24 m.",

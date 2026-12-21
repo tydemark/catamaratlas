@@ -1,6 +1,6 @@
 {
   "name": "Extreme 40",
-  "builder": "TornadoSport",
+  "builder": "Marstrom Composite",
   "designer": "Yves Loday",
   "type": "racing",
   "first_year": 2005,
@@ -8,27 +8,15 @@
   "beam_m": 7.0,
   "displacement_kg": 1250.0,
   "sail_area_m2": 100.0,
-  "history": "TornadoSport launched the carbon Extreme 40 in 2005, with Yves Loday's design scaling up the Olympic Tornado. It became the boat of the iShares Cup, later renamed the Extreme Sailing Series, known for short-course stadium racing close to spectators. The GC32 replaced it in the series in 2016.",
+  "history": "Herbert Dercksen's TornadoSport conceived the carbon Extreme 40 with Mitch Booth, and Marstrom Composite built the fleet in Sweden from 2005 to Yves Loday's design, a scaled-up Olympic Tornado. It became the boat of the iShares Cup, later the Extreme Sailing Series, known for short-course stadium racing close to spectators, until the GC32 replaced it in 2016.",
   "notes": "Sail area is main plus jib; gennaker 110 m².",
   "sources": [
-    {
-      "field": "builder",
-      "url": "https://en.wikipedia.org/wiki/Extreme_40"
-    },
-    {
-      "field": "designer",
-      "url": "https://en.wikipedia.org/wiki/Extreme_40"
-    },
     {
       "field": "first_year",
       "url": "https://en.wikipedia.org/wiki/Extreme_40"
     },
     {
       "field": "loa_m",
-      "url": "https://en.wikipedia.org/wiki/Extreme_40"
-    },
-    {
-      "field": "beam_m",
       "url": "https://en.wikipedia.org/wiki/Extreme_40"
     },
     {
@@ -40,13 +28,25 @@
       "url": "https://en.wikipedia.org/wiki/Extreme_40"
     },
     {
-      "field": "history",
+      "field": "beam_m",
       "url": "https://en.wikipedia.org/wiki/Extreme_40"
+    },
+    {
+      "field": "builder",
+      "url": "https://thedailysail.com/inshore/05/32157/we-look-at-volvos-new-yves-loday-mitch-booth-conceived-40ft-one-design-catamaran-cl"
+    },
+    {
+      "field": "designer",
+      "url": "https://thedailysail.com/inshore/05/32157/we-look-at-volvos-new-yves-loday-mitch-booth-conceived-40ft-one-design-catamaran-cl"
+    },
+    {
+      "field": "history",
+      "url": "https://thedailysail.com/inshore/05/32157/we-look-at-volvos-new-yves-loday-mitch-booth-conceived-40ft-one-design-catamaran-cl"
     }
   ],
   "reviews": [],
-  "builder_key": "TornadoSport",
-  "brand": "content/brands/tornadosport.json",
+  "builder_key": "Marstrom Composite",
+  "brand": "content/brands/marstrom-composite.json",
   "commons_category": "Category:Extreme 40",
   "photos": [
     {
@@ -85,5 +85,6 @@
       "fit": "auto",
       "focus": "center"
     }
-  ]
+  ],
+  "builder_country": "Sweden"
 }

@@ -27,11 +27,11 @@
       "url": "https://goodoldboat.com/saildata/boat/prindle-15/"
     },
     {
-      "field": "beam_m",
+      "field": "displacement_kg",
       "url": "https://goodoldboat.com/saildata/boat/prindle-15/"
     },
     {
-      "field": "displacement_kg",
+      "field": "beam_m",
       "url": "https://goodoldboat.com/saildata/boat/prindle-15/"
     }
   ],

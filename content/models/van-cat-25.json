@@ -1,6 +1,6 @@
 {
-  "name": "Van Cat 25",
-  "builder": "Kaori Concept",
+  "name": "Yagga 25 (formerly Van Cat 25)",
+  "builder": "Kaori Concept, for VanCat",
   "designer": "Gildas Plessis (G Plessis & Associés Yacht Design)",
   "type": "cruising",
   "loa_m": 7.65,
@@ -56,5 +56,6 @@
     ]
   },
   "brand": "content/brands/van-cat.json",
-  "builder_key": "Van Cat"
+  "builder_key": "VanCat",
+  "builder_country": "France"
 }

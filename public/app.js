@@ -402,9 +402,9 @@ function brandList(){
 }
 function bmeta(b){return [b.country&&country(b.country),b.founded&&('since '+b.founded),b.status==='closed'?'no longer building':''].filter(Boolean)}
 function bcard(b){
-  const ps=shuffle(bphotos(b,b.ms)).slice(0,6);
+  const ps=shuffle(bphotos(b,b.ms)).slice(0,1);
   return `<article class="card bcard"><a class="pic${ps.length>1?' rot':''}" href="#b-${esc(b.slug)}" tabindex="-1" aria-hidden="true">${ps.length?ps.map((p,i)=>phHTML(p,'',false,i===0,i>1)).join(''):`<span class="nophoto"><b>${esc(b.name)}</b></span>`}</a>
-  <div class="body"><h3><a href="#b-${esc(b.slug)}">${esc(b.name)}</a></h3><span class="small muted">${esc(bmeta(b).join(', ')||'Builder details still being checked')}</span></div>
+  <div class="body"><h3><a href="#b-${esc(b.slug)}">${esc(b.name)}</a></h3><span class="small muted">${esc(bmeta(b).join(', ')||b.makes||'')}</span></div>
   <div class="foot"><span class="small muted">${b.ms.length} model${b.ms.length>1?'s':''}</span><a class="tog" href="#b-${esc(b.slug)}" style="text-decoration:none;color:inherit">View brand</a></div></article>`;
 }
 const ctry=c=>{const x=country(c);return /^(usa|us|united states of america)$/i.test(x)?'United States':/^(uk|england|great britain)$/i.test(x)?'United Kingdom':x};
@@ -440,7 +440,7 @@ function renderBrands(){
 }
 function clearBrandFilters(){$('#bSort').value='az';for(const id of ['#bCountry','#bL0','#bL1'])$(id).value='';for(const id of ['#bPhoto','#bActive','#bNoPower'])$(id).checked=false;bsel='all';renderBrands()}
 function bphotos(b,ms){const seen=new Set();return (b.photos||[]).filter(x=>x&&x.image).map(x=>{const p=pinfo(x);p.alt=x.alt||`${b.name} catamaran`;return p}).concat(ms.flatMap(m=>photosOf(m).slice(0,1))).filter(p=>!seen.has(p.thumb)&&seen.add(p.thumb))}
-function bhero(b,ms){const ps=shuffle(bphotos(b,ms)).slice(0,8);if(!ps.length)return `<div class="phero"><span class="nophoto"><b>${esc(b.name)}</b></span></div>`;const c0=credit(ps[0]);return `<div class="phero${ps.length>1?' rot':''}">${ps.map((p,i)=>phHTML(p,b.name,true,i===0,i>1,credit(p))).join('')}</div><div class="cap" data-live${c0?'':' hidden'}>${c0}</div>`}
+function bhero(b,ms){const ps=shuffle(bphotos(b,ms)).slice(0,1);if(!ps.length)return `<div class="phero"><span class="nophoto"><b>${esc(b.name)}</b></span></div>`;const c0=credit(ps[0]);return `<div class="phero${ps.length>1?' rot':''}">${ps.map((p,i)=>phHTML(p,b.name,true,i===0,i>1,credit(p))).join('')}</div><div class="cap" data-live${c0?'':' hidden'}>${c0}</div>`}
 function renderBuilder(s){
   const g=groups(),b=brandOf(s),el=$('#v-builder');
   if(!b||!g[s]){el.innerHTML=`<div class="band"><div class="wrap"><h1>Brand not found</h1><p><a href="#browse">All brands</a></p></div></div>`;return}

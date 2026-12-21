@@ -1,0 +1,23 @@
+{
+  "name": "Nova Luxe Elight 55",
+  "brand": "content/brands/nova-luxe-yachts.json",
+  "builder_key": "Nova Luxe Yachts",
+  "builder": "Nova Luxe Yachts",
+  "builder_country": "Portugal",
+  "type": "power",
+  "history": "The Elight 55 is the largest of Nova Luxe's electric power catamarans, built in Portugal according to Multihulls World in October 2026.",
+  "loa_m": 16.76,
+  "beam_m": 5.94,
+  "sources": [
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/tag/Nova-Luxe"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.novaluxeyachts.com/elight-55"
+    }
+  ],
+  "reviews": [],
+  "photos": []
+}

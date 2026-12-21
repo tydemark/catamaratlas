@@ -28,16 +28,16 @@
       "url": "https://en.wikipedia.org/wiki/Flying_Phantom_Essentiel"
     },
     {
-      "field": "beam_m",
-      "url": "https://en.wikipedia.org/wiki/Flying_Phantom_Essentiel"
-    },
-    {
       "field": "displacement_kg",
       "url": "https://en.wikipedia.org/wiki/Flying_Phantom_Essentiel"
     },
     {
       "field": "sail_area_m2",
       "url": "https://en.wikipedia.org/wiki/Flying_Phantom_Essentiel"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.catsailingnews.com/?p=1205"
     }
   ],
   "notes": "The infobox gives 2015 but the text says first built 2017.",

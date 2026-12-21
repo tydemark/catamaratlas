@@ -1,0 +1,28 @@
+{
+  "name": "McConaghy MC52",
+  "brand": "content/brands/mcconaghy.json",
+  "builder_key": "McConaghy",
+  "builder": "McConaghy Boats",
+  "builder_country": "China",
+  "type": "performance cruising",
+  "history": "The MC52 joined McConaghy's multihull range in 2020 on the same 15.3 m by 8 m footprint as the earlier MC50. The first hull was under construction at the Zhuhai yard in December 2020.",
+  "first_year": 2020,
+  "loa_m": 15.3,
+  "beam_m": 8.0,
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://www.yachtsandyachting.com/news/233814"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.sail-world.com/news/246085/McConaghy-Boats-new-range-of-multihulls"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.sail-world.com/news/246085/McConaghy-Boats-new-range-of-multihulls"
+    }
+  ],
+  "reviews": [],
+  "photos": []
+}

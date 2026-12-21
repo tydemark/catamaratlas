@@ -1,5 +1,17 @@
 {
   "name": "ArrowCat",
   "listed": false,
-  "sources": []
+  "sources": [
+    "https://arrowcat.com/",
+    "https://www.boats.com/boats/arrowcat",
+    "https://www.prweb.com/releases/2014/04/prweb11728286.htm"
+  ],
+  "full_name": "ArrowCat Marine",
+  "country": "United States",
+  "founded": 2008,
+  "status": "active",
+  "website": "https://arrowcat.com",
+  "makes": "outboard-powered catamarans from 20 to 42 ft",
+  "summary": "ArrowCat is an American builder of outboard-powered catamarans, based in Clearwater, Florida, after starting out in Everett, Washington. Its early boats were drawn by New Zealand designer Roger Hill, and the range now runs from 20 ft centre and dual consoles to the 420 Coupe and 420 Flybridge.",
+  "found": true
 }

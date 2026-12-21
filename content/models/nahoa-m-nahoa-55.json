@@ -19,10 +19,6 @@
       "url": "https://www.nahoayachts.com"
     },
     {
-      "field": "beam_m",
-      "url": "https://www.nahoayachts.com"
-    },
-    {
       "field": "draft_m",
       "url": "https://www.nahoayachts.com"
     },
@@ -37,10 +33,15 @@
     {
       "field": "history",
       "url": "https://www.multihulls-world.com/news-catamaran-trimaran/nahoa-55-aluminum-the-material-of-choice"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/nahoa-55-aluminum-the-material-of-choice"
     }
   ],
   "notes": "Displacement is light ship; maximum loaded is 27,660 kg. Sail area is mainsail 94 m2 plus genoa 78 m2 (staysail 39 m2 and gennaker 190 m2 extra). Multihulls World and katamarans.com give draft 1.55 m. Twin 80 hp diesels.",
   "reviews": [],
   "brand": "content/brands/nahoa-yachts.json",
-  "builder_key": "Nahoa Yachts"
+  "builder_key": "Nahoa Yachts",
+  "builder_country": "New Zealand"
 }

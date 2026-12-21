@@ -13,10 +13,6 @@
       "url": "https://www.multihulls-world.com/news-catamaran-trimaran/elight-40-nova-luxe-open-nacelle-for-professional-use-or-closed-nacelle-for-private-owners"
     },
     {
-      "field": "beam_m",
-      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/elight-40-nova-luxe-open-nacelle-for-professional-use-or-closed-nacelle-for-private-owners"
-    },
-    {
       "field": "draft_m",
       "url": "https://www.multihulls-world.com/news-catamaran-trimaran/elight-40-nova-luxe-open-nacelle-for-professional-use-or-closed-nacelle-for-private-owners"
     },
@@ -27,6 +23,10 @@
     {
       "field": "history",
       "url": "https://powerboat.world/news/226783/Novaluxe-Excellent-first-public-showing"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://multihulls-world.com/technical-specifications/nova-luxe-yacht-company/elight-40-nova-luxe"
     }
   ],
   "notes": "Displacement converted from 12,800 lb; the same article also gives 6.4 t, so the figure is uncertain.",

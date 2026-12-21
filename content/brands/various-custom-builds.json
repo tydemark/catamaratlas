@@ -1,5 +1,11 @@
 {
   "name": "Various (custom builds)",
   "listed": false,
-  "sources": []
+  "sources": [
+    "https://en.wikipedia.org/wiki/International_C-class_catamaran"
+  ],
+  "status": "unknown",
+  "makes": "one-off boats and class-rule designs",
+  "summary": "One-off boats and development classes where a rule sets the limits and each boat is designed and built by its own team or yard. Boats here are grouped by class or project rather than by a single builder.",
+  "found": true
 }

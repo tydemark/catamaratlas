@@ -20,10 +20,6 @@
       "url": "https://en.wikipedia.org/wiki/Flying_Phantom_(catamaran)"
     },
     {
-      "field": "designer",
-      "url": "https://en.wikipedia.org/wiki/Flying_Phantom_(catamaran)"
-    },
-    {
       "field": "type",
       "url": "https://en.wikipedia.org/wiki/Flying_Phantom_(catamaran)"
     },
@@ -33,10 +29,6 @@
     },
     {
       "field": "loa_m",
-      "url": "https://en.wikipedia.org/wiki/Flying_Phantom_(catamaran)"
-    },
-    {
-      "field": "beam_m",
       "url": "https://en.wikipedia.org/wiki/Flying_Phantom_(catamaran)"
     },
     {
@@ -54,10 +46,19 @@
     {
       "field": "history",
       "url": "https://en.wikipedia.org/wiki/Flying_Phantom_(catamaran)"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/Flying_Phantom_(catamaran)"
+    },
+    {
+      "field": "designer",
+      "url": "https://en.wikipedia.org/wiki/Flying_Phantom_(catamaran)"
     }
   ],
   "notes": "Length is hull length (LOH). Weight is hull weight. Sail area is main 18 m2 plus jib 5.5 m2; gennaker 24 m2.",
   "reviews": [],
   "builder_key": "Phantom International",
-  "brand": "content/brands/phantom-international.json"
+  "brand": "content/brands/phantom-international.json",
+  "builder_country": "France"
 }

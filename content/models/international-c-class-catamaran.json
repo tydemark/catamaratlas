@@ -21,14 +21,6 @@
       "url": "https://en.wikipedia.org/wiki/International_C-class_catamaran"
     },
     {
-      "field": "beam_m",
-      "url": "https://en.wikipedia.org/wiki/International_C-class_catamaran"
-    },
-    {
-      "field": "sail_area_m2",
-      "url": "https://en.wikipedia.org/wiki/International_C-class_catamaran"
-    },
-    {
       "field": "cabins",
       "url": "https://en.wikipedia.org/wiki/International_C-class_catamaran"
     },
@@ -39,6 +31,18 @@
     {
       "field": "builder",
       "url": "https://sailmagazine.com/multihulls/the-winged-world-of-c-cats/"
+    },
+    {
+      "field": "first_year",
+      "url": "https://en.wikipedia.org/wiki/International_Catamaran_Challenge_Trophy"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://en.wikipedia.org/wiki/International_C-class_catamaran"
+    },
+    {
+      "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/International_C-class_catamaran"
     }
   ],
   "notes": "Development class, not a single model. Crew of two on trapezes. Sail magazine (2004) quotes about 385 lb for Cogito's hulls, rig and foils.",
@@ -79,5 +83,6 @@
       "fit": "auto",
       "focus": "hull"
     }
-  ]
+  ],
+  "first_year": 1961
 }

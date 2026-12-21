@@ -1,0 +1,22 @@
+{
+  "name": "Nova Luxe Elight 50",
+  "brand": "content/brands/nova-luxe-yachts.json",
+  "builder_key": "Nova Luxe Yachts",
+  "builder": "Nova Luxe Yachts",
+  "type": "power",
+  "history": "The Elight 50 is Nova Luxe's 14.8 m hybrid power catamaran. Earlier boats on this platform, sold as the Elite 50, were built by a yard in Thailand.",
+  "loa_m": 14.81,
+  "beam_m": 7.32,
+  "sources": [
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/nova-luxe-yacht-company/elight-50"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/nova-luxe-yacht-company/elight-50"
+    }
+  ],
+  "reviews": [],
+  "photos": []
+}

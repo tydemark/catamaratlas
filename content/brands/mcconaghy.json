@@ -1,5 +1,17 @@
 {
   "name": "McConaghy",
   "listed": true,
-  "sources": []
+  "sources": [
+    "https://www.katamarans.com/mcconaghy-one-yard-five-catamarans/",
+    "https://www.multihulls-world.com/technical-specifications/mcconaghy-boats/mc60",
+    "https://www.sail-world.com/news/246085/McConaghy-Boats-new-range-of-multihulls"
+  ],
+  "full_name": "McConaghy Boats",
+  "country": "Australia",
+  "founded": 1967,
+  "status": "active",
+  "website": "https://www.mcconaghyboats.com",
+  "makes": "carbon racing yachts and performance sail and power catamarans",
+  "summary": "McConaghy Boats was founded in Sydney in 1967 by John McConaghy and made its name with carbon racing yachts, later building at a large yard in Zhuhai, China. It moved into cruising multihulls in 2018 with the Jason Ker-designed MC50 and MC60, followed by the MC55, MC52 and power versions.",
+  "found": true
 }

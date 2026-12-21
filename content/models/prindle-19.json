@@ -1,6 +1,6 @@
 {
   "name": "Prindle 19",
-  "builder": "Performance Catamarans Inc. (Surfglas/Prindle)",
+  "builder": "Prindle Catamarans",
   "designer": "Richard Loutek",
   "type": "beach",
   "first_year": 1985,
@@ -20,10 +20,6 @@
       "url": "https://goodoldboat.com/saildata/boat/prindle-19/"
     },
     {
-      "field": "designer",
-      "url": "https://goodoldboat.com/saildata/boat/prindle-19/"
-    },
-    {
       "field": "type",
       "url": "https://goodoldboat.com/saildata/boat/prindle-19/"
     },
@@ -33,10 +29,6 @@
     },
     {
       "field": "loa_m",
-      "url": "https://goodoldboat.com/saildata/boat/prindle-19/"
-    },
-    {
-      "field": "beam_m",
       "url": "https://goodoldboat.com/saildata/boat/prindle-19/"
     },
     {
@@ -54,10 +46,19 @@
     {
       "field": "history",
       "url": "https://goodoldboat.com/saildata/boat/prindle-19/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-19/"
+    },
+    {
+      "field": "designer",
+      "url": "https://goodoldboat.com/saildata/boat/prindle-19/"
     }
   ],
   "notes": "Designer per goodoldboat (Richard Loutek), which also ties the boat to Geoffrey Prindle's range; not confirmed by a second source. Draft with boards down. Sail area left null: source only gives computed values.",
   "reviews": [],
   "builder_key": "Prindle",
-  "brand": "content/brands/prindle.json"
+  "brand": "content/brands/prindle.json",
+  "builder_country": "United States"
 }

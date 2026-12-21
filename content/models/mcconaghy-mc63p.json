@@ -1,0 +1,28 @@
+{
+  "name": "McConaghy MC63p",
+  "brand": "content/brands/mcconaghy.json",
+  "builder_key": "McConaghy",
+  "builder": "McConaghy Boats",
+  "builder_country": "China",
+  "type": "power",
+  "history": "The MC63p is the power version of McConaghy's large multihull platform, announced with the 2020 range. Its first hull was under construction in Zhuhai in December 2020.",
+  "first_year": 2020,
+  "loa_m": 19.0,
+  "beam_m": 8.56,
+  "sources": [
+    {
+      "field": "first_year",
+      "url": "https://www.yachtsandyachting.com/news/233814"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.sail-world.com/news/246085/McConaghy-Boats-new-range-of-multihulls"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.sail-world.com/news/246085/McConaghy-Boats-new-range-of-multihulls"
+    }
+  ],
+  "reviews": [],
+  "photos": []
+}

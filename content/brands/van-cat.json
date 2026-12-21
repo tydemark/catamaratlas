@@ -1,12 +1,16 @@
 {
-  "name": "Van Cat",
+  "name": "VanCat",
   "listed": true,
-  "full_name": "Van Cat (Kaori Concept)",
+  "full_name": "VanCat",
   "found": true,
-  "status": "unknown",
-  "summary": "Van Cat is a 7.65 m trailerable cruising catamaran project from Kaori Concept, drawn by naval architect Gildas Plessis around the idea of a camper van on the water. Announced in mid 2026, it pairs an electric inboard with a compact cabin sleeping six to seven.",
-  "makes": "small sailing catamaran (project)",
+  "status": "active",
+  "summary": "VanCat is a French company set up by Julien Mabit of the Yagga Club sailing school in Pornichet to bring the Van Cat 25 into series production. Now called the Yagga 25, the 7.65 m catamaran is designed by Gildas Plessis's office and built by Kaori Concept at Machecoul-Saint-Même near Nantes.",
+  "makes": "trailerable sail and power catamaran",
   "sources": [
-    "https://www.multihulls-world.com/news-catamaran-trimaran/van-cat-25-the-catamaran-inspired-by-the-camper-van"
-  ]
+    "https://www.multihulls-world.com/news-catamaran-trimaran/van-cat-25-the-catamaran-inspired-by-the-camper-van",
+    "https://vancat.fr/",
+    "https://www.lejournaldesentreprises.com/article/pres-de-nantes-kaori-concept-veut-mettre-le-nautisme-sur-la-voie-de-la-decarbonation-2142803"
+  ],
+  "country": "France",
+  "website": "https://vancat.fr"
 }

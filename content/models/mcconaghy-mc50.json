@@ -1,7 +1,7 @@
 {
   "name": "McConaghy MC50",
   "builder": "McConaghy Boats",
-  "designer": "Jason Ker (Ker Yacht Design)",
+  "designer": "Jason Ker",
   "type": "performance cruising",
   "loa_m": 15.3,
   "beam_m": 8.0,
@@ -19,15 +19,7 @@
       "url": "https://www.boatsonline.com.au/boat-research/mcconaghy/50/2020/70266"
     },
     {
-      "field": "designer",
-      "url": "https://www.boatsonline.com.au/boat-research/mcconaghy/50/2020/70266"
-    },
-    {
       "field": "loa_m",
-      "url": "https://www.boatsonline.com.au/boat-research/mcconaghy/50/2020/70266"
-    },
-    {
-      "field": "beam_m",
       "url": "https://www.boatsonline.com.au/boat-research/mcconaghy/50/2020/70266"
     },
     {
@@ -45,6 +37,18 @@
     {
       "field": "history",
       "url": "https://windcheckmagazine.com/article/first-sail-test-review-mcconaghy-mc50-the-first-of-a-new-line-of-luxury-performance-cats-that-can-sail-as-fast-as-the-wind"
+    },
+    {
+      "field": "first_year",
+      "url": "https://catamaranguru.com/new-2018-mcconaghy-50-catamaran/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.katamarans.com/mcconaghy-mc50/"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.katamarans.com/mcconaghy-mc50/"
     }
   ],
   "notes": "Draft is boards down (1.35 m boards up). Sail area is upwind. Windcheck gives about 15 t fully loaded; no light displacement found. Builder country left null: Windcheck lists bases in New Zealand, Australia and Hong Kong.",
@@ -73,5 +77,6 @@
     ],
     "notes": "Island galley on the main deck in the saloon. Cabin and head counts not stated on the page opened."
   },
-  "brand": "content/brands/mcconaghy.json"
+  "brand": "content/brands/mcconaghy.json",
+  "first_year": 2018
 }

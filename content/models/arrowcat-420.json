@@ -17,10 +17,6 @@
       "url": "https://southernboating.com/boats/power-cats/arrowcat-420-express-cruiser"
     },
     {
-      "field": "beam_m",
-      "url": "https://southernboating.com/boats/power-cats/arrowcat-420-express-cruiser"
-    },
-    {
       "field": "draft_m",
       "url": "https://southernboating.com/boats/power-cats/arrowcat-420-express-cruiser"
     },
@@ -31,6 +27,14 @@
     {
       "field": "history",
       "url": "https://southernboating.com/boats/power-cats/arrowcat-420-express-cruiser"
+    },
+    {
+      "field": "first_year",
+      "url": "https://www.boats.com/power-boats/2017-arrowcat-420-coupe-10042931"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://arrowcat.com/"
     }
   ],
   "notes": "Converted from 41 ft 9 in, 14 ft 9 in and 18 in (Southern Boating). Also marketed as the ArrowCat 42; Southern Boating uses both names. Coupe and Flybridge names come from broker listings seen in search results, not a page opened. Builder location and displacement not stated on pages read.",
@@ -77,5 +81,6 @@
     "notes": "Semi-custom, so layouts vary by boat."
   },
   "builder_key": "ArrowCat",
-  "brand": "content/brands/arrowcat.json"
+  "brand": "content/brands/arrowcat.json",
+  "first_year": 2017
 }

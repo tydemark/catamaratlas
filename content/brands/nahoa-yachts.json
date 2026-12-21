@@ -5,11 +5,13 @@
   "found": true,
   "status": "active",
   "website": "https://www.nahoayachts.com",
-  "summary": "Nahoa Yachts is a new aluminium catamaran brand started by Ben and Ashley of the Sailing Nahoa channel, who sailed around the world one and a half times with their children. Their first design, the 17.4-metre Nahoa M (also called the Nahoa 55), is drawn by Pierre Delion and offered on pre-order.",
-  "makes": "aluminium bluewater sailing catamarans",
+  "summary": "Nahoa Yachts is a New Zealand builder of aluminium bluewater catamarans, started by Ben and Ashley of the Sailing Nahoa channel after years of long-distance cruising. Its first model, the 17.4 m Nahoa M designed by Pierre Delion, is built to CE Category A, with work on hull one planned for early 2027.",
+  "makes": "aluminium expedition sailing catamarans",
   "sources": [
     "https://www.nahoayachts.com",
     "https://www.multihulls-world.com/news-catamaran-trimaran/nahoa-55-aluminum-the-material-of-choice",
-    "https://www.katamarans.com/nahoa-yachts/"
-  ]
+    "https://www.katamarans.com/nahoa-yachts/",
+    "https://www.marinebusinessworld.com/news/301859/"
+  ],
+  "country": "New Zealand"
 }

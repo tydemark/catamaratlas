@@ -17,15 +17,7 @@
       "url": "https://boatingnz.wpcharged.nz/boat-reviews/roger-hill-18-5m-cat/"
     },
     {
-      "field": "designer",
-      "url": "https://boatingnz.wpcharged.nz/boat-reviews/roger-hill-18-5m-cat/"
-    },
-    {
       "field": "loa_m",
-      "url": "https://boatingnz.wpcharged.nz/boat-reviews/roger-hill-18-5m-cat/"
-    },
-    {
-      "field": "beam_m",
       "url": "https://boatingnz.wpcharged.nz/boat-reviews/roger-hill-18-5m-cat/"
     },
     {
@@ -47,6 +39,14 @@
     {
       "field": "hulls_built",
       "url": "https://boatingnz.wpcharged.nz/boat-reviews/roger-hill-18-5m-cat/"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.boatingnz.co.nz/?p=117282"
+    },
+    {
+      "field": "designer",
+      "url": "https://www.boatingnz.co.nz/?p=117282"
     }
   ],
   "notes": "One-off, not a production model. Draft 3.865 m boards down per spec sheet (text says 3.8 m), 0.6 m retracted. Displacement is the spec-sheet figure; text says about 12 t lightship. Build location not stated.",

@@ -23,15 +23,15 @@
       "url": "https://en.wikipedia.org/wiki/Prindle_18-2"
     },
     {
-      "field": "beam_m",
-      "url": "https://en.wikipedia.org/wiki/Prindle_18-2"
-    },
-    {
       "field": "displacement_kg",
       "url": "https://en.wikipedia.org/wiki/Prindle_18-2"
     },
     {
       "field": "sail_area_m2",
+      "url": "https://en.wikipedia.org/wiki/Prindle_18-2"
+    },
+    {
+      "field": "beam_m",
       "url": "https://en.wikipedia.org/wiki/Prindle_18-2"
     }
   ],

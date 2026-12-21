@@ -1,8 +1,8 @@
 {
   "name": "McConaghy MC60",
-  "builder": "McConaghy",
+  "builder": "McConaghy Boats",
   "builder_country": "Australia",
-  "designer": "Ker Yacht Design",
+  "designer": "Jason Ker (Ker Yacht Design)",
   "type": "performance cruising",
   "loa_m": 18.3,
   "beam_m": 8.58,
@@ -13,20 +13,25 @@
       "url": "https://www.multihulls-world.com/review/catamaran/mcconaghy-mc60-a-one-of-a-kind-catamaran"
     },
     {
-      "field": "designer",
-      "url": "https://www.multihulls-world.com/technical-specifications/mcconaghy-boats/mc60"
-    },
-    {
       "field": "loa_m",
       "url": "https://www.multihulls-world.com/technical-specifications/mcconaghy-boats/mc60"
     },
     {
+      "field": "first_year",
+      "url": "https://de.7zea.com/newspage/mcconaghy-mc60-a-brand-new-performance-cruiser-catamaran-121"
+    },
+    {
       "field": "beam_m",
+      "url": "https://www.multihulls-world.com/technical-specifications/mcconaghy-boats/mc60"
+    },
+    {
+      "field": "designer",
       "url": "https://www.multihulls-world.com/technical-specifications/mcconaghy-boats/mc60"
     }
   ],
   "notes": "A related MC2 60 and an MC62 version are also listed by Multihulls World.",
   "reviews": [],
   "brand": "content/brands/mcconaghy.json",
-  "builder_key": "McConaghy"
+  "builder_key": "McConaghy",
+  "first_year": 2018
 }

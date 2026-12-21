@@ -1,5 +1,14 @@
 {
   "name": "Phantom International",
   "listed": false,
-  "sources": []
+  "sources": [
+    "https://en.wikipedia.org/wiki/Flying_Phantom_(catamaran)",
+    "https://catsailingnews.com/2020/02/phantom-international-company-status.html"
+  ],
+  "full_name": "Phantom International",
+  "country": "France",
+  "status": "closed",
+  "makes": "foiling beach catamarans",
+  "summary": "Phantom International was the French company behind the Flying Phantom, one of the first production foiling sport catamarans, designed with naval architect Martin Fischer. It later added the racing Elite and the simpler Essentiel before going into liquidation.",
+  "found": true
 }

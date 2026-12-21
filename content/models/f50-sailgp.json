@@ -2,7 +2,7 @@
   "name": "F50 (SailGP)",
   "builder": "Core Builders Composites",
   "type": "racing",
-  "first_year": 2019,
+  "first_year": 2018,
   "hulls_built": "14",
   "loa_m": 15.0,
   "beam_m": 8.8,
@@ -14,10 +14,6 @@
       "url": "https://en.wikipedia.org/wiki/F50_(catamaran)"
     },
     {
-      "field": "first_year",
-      "url": "https://en.wikipedia.org/wiki/F50_(catamaran)"
-    },
-    {
       "field": "hulls_built",
       "url": "https://en.wikipedia.org/wiki/F50_(catamaran)"
     },
@@ -26,12 +22,16 @@
       "url": "https://en.wikipedia.org/wiki/F50_(catamaran)"
     },
     {
-      "field": "beam_m",
+      "field": "history",
       "url": "https://en.wikipedia.org/wiki/F50_(catamaran)"
     },
     {
-      "field": "history",
-      "url": "https://en.wikipedia.org/wiki/F50_(catamaran)"
+      "field": "first_year",
+      "url": "https://www.yachtingworld.com/extraordinary-boats/sailgp-f50-board-sailing-equivalent-formula-1-racecar-122851"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.rockwool.com/group/about-us/racing/denmark-sailgp-team/f50"
     }
   ],
   "reviews": [],

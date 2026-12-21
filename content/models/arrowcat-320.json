@@ -1,0 +1,27 @@
+{
+  "name": "ArrowCat 320",
+  "brand": "content/brands/arrowcat.json",
+  "builder_key": "ArrowCat",
+  "builder": "ArrowCat",
+  "builder_country": "United States",
+  "type": "power",
+  "history": "The ArrowCat 320 is the builder's compact outboard power catamaran, already in its third generation by 2020. It shares the brand's Roger Hill design roots and is built in the United States.",
+  "loa_m": 9.5,
+  "beam_m": 3.05,
+  "sources": [
+    {
+      "field": "name",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/arrowcat-320-compact-but-luxurious"
+    },
+    {
+      "field": "loa_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/arrowcat-320-compact-but-luxurious"
+    },
+    {
+      "field": "beam_m",
+      "url": "https://www.multihulls-world.com/news-catamaran-trimaran/arrowcat-320-compact-but-luxurious"
+    }
+  ],
+  "reviews": [],
+  "photos": []
+}
