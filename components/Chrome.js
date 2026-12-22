@@ -3,6 +3,9 @@ import { tinaField } from "tinacms/dist/react";
 import { BASE } from "../lib/base";
 import { FONT_AXES, fontSlug } from "../lib/fonts";
 
+// Changes with every build so browsers and the GitHub Pages cache fetch fresh files.
+const V = `?v=${process.env.NEXT_PUBLIC_BUILD || "dev"}`;
+
 const DEFAULT = { sea: "#0b4a5a", sea2: "#0e6478", accent: "#ff5a36", ink: "#10222b", background: "#ffffff" };
 const PAD = { compact: "22px", normal: "34px", roomy: "52px" };
 const GAP = { compact: "12px", normal: "16px", roomy: "24px" };
@@ -24,7 +27,7 @@ export function themeCss(s) {
 }
 function fontHrefs(s) {
   const t = (s && s.type) || {};
-  return [...new Set(["Archivo", "Inter", t.heading_font, t.body_font].filter(Boolean))].filter((f) => FONT_AXES[f]).map((f) => `${BASE}/fonts/${fontSlug(f)}.css`);
+  return [...new Set(["Archivo", "Inter", t.heading_font, t.body_font].filter(Boolean))].filter((f) => FONT_AXES[f]).map((f) => `${BASE}/fonts/${fontSlug(f)}.css${V}`);
 }
 
 const NAV = [["browse", "Brands"], ["models", "All models"], ["timeline", "Timeline"], ["contribute", "Contribute"], ["queue", "Review queue"], ["sources", "Sources"]];
@@ -52,7 +55,7 @@ export function Chrome({ settings, menuPages = [], spa, title, seo, children }) 
         {seo && seo.jsonld && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(seo.jsonld).replace(/</g, "\\u003c") }} />}
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         {fontHrefs(s).map((f) => <link key={f} rel="stylesheet" href={f} />)}
-        <link rel="stylesheet" href={`${BASE}/site.css`} />
+        <link rel="stylesheet" href={`${BASE}/site.css${V}`} />
       </Head>
       <style dangerouslySetInnerHTML={{ __html: themeCss(s) }} />
       <header>
@@ -78,8 +81,8 @@ export function Chrome({ settings, menuPages = [], spa, title, seo, children }) 
         </div>
       </header>
       {children}
-      <script src={`${BASE}/search.js`} defer />
-      <script src={`${BASE}/consent.js`} data-base={BASE} id="caConsentJs" defer />
+      <script src={`${BASE}/search.js${V}`} defer />
+      <script src={`${BASE}/consent.js${V}`} data-base={BASE} id="caConsentJs" defer />
       <footer>
         <div className="wrap" data-tina-field={tinaField(s, "footer") || undefined}>
           {s.footer} <a href={h("sources")}>Sources</a> <a href={`${BASE}/p/?id=privacy`}>Privacy and cookies</a> <button type="button" className="linkbtn" id="caCookieSettings">Cookie settings</button>

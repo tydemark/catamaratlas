@@ -23,8 +23,8 @@ export function LegacyApp({ html, hash, settings }) {
   return (
     <>
       <div dangerouslySetInnerHTML={{ __html: html }} />
-      {ready && <Script src={`${BASE}/stack.js`} strategy="afterInteractive" />}
-      {ready && <Script src={`${BASE}/app.js`} strategy="afterInteractive" />}
+      {ready && <Script src={`${BASE}/stack.js?v=${process.env.NEXT_PUBLIC_BUILD || "dev"}`} strategy="afterInteractive" />}
+      {ready && <Script src={`${BASE}/app.js?v=${process.env.NEXT_PUBLIC_BUILD || "dev"}`} strategy="afterInteractive" />}
     </>
   );
 }
