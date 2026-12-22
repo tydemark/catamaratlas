@@ -1,0 +1,247 @@
+{
+  "title": "Privacy and cookies",
+  "in_menu": false,
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Privacy and cookies",
+      "text": "Catamaratlas sets no cookies, runs no visitor analytics and shows no advertising."
+    },
+    {
+      "_template": "text",
+      "heading": "Saved in your browser",
+      "body": {
+        "type": "root",
+        "children": [
+          {
+            "type": "p",
+            "children": [
+              {
+                "type": "text",
+                "text": "A few features keep information in your browser's local storage so they still work when you come back. It stays on your device and is never sent to Catamaratlas or anyone else."
+              }
+            ]
+          },
+          {
+            "type": "ul",
+            "children": [
+              {
+                "type": "li",
+                "children": [
+                  {
+                    "type": "lic",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Compare list: the models you add to Compare."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "li",
+                "children": [
+                  {
+                    "type": "lic",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Listing region: the region you choose under Used boats for sale."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "li",
+                "children": [
+                  {
+                    "type": "lic",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Contributions, boat pages and reviews: anything you submit through Contribute, Add your boat or Review this model."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "li",
+                "children": [
+                  {
+                    "type": "lic",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Notice: that you have seen the cookie notice."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "p",
+            "children": [
+              {
+                "type": "text",
+                "text": "To remove all of it, choose Cookie settings at the foot of any page, then Clear saved data. Your browser's own site data settings do the same."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "_template": "text",
+      "heading": "Other services",
+      "body": {
+        "type": "root",
+        "children": [
+          {
+            "type": "ul",
+            "children": [
+              {
+                "type": "li",
+                "children": [
+                  {
+                    "type": "lic",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Hosting: GitHub Pages serves the site and keeps standard server logs, including IP addresses, for security. See the "
+                      },
+                      {
+                        "type": "a",
+                        "url": "https://docs.github.com/site-policy/privacy-policies/github-privacy-statement",
+                        "children": [
+                          {
+                            "type": "text",
+                            "text": "GitHub Privacy Statement"
+                          }
+                        ]
+                      },
+                      {
+                        "type": "text",
+                        "text": "."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "li",
+                "children": [
+                  {
+                    "type": "lic",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Photos: some photos load from other sites, such as Wikimedia Commons, which receive your IP address when the photo loads."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "li",
+                "children": [
+                  {
+                    "type": "lic",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Fonts: served from Catamaratlas, so no font service sees your visit."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "li",
+                "children": [
+                  {
+                    "type": "lic",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Links out: used-boat buttons open a Google search, and source links open the page each fact came from. Each of those sites has its own privacy policy."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "li",
+                "children": [
+                  {
+                    "type": "lic",
+                    "children": [
+                      {
+                        "type": "text",
+                        "text": "Editor: the page at /admin is for site editors and signs in through Tina Cloud. Visitors never load it."
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "_template": "text",
+      "heading": "Your choices",
+      "body": {
+        "type": "root",
+        "children": [
+          {
+            "type": "p",
+            "children": [
+              {
+                "type": "text",
+                "text": "Catamaratlas holds no personal information about visitors and does not sell or share any. The site honours the Global Privacy Control signal. If an optional service such as visitor statistics is ever added, it will stay off until you allow it, and refusing will take one click."
+              }
+            ]
+          },
+          {
+            "type": "p",
+            "children": [
+              {
+                "type": "text",
+                "text": "Questions about privacy: "
+              },
+              {
+                "type": "a",
+                "url": "https://github.com/tydemark/catamaratlas/issues",
+                "children": [
+                  {
+                    "type": "text",
+                    "text": "open an issue on GitHub"
+                  }
+                ]
+              },
+              {
+                "type": "text",
+                "text": "."
+              }
+            ]
+          },
+          {
+            "type": "p",
+            "children": [
+              {
+                "type": "text",
+                "text": "Last updated 22 December 2026."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

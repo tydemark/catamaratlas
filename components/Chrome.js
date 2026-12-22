@@ -1,19 +1,8 @@
 import Head from "next/head";
 import { tinaField } from "tinacms/dist/react";
 import { BASE } from "../lib/base";
+import { FONT_AXES, fontSlug } from "../lib/fonts";
 
-const FONT_AXES = {
-  Archivo: "Archivo:wdth,wght@100..125,500..800",
-  Inter: "Inter:wght@400;500;600;700",
-  Fraunces: "Fraunces:wght@500..800",
-  "DM Serif Display": "DM+Serif+Display",
-  "Space Grotesk": "Space+Grotesk:wght@500..700",
-  "Playfair Display": "Playfair+Display:wght@500..800",
-  "Source Sans 3": "Source+Sans+3:wght@400;600",
-  "IBM Plex Sans": "IBM+Plex+Sans:wght@400;500;600",
-  Lora: "Lora:wght@400;600",
-  "Nunito Sans": "Nunito+Sans:wght@400;600",
-};
 const DEFAULT = { sea: "#0b4a5a", sea2: "#0e6478", accent: "#ff5a36", ink: "#10222b", background: "#ffffff" };
 const PAD = { compact: "22px", normal: "34px", roomy: "52px" };
 const GAP = { compact: "12px", normal: "16px", roomy: "24px" };
@@ -33,10 +22,9 @@ export function themeCss(s) {
   if (l.columns_min) v.push(`--card-min:${l.columns_min}px`);
   return `:root{${v.join(";")}}`;
 }
-function fontHref(s) {
+function fontHrefs(s) {
   const t = (s && s.type) || {};
-  const fams = [...new Set(["Archivo", "Inter", t.heading_font, t.body_font].filter(Boolean))].map((f) => FONT_AXES[f]).filter(Boolean);
-  return `https://fonts.googleapis.com/css2?${fams.map((f) => "family=" + f).join("&")}&display=swap`;
+  return [...new Set(["Archivo", "Inter", t.heading_font, t.body_font].filter(Boolean))].filter((f) => FONT_AXES[f]).map((f) => `${BASE}/fonts/${fontSlug(f)}.css`);
 }
 
 const NAV = [["browse", "Brands"], ["models", "All models"], ["timeline", "Timeline"], ["contribute", "Contribute"], ["queue", "Review queue"], ["sources", "Sources"]];
@@ -63,8 +51,7 @@ export function Chrome({ settings, menuPages = [], spa, title, seo, children }) 
         <meta name="twitter:card" content={seo && seo.image ? "summary_large_image" : "summary"} />
         {seo && seo.jsonld && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(seo.jsonld).replace(/</g, "\\u003c") }} />}
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="stylesheet" href={fontHref(s)} />
+        {fontHrefs(s).map((f) => <link key={f} rel="stylesheet" href={f} />)}
         <link rel="stylesheet" href={`${BASE}/site.css`} />
       </Head>
       <style dangerouslySetInnerHTML={{ __html: themeCss(s) }} />
@@ -92,9 +79,10 @@ export function Chrome({ settings, menuPages = [], spa, title, seo, children }) 
       </header>
       {children}
       <script src={`${BASE}/search.js`} defer />
+      <script src={`${BASE}/consent.js`} data-base={BASE} id="caConsentJs" defer />
       <footer>
         <div className="wrap" data-tina-field={tinaField(s, "footer") || undefined}>
-          {s.footer} <a href={h("sources")}>Sources</a>
+          {s.footer} <a href={h("sources")}>Sources</a> <a href={`${BASE}/p/?id=privacy`}>Privacy and cookies</a> <button type="button" className="linkbtn" id="caCookieSettings">Cookie settings</button>
         </div>
       </footer>
     </>
